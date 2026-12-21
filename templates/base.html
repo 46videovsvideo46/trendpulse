@@ -6,7 +6,7 @@
 <title>{% block title %}{{ site.SITE_NAME }} — {{ site.SITE_TAGLINE }}{% endblock %}</title>
 <meta name="description" content="{% block desc %}{{ site.SITE_TAGLINE }}{% endblock %}">
 <link rel="canonical" href="{{ canonical }}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.SITE_NAME }}" href="/feed.xml">
 <link rel="stylesheet" href="/static/style.css">
 <link rel="icon" href="/static/icon.svg" type="image/svg+xml">

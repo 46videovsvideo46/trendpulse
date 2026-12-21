@@ -26,7 +26,13 @@ INDEXNOW_KEY = "3a6b8a13639eb9266f9ddfe026b42fca"
 LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
 LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")
 LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest,gemini-3-flash-preview")
-SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "10"))
+SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "4"))
+# Quality over volume: at most this many new articles per rolling 24 hours (all categories).
+DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "30"))
+# Stories older than this are not worth writing up any more.
+MAX_SUMMARY_AGE_HOURS = 24
+# A game page goes into the sitemap (and is indexable) only after this many days of tracking.
+GAME_INDEX_MIN_DAYS = 3
 
 # Public repo of this site (the status app reads its robot runs).
 GITHUB_REPO = "46videovsvideo46/trendpulse"

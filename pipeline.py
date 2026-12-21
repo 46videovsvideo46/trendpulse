@@ -163,9 +163,16 @@ def article_text(url):
         return ""
 
 
-PROMPT = """You write for {site}, an English news site about Roblox, AI and anime.
-Rewrite the story below in your own words. Do not copy sentences. Facts only from the text; no speculation.
-Return ONLY JSON: {{"headline": "...", "summary": "3-5 sentence original summary", "why": "1-2 sentences: why this matters to {audience}", "tags": ["2-4 short tags"]}}
+PROMPT = """You are a staff writer for {site}, an English news site about Roblox, AI and anime.
+Write an original article about the story below for {audience}. Use your own words and structure; never copy
+sentences. Use only facts from the text; no speculation, no invented numbers or quotes. Plain, clear English.
+Return ONLY JSON:
+{{"headline": "clear, specific headline (max 90 chars, not clickbait)",
+ "summary": "2-sentence lede that states the news",
+ "body": ["3-4 paragraphs, 220-320 words in total: what happened, the key details, and the context or background"],
+ "key_points": ["3 short bullet facts"],
+ "why": "2 sentences: why this matters to {audience}",
+ "tags": ["2-4 short tags"]}}
 
 Source: {source}
 Title: {title}
@@ -199,22 +206,67 @@ def _parse(txt):
     return json.loads(m.group(0))
 
 
+def pick_stories(items, n):
+    """Best candidates first: fresh, balanced across categories, preferring stories about
+    things we have data pages for (games, anime) so articles can link to them."""
+    fresh = NOW - timedelta(hours=C.MAX_SUMMARY_AGE_HOURS)
+    names = _entity_names()
+    def score(i):
+        t = i["title"].lower()
+        hit = any(nm in t for nm in names)
+        return (hit, i["published"])
+    pools = {c: sorted((i for i in items if i["summary"] is None and i.get("tries", 0) < 2 and i["cat"] == c
+                        and datetime.fromisoformat(i["published"]) > fresh), key=score, reverse=True)
+             for c in C.CATEGORIES}
+    out = []
+    while len(out) < n and any(pools.values()):
+        for c in C.CATEGORIES:
+            if pools[c] and len(out) < n:
+                out.append(pools[c].pop(0))
+    return out
+
+
+def _entity_names():
+    names = set()
+    for e in load("games.json", {}).get("games", {}).values():
+        nm = (e.get("clean") or "").lower()
+        if len(nm) >= 6:
+            names.add(nm)
+    for s in load("anime.json", {}).get("shows", {}).values():
+        for nm in (s.get("title"), s.get("romaji")):
+            if nm and len(nm) >= 6:
+                names.add(nm.lower())
+    return names
+
+
 def summarize(items):
     if not C.LLM_API_KEY:
         log("summaries: skipped (no LLM_API_KEY)")
         return
-    todo = sorted((i for i in items if i["summary"] is None), key=lambda i: i["published"], reverse=True)
+    day_ago = NOW - timedelta(hours=24)
+    recent = sum(1 for i in items if i.get("written") and datetime.fromisoformat(i["written"]) > day_ago)
+    budget = min(C.SUMMARIES_PER_RUN, C.DAILY_ARTICLES - recent)
+    if budget <= 0:
+        log(f"summaries: daily limit reached ({recent}/{C.DAILY_ARTICLES} in 24h)")
+        return
     done = 0
-    for it in todo[:C.SUMMARIES_PER_RUN]:
+    for it in pick_stories(items, budget * 2):
+        if done >= budget:
+            break
         text = article_text(it["link"]) or it["excerpt"]
         audience = C.CATEGORIES.get(it["cat"], {}).get("audience", "general readers")
         try:
             out = llm(PROMPT.format(site=C.SITE_NAME, audience=audience, source=it["source"],
                                     title=it["title"], text=text))
-            it.update(headline=out.get("headline") or it["title"], summary=out["summary"],
-                      why=out.get("why", ""), tags=out.get("tags", [])[:4])
+            body = [p.strip() for p in (out.get("body") or []) if isinstance(p, str) and p.strip()]
+            if sum(len(p.split()) for p in body) < 120:
+                raise ValueError("article too short")
+            it.update(headline=out.get("headline") or it["title"], summary=out["summary"], body=body[:5],
+                      points=[p for p in (out.get("key_points") or []) if isinstance(p, str)][:4],
+                      why=out.get("why", ""), tags=out.get("tags", [])[:4], written=NOW.isoformat())
             done += 1
         except Exception as ex:
+            it["tries"] = it.get("tries", 0) + 1
             log(f"summary fail {it['title'][:50]}: {ex}")
             if "429" in str(ex):
                 break
@@ -383,12 +435,15 @@ def build(items, rv, models, reports, gstore, astore):
              mslug={m["id"]: m["slug"] for m in mods}, chart=charts.line_chart)
     urls = []
 
-    def page(path, tpl, priority="0.6", **ctx):
+    hidden = []
+
+    def page(path, tpl, priority="0.6", index=True, **ctx):
+        """index=False: page is published for visitors but kept out of search (noindex, not in sitemap)."""
         out = SITE / path / "index.html" if not path.endswith(".html") else SITE / path
         out.parent.mkdir(parents=True, exist_ok=True)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
-        out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, **ctx)), "utf-8")
-        urls.append((canon, priority))
+        out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index, **ctx)), "utf-8")
+        (urls if index else hidden).append((canon, priority))
 
     for it in items:
         it["url"] = f"/news/{it['slug']}/" if it["summary"] else it["link"]
@@ -404,13 +459,29 @@ def build(items, rv, models, reports, gstore, astore):
         page("roblox/trending", "roblox_trending.html", "0.9", rv=rv)
     if models.get("rows"):
         page("ai/trending-models", "ai_models.html", "0.9", models=models)
+    ents = [(x["clean"].lower(), x["clean"], f"/roblox/games/{x['slug']}/", "🎮 Live player stats")
+            for x in games if len(x["clean"]) >= 6]
+    if av:
+        for s in av["shows"]:
+            for nm in {s["title"], s.get("romaji") or ""}:
+                if len(nm) >= 6:
+                    ents.append((nm.lower(), s["title"], f"/anime/shows/{s['slug']}/", "📺 Next episode & stats"))
     for it in items:
         if it["summary"]:
             related = [i for i in by_cat[it["cat"]] if i["id"] != it["id"]][:6]
-            page(f"news/{it['slug']}", "article.html", "0.7", it=it, related=related)
+            text = " ".join([it.get("headline") or "", it["title"], it["summary"], *it.get("body", [])]).lower()
+            links, seen = [], set()
+            for key, label, url, kind in ents:
+                if url not in seen and re.search(r"(?<![a-z0-9])" + re.escape(key) + r"(?![a-z0-9])", text):
+                    links.append({"label": label, "url": url, "kind": kind})
+                    seen.add(url)
+            # short legacy write-ups stay readable but are kept out of search
+            page(f"news/{it['slug']}", "article.html", "0.7", index=bool(it.get("body")),
+                 it=it, related=related, links=links[:4])
     for gm in games:
         similar = [x for x in games if x["uid"] != gm["uid"] and x["genre"] == gm["genre"] and x["active"]][:6]
-        page(f"roblox/games/{gm['slug']}", "game.html", "0.8", gm=gm, similar=similar)
+        page(f"roblox/games/{gm['slug']}", "game.html", "0.8", index=len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS,
+             gm=gm, similar=similar)
     if games:
         page("roblox/games", "games_index.html", "0.8", games=games)
     for m in mods:
@@ -451,13 +522,13 @@ def build(items, rv, models, reports, gstore, astore):
         (SITE / "CNAME").write_text(C.SITE_URL.split("//")[1])
     if C.INDEXNOW_KEY:
         (SITE / f"{C.INDEXNOW_KEY}.txt").write_text(C.INDEXNOW_KEY)
-    write_status(env, g, items, rv, games, mods, av, len(urls))
-    log(f"built {len(urls)} pages ({len(games)} games, {len(mods)} models, "
+    write_status(env, g, items, rv, games, mods, av, len(urls), len(hidden))
+    log(f"built {len(urls)} indexed + {len(hidden)} hidden pages ({len(games)} games, {len(mods)} models, "
         f"{len(av['shows']) if av else 0} anime) -> {SITE}")
     verify(len(urls), games, mods, av)
 
 
-def write_status(env, g, items, rv, games, mods, av, n_pages):
+def write_status(env, g, items, rv, games, mods, av, n_pages, n_hidden=0):
     """Private status app: /status/ (not in sitemap, disallowed in robots) + /stats.json."""
     day_ago = NOW - timedelta(hours=24)
     summ = [i for i in items if i["summary"]]
@@ -465,7 +536,7 @@ def write_status(env, g, items, rv, games, mods, av, n_pages):
                   "today": sum(1 for i in summ if i["cat"] == c and datetime.fromisoformat(i["published"]) > day_ago)}
               for c, s in C.CATEGORIES.items()}
     stats = {
-        "updated": NOW.isoformat(), "pages": n_pages, "articles": len(summ),
+        "updated": NOW.isoformat(), "pages": n_pages, "hidden": n_hidden, "daily_limit": C.DAILY_ARTICLES, "articles": len(summ),
         "articles_24h": sum(v["today"] for v in by_cat.values()), "waiting": len(items) - len(summ),
         "categories": by_cat, "games": len(games), "models": len(mods),
         "anime": len(av["shows"]) if av else 0,

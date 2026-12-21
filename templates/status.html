@@ -135,8 +135,8 @@ a{color:var(--acc);text-decoration:none}
   function drawStats() {
     var s = state.stats; if (!s) return;
     $("tiles").textContent = "";
-    tile("Страниц на сайте", n(s.pages), "в карте сайта для Google");
-    tile("Статей", n(s.articles), "+" + s.articles_24h + " за сутки");
+    tile("Страниц в Google", n(s.pages), s.hidden ? "+ " + n(s.hidden) + " скрыто (мало данных)" : "в карте сайта");
+    tile("Статей", n(s.articles), "+" + s.articles_24h + " за сутки" + (s.daily_limit ? " (лимит " + s.daily_limit + ")" : ""));
     tile("Игр Roblox", n(s.games), n(s.roblox_players) + " играют сейчас");
     tile("Аниме / нейросети", s.anime + " / " + s.models, "страниц с данными");
     var L = $("latest"); L.textContent = "";

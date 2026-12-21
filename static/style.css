@@ -98,3 +98,7 @@ nav a.on,nav a:hover{color:var(--ink);background:var(--bg);text-decoration:none}
 .countdown small{color:#fff;opacity:.8}
 .tag.anime{background:#db2777}.noimg.anime{background:linear-gradient(135deg,#db2777,#7c3aed)}
 .chg,.tbl td.r>span[data-ts],.tbl td.r small[data-cd]{white-space:nowrap}
+
+.keypoints{background:var(--bg);border-left:3px solid #5b4bff;border-radius:8px;padding:10px 14px;margin:14px 0}
+.keypoints ul{margin:6px 0 0;padding-left:20px}.keypoints li{margin:3px 0}
+.entlinks{display:flex;flex-direction:column;gap:6px}.entlinks a{font-weight:600}
