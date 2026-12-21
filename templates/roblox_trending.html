@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "macros.html" import game_rows with context %}
+{% block title %}Most Played Roblox Games Right Now (Live Player Counts) — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Live list of the most played, trending and fastest rising Roblox games with player counts, updated every few hours.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>Most played Roblox games right now</h1>
+  <p>Live player counts from the Roblox charts, refreshed every few hours. Last update: {{ rv.updated|ago }}.
+  {% if rv.base_hours %}Change is compared with {{ rv.base_hours }} hours ago.{% else %}24h change appears after the first day of tracking.{% endif %}</p>
+  <p class="jump">{% if rv.rising %}<a href="#rising">Rising fastest</a>{% endif %}{% for sid, t in rv.titles.items() if rv.lists.get(sid) %} <a href="#{{ sid }}">{{ t }}</a>{% endfor %}</p>
+</section>
+{% if rv.rising %}
+<section class="box" id="rising">
+  <h2 class="sec">🚀 Rising fastest (24h)</h2>
+  <p class="muted">Games with at least 1,000 players whose player count grew the most.</p>
+  {{ game_rows(rv.rising) }}
+</section>
+{% endif %}
+{% for sid, t in rv.titles.items() if rv.lists.get(sid) %}
+<section class="box" id="{{ sid }}">
+  <h2 class="sec">{{ t }}</h2>
+  {{ game_rows(rv.lists[sid][:30]) }}
+</section>
+{% endfor %}
+{% endblock %}

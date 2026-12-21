@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.SITE_NAME }} — {{ site.SITE_TAGLINE }}{% endblock %}</title>
+<meta name="description" content="{% block desc %}{{ site.SITE_TAGLINE }}{% endblock %}">
+<link rel="canonical" href="{{ canonical }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.SITE_NAME }}" href="/feed.xml">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="{{ site.SITE_NAME }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.desc() }}">
+<meta property="og:url" content="{{ canonical }}">
+{% block og %}<meta property="og:type" content="website">{% endblock %}
+<meta name="twitter:card" content="summary_large_image">
+{% if site.ADSENSE_CLIENT %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ADSENSE_CLIENT }}" crossorigin="anonymous"></script>{% endif %}
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="/"><span class="dot"></span>{{ site.SITE_NAME }}</a>
+    <nav>
+      <a href="/roblox/"{% if path.startswith('roblox') and 'trending' not in path %} class="on"{% endif %}>Roblox</a>
+      <a href="/roblox/trending/"{% if path == 'roblox/trending' %} class="on"{% endif %}>Top Games</a>
+      <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
+      <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>
+      <a href="/reports/"{% if path.startswith('reports') %} class="on"{% endif %}>Daily Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{% block body %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>{{ site.SITE_NAME }}</strong> — {{ site.SITE_TAGLINE }}. Updated automatically several times a day.</p>
+    <p><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
+    <p class="muted">Not affiliated with Roblox Corporation. Game data from public Roblox listings; model data from Hugging Face. News summaries link to and credit the original publishers.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Daily Roblox & AI Reports — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}A daily archive of the most played Roblox games, fastest risers and trending AI models.{% endblock %}
+{% block body %}
+<section class="hero small"><h1>Daily reports</h1><p>One snapshot a day of the Roblox charts and trending AI models.</p></section>
+<ul class="archive">
+{% for r in reports %}<li><a href="/reports/{{ r.date }}/">{{ r.date|date }}</a>{% if r.top %} — {{ r.top[0].name }} leads with {{ r.top[0].players|num }} players{% endif %}</li>{% endfor %}
+</ul>
+{% endblock %}

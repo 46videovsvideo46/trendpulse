@@ -1,0 +1,47 @@
+{% macro card(i, big=false) %}
+<article class="card{% if big %} big{% endif %}">
+  <a href="{{ i.url }}"{% if i.external %} target="_blank" rel="noopener"{% endif %} class="cardlink">
+    {% if i.image %}<img src="{{ i.image }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% else %}<div class="noimg {{ i.cat }}">{{ cats[i.cat].title }}</div>{% endif %}
+    <div class="cbody">
+      <span class="tag {{ i.cat }}">{{ cats[i.cat].title }}</span>
+      <h3>{{ i.headline or i.title }}</h3>
+      <p>{{ (i.summary or i.excerpt)|truncate(160) }}</p>
+      <span class="meta">{{ i.source }} · {{ i.published|ago }}{% if i.external %} ↗{% endif %}</span>
+    </div>
+  </a>
+</article>
+{% endmacro %}
+
+{% macro game_rows(rows, show_change=true) %}
+<table class="tbl">
+<thead><tr><th>#</th><th>Game</th><th class="r">Playing</th>{% if show_change %}<th class="r">24h</th>{% endif %}<th class="r hide-s">Rating</th></tr></thead>
+<tbody>
+{% for g in rows %}
+<tr>
+  <td class="rank">{{ loop.index }}</td>
+  <td><a class="game" href="https://www.roblox.com/games/{{ g.place }}" target="_blank" rel="noopener nofollow">{% if g.icon %}<img src="{{ g.icon }}" alt="" loading="lazy">{% endif %}<span>{{ g.name }}<small>{{ g.genre }}</small></span></a></td>
+  <td class="r num">{{ g.players|num }}</td>
+  {% if show_change %}<td class="r">{% if g.change is not none %}<span class="chg {{ 'up' if g.change >= 0 else 'down' }}">{{ '+' if g.change >= 0 }}{{ g.change }}%</span>{% else %}<span class="muted">—</span>{% endif %}</td>{% endif %}
+  <td class="r hide-s">{% if g.rating %}{{ g.rating }}%{% else %}—{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endmacro %}
+
+{% macro model_rows(rows, compact=false) %}
+<table class="tbl">
+<thead><tr><th>#</th><th>Model</th>{% if not compact %}<th class="hide-s">Task</th>{% endif %}<th class="r">Likes</th><th class="r">Downloads</th></tr></thead>
+<tbody>
+{% for m in rows %}
+<tr>
+  <td class="rank">{{ loop.index }}</td>
+  <td><a class="model" href="https://huggingface.co/{{ m.id }}" target="_blank" rel="noopener nofollow"><span>{{ m.name }}<small>{{ m.org }}{% if m.new %} <em class="new">NEW</em>{% endif %}</small></span></a></td>
+  {% if not compact %}<td class="hide-s">{{ m.task or '—' }}</td>{% endif %}
+  <td class="r num">{{ m.likes|num }}</td>
+  <td class="r num">{{ m.downloads|num }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endmacro %}

@@ -1,0 +1,53 @@
+name: Update site
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["templates/**", "static/**", "pipeline.py", "config.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Collect data and build
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_NAME: ${{ vars.SITE_NAME }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python pipeline.py
+      - name: Save collected data
+        run: |
+          git config user.name "trendpulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data update $(date -u +%F-%H%M)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

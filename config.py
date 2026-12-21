@@ -1,0 +1,46 @@
+"""Site settings. Edit SITE_* before going live; secrets come from environment variables."""
+import os
+
+SITE_NAME = (os.getenv("SITE_NAME") or "TrendPulse")
+SITE_TAGLINE = "Roblox & AI news, live trends and daily data reports"
+# Full public URL, no trailing slash. Set to your domain once you have it.
+SITE_URL = (os.getenv("SITE_URL") or "https://example.com").rstrip("/")
+CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
+
+# Google AdSense publisher id, e.g. "ca-pub-1234567890123456". Empty = no ads.
+ADSENSE_CLIENT = (os.getenv("ADSENSE_CLIENT") or "")
+
+# Any OpenAI-compatible chat API. Default is Google Gemini's free tier.
+LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
+LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")
+LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest")
+SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "10"))
+
+CATEGORIES = {
+    "roblox": {
+        "title": "Roblox",
+        "description": "Roblox updates, events, new games and creator news.",
+        "feeds": [
+            ("Roblox DevForum", "https://devforum.roblox.com/c/updates/announcements/36.rss"),
+            ("Dexerto", "https://www.dexerto.com/roblox/feed/"),
+            ("Pocket Tactics", "https://www.pockettactics.com/roblox/feed"),
+        ],
+    },
+    "ai": {
+        "title": "AI",
+        "description": "New AI models, tools and research, explained briefly.",
+        "feeds": [
+            ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+            ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
+            ("Ars Technica", "https://arstechnica.com/ai/feed/"),
+            ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
+            ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
+            ("OpenAI", "https://openai.com/news/rss.xml"),
+            ("Google AI", "https://blog.google/technology/ai/rss/"),
+        ],
+    },
+}
+
+MAX_ITEM_AGE_DAYS = 3          # skip feed entries older than this on first sight
+KEEP_UNSUMMARIZED = 300        # link-only cards kept per category
+USER_AGENT = "Mozilla/5.0 (compatible; TrendPulseBot/1.0)"

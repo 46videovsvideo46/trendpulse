@@ -1,0 +1,422 @@
+"""TrendPulse: collect news + live Roblox/AI data, write summaries, build a static site.
+
+Run:  python pipeline.py            (fetch + summarize + build)
+      python pipeline.py --build    (build only, from saved data)
+"""
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+
+import feedparser
+import requests
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+import config as C
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+SITE = ROOT / "site"
+NOW = datetime.now(timezone.utc)
+S = requests.Session()
+S.headers["User-Agent"] = C.USER_AGENT
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+def load(name, default):
+    p = DATA / name
+    return json.loads(p.read_text("utf-8")) if p.exists() else default
+
+
+def save(name, obj):
+    DATA.mkdir(exist_ok=True)
+    (DATA / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), "utf-8")
+
+
+def slugify(text, n=70):
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return s[:n].rstrip("-") or "item"
+
+
+def strip_html(s):
+    s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s or "", flags=re.S | re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+def words(s, n):
+    w = s.split()
+    return " ".join(w[:n]) + ("…" if len(w) > n else "")
+
+
+# ---------------------------------------------------------------- news
+
+def entry_image(e):
+    for key in ("media_content", "media_thumbnail"):
+        for m in e.get(key) or []:
+            if m.get("url"):
+                return m["url"]
+    for l in e.get("links") or []:
+        if l.get("type", "").startswith("image") and l.get("href"):
+            return l["href"]
+    body = (e.get("content") or [{}])[0].get("value", "") + e.get("summary", "")
+    m = re.search(r'<img[^>]+src="([^"]+)"', body)
+    return m.group(1) if m else ""
+
+
+def og_image(url):
+    try:
+        r = S.get(url, timeout=15)
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', r.text) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', r.text)
+        return html.unescape(m.group(1)) if m else ""
+    except Exception:
+        return ""
+
+
+def fetch_news(items):
+    known = {i["id"] for i in items}
+    added = 0
+    for cat, spec in C.CATEGORIES.items():
+        for source, url in spec["feeds"]:
+            try:
+                r = S.get(url, timeout=20)
+                r.raise_for_status()
+                feed = feedparser.parse(r.content)
+            except Exception as ex:
+                log(f"feed fail {source}: {ex}")
+                continue
+            for e in feed.entries[:12]:
+                link = e.get("link", "")
+                if not link:
+                    continue
+                iid = hashlib.sha1(link.encode()).hexdigest()[:12]
+                if iid in known:
+                    continue
+                t = e.get("published_parsed") or e.get("updated_parsed")
+                pub = datetime(*t[:6], tzinfo=timezone.utc) if t else NOW
+                if NOW - pub > timedelta(days=C.MAX_ITEM_AGE_DAYS):
+                    continue
+                title = strip_html(e.get("title", ""))
+                raw = (e.get("content") or [{}])[0].get("value", "") or e.get("summary", "")
+                items.append({
+                    "id": iid, "cat": cat, "title": title, "link": link, "source": source,
+                    "published": pub.isoformat(), "image": entry_image(e) or og_image(link),
+                    "excerpt": words(strip_html(raw), 45),
+                    "slug": f"{pub:%Y-%m-%d}-{slugify(title)}",
+                    "summary": None,
+                })
+                known.add(iid)
+                added += 1
+    log(f"news: +{added} new, {len(items)} total")
+    return items
+
+
+class _Paras(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.depth, self.out, self.buf = 0, [], []
+
+    def handle_starttag(self, tag, a):
+        if tag == "p":
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self.depth:
+            self.depth -= 1
+            t = " ".join("".join(self.buf).split())
+            if len(t) > 60:
+                self.out.append(t)
+            self.buf = []
+
+    def handle_data(self, d):
+        if self.depth:
+            self.buf.append(d)
+
+
+def article_text(url):
+    try:
+        r = S.get(url, timeout=20)
+        p = _Paras()
+        p.feed(r.text)
+        return "\n".join(p.out)[:6000]
+    except Exception:
+        return ""
+
+
+PROMPT = """You write for {site}, an English news site about Roblox and AI.
+Rewrite the story below in your own words. Do not copy sentences. Facts only from the text; no speculation.
+Return ONLY JSON: {{"headline": "...", "summary": "3-5 sentence original summary", "why": "1-2 sentences: why this matters to {audience}", "tags": ["2-4 short tags"]}}
+
+Source: {source}
+Title: {title}
+Text:
+{text}"""
+
+
+def llm(prompt):
+    r = S.post(f"{C.LLM_BASE_URL}/chat/completions", timeout=60,
+               headers={"Authorization": f"Bearer {C.LLM_API_KEY}"},
+               json={"model": C.LLM_MODEL, "temperature": 0.4,
+                     "messages": [{"role": "user", "content": prompt}]})
+    r.raise_for_status()
+    txt = r.json()["choices"][0]["message"]["content"]
+    m = re.search(r"\{.*\}", txt, re.S)
+    return json.loads(m.group(0))
+
+
+def summarize(items):
+    if not C.LLM_API_KEY:
+        log("summaries: skipped (no LLM_API_KEY)")
+        return
+    todo = sorted((i for i in items if i["summary"] is None), key=lambda i: i["published"], reverse=True)
+    done = 0
+    for it in todo[:C.SUMMARIES_PER_RUN]:
+        text = article_text(it["link"]) or it["excerpt"]
+        audience = "Roblox players and creators" if it["cat"] == "roblox" else "people who use AI tools"
+        try:
+            out = llm(PROMPT.format(site=C.SITE_NAME, audience=audience, source=it["source"],
+                                    title=it["title"], text=text))
+            it.update(headline=out.get("headline") or it["title"], summary=out["summary"],
+                      why=out.get("why", ""), tags=out.get("tags", [])[:4])
+            done += 1
+        except Exception as ex:
+            log(f"summary fail {it['title'][:50]}: {ex}")
+            if "429" in str(ex):
+                break
+        time.sleep(4)
+    log(f"summaries: {done} written")
+
+
+def prune(items):
+    keep = [i for i in items if i["summary"]]
+    for cat in C.CATEGORIES:
+        rest = sorted((i for i in items if not i["summary"] and i["cat"] == cat),
+                      key=lambda i: i["published"], reverse=True)
+        keep += rest[:C.KEEP_UNSUMMARIZED]
+    return sorted(keep, key=lambda i: i["published"], reverse=True)
+
+
+# ---------------------------------------------------------------- roblox data
+
+SORTS = {"top-playing-now": "Most Played Right Now", "top-trending": "Trending",
+         "up-and-coming": "Up and Coming", "top-revisited": "Most Revisited"}
+
+
+def fetch_roblox(hist):
+    r = S.get("https://apis.roblox.com/explore-api/v1/get-sorts", params={"sessionId": "trendpulse"}, timeout=30)
+    r.raise_for_status()
+    snap = {"ts": NOW.isoformat(), "games": {}, "sorts": {}}
+    for s in r.json().get("sorts", []):
+        if s.get("sortId") not in SORTS:
+            continue
+        ids = []
+        for g in s.get("games") or []:
+            if g.get("isSponsored"):
+                continue
+            uid = str(g["universeId"])
+            up, down = g.get("totalUpVotes") or 0, g.get("totalDownVotes") or 0
+            snap["games"][uid] = {"name": g.get("name", ""), "players": g.get("playerCount") or 0,
+                                  "place": g.get("rootPlaceId"), "genre": g.get("genreL1") or "",
+                                  "rating": round(100 * up / (up + down)) if up + down else None}
+            ids.append(uid)
+        snap["sorts"][s["sortId"]] = ids[:50]
+    # icons
+    icons = hist.get("icons", {})
+    need = [u for u in snap["games"] if u not in icons]
+    for k in range(0, len(need), 50):
+        try:
+            q = S.get("https://thumbnails.roblox.com/v1/games/icons", timeout=20,
+                      params={"universeIds": ",".join(need[k:k + 50]), "size": "150x150", "format": "Webp"}).json()
+            for d in q.get("data", []):
+                if d.get("imageUrl"):
+                    icons[str(d["targetId"])] = d["imageUrl"]
+        except Exception as ex:
+            log(f"icons fail: {ex}")
+    hist["icons"] = icons
+    snaps = [x for x in hist.get("snaps", []) if NOW - datetime.fromisoformat(x["ts"]) < timedelta(days=8)]
+    snaps.append({"ts": snap["ts"], "p": {u: g["players"] for u, g in snap["games"].items()}})
+    hist["snaps"], hist["latest"] = snaps, snap
+    log(f"roblox: {len(snap['games'])} games, {len(snaps)} snapshots")
+    return hist
+
+
+def roblox_view(hist):
+    snap = hist.get("latest")
+    if not snap:
+        return None
+    games, icons = snap["games"], hist.get("icons", {})
+    # snapshot closest to 24h ago, at least 6h old
+    base = None
+    for x in hist["snaps"]:
+        age = NOW - datetime.fromisoformat(x["ts"])
+        if age >= timedelta(hours=6) and (base is None or abs(age - timedelta(hours=24)) <
+                                          abs(NOW - datetime.fromisoformat(base["ts"]) - timedelta(hours=24))):
+            base = x
+
+    def row(uid):
+        g = dict(games[uid], uid=uid, icon=icons.get(uid, ""), change=None)
+        if base and uid in base["p"] and base["p"][uid] >= 200:
+            g["change"] = round(100 * (g["players"] - base["p"][uid]) / base["p"][uid])
+        return g
+
+    lists = {sid: [row(u) for u in ids] for sid, ids in snap["sorts"].items()}
+    rising = []
+    if base:
+        rows = [row(u) for u in games]
+        rising = sorted((g for g in rows if g["change"] is not None and g["players"] >= 1000),
+                        key=lambda g: g["change"], reverse=True)[:20]
+    total = sum(g["players"] for g in games.values())
+    base_hours = round((NOW - datetime.fromisoformat(base["ts"])).total_seconds() / 3600) if base else None
+    return {"lists": lists, "titles": SORTS, "rising": rising, "total": total,
+            "updated": snap["ts"], "base_hours": base_hours}
+
+
+# ---------------------------------------------------------------- ai models
+
+def fetch_models(store):
+    r = S.get("https://huggingface.co/api/models", params={"sort": "trendingScore", "limit": 40}, timeout=30)
+    r.raise_for_status()
+    seen = store.get("first_seen", {})
+    rows = []
+    for m in r.json():
+        mid = m["id"]
+        seen.setdefault(mid, NOW.isoformat())
+        rows.append({"id": mid, "org": mid.split("/")[0], "name": mid.split("/")[-1],
+                     "task": (m.get("pipeline_tag") or "").replace("-", " "),
+                     "likes": m.get("likes", 0), "downloads": m.get("downloads", 0),
+                     "created": (m.get("createdAt") or "")[:10],
+                     "new": NOW - datetime.fromisoformat(seen[mid]) < timedelta(days=2)})
+    store.update(rows=rows, first_seen=seen, updated=NOW.isoformat())
+    log(f"models: {len(rows)}")
+    return store
+
+
+# ---------------------------------------------------------------- daily reports
+
+def make_report(reports, rv, models):
+    if not rv:
+        return reports
+    day = NOW.strftime("%Y-%m-%d")
+    top = rv["lists"].get("top-playing-now", [])[:10]
+    rising = rv["rising"][:5]
+    new_models = [m for m in models.get("rows", []) if m["new"]][:5]
+    reports[day] = {"date": day, "total": rv["total"], "top": top, "rising": rising,
+                    "models": models.get("rows", [])[:10], "new_models": new_models,
+                    "updated": NOW.isoformat()}
+    return dict(sorted(reports.items(), reverse=True)[:120])
+
+
+# ---------------------------------------------------------------- build
+
+def fmt_num(n):
+    n = n or 0
+    return f"{n / 1e6:.1f}M" if n >= 1e6 else f"{n / 1e3:.1f}K" if n >= 1e4 else f"{n:,}"
+
+
+def fmt_date(iso):
+    return datetime.fromisoformat(iso).strftime("%b %d, %Y")
+
+
+def ago(iso):
+    m = int((NOW - datetime.fromisoformat(iso)).total_seconds() // 60)
+    return "just now" if m < 2 else f"{m} min ago" if m < 60 else f"{m // 60}h ago" if m < 1440 else f"{m // 1440}d ago"
+
+
+def build(items, rv, models, reports):
+    if SITE.exists():
+        shutil.rmtree(SITE)
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
+    env.filters.update(num=fmt_num, date=fmt_date, ago=ago)
+    g = dict(site=C, now=NOW, cats=C.CATEGORIES)
+    urls = []
+
+    def page(path, tpl, priority="0.6", **ctx):
+        out = SITE / path / "index.html" if not path.endswith(".html") else SITE / path
+        out.parent.mkdir(parents=True, exist_ok=True)
+        canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
+        out.write_text(env.get_template(tpl).render(**g, canonical=canon, path=path, **ctx), "utf-8")
+        urls.append((canon, priority))
+
+    for it in items:
+        it["url"] = f"/news/{it['slug']}/" if it["summary"] else it["link"]
+        it["external"] = not it["summary"]
+    by_cat = {c: [i for i in items if i["cat"] == c] for c in C.CATEGORIES}
+
+    latest_report = next(iter(reports.values()), None)
+    page("", "index.html", "1.0", items=items[:30], by_cat=by_cat, rv=rv, models=models,
+         report=latest_report)
+    for c, spec in C.CATEGORIES.items():
+        page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:80])
+    if rv:
+        page("roblox/trending", "roblox_trending.html", "0.9", rv=rv)
+    if models.get("rows"):
+        page("ai/trending-models", "ai_models.html", "0.9", models=models)
+    for it in items:
+        if it["summary"]:
+            related = [i for i in by_cat[it["cat"]] if i["id"] != it["id"]][:6]
+            page(f"news/{it['slug']}", "article.html", "0.7", it=it, related=related)
+    for day, rep in reports.items():
+        page(f"reports/{day}", "report.html", "0.8", rep=rep)
+    page("reports", "reports.html", "0.7", reports=list(reports.values()))
+    for p in ("about", "privacy", "contact"):
+        page(p, f"{p}.html", "0.3")
+
+    shutil.copytree(ROOT / "static", SITE / "static")
+    (SITE / "404.html").write_text(env.get_template("404.html").render(**g, canonical=C.SITE_URL, path="404"), "utf-8")
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {C.SITE_URL}/sitemap.xml\n")
+    if C.ADSENSE_CLIENT:
+        pub = C.ADSENSE_CLIENT.replace("ca-", "")
+        (SITE / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
+    sm = "".join(f"<url><loc>{u}</loc><priority>{p}</priority></url>" for u, p in urls)
+    (SITE / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', "utf-8")
+    rss = "".join(
+        f"<item><title>{html.escape(i.get('headline') or i['title'])}</title><link>{C.SITE_URL}{i['url']}</link>"
+        f"<guid>{C.SITE_URL}{i['url']}</guid><pubDate>{datetime.fromisoformat(i['published']):%a, %d %b %Y %H:%M:%S +0000}</pubDate>"
+        f"<description>{html.escape(i['summary'])}</description></item>"
+        for i in items if i["summary"])
+    (SITE / "feed.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{html.escape(C.SITE_NAME)}</title>'
+        f"<link>{C.SITE_URL}</link><description>{html.escape(C.SITE_TAGLINE)}</description>{rss}</channel></rss>", "utf-8")
+    if C.SITE_URL.startswith("https://") and "example.com" not in C.SITE_URL:
+        (SITE / "CNAME").write_text(C.SITE_URL.split("//")[1])
+    log(f"built {len(urls)} pages -> {SITE}")
+
+
+def main():
+    items = load("items.json", [])
+    hist = load("roblox.json", {})
+    models = load("models.json", {})
+    reports = load("reports.json", {})
+    if "--build" not in sys.argv:
+        for name, fn in (("news", lambda: fetch_news(items)), ("roblox", lambda: fetch_roblox(hist)),
+                         ("models", lambda: fetch_models(models))):
+            try:
+                fn()
+            except Exception as ex:
+                log(f"{name} step failed: {ex}")
+        summarize(items)
+        items = prune(items)
+        rv = roblox_view(hist)
+        reports = make_report(reports, rv, models)
+        save("items.json", items)
+        save("roblox.json", hist)
+        save("models.json", models)
+        save("reports.json", reports)
+    else:
+        rv = roblox_view(hist)
+    build(items, rv, models, reports)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "macros.html" import game_rows, model_rows with context %}
+{% block title %}Roblox & AI Daily Report — {{ rep.date|date }} — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}{% if rep.top %}{{ rep.top[0].name }} leads Roblox with {{ rep.top[0].players|num }} players on {{ rep.date|date }}.{% endif %} Top games, fastest risers and trending AI models of the day.{% endblock %}
+{% block og %}<meta property="og:type" content="article">{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/reports/">Daily reports</a> · {{ rep.date|date }}</p>
+  <h1>Roblox &amp; AI daily report: {{ rep.date|date }}</h1>
+  <p class="summary">
+    {% set top1 = rep.top[0] if rep.top else none %}{% if top1 %}<strong>{{ top1.name }}</strong> was the most played Roblox game today with about <strong>{{ top1.players|num }}</strong> concurrent players{% if rep.top|length > 1 %}, ahead of {{ rep.top[1].name }} ({{ rep.top[1].players|num }}){% if rep.top|length > 2 %} and {{ rep.top[2].name }} ({{ rep.top[2].players|num }}){% endif %}{% endif %}.{% endif %}
+    {% if rep.rising %} The fastest riser was <strong>{{ rep.rising[0].name }}</strong>, up <strong>{{ rep.rising[0].change }}%</strong> in a day.{% endif %}
+    Across the games we track, about {{ rep.total|num }} people were playing at the last check.
+    {% if rep.models %} In AI, <strong>{{ rep.models[0].name }}</strong> by {{ rep.models[0].org }} topped the Hugging Face trending chart{% if rep.new_models %}, and {{ rep.new_models|length }} new model{{ 's' if rep.new_models|length > 1 }} entered the list{% endif %}.{% endif %}
+  </p>
+  <h2 class="sec">Top 10 Roblox games</h2>
+  {{ game_rows(rep.top) }}
+  {% if rep.rising %}<h2 class="sec">Fastest rising</h2>{{ game_rows(rep.rising) }}{% endif %}
+  {% if rep.models %}<h2 class="sec">Top trending AI models</h2>{{ model_rows(rep.models) }}{% endif %}
+  <p class="muted">Snapshot taken {{ rep.updated|date }} (UTC). Player counts change constantly; see the <a href="/roblox/trending/">live chart</a>.</p>
+</article>
+{% endblock %}

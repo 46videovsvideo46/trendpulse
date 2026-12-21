@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, game_rows, model_rows with context %}
+{% block body %}
+<section class="hero">
+  <h1>What's hot in Roblox &amp; AI <span class="live">● live</span></h1>
+  <p>{{ site.SITE_TAGLINE }}.{% if rv %} Right now <strong>{{ rv.total|num }}</strong> people are playing the top Roblox games we track.{% endif %}</p>
+</section>
+
+<div class="grid2">
+  <section>
+    <h2 class="sec">Latest news</h2>
+    <div class="cards">
+      {% for i in items[:12] %}{{ card(i, loop.first) }}{% endfor %}
+    </div>
+  </section>
+  <aside>
+    {% if rv %}
+    <div class="box">
+      <h2 class="sec">Most played on Roblox <a href="/roblox/trending/">all →</a></h2>
+      {{ game_rows(rv.lists.get('top-playing-now', [])[:8], false) }}
+    </div>
+    {% if rv.rising %}
+    <div class="box">
+      <h2 class="sec">Rising fastest <a href="/roblox/trending/#rising">all →</a></h2>
+      {{ game_rows(rv.rising[:5]) }}
+    </div>
+    {% endif %}
+    {% endif %}
+    {% if models.rows %}
+    <div class="box">
+      <h2 class="sec">Trending AI models <a href="/ai/trending-models/">all →</a></h2>
+      {{ model_rows(models.rows[:8], true) }}
+    </div>
+    {% endif %}
+    {% if report %}
+    <a class="box report-link" href="/reports/{{ report.date }}/">📊 Daily report: {{ report.date|date }} →</a>
+    {% endif %}
+  </aside>
+</div>
+
+{% for c, spec in cats.items() %}
+<section>
+  <h2 class="sec">{{ spec.title }} <a href="/{{ c }}/">more →</a></h2>
+  <div class="cards row">
+    {% for i in by_cat[c][:6] %}{{ card(i) }}{% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

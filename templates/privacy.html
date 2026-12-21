@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Privacy Policy — {{ site.SITE_NAME }}{% endblock %}
+{% block body %}
+<article class="post">
+<h1>Privacy Policy</h1>
+<p>Last updated: {{ now.strftime('%B %d, %Y') }}</p>
+<p>{{ site.SITE_NAME }} ("we") does not ask you to create an account and does not collect personal information directly.</p>
+<h2>Advertising and cookies</h2>
+<p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.</p>
+<p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>, or opt out of some third-party vendors' use of cookies at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info</a>. Learn more about <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites that use its services</a>.</p>
+<p>Visitors in the EEA, UK and Switzerland are shown a consent message, provided through Google's certified consent management platform, before personalized ads are served.</p>
+<h2>Server logs</h2>
+<p>Our hosting provider may keep standard access logs (IP address, browser, pages visited) for security and reliability.</p>
+<h2>Links</h2>
+<p>We link to other websites. We are not responsible for their content or privacy practices.</p>
+<h2>Children</h2>
+<p>This site is intended for a general audience and is not directed at children under 13. We do not knowingly collect information from children.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:{{ site.CONTACT_EMAIL }}">{{ site.CONTACT_EMAIL }}</a>.</p>
+</article>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "macros.html" import card with context %}
+{% block title %}{{ it.headline or it.title }} — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}{{ it.summary|truncate(155) }}{% endblock %}
+{% block og %}<meta property="og:type" content="article">{% if it.image %}<meta property="og:image" content="{{ it.image }}">{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle","headline":(it.headline or it.title)[:110],"datePublished":it.published,"dateModified":it.published,"image":[it.image] if it.image else [],"publisher":{"@type":"Organization","name":site.SITE_NAME},"isBasedOn":it.link}|tojson }}</script>
+{% endblock %}
+{% block body %}
+<article class="post">
+  <p class="crumbs"><a href="/{{ it.cat }}/">{{ cats[it.cat].title }}</a> · {{ it.published|date }}</p>
+  <h1>{{ it.headline or it.title }}</h1>
+  {% if it.image %}<img class="lead" src="{{ it.image }}" alt="" referrerpolicy="no-referrer">{% endif %}
+  <p class="summary">{{ it.summary }}</p>
+  {% if it.why %}<div class="why"><strong>Why it matters</strong><p>{{ it.why }}</p></div>{% endif %}
+  {% if it.tags %}<p class="tags">{% for t in it.tags %}<span>#{{ t }}</span>{% endfor %}</p>{% endif %}
+  <p class="source">Original story: <a href="{{ it.link }}" target="_blank" rel="noopener">{{ it.title }}</a> — {{ it.source }}</p>
+  {% if it.cat == 'roblox' %}<a class="box report-link" href="/roblox/trending/">🎮 See which Roblox games are most played right now →</a>
+  {% else %}<a class="box report-link" href="/ai/trending-models/">🤖 See the AI models trending today →</a>{% endif %}
+</article>
+{% if related %}
+<section>
+  <h2 class="sec">More {{ cats[it.cat].title }} news</h2>
+  <div class="cards row">{% for i in related %}{{ card(i) }}{% endfor %}</div>
+</section>
+{% endif %}
+{% endblock %}
