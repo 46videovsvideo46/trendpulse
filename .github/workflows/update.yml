@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["templates/**", "static/**", "pipeline.py", "config.py"]
+    paths: ["templates/**", "static/**", "pipeline.py", "config.py", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -46,7 +46,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "data update $(date -u +%F-%H%M)"
-          git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push -q && break
+            echo "push retry $i"; sleep $((i * 5))
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
