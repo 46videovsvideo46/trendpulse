@@ -13,6 +13,9 @@ ADSENSE_CLIENT = (os.getenv("ADSENSE_CLIENT") or "")
 # Google Search Console HTML-tag verification code (content="..." value).
 GSC_VERIFICATION = (os.getenv("GSC_VERIFICATION") or "")
 
+# Google Analytics 4 measurement id, e.g. "G-XXXXXXXXXX". Empty = no analytics.
+GA_ID = (os.getenv("GA_ID") or "")
+
 # Any OpenAI-compatible chat API. Default is Google Gemini's free tier.
 LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
 LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")

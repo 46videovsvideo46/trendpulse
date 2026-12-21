@@ -16,6 +16,8 @@
 {% block og %}<meta property="og:type" content="website">{% endblock %}
 <meta name="twitter:card" content="summary_large_image">
 {% if site.GSC_VERIFICATION %}<meta name="google-site-verification" content="{{ site.GSC_VERIFICATION }}">{% endif %}
+{% if site.GA_ID %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.GA_ID }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.GA_ID }}');</script>{% endif %}
 {% if site.ADSENSE_CLIENT %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ADSENSE_CLIENT }}" crossorigin="anonymous"></script>{% endif %}
 {% block head %}{% endblock %}
 </head>

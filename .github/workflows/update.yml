@@ -37,6 +37,7 @@ jobs:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
           GSC_VERIFICATION: ${{ vars.GSC_VERIFICATION }}
+          GA_ID: ${{ vars.GA_ID }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           SUMMARIES_PER_RUN: ${{ vars.SUMMARIES_PER_RUN }}
         run: python pipeline.py
