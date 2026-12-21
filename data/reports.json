@@ -1,11 +1,11 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 7824862,
+  "total": 7782460,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 859353,
+    "players": 865091,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 511635,
+    "players": 519920,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -25,7 +25,7 @@
    },
    {
     "name": "Brookhaven 🏡RP",
-    "players": 374527,
+    "players": 367302,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -35,7 +35,7 @@
    },
    {
     "name": "Blox Fruits",
-    "players": 314868,
+    "players": 339994,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -45,7 +45,7 @@
    },
    {
     "name": "Murder Mystery 2",
-    "players": 266157,
+    "players": 264644,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 239756,
+    "players": 238519,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 190835,
+    "players": 190457,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -75,7 +75,7 @@
    },
    {
     "name": "[DAY 20 🎁] Adopt Me!",
-    "players": 181011,
+    "players": 179894,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -85,7 +85,7 @@
    },
    {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 154820,
+    "players": 153805,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -95,7 +95,7 @@
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 154516,
+    "players": 152809,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
@@ -111,7 +111,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4352,
+    "likes": 4354,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -131,7 +131,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 10945,
+    "likes": 10947,
     "downloads": 439362,
     "created": "2026-12-03",
     "new": true
@@ -141,7 +141,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1117,
+    "likes": 1120,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -213,7 +213,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4352,
+    "likes": 4354,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -233,7 +233,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 10945,
+    "likes": 10947,
     "downloads": 439362,
     "created": "2026-12-03",
     "new": true
@@ -243,7 +243,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1117,
+    "likes": 1120,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -259,6 +259,6 @@
     "new": true
    }
   ],
-  "updated": "2026-12-21T04:04:38.084391+00:00"
+  "updated": "2026-12-21T04:17:16.201827+00:00"
  }
 }

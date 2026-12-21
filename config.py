@@ -13,7 +13,7 @@ ADSENSE_CLIENT = (os.getenv("ADSENSE_CLIENT") or "")
 # Any OpenAI-compatible chat API. Default is Google Gemini's free tier.
 LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
 LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")
-LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest")
+LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest,gemini-3-flash-preview")
 SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "10"))
 
 CATEGORIES = {

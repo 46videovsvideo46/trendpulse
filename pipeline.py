@@ -164,12 +164,27 @@ Text:
 
 
 def llm(prompt):
-    r = S.post(f"{C.LLM_BASE_URL}/chat/completions", timeout=60,
-               headers={"Authorization": f"Bearer {C.LLM_API_KEY}"},
-               json={"model": C.LLM_MODEL, "temperature": 0.4,
-                     "messages": [{"role": "user", "content": prompt}]})
-    r.raise_for_status()
-    txt = r.json()["choices"][0]["message"]["content"]
+    """Try each model in LLM_MODEL (comma-separated); move on when one is overloaded."""
+    err = None
+    for model in [m.strip() for m in C.LLM_MODEL.split(",") if m.strip()]:
+        for attempt in range(2):
+            r = S.post(f"{C.LLM_BASE_URL}/chat/completions", timeout=90,
+                       headers={"Authorization": f"Bearer {C.LLM_API_KEY}"},
+                       json={"model": model, "temperature": 0.4,
+                             "messages": [{"role": "user", "content": prompt}]})
+            if r.status_code in (500, 502, 503, 504):
+                err = f"{r.status_code} on {model}"
+                time.sleep(10)
+                continue
+            if r.status_code == 429:
+                err = f"429 on {model}"
+                break
+            r.raise_for_status()
+            return _parse(r.json()["choices"][0]["message"]["content"])
+    raise RuntimeError(err or "no model configured")
+
+
+def _parse(txt):
     m = re.search(r"\{.*\}", txt, re.S)
     return json.loads(m.group(0))
 
