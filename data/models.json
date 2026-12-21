@@ -5,7 +5,7 @@
    "org": "deepseek-ai",
    "name": "DeepSeek-V4.1-Flash-1214",
    "task": "image text to text",
-   "likes": 4357,
+   "likes": 4358,
    "downloads": 121760,
    "created": "2026-12-12",
    "new": true
@@ -75,7 +75,7 @@
    "org": "AtomicChat",
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image text to text",
-   "likes": 4513,
+   "likes": 4514,
    "downloads": 15903735,
    "created": "2026-12-04",
    "new": true
@@ -105,7 +105,7 @@
    "org": "nvidia",
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
    "task": "text generation",
-   "likes": 490,
+   "likes": 492,
    "downloads": 4868,
    "created": "2026-12-18",
    "new": true
@@ -285,7 +285,7 @@
    "org": "jesdga",
    "name": "Mistral-5-Nano-Basalt",
    "task": "",
-   "likes": 275,
+   "likes": 276,
    "downloads": 437163,
    "created": "2026-12-17",
    "new": true
@@ -385,7 +385,7 @@
    "org": "facebook",
    "name": "dinov3-vitl16-pretrain-lvd1689m",
    "task": "image feature extraction",
-   "likes": 3662,
+   "likes": 3663,
    "downloads": 585242,
    "created": "2025-08-06",
    "new": true
@@ -443,5 +443,5 @@
   "facebook/dinov3-vitl16-pretrain-lvd1689m": "2026-12-21T04:03:41.220446+00:00",
   "strata-engine/Qwen4-35B-A3B-Strata": "2026-12-21T04:03:41.220446+00:00"
  },
- "updated": "2026-12-21T04:31:43.654674+00:00"
+ "updated": "2026-12-21T04:37:44.705107+00:00"
 }
