@@ -10,6 +10,9 @@ CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
 # Google AdSense publisher id, e.g. "ca-pub-1234567890123456". Empty = no ads.
 ADSENSE_CLIENT = (os.getenv("ADSENSE_CLIENT") or "")
 
+# Google Search Console HTML-tag verification code (content="..." value).
+GSC_VERIFICATION = (os.getenv("GSC_VERIFICATION") or "")
+
 # Any OpenAI-compatible chat API. Default is Google Gemini's free tier.
 LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
 LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")

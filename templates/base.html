@@ -15,6 +15,7 @@
 <meta property="og:url" content="{{ canonical }}">
 {% block og %}<meta property="og:type" content="website">{% endblock %}
 <meta name="twitter:card" content="summary_large_image">
+{% if site.GSC_VERIFICATION %}<meta name="google-site-verification" content="{{ site.GSC_VERIFICATION }}">{% endif %}
 {% if site.ADSENSE_CLIENT %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ADSENSE_CLIENT }}" crossorigin="anonymous"></script>{% endif %}
 {% block head %}{% endblock %}
 </head>
