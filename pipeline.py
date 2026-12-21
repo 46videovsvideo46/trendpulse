@@ -347,6 +347,14 @@ def ago(iso):
     return "just now" if m < 2 else f"{m} min ago" if m < 60 else f"{m // 60}h ago" if m < 1440 else f"{m // 1440}d ago"
 
 
+BASE = re.sub(r"^https?://[^/]+", "", C.SITE_URL)  # "/trendpulse" on github.io, "" on own domain
+
+
+def rebase(text):
+    """Prefix root-relative links with the site's sub-path (GitHub project pages)."""
+    return re.sub(r'((?:href|src)=")/(?!/)', rf"\1{BASE}/", text) if BASE else text
+
+
 def build(items, rv, models, reports):
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -359,7 +367,7 @@ def build(items, rv, models, reports):
         out = SITE / path / "index.html" if not path.endswith(".html") else SITE / path
         out.parent.mkdir(parents=True, exist_ok=True)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
-        out.write_text(env.get_template(tpl).render(**g, canonical=canon, path=path, **ctx), "utf-8")
+        out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, **ctx)), "utf-8")
         urls.append((canon, priority))
 
     for it in items:
@@ -387,7 +395,7 @@ def build(items, rv, models, reports):
         page(p, f"{p}.html", "0.3")
 
     shutil.copytree(ROOT / "static", SITE / "static")
-    (SITE / "404.html").write_text(env.get_template("404.html").render(**g, canonical=C.SITE_URL, path="404"), "utf-8")
+    (SITE / "404.html").write_text(rebase(env.get_template("404.html").render(**g, canonical=C.SITE_URL, path="404")), "utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {C.SITE_URL}/sitemap.xml\n")
     if C.ADSENSE_CLIENT:
         pub = C.ADSENSE_CLIENT.replace("ca-", "")
@@ -396,7 +404,7 @@ def build(items, rv, models, reports):
     (SITE / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', "utf-8")
     rss = "".join(
-        f"<item><title>{html.escape(i.get('headline') or i['title'])}</title><link>{C.SITE_URL}{i['url']}</link>"
+        f"<item><title>{html.escape(i.get('headline') or i['title'])}</title><link>{C.SITE_URL}{i['url'].removeprefix(BASE)}</link>"
         f"<guid>{C.SITE_URL}{i['url']}</guid><pubDate>{datetime.fromisoformat(i['published']):%a, %d %b %Y %H:%M:%S +0000}</pubDate>"
         f"<description>{html.escape(i['summary'])}</description></item>"
         for i in items if i["summary"])
