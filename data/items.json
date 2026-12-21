@@ -19,6 +19,26 @@
   ]
  },
  {
+  "id": "60c0e7ed2f24",
+  "cat": "ai",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "source": "The Verge",
+  "published": "2026-12-21T19:00:00+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
+  "slug": "2026-12-21-anthropic-debuts-new-models-with-controversial-restrictions-on-ai-rese",
+  "summary": "Anthropic has released two new models, Claude Opus 5.6 and Claude Sonnet 5.6, designed for professional tasks and everyday coding. Alongside this rollout, the company implemented controversial new safeguards that block these models from assisting with certain forms of AI research, such as pretraining. Co-founder Sam McCandlish stated the restrictions aim to prevent an uncontrollable intelligence explosion, though the policy does not apply to Anthropic's internal models. This double standard has sparked heavy criticism and accusations of kneecapping competitors and practicing AI censorship.",
+  "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Amid Controversy Over AI Research Restrictions",
+  "why": "This update directly impacts developers and power users relying on Claude for technical work, as new restrictions could block legitimate prompts and limit the model's capabilities in AI development tasks.",
+  "tags": [
+   "AI",
+   "Anthropic",
+   "Claude",
+   "Tech News"
+  ]
+ },
+ {
   "id": "1b718005c34d",
   "cat": "roblox",
   "title": "WWE launches official Roblox game where players battle The Undertaker",
