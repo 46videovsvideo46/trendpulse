@@ -1,5 +1,103 @@
 [
  {
+  "id": "8f47520dc9a1",
+  "cat": "ai",
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T17:42:29+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+  "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+  "slug": "2026-12-21-proton-takes-on-google-translate-with-a-privacy-focused-translation-se",
+  "summary": "Swiss privacy firm Proton has introduced Proton Translate, a new translation service capable of handling 75 languages across text, images, and various document formats. Powered by the company's Lumo AI assistant, the tool uses browser-level encryption and does not retain server logs or use user data for AI training. The platform offers multiple speeds and styles, along with an API for developers. It is currently available on the web with tiered character limits for free, registered, and paid users, with potential mobile apps dependent on future demand.",
+  "headline": "Proton Launches Privacy-Focused AI Translation Tool to Rival Google",
+  "why": "This matters to AI tool users because it provides an alternative to mainstream translation services like Google Translate by preventing user data from being stored or used for AI model training.",
+  "tags": [
+   "AI",
+   "Privacy",
+   "Translation",
+   "Software"
+  ]
+ },
+ {
+  "id": "af898bb31b3a",
+  "cat": "anime",
+  "title": "Pui Pui Molcar Shares New Trailer and Visual for Fifth Anniversary Special",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/pui-pui-molcar-fifth-anniversary-special-visual-teaser",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T17:39:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1000x562/6a390a99e9/pui-pui-molcar-special-cake-visual.png",
+  "excerpt": "As announced earlier this year , Tomoki Misato's stop-motion animated series Pui Pui Molcar will celebrate its fifth anniversary with a new special. Misato returns to direct the special, subtitled Where Is the Special Cake? , marking his first time as director since the show's…",
+  "slug": "2026-12-21-pui-pui-molcar-shares-new-trailer-and-visual-for-fifth-anniversary-spe",
+  "summary": "Tomoki Misato's stop-motion animated series Pui Pui Molcar is celebrating its fifth anniversary with an upcoming special titled Where Is the Special Cake? A fresh trailer and visual have been released for the project. Misato is returning to direct the special, which marks his first time in the director's chair since the original series.",
+  "headline": "Pui Pui Molcar Reveals Trailer and Visual for 5th Anniversary Special",
+  "why": "This project brings back the original director for a beloved stop-motion franchise, offering fans fresh content for a major anniversary milestone.",
+  "tags": [
+   "Anime",
+   "Pui Pui Molcar",
+   "Crunchyroll"
+  ]
+ },
+ {
+  "id": "d66ec8cac240",
+  "cat": "ai",
+  "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+  "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+  "source": "The Decoder",
+  "published": "2026-12-21T17:38:31+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+  "excerpt": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because…",
+  "slug": "2026-12-21-openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager",
+  "summary": "OpenAI has introduced GPT-Ada, the first research model in its Voyager program, which is currently restricted to select partner teams. In internal tests, the model significantly boosted software optimization, handled complex physics, and improved robotics performance across simulated and real-world tasks. OpenAI also reported that GPT-Ada optimized internal inference chips and GPU kernels, yielding major hardware cost-reduction potentials. However, the model triggered high safety alert levels for cybersecurity, self-improvement, and biological and chemical capabilities, prompting the company's cautious release strategy.",
+  "headline": "OpenAI Limits Access to New GPT-Ada Research Model Through Voyager Program",
+  "why": "This matters because GPT-Ada demonstrates massive potential for reducing AI hardware costs and boosting software efficiency, but its high safety risks mean developers will need to watch how restricted access impacts the broader AI tool ecosystem.",
+  "tags": [
+   "OpenAI",
+   "AI Models",
+   "Robotics",
+   "Hardware"
+  ]
+ },
+ {
+  "id": "b7a14f26c7b6",
+  "cat": "anime",
+  "title": "'90s Anime So Close to Perfect They Deserve a Second Look",
+  "link": "https://www.cbr.com/90s-anime-close-to-perfect-deserve-second-look/",
+  "source": "CBR",
+  "published": "2026-12-21T17:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/mv5bnwm4yte3nwytoguzos00zjhiltk2zwmtnwvmyze4mwqyzdq4xkeyxkfqcgc-_v1_-1.jpg",
+  "excerpt": "Some of the most ambitious anime ever made were released in the ‘90s. Sci-Fi anime delved into complex concepts about the future of mankind, while fantasy adventure anime created complete civilizations with interesting histories and culture. Even anime with simpler concepts managed to find ways…",
+  "slug": "2026-12-21-90s-anime-so-close-to-perfect-they-deserve-a-second-look",
+  "summary": "While discussions about 1990s anime usually focus on a few major titles, several ambitious series from that era remain largely overlooked despite holding up exceptionally well today. Notable examples include the imaginative space Western Outlaw Star, the grounded detective stories in Master Keaton, and the realistic military focus of Mobile Suit Gundam: The 08th MS Team. Additionally, darker narratives like the bleak isekai Now and Then, Here and There, the gender-role-challenging Revolutionary Girl Utena, and the politically complex romance The Vision of Escaflowne offer enduring storytelling and unique art styles. These nearly flawless classics continue to provide rewarding viewing experiences nearly three decades after their initial release.",
+  "headline": "Forgotten '90s Anime Masterpieces Worth Revisiting",
+  "why": "These overlooked 90s classics offer ambitious storytelling, unique art styles, and complex themes that rival modern anime, making them essential viewing for fans exploring the medium's history.",
+  "tags": [
+   "anime",
+   "90s anime",
+   "classic anime"
+  ]
+ },
+ {
+  "id": "be2e464bd575",
+  "cat": "anime",
+  "title": "Japan's Video Game Rankings, December 7-13",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
+  "source": "Anime News Network",
+  "published": "2026-12-21T17:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNE/cms/news.10/245046/layton.jpg",
+  "excerpt": "Professor Layton and The New World of Steam for Switch 2, Switch, debuts at #1, #2; Attack on Titan 3 for Switch 2 debuts at #8",
+  "slug": "2026-12-21-japan-s-video-game-rankings-december-7-13",
+  "summary": "The latest video game sales charts in Japan for December 7 to 13 feature multiple high-profile debuts. Professor Layton and The New World of Steam captured both the number one and number two positions for the Switch 2 and Switch platforms. Meanwhile, Attack on Titan 3 made its initial appearance on the sales list at the number eight spot for the Switch 2.",
+  "headline": "Professor Layton Claims Top Sales Spots in Japan's Latest Game Rankings",
+  "why": "This ranking highlights the strong market debut of the latest video game installment in the Attack on Titan franchise for anime fans.",
+  "tags": [
+   "Anime",
+   "Video Games",
+   "Japan",
+   "Charts"
+  ]
+ },
+ {
   "id": "8af37b5c416b",
   "cat": "ai",
   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
@@ -37,6 +135,46 @@
    "AI Agents",
    "Simulation",
    "Edge AI"
+  ]
+ },
+ {
+  "id": "0a038b927586",
+  "cat": "roblox",
+  "title": "The best games like Fortnite",
+  "link": "https://www.pockettactics.com/games-like-fortnite",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T17:08:10+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2023/02/games-like-Fortnite-Overwatch-2.jpg",
+  "excerpt": "Due to its popularity, there are quite a few games like Fortnite for players on Nintendo Switch, Android, and iOS. Fortnite wasn't the first battle royale game, and it certainly won't be the last. The battle royale genre is incredibly popular, allowing you to team…",
+  "slug": "2026-12-21-the-best-games-like-fortnite",
+  "summary": "Players looking for alternatives to Fortnite can explore various battle royale and shooter titles available on platforms like Nintendo Switch, mobile, and Roblox. Popular recommendations include Apex Legends, Call of Duty: Mobile, Ninjala, Overwatch 2, Plants vs. Zombies: Battle for Neighborville, PUBG, Super Animal Royale, and Dead by Daylight. Additionally, Roblox hosts its own selection of battle royale and combat games, such as Fortblox and Island Royale. These titles offer different gameplay experiences, ranging from character-based abilities and tactical shooters to 2D animal combat and asymmetrical multiplayer matches.",
+  "headline": "Top Alternatives to Fortnite on Mobile, Switch, and Roblox",
+  "why": "Roblox features its own battle royale and multiplayer experiences like Fortblox and Island Royale, alongside codes for titles like Muscle Legends, giving creators and players similar combat options directly within the platform.",
+  "tags": [
+   "Roblox",
+   "Gaming",
+   "Battle Royale",
+   "Nintendo Switch"
+  ]
+ },
+ {
+  "id": "8d10cc760f20",
+  "cat": "ai",
+  "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+  "link": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+  "source": "ZDNET",
+  "published": "2026-12-21T17:04:07+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/controlkeyblueGettyImages-178489287.jpg",
+  "excerpt": "ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.",
+  "slug": "2026-12-21-more-chatgpt-users-can-try-skydive-ai-agent-for-free-with-some-caveats",
+  "summary": "OpenAI is running a holiday promotion allowing ChatGPT Plus and Business Standard users to test the Skydive computer-controlling AI agent for free. The agent operates through text or voice prompts to execute real-time desktop tasks on Mac and Windows apps, utilizing the GPT-6.1 model. However, the free trial includes strict conditions such as a 60-minute weekly time limit, slower Default mode speeds, regional exclusions in the UK, Switzerland, and the EEA, and a termination date of January 2. This promotional access serves as a preview intended to demonstrate the tool's capability of managing software and settings on a user's machine.",
+  "headline": "OpenAI Offers ChatGPT Plus and Business Users Free Limited Access to Skydive Agent",
+  "why": "This matters to AI users because it provides a rare, temporary opportunity to test advanced agentic AI that directly controls computer desktops without purchasing an expensive Pro subscription.",
+  "tags": [
+   "AI Agents",
+   "OpenAI",
+   "ChatGPT",
+   "Tech News"
   ]
  },
  {
@@ -80,6 +218,26 @@
   ]
  },
  {
+  "id": "c27f04870ed5",
+  "cat": "anime",
+  "title": "All Jump Festa 2027 Shonen Anime, Movie, and Manga Announcements",
+  "link": "https://www.siliconera.com/all-jump-festa-2027-shonen-anime-movie-and-manga-announcements/",
+  "source": "Siliconera",
+  "published": "2026-12-21T17:00:00+00:00",
+  "image": "https://www.siliconera.com/wp-content/uploads/2026/12/all-jump-festa-2027-shonen-anime-movie-and-manga-reveals.jpg",
+  "excerpt": "Over Jump Festa 2027 in Japan, multiple shonen anime series, manga, movie announcements came up for new and returning shows. This included release dates for things like season 4 of the Jujutsu Kaisen anime , season 1 of Kagurabachi, and the movie One Piece: God…",
+  "slug": "2026-12-21-all-jump-festa-2027-shonen-anime-movie-and-manga-announcements",
+  "summary": "During the Jump Festa 2027 event in Japan, numerous announcements were made regarding upcoming shonen anime, movies, and manga projects. Notable reveals included release windows for the fourth season of Jujutsu Kaisen, the first season of Kagurabachi, and the film One Piece: God Valley. Additionally, attendees received news about new manga adaptations, including a Bleach spin-off and a Naruto title, alongside upcoming mobile games like Naruto: Ninja Duel and Sakamoto Days Pocket. The event also showcased the very first trailers for several of these new adaptations.",
+  "headline": "Jump Festa 2027 Reveals Major Shonen Anime, Movie, and Manga Lineup",
+  "why": "This event showcases the future anime adaptations, movies, and manga series for major shonen franchises that fans will be following in the coming years.",
+  "tags": [
+   "Jump Festa",
+   "Anime",
+   "Manga",
+   "Shonen"
+  ]
+ },
+ {
   "id": "9ba978cd7e71",
   "cat": "ai",
   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
@@ -98,6 +256,203 @@
    "AI Safety",
    "Tech News"
   ]
+ },
+ {
+  "id": "d99f1766032b",
+  "cat": "anime",
+  "title": "From Far Away Anime's Second Cour to Start on January 3",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T16:42:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1460x821/90a501acd5/from-far-away-second-cour.png",
+  "excerpt": "The anime adaptation of classic fantasy shojo romance From Far Away continues its world-hopping journey next month. The second cour will kick off with Episode 13, scheduled to air on January 3 and streaming here on Crunchyroll. The new episode will be titled \"Confession,\" and…",
+  "slug": "2026-12-21-from-far-away-anime-s-second-cour-to-start-on-january-3",
+  "summary": "The classic fantasy shojo romance anime From Far Away is set to continue its world-hopping story next month. The second cour begins with Episode 13, which is titled \"Confession.\" The new episode will officially premiere on January 3 and will be available for streaming on Crunchyroll.",
+  "headline": "From Far Away Anime Returns for Second Cour on January 3",
+  "why": "Fans of romantic fantasy anime can look forward to the continuation of this classic shojo series as it picks up with a brand-new episode next month.",
+  "tags": [
+   "Anime",
+   "From Far Away",
+   "Crunchyroll"
+  ]
+ },
+ {
+  "id": "3c7a0d01994a",
+  "cat": "roblox",
+  "title": "Start Your Blue Lock Career codes December 2026",
+  "link": "https://www.pockettactics.com/start-your-blue-lock-career-codes",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:36:27+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/10/start-your-blue-lock-career-codes-header-pt.jpeg",
+  "excerpt": "December 21, 2026: We added three new [🎄CHRISTMAS!] Start Your Blue Lock Career! codes to our list offering a heap of free spins of different types! Use our Start Your Blue Lock Career codes to make a name for yourself inside the Blue Lock programme,…",
+  "slug": "2026-12-21-start-your-blue-lock-career-codes-december-2026",
+  "summary": "Three fresh codes have been added for the Roblox anime-inspired game Start Your Blue Lock Career in December 2026. The newly released codes grant players a variety of free spins to help progress through the text-based RPG and soccer title. These developer-released codes provide helpful items like weapon spins, flow spins, ego coins, and skill points. Because redemption requires specific steps, players should check for the latest updates alongside major game patches and community milestones.",
+  "headline": "New December 2026 Codes Drop for Roblox Experience Start Your Blue Lock Career",
+  "why": "Roblox players can use these new codes to secure free spins and resources, helping them build a stronger striker and progress faster in the anime-based game.",
+  "tags": [
+   "Roblox",
+   "Anime",
+   "Start Your Blue Lock Career",
+   "Codes"
+  ]
+ },
+ {
+  "id": "2f16d61da318",
+  "cat": "roblox",
+  "title": "Destroy Planets for Powers codes December 2026",
+  "link": "https://www.pockettactics.com/destroy-planets-for-powers-codes",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:34:42+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/destroy-planets-for-powers-codes-header.jpeg",
+  "excerpt": "Use our Destroy Planets for Powers codes to roll for the best traits and increase your power so you can blast holes through every planet in the galaxy. This game shows you what it must feel like to be The Hulk or Omniman for a…",
+  "slug": "2026-12-21-destroy-planets-for-powers-codes-december-2026",
+  "summary": "Players can use active codes in the Roblox game Destroy Planets for Powers to roll for top traits and boost their abilities. The game lets users destroy planets by boring through magma and ore. Additionally, players can claim 10,000 free ore by liking and favorited the game on Roblox, joining the Busted Bricks Studios group, and verifying the actions via the present button. New codes and announcements can be tracked by checking the official Discord server or bookmarking updates.",
+  "headline": "Destroy Planets for Powers Codes Guide",
+  "why": "Roblox players can use these codes and freebies to quickly gain ore and power boosts, helping them progress faster in the game.",
+  "tags": [
+   "Roblox",
+   "Codes",
+   "Destroy Planets for Powers"
+  ]
+ },
+ {
+  "id": "2a9a8a5bb0c6",
+  "cat": "roblox",
+  "title": "Anime Champions X codes December 2026",
+  "link": "https://www.pockettactics.com/anime-champions-x-codes",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:27:28+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/anime-champions-x-codes-header-pt.jpeg",
+  "excerpt": "December 21, 2026: We added a new [UPD 2] Anime Champions X code to our list, checked our existing codes, and removed some expired codes Use our Anime Champions X codes to stock up on all the materials you need to grow your various shonen…",
+  "slug": "2026-12-21-anime-champions-x-codes-december-2026",
+  "summary": "Pocket Tactics has refreshed its list of Anime Champions X codes for December 21, 2026, adding a new [UPD 2] code while clearing out expired ones. These developer-issued passwords reward players with items like gems, raid keys, and stat locks to help level up shonen heroes from franchises like Dragon Ball Z, One Piece, and Bleach. Guides and the game's official Discord serve as resources for announcements and updates, though dedicated code lists provide a centralized hub for freebies.",
+  "headline": "Fresh Anime Champions X Codes Drop for December 2026",
+  "why": "Roblox players can use these active codes to secure free gems and items needed to summon and upgrade powerful anime characters without grinding.",
+  "tags": [
+   "Anime Champions X",
+   "Roblox",
+   "Codes",
+   "Anime"
+  ]
+ },
+ {
+  "id": "31a2738b62bd",
+  "cat": "anime",
+  "title": "Voice Actor Keiichi Noda Dies at 83",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
+  "source": "Anime News Network",
+  "published": "2026-12-21T16:26:26+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/cms/news.10/245086/noda.jpg",
+  "excerpt": "Noda died on December 4 due to aortic dissection",
+  "slug": "2026-12-21-voice-actor-keiichi-noda-dies-at-83",
+  "summary": "Renowned voice actor Keiichi Noda has passed away at the age of 83 due to an aortic dissection, according to his talent agency, Aoni Production. A private funeral was held with only close relatives attending, per the family's wishes. Over his decades-long career, Noda voiced notable characters such as Saint Jaygarcia Saturn in One Piece and Tetsuya Tsurugi in Great Mazinger, as well as roles in Cyborg 009. He was also recognized for his narration work and received a Merit Award at the 19th Annual Seiyū Awards in 2025.",
+  "headline": "Veteran Anime Voice Actor Keiichi Noda Passes Away at 83",
+  "why": "Fans lose a legendary voice behind iconic anime characters from major franchises like One Piece, Great Mazinger, and Cyborg 009. His decades of contributions to the industry were recently celebrated with a Merit Award at the 2025 Seiyū Awards.",
+  "tags": [
+   "Anime",
+   "Voice Actor",
+   "One Piece",
+   "Obituary"
+  ]
+ },
+ {
+  "id": "f30523f09d82",
+  "cat": "roblox",
+  "title": "Snipe for Animals codes December 2026",
+  "link": "https://www.pockettactics.com/snipe-for-animals-codes",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:21:17+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/snipe-for-animals-codes.jpg",
+  "excerpt": "December 21, 2026: We added a new Snipe For Animals code to our list for double money for five minutes! We also checked our existing codes and removed some expired codes We're not sure what the creatures of the world did to you, but we're…",
+  "slug": "2026-12-21-snipe-for-animals-codes-december-2026",
+  "summary": "A fresh code providing a five-minute double money boost has been added for Snipe for Animals, alongside the removal of expired codes. Players can use these codes to secure cash, training boosts, and lucky sniper shots. Developers frequently release these freebies to help users fill their pens with creatures. Additional rewards can be found by monitoring the game's official social media pages and community channels.",
+  "headline": "New Snipe for Animals Codes Released for December 2026",
+  "why": "Roblox players can use these active codes to quickly boost their in-game cash and training, helping them progress faster and collect better animals.",
+  "tags": [
+   "Roblox",
+   "Snipe for Animals",
+   "Codes",
+   "Gaming"
+  ]
+ },
+ {
+  "id": "3412c387445f",
+  "cat": "roblox",
+  "title": "Anime Pixel Legends codes December 2026",
+  "link": "https://www.pockettactics.com/anime-pixel-legends-codes",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:19:51+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/anime-pixel-legends-codes-header.jpeg",
+  "excerpt": "December 21, 2026: We added a new Anime Pixel Legends code to our list offering free gems, ore, and crest tokens! Use our Anime Pixel Legends codes to grab some free gems and other resources to roll for the strongest anime heroes out there and…",
+  "slug": "2026-12-21-anime-pixel-legends-codes-december-2026",
+  "summary": "Developer FairsGames has released a fresh code for Anime Pixel Legends, providing players with free gems, ore, and crest tokens. These promotional passwords help users gather resources to roll for powerful characters from various anime franchises in this pixel idle game. Players can redeem these freebies to upgrade their fighters and assemble their ideal team. Additional codes are typically distributed during major updates, bug fixes, and community milestones.",
+  "headline": "New Anime Pixel Legends Codes Released for December 2026",
+  "why": "For gamers who enjoy anime-themed titles and resource grinding, these codes provide a quick way to secure free materials needed to unlock and max out top-tier characters.",
+  "tags": [
+   "Anime Pixel Legends",
+   "Gaming Codes",
+   "Anime"
+  ]
+ },
+ {
+  "id": "15eedf3fa621",
+  "cat": "anime",
+  "title": "10 Masterpiece Anime Series Without a Single Filler Episode",
+  "link": "https://www.cbr.com/masterpiece-anime-series-no-filler/",
+  "source": "CBR",
+  "published": "2026-12-21T16:15:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/steins-gate-s-okabe-and-kurisu-in-front-of-multiple-screens-1.jpg",
+  "excerpt": "Filler episodes can ruin even the best anime , and nothing tests a viewer's patience quite like a story grinding to a halt for a random beach trip or a recap nobody asked for. The best anime know how to tell a story without wasting…",
+  "slug": "2026-12-21-10-masterpiece-anime-series-without-a-single-filler-episode",
+  "summary": null
+ },
+ {
+  "id": "adefaa9af985",
+  "cat": "anime",
+  "title": "Japanese Animation TV Ranking, December 7-13",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
+  "source": "Anime News Network",
+  "published": "2026-12-21T16:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/encyc/A37931-397630352.1789645121.jpg",
+  "excerpt": "The Apothecary Diaries anime's Itsuwari no Hime to Saigo no Butai special earns 7.3%, ranks 2nd",
+  "slug": "2026-12-21-japanese-animation-tv-ranking-december-7-13",
+  "summary": null
+ },
+ {
+  "id": "e5c0e35cb191",
+  "cat": "roblox",
+  "title": "The best Roblox games 2026",
+  "link": "https://www.pockettactics.com/roblox/games",
+  "source": "Pocket Tactics",
+  "published": "2026-12-21T16:12:09+00:00",
+  "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2025/10/best-roblox-games-header-blox-fruits.jpeg",
+  "excerpt": "At its core, Roblox is about creativity, and the best Roblox games truly show off the immense talent to be found in the platform's developer community. No matter your preferred genre, there are dozens of experiences out there to suit any playstyle, from laid-back farming…",
+  "slug": "2026-12-21-the-best-roblox-games-2026",
+  "summary": null
+ },
+ {
+  "id": "a687bcce18c0",
+  "cat": "anime",
+  "title": "10 Masterpiece Anime With 6 Episodes or Less, Ranked",
+  "link": "https://www.cbr.com/masterpiece-anime-6-episodes-or-less-ranked/",
+  "source": "CBR",
+  "published": "2026-12-21T16:00:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/takopi-s-original-sin-anime.jpg",
+  "excerpt": "There's no surefire recipe for a successful anime , but proper pacing and a story that doesn't overstay its welcome are essential. There are far too many anime that succumb to their success and extend their narrative beyond what it naturally necessitates.",
+  "slug": "2026-12-21-10-masterpiece-anime-with-6-episodes-or-less-ranked",
+  "summary": null
+ },
+ {
+  "id": "ee25910c733e",
+  "cat": "anime",
+  "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
+  "source": "Anime News Network",
+  "published": "2026-12-21T15:58:55+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIF/youtube/Adda8uxkS6A.jpg",
+  "excerpt": "1st new anime song for Yuki Kajiura, Yuuka Nanri under FictionJunction YUUKA name in almost 20 years",
+  "slug": "2026-12-21-magic-knight-rayearth-anime-s-2nd-part-reveals-promo-video-cast-theme",
+  "summary": null
  },
  {
   "id": "d88b21897763",
@@ -120,6 +475,42 @@
   ]
  },
  {
+  "id": "26beb281977b",
+  "cat": "anime",
+  "title": "10 Best Anime Endings of All Time, Ranked Once and for All",
+  "link": "https://www.cbr.com/all-time-best-anime-endings-time-ranked-once-and-for-all/",
+  "source": "CBR",
+  "published": "2026-12-21T15:15:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/spike-jet-and-faye-watching-ed-in-cowboy-bebop.jpg",
+  "excerpt": "When it comes to particularly engrossing anime stories, some fans would prefer they could go on forever, but all good things must end. A well-executed conclusion can shape the audience’s entire perception of the series, giving weight to the narrative by satisfyingly resolving all the…",
+  "slug": "2026-12-21-10-best-anime-endings-of-all-time-ranked-once-and-for-all",
+  "summary": null
+ },
+ {
+  "id": "29eb50a6ac71",
+  "cat": "anime",
+  "title": "Korean Webtoon Industry Revenue Rises 8.3% in 2025",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/korean-webtoon-industry-revenue-rises-8.3-percent-in-2025/.245075",
+  "source": "Anime News Network",
+  "published": "2026-12-21T15:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK0/cms/news.10/245075/cover-report-261215-2.jpg",
+  "excerpt": "2026 Webtoon Industry Survey also reports on AI usage, most common genres, creator workhours & salaries",
+  "slug": "2026-12-21-korean-webtoon-industry-revenue-rises-8-3-in-2025",
+  "summary": null
+ },
+ {
+  "id": "ddb855234ab9",
+  "cat": "anime",
+  "title": "Sega's Hit JRPG Brings Back a Fan-Favorite Persona 3 Character on Christmas Eve",
+  "link": "https://www.cbr.com/persona-5-phantom-x-persona-3-elizabeth-release/",
+  "source": "CBR",
+  "published": "2026-12-21T15:00:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/03/why-persona-3-s-the-answer-fails-to-capture-what-made-the-base-game-special.jpg",
+  "excerpt": "Sega is welcoming the holidays with a crowd-pleasing update for one of its biggest JRPG franchises: Persona .",
+  "slug": "2026-12-21-sega-s-hit-jrpg-brings-back-a-fan-favorite-persona-3-character-on-chri",
+  "summary": null
+ },
+ {
   "id": "6f66ab28bc63",
   "cat": "ai",
   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -138,6 +529,18 @@
    "Bill Gates",
    "Technology"
   ]
+ },
+ {
+  "id": "2cf0939566f8",
+  "cat": "anime",
+  "title": "Crunchyroll News Puzzles Vol. 86: Blackmail Order and Silver Bells",
+  "link": "https://crunchyroll.com/news/quizzes/2026/12/21/anime-crosswords-puzzles-vol-86",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T15:00:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png",
+  "excerpt": "Welcome to the 86th edition of Crunchyroll News Puzzles , a weekly collection of themed anime puzzles designed to test and expand your knowledge of all things anime! Each Monday brings you a new set of challenges to kickstart your week, including two anime crosswords,…",
+  "slug": "2026-12-21-crunchyroll-news-puzzles-vol-86-blackmail-order-and-silver-bells",
+  "summary": null
  },
  {
   "id": "9d5c7c324c85",
@@ -259,6 +662,18 @@
   ]
  },
  {
+  "id": "078587765ec9",
+  "cat": "anime",
+  "title": "Magic Knight Rayearth Cour 2 Anime Trailer, Visual, Cast Additions and Theme Songs Revealed",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T14:31:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x539/843e04b1d4/rayearth-cour-2-pv-2.jpg",
+  "excerpt": "We previously learned that the second cour of the new Magic Knight Rayearth anime is set to debut on January 6, and now further information and some fresh previews have arrived to prepare us for the continuation. The series returns for more on January 6,…",
+  "slug": "2026-12-21-magic-knight-rayearth-cour-2-anime-trailer-visual-cast-additions-and-t",
+  "summary": null
+ },
+ {
   "id": "ae034f0771ea",
   "cat": "roblox",
   "title": "Sell Fries codes December 2026",
@@ -378,6 +793,18 @@
   ]
  },
  {
+  "id": "bcd5451634fa",
+  "cat": "anime",
+  "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
+  "source": "Anime News Network",
+  "published": "2026-12-21T14:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g44/cms/news.10/243783/images-9.jfif.jpeg",
+  "excerpt": "Webtoon follows baseball coach who gains ability to see players' natural talents, limits to their potential after accident",
+  "slug": "2026-12-21-sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptat",
+  "summary": null
+ },
+ {
   "id": "5fb4050b40f7",
   "cat": "roblox",
   "title": "Anime Ball vs Ball codes December 2026",
@@ -395,6 +822,18 @@
    "Roblox Codes",
    "Gaming News"
   ]
+ },
+ {
+  "id": "da332a8ed90e",
+  "cat": "anime",
+  "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T14:01:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1460x821/cb38f25fb5/the_fledgling_demon_lords_starter_shop_header.jpg",
+  "excerpt": "The anime adaptation for The Fledgling Demon Lord's Starter Shop revealed four additional cast members today. The series will have an earlier streaming premiere on December 31 ahead of its TV broadcast in Japan beginning on January 4. Crunchyroll will also stream it as part…",
+  "slug": "2026-12-21-the-fledgling-demon-lord-s-starter-shop-adds-4-additional-cast-members",
+  "summary": null
  },
  {
   "id": "17045e7d1b48",
@@ -415,6 +854,18 @@
    "Artificial Intelligence",
    "Data Analytics"
   ]
+ },
+ {
+  "id": "2876c5bab306",
+  "cat": "anime",
+  "title": "Magic Knight Rayearth 2026 Cour 2 Unveils New Visual, Trailer, Additional Cast",
+  "link": "https://animecorner.me/magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additional-cast/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T14:00:19+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797861553-55877846850ba868da867428e2bb5dbd.png",
+  "excerpt": "Magic Knight Rayearth 2026 Cour 2 unveiled a new visual and trailer along with…",
+  "slug": "2026-12-21-magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additiona",
+  "summary": null
  },
  {
   "id": "130099018c78",
@@ -457,6 +908,18 @@
   ]
  },
  {
+  "id": "952852f18d58",
+  "cat": "anime",
+  "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Adds 3 More Cast Members",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T13:52:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1460x821/30519c335b/magical_buffs_heidemarie_header.jpg",
+  "excerpt": "The Magical Buffs: The Support Caster is Stronger Than He Realized! anime revealed three additional cast members today. The series is scheduled to broadcast in Japan beginning on January 4, 2027, and Crunchyroll will also stream it as part of the winter 2027 anime simulcast…",
+  "slug": "2026-12-21-magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-ad",
+  "summary": null
+ },
+ {
   "id": "a741b67ff93d",
   "cat": "ai",
   "title": "Happy Linux 7.4 release to all who celebrate: What’s inside",
@@ -477,6 +940,18 @@
   ]
  },
  {
+  "id": "4d530f3dfa79",
+  "cat": "anime",
+  "title": "Chainsaw Man, Dandadan and Spy x Family Editor Shihei Lin Launches New Manga Platform 6B With 11 Original Titles",
+  "link": "https://animecorner.me/chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new-manga-platform-6b-with-11-original-titles/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T13:33:20+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797859702-4772bd7b67ff61b73a7ad66fe28e5dc0.png",
+  "excerpt": "Manga editor Shihei Lin, known for his work on Chainsaw Man, DAN DA DAN and SPY x FAMILY, has officially launched his new manga platform, 6B.",
+  "slug": "2026-12-21-chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new",
+  "summary": null
+ },
+ {
   "id": "4bd4d392eefd",
   "cat": "ai",
   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
@@ -495,6 +970,18 @@
    "Artificial Intelligence",
    "Research"
   ]
+ },
+ {
+  "id": "1e2fbfff128c",
+  "cat": "anime",
+  "title": "Aniplus Launches AI Animation Production Committee With 15 Korean Companies",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/aniplus-launches-ai-animation-production-committee-with-15-korean-companies/.245053",
+  "source": "Anime News Network",
+  "published": "2026-12-21T13:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.10/245053/20261218135539-2435780-1199-900.jfif.jpeg",
+  "excerpt": "Committee will adapt Korean IP into animation using what Aniplus calls “AI hybrid” method",
+  "slug": "2026-12-21-aniplus-launches-ai-animation-production-committee-with-15-korean-comp",
+  "summary": null
  },
  {
   "id": "f181d927387c",
@@ -614,6 +1101,18 @@
   ]
  },
  {
+  "id": "ee443ba77e9b",
+  "cat": "anime",
+  "title": "The Apothecary Diaries Movie Surpasses 2.14 Billion Yen in 10 Days, Reveals Guide Video and New Theater Bonuses",
+  "link": "https://animecorner.me/the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-reveals-guide-video-and-new-theater-bonuses/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T12:52:02+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797857369-c1c1114c5b34dff76c1c073d7f164ed5.png",
+  "excerpt": "The Apothecary Diaries: The Late Lady’s Treasure anime movie surpassed ¥2.14 billion yen at the Japanese box office in its first 10 days.",
+  "slug": "2026-12-21-the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-rev",
+  "summary": null
+ },
+ {
   "id": "006f8496777f",
   "cat": "roblox",
   "title": "Anime Dice codes December 2026",
@@ -694,6 +1193,18 @@
   ]
  },
  {
+  "id": "523d33a77209",
+  "cat": "anime",
+  "title": "JK Haru is a Sex Worker in Another World Winter Novel Ends",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/jk-haru-is-a-sex-worker-in-another-world-winter-novel-ends/.245077",
+  "source": "Anime News Network",
+  "published": "2026-12-21T12:45:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL2/cms/news.10/245077/jkharu-winter.jpg",
+  "excerpt": "Serialized novel lanuched in December 2025",
+  "slug": "2026-12-21-jk-haru-is-a-sex-worker-in-another-world-winter-novel-ends",
+  "summary": null
+ },
+ {
   "id": "020b8ed2db1c",
   "cat": "roblox",
   "title": "Spike Evolved codes December 2026",
@@ -751,6 +1262,18 @@
    "Roblox",
    "Codes"
   ]
+ },
+ {
+  "id": "c1cd843d54b8",
+  "cat": "anime",
+  "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
+  "source": "Anime News Network",
+  "published": "2026-12-21T12:02:15+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG7/cms/news.9/241233/far.jpg",
+  "excerpt": "Anime debuted on October 4",
+  "slug": "2026-12-21-from-far-away-anime-announces-start-of-2nd-part-on-january-3",
+  "summary": null
  },
  {
   "id": "12ce2ce351f0",
@@ -813,6 +1336,18 @@
   ]
  },
  {
+  "id": "6b864b1a6049",
+  "cat": "anime",
+  "title": "Magical Buffs Anime Unveils 3 More Cast Members",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/magical-buffs-anime-unveils-3-more-cast-members/.245093",
+  "source": "Anime News Network",
+  "published": "2026-12-21T11:54:46+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/news.10/245093/buff3.png.jpg",
+  "excerpt": "Yasuhiro Mamiya, Kengo Takanashi, Rina Hidaka join cast of January 4 anime",
+  "slug": "2026-12-21-magical-buffs-anime-unveils-3-more-cast-members",
+  "summary": null
+ },
+ {
   "id": "ec1b861574fe",
   "cat": "roblox",
   "title": "Shinobi Origins codes (December 2026)",
@@ -830,6 +1365,18 @@
    "Shinobi Origins",
    "Codes"
   ]
+ },
+ {
+  "id": "40e473f2ae14",
+  "cat": "anime",
+  "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals 4 New Cast Members, December 31 Advance Streaming",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
+  "source": "Anime News Network",
+  "published": "2026-12-21T11:36:13+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDG/cms/news.10/245091/sudachi.jpg",
+  "excerpt": "Taiten Kusunoki, Nobuyuki Hiyama, Mariya Ise, Minori Fujidera join anime's cast",
+  "slug": "2026-12-21-the-fledgling-demon-lord-s-starter-shop-anime-reveals-4-new-cast-membe",
+  "summary": null
  },
  {
   "id": "d85651ea9341",
@@ -1012,6 +1559,18 @@
   ]
  },
  {
+  "id": "5d9b882baa3e",
+  "cat": "anime",
+  "title": "Yang Can't Live Alone Manga Moves to Kodansha",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/yang-cant-live-alone-manga-moves-to-kodansha/.245062",
+  "source": "Anime News Network",
+  "published": "2026-12-21T10:48:33+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g43/cms/news.10/245062/hzz1nbzbiaasg0y.jpg",
+  "excerpt": "Series switches publishers from Square Enix following \"breakdown in relationship\"",
+  "slug": "2026-12-21-yang-can-t-live-alone-manga-moves-to-kodansha",
+  "summary": null
+ },
+ {
   "id": "5bc10398a26e",
   "cat": "roblox",
   "title": "Illegal Soccer codes (December 2026)",
@@ -1049,6 +1608,18 @@
    "AI Chips",
    "China AI"
   ]
+ },
+ {
+  "id": "7f54c80f9572",
+  "cat": "anime",
+  "title": "MyGO and Ave Mujica Anime Sequel Releases Two Commercials",
+  "link": "https://animecorner.me/mygo-and-ave-mujica-anime-sequel-releases-two-commercials/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T10:41:17+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797849582-3d39c42d85aca2c87bb5f62e03fb47f1.png",
+  "excerpt": "BanG Dream! released two commercials for the upcoming MyGO and Ave Mujica anime sequel…",
+  "slug": "2026-12-21-mygo-and-ave-mujica-anime-sequel-releases-two-commercials",
+  "summary": null
  },
  {
   "id": "97fc4e2aa6a5",
@@ -1129,6 +1700,18 @@
   ]
  },
  {
+  "id": "b7bde7a68edb",
+  "cat": "anime",
+  "title": "Tank Chair Season 2 Anime Announced for 2027, Reveals Trailer and Visual by Manga Creator",
+  "link": "https://animecorner.me/tank-chair-season-2-anime-announced-for-2027-reveals-trailer-and-visual-by-manga-creator/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T08:15:47+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797840831-2ce3c4e00340483f1dec5e2491792815.png",
+  "excerpt": "TANK CHAIR anime has officially announced Season 2, which is scheduled to premiere in 2027. The news arrived immediately after Season 1 finished.",
+  "slug": "2026-12-21-tank-chair-season-2-anime-announced-for-2027-reveals-trailer-and-visua",
+  "summary": null
+ },
+ {
   "id": "161319e6b534",
   "cat": "ai",
   "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -1169,6 +1752,30 @@
   ]
  },
  {
+  "id": "824877dca64b",
+  "cat": "anime",
+  "title": "5 Masterpiece Complete Anime Series Without a Single Flaw",
+  "link": "https://www.cbr.com/flawless-masterpiece-complete-anime-series-list/",
+  "source": "CBR",
+  "published": "2026-12-21T04:45:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/handa-resting-on-top-of-newspaper-after-a-session-of-calligraphy-in-barakamon.jpg",
+  "excerpt": "Masterpiece anime might not have a single definition, but some anime have strived so hard towards perfection that one can’t help but recognize their authenticity. While some anime are entertaining, only true masterpieces weave an impactful storyline from start to end without missing a single…",
+  "slug": "2026-12-21-5-masterpiece-complete-anime-series-without-a-single-flaw",
+  "summary": null
+ },
+ {
+  "id": "2520e3d0bf59",
+  "cat": "anime",
+  "title": "Hunter x Hunter Chimera Ant Arc Stage Play Reveals 8 New Visuals Ahead of January 2027 Premiere",
+  "link": "https://animecorner.me/hunter-x-hunter-chimera-ant-arc-stage-play-reveals-8-new-visuals-ahead-of-january-2027-premiere/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T04:42:45+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797827934-fc399732993af37d2fd71c5d586ed4ed-1024x576.png",
+  "excerpt": "HUNTER x HUNTER THE STAGE 4 has revealed a collection of eight new visuals featuring characters from the Chimera Ant Arc.",
+  "slug": "2026-12-21-hunter-x-hunter-chimera-ant-arc-stage-play-reveals-8-new-visuals-ahead",
+  "summary": null
+ },
+ {
   "id": "79ba747c37d5",
   "cat": "ai",
   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
@@ -1187,6 +1794,78 @@
    "Machine Learning",
    "Prime Intellect"
   ]
+ },
+ {
+  "id": "bd675bea2dc6",
+  "cat": "anime",
+  "title": "One Piece Reveals Official Birthdays for Xebec and 7 Other Rocks Pirates Members Ahead of God Valley Movie",
+  "link": "https://animecorner.me/one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirates-members-ahead-of-god-valley-movie/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T04:20:22+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797826727-a5846cc5cad608cfb859f9c6b6e72d31-1024x576.png",
+  "excerpt": "ONE PIECE has officially revealed the birthdays of eight members of the Rocks Pirates, including their captain, Rocks D. Xebec.",
+  "slug": "2026-12-21-one-piece-reveals-official-birthdays-for-xebec-and-7-other-rocks-pirat",
+  "summary": null
+ },
+ {
+  "id": "f93ecc7ce05f",
+  "cat": "anime",
+  "title": "Black Clover Season 2 Reveals Episode 13 (Finale) Preview, Confirms December 26 Broadcast Time Change",
+  "link": "https://animecorner.me/black-clover-season-2-reveals-episode-13-finale-preview-confirms-december-26-broadcast-time-change/",
+  "source": "Anime Corner",
+  "published": "2026-12-21T03:43:17+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797824393-3509ca445a5a3fa3b3c548748557ac5e.jpeg",
+  "excerpt": "Black Clover Season 2 released the Episode 13 preview images, synopsis (Episode 183 overall & season finale) ahead of its December 26 premiere.",
+  "slug": "2026-12-21-black-clover-season-2-reveals-episode-13-finale-preview-confirms-decem",
+  "summary": null
+ },
+ {
+  "id": "e86c79fa9829",
+  "cat": "anime",
+  "title": "10 Best 2000s Anime, Ranked Once and for All",
+  "link": "https://www.cbr.com/best-2000s-anime-ranked-list/",
+  "source": "CBR",
+  "published": "2026-12-21T03:30:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/simon-the-digger-surrounded-by-light-in-tengen-toppa-gurren-lagann-anime.jpg",
+  "excerpt": "The 2000s marked a transformative bridge for anime , moving from traditional cel art to digital animation mastery and gifting audiences an astonishing wave of inventive classics. Studios embraced bold genre hybrids, blending hip-hop rhythms with Edo sword battles, cyberpunk philosophy with police procedurals, and…",
+  "slug": "2026-12-21-10-best-2000s-anime-ranked-once-and-for-all",
+  "summary": null
+ },
+ {
+  "id": "96dce7e83944",
+  "cat": "anime",
+  "title": "Crunchyroll Drops Its Anime Streaming Price to Just $3.99 for the Holidays",
+  "link": "https://www.cbr.com/crunchyroll-holiday-sale-streaming-price/",
+  "source": "CBR",
+  "published": "2026-12-21T03:00:21+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/coco-s-huge-smile-in-witch-hat-atelier-crunchyroll-anime-trailer.jpeg",
+  "excerpt": "With anime soaring to new highs in popularity and prominence in the entertainment industry, Crunchyroll has become the go-to streaming service for fans worldwide to keep up with their favorite series (or new favorite series). Now that the holidays are here, Crunchyroll is slashing its…",
+  "slug": "2026-12-21-crunchyroll-drops-its-anime-streaming-price-to-just-3-99-for-the-holid",
+  "summary": null
+ },
+ {
+  "id": "e5616bc42ce3",
+  "cat": "anime",
+  "title": "6 Strongest Saiyans Who Never Used Fusion, Ranked",
+  "link": "https://www.cbr.com/dragon-ball-strongest-saiyans-never-used-fusion-ranked-list/",
+  "source": "CBR",
+  "published": "2026-12-21T02:45:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/dbs_broly_9-1200x675-1.jpg",
+  "excerpt": "Dragon Ball has introduced a wide range of battle strategies that help elevate characters to superior tiers of strength. New techniques and transformations have become the series' standard, but the series has also gradually embraced various forms of fusion. Fusion combines two or more individuals'…",
+  "slug": "2026-12-21-6-strongest-saiyans-who-never-used-fusion-ranked",
+  "summary": null
+ },
+ {
+  "id": "c2f9631a8ebf",
+  "cat": "anime",
+  "title": "5 Greatest Reverse Isekai Anime Ever Made",
+  "link": "https://www.cbr.com/best-reverse-isekai-anime-ever-ranked-list/",
+  "source": "CBR",
+  "published": "2026-12-21T02:25:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/11/uncle-from-another-world.jpg",
+  "excerpt": "While the isekai genre is extremely popular, reverse isekai anime remain rare and underrated. Anime like Mushoku Tensei and Tensura have popularized the isekai genre, but some reverse isekai gems deserve similar recognition. As the name suggests, reverse isekai anime feature characters who arrive from…",
+  "slug": "2026-12-21-5-greatest-reverse-isekai-anime-ever-made",
+  "summary": null
  },
  {
   "id": "305e0e084d57",
@@ -1228,6 +1907,18 @@
   ]
  },
  {
+  "id": "1a7d65127fc2",
+  "cat": "anime",
+  "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
+  "link": "https://crunchyroll.com/news/latest/2026/12/21/voice-actor-tasuku-hatanaka-10th-anniversary-artist-debut-video",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T00:44:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/b0ac9a3056/tasuku-hatanaka-10th-anniversary-video.jpg",
+  "excerpt": "Voice actor Tasuku Hatanaka's official YouTube channel has released a special video titled \"Tasuku Hatanaka Road to 10th Anniversary 'HISTORY' Movie,\" which traces the trajectory of the 10 years since his artist debut, as part of his artist debut 10th anniversary project. \"Tasuku Hatanaka Road…",
+  "slug": "2026-12-21-voice-actor-tasuku-hatanaka-releases-10th-anniversary-artist-debut-vid",
+  "summary": null
+ },
+ {
   "id": "a7de0e012d46",
   "cat": "ai",
   "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -1266,6 +1957,18 @@
   ]
  },
  {
+  "id": "a04a20b4fae6",
+  "cat": "anime",
+  "title": "Wash It All Away 11 Looks at Wakana’s New Family With Shio",
+  "link": "https://www.siliconera.com/wash-it-all-away-11-looks-at-wakanas-new-family-with-shio/",
+  "source": "Siliconera",
+  "published": "2026-12-20T20:00:00+00:00",
+  "image": "https://www.siliconera.com/wp-content/uploads/2026/12/71mrdap78l-sl1500.jpg?resize=713%2C1024",
+  "excerpt": "Throughout much of Wash It All Away , we knew Wakana Kinme as an amnesiac who lived alone and ran Kinme Cleaning in Atami. However, when Shiori “Shio” Mehikari is introduced in volume 6 , it’s the start of revelations into Wakana’s past and a…",
+  "slug": "2026-12-20-wash-it-all-away-11-looks-at-wakana-s-new-family-with-shio",
+  "summary": null
+ },
+ {
   "id": "a0b59f8d6d20",
   "cat": "ai",
   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -1284,6 +1987,18 @@
    "SNL",
    "Regulation"
   ]
+ },
+ {
+  "id": "965d33c75c46",
+  "cat": "anime",
+  "title": "Jump Festa 2027: All the Big News from the Event!",
+  "link": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
+  "source": "Crunchyroll News",
+  "published": "2026-12-20T17:00:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1920x1076/a314d39477/jujutsu-kaisen-season-4-culling-game-part-2-sukuna.png",
+  "excerpt": "Jump Festa 2027 is done and dusted, leaving a wealth of anime and manga news in its wake. The results were as meaty as ever, from release months for JUJUTSU KAISEN Season 4 and Chainsaw Man Assassins Arc to a new REBORN! anime project and…",
+  "slug": "2026-12-20-jump-festa-2027-all-the-big-news-from-the-event",
+  "summary": null
  },
  {
   "id": "69a43d630431",
@@ -1346,6 +2061,18 @@
   ]
  },
  {
+  "id": "307d0a5d78ab",
+  "cat": "anime",
+  "title": "All Anime Watch Order and Episode Guides (Full List)",
+  "link": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
+  "source": "Crunchyroll News",
+  "published": "2026-12-20T16:00:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/74a2325c0e/one-piece.JPG",
+  "excerpt": "Let's be honest, there are a lot of anime series out there. Some of those anime series ( several of those anime series) have a lot of episodes and story arcs to keep up with. Whether it's a high number count like ONE PIECE ,…",
+  "slug": "2026-12-20-all-anime-watch-order-and-episode-guides-full-list",
+  "summary": null
+ },
+ {
   "id": "a512cb8a42b9",
   "cat": "ai",
   "title": "Tech companies are using terms of service to block independent AI tests",
@@ -1384,6 +2111,18 @@
    "TypeScript",
    "Developer Tools"
   ]
+ },
+ {
+  "id": "62a616378fa8",
+  "cat": "anime",
+  "title": "Tank Chair Season 2 Anime Announced for 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
+  "source": "Crunchyroll News",
+  "published": "2026-12-20T15:04:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x576/346c7aea23/tank-chair-s2-vis.jpg",
+  "excerpt": "Following the broadcast of the 12th episode of the Tank Chair anime, season 2 plans have officially been confirmed. An announcement trailer and visual arrived alongside the news, with the second season set to broadcast sometime in 2027. Tank Chair Season 2 Announcement Video Tank…",
+  "slug": "2026-12-20-tank-chair-season-2-anime-announced-for-2027",
+  "summary": null
  },
  {
   "id": "0b5fff6f9500",
@@ -1445,6 +2184,30 @@
   ]
  },
  {
+  "id": "e83aa2a44e64",
+  "cat": "anime",
+  "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
+  "link": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
+  "source": "Crunchyroll News",
+  "published": "2026-12-20T13:30:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1920x1080/4616ae1da8/love-live-hasunosora.png",
+  "excerpt": "Following this year's film, subtitled Bloom Garden Party , the TV anime adaptation of Love Live! Hasunosora Jyogakuin School Idol Club previews its story in a new teaser. The TV anime is set to premiere in Japan on January 10. Take a look at the…",
+  "slug": "2026-12-20-love-live-hasunosora-jyogakuin-school-idol-club-anime-shares-story-tea",
+  "summary": null
+ },
+ {
+  "id": "f4bdba5e76b2",
+  "cat": "anime",
+  "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
+  "link": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
+  "source": "Crunchyroll News",
+  "published": "2026-12-20T13:27:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1000x563/fdae32ab2d/though_i_am_an_inept_villainess_cour2_header2.jpg",
+  "excerpt": "The Though I Am an Inept Villainess TV anime published a new trailer today which reveals information about the new ending theme song for the series. Ren Gocho performs the ending theme song, which is entitled “Enbu” (translated as “Fire Dance”) and is sampled in…",
+  "slug": "2026-12-20-though-i-am-an-inept-villainess-cour-2-anime-trailer-reveals-new-endin",
+  "summary": null
+ },
+ {
   "id": "bad503d490fa",
   "cat": "ai",
   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
@@ -1463,6 +2226,18 @@
    "Cost Efficiency",
    "Machine Learning"
   ]
+ },
+ {
+  "id": "ffb22e7547e3",
+  "cat": "anime",
+  "title": "Though I Am an Inept Villainess Cour 2 Reveals Main Trailer Featuring Ending Song",
+  "link": "https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring-ending-song/",
+  "source": "Anime Corner",
+  "published": "2026-12-20T12:09:42+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797768537-89d825d44bcf91bc2d96e09440747b5b.png",
+  "excerpt": "Though I Am an Inept Villainess Cour 2 revealed a pre-broadcast trailer that features…",
+  "slug": "2026-12-20-though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring",
+  "summary": null
  },
  {
   "id": "c42d35410246",
@@ -1562,6 +2337,42 @@
    "Skydive",
    "Software"
   ]
+ },
+ {
+  "id": "e8bb92219f6c",
+  "cat": "anime",
+  "title": "Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Teaser Trailer Released",
+  "link": "https://animecorner.me/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-teaser-trailer-released/",
+  "source": "Anime Corner",
+  "published": "2026-12-20T09:48:40+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797760021-d3bcd0a190142352328b985502293af0.png",
+  "excerpt": "The previously announced Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc revealed a…",
+  "slug": "2026-12-20-dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-teaser",
+  "summary": null
+ },
+ {
+  "id": "5b4c224bff64",
+  "cat": "anime",
+  "title": "Akane-banashi Season 2 Reveals Main Trailer Featuring Theme Songs",
+  "link": "https://animecorner.me/akane-banashi-season-2-reveals-main-trailer-featuring-theme-songs/",
+  "source": "Anime Corner",
+  "published": "2026-12-20T09:45:33+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797759847-c4e0aa308c6cba53b2634e7f2379b339.png",
+  "excerpt": "Akane-banashi Season 2 revealed a main trailer that features the opening and ending theme…",
+  "slug": "2026-12-20-akane-banashi-season-2-reveals-main-trailer-featuring-theme-songs",
+  "summary": null
+ },
+ {
+  "id": "473924903e35",
+  "cat": "anime",
+  "title": "One Piece Film God Valley Reveals Teaser Trailer, August 6, 2027 Premiere",
+  "link": "https://animecorner.me/one-piece-film-god-valley-reveals-teaser-trailer-august-6-2027-premiere/",
+  "source": "Anime Corner",
+  "published": "2026-12-20T08:54:17+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797734428-638e764c24beab5f5596534ac7b45ae6.png",
+  "excerpt": "The upcoming ONE PIECE FILM GOD VALLEY anime movie revealed the first teaser trailer and an August 6, 2027 premiere date for Japan.",
+  "slug": "2026-12-20-one-piece-film-god-valley-reveals-teaser-trailer-august-6-2027-premier",
+  "summary": null
  },
  {
   "id": "c44dcadb7c63",
@@ -2042,6 +2853,18 @@
    "Holiday Promotion",
    "Fintech"
   ]
+ },
+ {
+  "id": "a7a756d3c474",
+  "cat": "anime",
+  "title": "Chainsaw Man Devil Crush Is a Match-3 Mobile Game",
+  "link": "https://www.siliconera.com/chainsaw-man-devil-crush-is-a-match-3-mobile-game/",
+  "source": "Siliconera",
+  "published": "2026-12-18T18:00:00+00:00",
+  "image": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-1242x2208-01-1.png?resize=1200%2C2133",
+  "excerpt": "It turns out the first official Chainsaw Man mobile game is a match-3 puzzle title called Devil Crush. Pre-registration is open on the Apple App Store and Google Play , and rewards will be doled out for hitting certain milestones. A release date wasn’t mentioned,…",
+  "slug": "2026-12-18-chainsaw-man-devil-crush-is-a-match-3-mobile-game",
+  "summary": null
  },
  {
   "id": "964c096dc983",
