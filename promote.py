@@ -26,7 +26,11 @@ def log(*a):
 
 def load(name, default):
     p = DATA / name
-    return json.loads(p.read_text("utf-8")) if p.exists() else default
+    try:
+        return json.loads(p.read_text("utf-8")) if p.exists() else default
+    except ValueError:
+        log(f"unreadable {name}, using default")
+        return default
 
 
 def save(name, obj):
@@ -61,6 +65,11 @@ def indexnow():
             r = requests.post("https://api.indexnow.org/indexnow", timeout=30,
                               json={"host": host, "key": C.INDEXNOW_KEY,
                                     "keyLocation": f"{C.SITE_URL}/{C.INDEXNOW_KEY}.txt", "urlList": batch})
+            if r.status_code == 403:  # key file not propagated yet
+                time.sleep(90)
+                r = requests.post("https://api.indexnow.org/indexnow", timeout=30,
+                                  json={"host": host, "key": C.INDEXNOW_KEY,
+                                        "keyLocation": f"{C.SITE_URL}/{C.INDEXNOW_KEY}.txt", "urlList": batch})
             log(f"indexnow: {len(batch)} urls -> HTTP {r.status_code}")
             if r.status_code in (200, 202):
                 for u in batch:

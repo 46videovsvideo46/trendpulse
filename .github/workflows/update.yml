@@ -25,6 +25,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest data, not the commit that triggered the run
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -48,7 +50,9 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "data update $(date -u +%F-%H%M)"
           for i in 1 2 3 4 5; do
-            git pull --rebase -q && git push -q && break
+            # on a conflict keep this run's data files (they are the newest)
+            git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && break
+            git rebase --abort 2>/dev/null || true
             echo "push retry $i"; sleep $((i * 5))
           done
       - uses: actions/configure-pages@v5
@@ -73,6 +77,8 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "promotion state $(date -u +%F-%H%M)"
           for i in 1 2 3 4 5; do
-            git pull --rebase -q && git push -q && break
+            # on a conflict keep this run's data files (they are the newest)
+            git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && break
+            git rebase --abort 2>/dev/null || true
             echo "push retry $i"; sleep $((i * 5))
           done
