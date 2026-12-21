@@ -1,10 +1,10 @@
 """Site settings. Edit SITE_* before going live; secrets come from environment variables."""
 import os
 
-SITE_NAME = (os.getenv("SITE_NAME") or "TrendPulse")
+SITE_NAME = (os.getenv("SITE_NAME") or "NextLevelWire")
 SITE_TAGLINE = "Roblox & AI news, live trends and daily data reports"
 # Full public URL, no trailing slash. Set to your domain once you have it.
-SITE_URL = (os.getenv("SITE_URL") or "https://example.com").rstrip("/")
+SITE_URL = (os.getenv("SITE_URL") or "https://nextlevelwire.com").rstrip("/")
 CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
 
 # Google AdSense publisher id, e.g. "ca-pub-1234567890123456". Empty = no ads.
@@ -43,4 +43,4 @@ CATEGORIES = {
 
 MAX_ITEM_AGE_DAYS = 3          # skip feed entries older than this on first sight
 KEEP_UNSUMMARIZED = 300        # link-only cards kept per category
-USER_AGENT = "Mozilla/5.0 (compatible; TrendPulseBot/1.0)"
+USER_AGENT = "Mozilla/5.0 (compatible; NextLevelWireBot/1.0)"
