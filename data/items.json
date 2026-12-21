@@ -48,7 +48,14 @@
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
   "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
   "slug": "2026-12-20-dune-director-says-there-s-no-ai-in-the-film",
-  "summary": null
+  "summary": "Filmmaker Denis Villeneuve clarified in a recent interview that his latest movie, \"Dune Part Three,\" contains no artificial intelligence, utilizing traditional computer-generated imagery instead. While he does not judge directors who employ AI as a tool to extend human creativity, he warned that it becomes problematic when the technology replaces the human process. Villeneuve emphasized that typing prompts into a computer lacks genuine learning, knowledge, and life experience, merely regurgitating past work. Meanwhile, the film's star, Timothée Chalamet, recently advocated for AI guardrails during an appearance on \"Saturday Night Live.\"",
+  "headline": "Director Denis Villeneuve Confirms No AI Was Used in 'Dune'",
+  "why": "This matters to AI users because it highlights the ongoing debate over AI versus human creativity in entertainment, distinguishing generative AI prompts from traditional digital tools.",
+  "tags": [
+   "AI",
+   "Entertainment",
+   "Denis Villeneuve"
+  ]
  },
  {
   "id": "b58f6db9e047",
@@ -60,7 +67,14 @@
   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
   "excerpt": "The House could take up the bill on Monday.",
   "slug": "2026-12-20-us-senate-passes-new-chip-export-controls",
-  "summary": null
+  "summary": "According to reporting from TechCrunch citing CNBC, the U.S. Senate has unanimously approved new export restrictions aimed at curbing the flow of cutting-edge artificial intelligence hardware to foreign adversaries. The legislation combines previously stalled measures to block shipments of advanced computing hardware and semiconductor manufacturing tools to nations including Iran and China. Additionally, the bill introduces a requirement for corporations to actively monitor and record the physical locations of their advanced processors. Supported by lawmakers such as Senator Elizabeth Warren, the proposal now awaits review in the House of Representatives.",
+  "headline": "U.S. Senate Unanimously Approves Tougher Export Bans on High-End AI Processors",
+  "why": "These regulations directly target the distribution and location tracking of the high-performance computing chips that power advanced artificial intelligence tools.",
+  "tags": [
+   "AI Chips",
+   "Tech Policy",
+   "Export Controls"
+  ]
  },
  {
   "id": "a0b59f8d6d20",
@@ -72,7 +86,15 @@
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
   "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
   "slug": "2026-12-20-timoth-e-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-  "summary": null
+  "summary": "During the final moments of 'Saturday Night Live,' host Timothée Chalamet stepped out of character to urge the artificial intelligence industry to establish safety guardrails. Standing alongside his 'Dune Part 3' castmates, the actor stated that experts in the field are calling for regulations to protect the public. The unexpected remarks met with a mixed audience reaction but quickly drew public support from Democratic lawmakers Chuck Schumer and Elizabeth Warren. SNL has frequently featured tech-related sketches throughout the season, including parodies of prominent artificial intelligence executives.",
+  "headline": "Timothée Chalamet Delivers Unscripted Plea for AI Guardrails on SNL",
+  "why": "This event demonstrates how mainstream the conversation around AI safety has become, moving beyond tech circles and into popular culture and politics.",
+  "tags": [
+   "AI Safety",
+   "Artificial Intelligence",
+   "SNL",
+   "Regulation"
+  ]
  },
  {
   "id": "727ee636288c",
@@ -84,7 +106,15 @@
   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
   "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
   "slug": "2026-12-20-a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-ow",
-  "summary": null
+  "summary": "Andreessen Horowitz venture capitalist Martin Casado recently experienced massive portfolio exits, including Cursor selling to SpaceX for $60 billion, OpenRouter to Stripe for $7.5 billion, and World Labs to AMD for $8.2 billion. Despite his success and belief in AI, Casado argues that current AI agents remain inadequate for tasks outside of coding. To push the technology's boundaries, he is publicly building two personal projects: a 1990s Super Nintendo-style pixel-art RPG where AI characters maintain simulated lives independently, and a smart home experiment where a Grokbot controls his house using a $20,000 budget and credit card. While both projects show glimpses of functionality, they frequently encounter technical hurdles like context rot and random glitches, such as his bedroom TV turning on spontaneously at 2 a.m. Casado believes that hands-on building is the ultimate remedy for existential AI anxiety.",
+  "headline": "a16z VC Martin Casado Is Building a Pixelated 'Westworld' and Agent-Run Smart Home to Test AI Limits",
+  "why": "This matters to AI tool users because Casado's public struggles with context rot, scheduling, and device integration highlight the current technical limitations and messy reality of building with today's LLMs.",
+  "tags": [
+   "AI Agents",
+   "Venture Capital",
+   "Tech News",
+   "Smart Home"
+  ]
  },
  {
   "id": "c42d35410246",
@@ -96,7 +126,15 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add…",
   "slug": "2026-12-20-openai-claims-to-have-solved-another-prestigious-millennium-prize-prob",
-  "summary": null
+  "summary": "OpenAI scientist Dan Roberts announced on X that the company has solved the Birch and Swinnerton-Dyer conjecture, a 60-year-old mathematical challenge and one of the seven Millennium Prize problems. The announcement was shared via an update to an online math repository, accompanied by a 900-page manuscript and a Lean programming language computational proof credited to an unnamed internal AI model. The Clay Mathematics Institute administers a $1 million bounty for each problem, but solutions require a two-year public review period and general acceptance by the global math community. This follows previous AI-assisted math claims by OpenAI regarding the Navier-Stokes problem and by Anthropic regarding the Riemann hypothesis.",
+  "headline": "OpenAI Claims Victory Over the Birch and Swinnerton-Dyer Conjecture Using AI",
+  "why": "This development highlights how rapidly frontier AI models are being used to tackle complex scientific challenges, though it raises questions about verification, transparency, and whether AI-assisted work qualifies for traditional prizes.",
+  "tags": [
+   "OpenAI",
+   "Artificial Intelligence",
+   "Mathematics",
+   "Millennium Prize"
+  ]
  },
  {
   "id": "ec58ed4a7e9c",
@@ -108,7 +146,15 @@
   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
   "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
   "slug": "2026-12-19-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c",
-  "summary": null
+  "summary": "An FAA air traffic controller named Michael Rejent has submitted a whistleblower disclosure to Congress criticizing the hurried implementation of an AI tool named the SMART system. According to the disclosure, the technology generated guidance this autumn that clashed with local experts, resulting in extra work, frustration, and potential safety risks for travelers. Although the legal team representing Rejent acknowledges the potential long-term value of the software, they argue the current rollout is poorly managed. Meanwhile, FAA leadership continues to explore broader AI automation for high-altitude aircraft oversight, though officials previously denied any artificial intelligence involvement in a major nationwide ground stop last month.",
+  "headline": "FAA Whistleblower Claims Rapid AI Integration Creates Confusion Among Air Traffic Controllers",
+  "why": "This incident highlights the real-world dangers and operational friction that occur when organizations rush AI deployments into critical safety infrastructure without proper integration.",
+  "tags": [
+   "AI",
+   "FAA",
+   "Whistleblower",
+   "Automation"
+  ]
  },
  {
   "id": "a064e7997338",
@@ -120,7 +166,15 @@
   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
   "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
   "slug": "2026-12-19-is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-comp",
-  "summary": null
+  "summary": "Anthropic co-founder Sam McCandlish announced that the upcoming version of the Claude Opus model will actively block external research related to the pretraining phase of large language models. The company defended the rule as a safety measure to prevent foreign adversaries and independent developers from discovering computing shortcuts that could trigger unmanageable AI capabilities. Users who trigger the system will be alerted and redirected to older model releases, though Anthropic conceded that accidental blocks on other tasks may occur. The announcement ignited widespread outrage across the tech sector, with prominent figures like Epic Games CEO Tim Sweeney accusing Anthropic of deploying anti-competitive barriers under the guise of AI safety while exempting its own internal team from the same limits.",
+  "headline": "Anthropic Faces Industry Backlash Over Plans to Restrict AI Research on Next Claude Opus Model",
+  "why": "This shift means AI researchers and developers using cutting-edge Claude systems could see their workflows blocked or downgraded if their work touches model training. It also demonstrates how leading AI vendors can unilaterally control or prohibit specific types of experimentation on their platforms.",
+  "tags": [
+   "Anthropic",
+   "Claude Opus",
+   "AI Safety",
+   "Tech Policy"
+  ]
  },
  {
   "id": "e9eed15bafa3",
@@ -132,7 +186,15 @@
   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/jumanji-roblox-steal-a-brainrot-crossover.jpg?width=1080&quality=75&format=auto",
   "excerpt": "The Rock and Jack Black’s Jumanji characters are joining Tung Tung Tung Sahur as Brainrot collectibles in Roblox and Fortnite.",
   "slug": "2026-12-19-roblox-and-fortnite-turn-the-rock-and-jack-black-into-brainrot-in-biza",
-  "summary": null
+  "summary": "Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan's Jumanji characters are appearing as collectible Brainrots in Roblox and Fortnite starting December 19. In these games, players collect and steal viral meme characters from each other's bases to earn in-game money. This marks the first film takeover for the 'Steal the Brainrot' games on both platforms. The Roblox release features a live Admin Abuse event followed by seven days of regular drops, alongside a second event on December 22. Meanwhile, Fortnite is hosting a one-day takeover featuring themed powerups accessible via island code 3225-0366-8885.",
+  "headline": "Jumanji Characters Arrive as Collectible Brainrots in Roblox and Fortnite Crossover",
+  "why": "Roblox players can acquire famous movie stars as base-generating assets during a major cross-platform film event. Creators and players also get to experience new live admin-driven gameplay mechanics.",
+  "tags": [
+   "Roblox",
+   "Fortnite",
+   "Jumanji",
+   "Brainrot"
+  ]
  },
  {
   "id": "62ac0a4ffafc",
@@ -144,7 +206,15 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when…",
   "slug": "2026-12-19-the-year-ai-got-better-and-the-backlash-got-worse",
-  "summary": null
+  "summary": "Throughout 2026, artificial intelligence technology advanced significantly from basic chatbots to advanced agents capable of utilizing computers rapidly. Major AI companies accumulated massive wealth, and prominent figures like Nvidia CEO Jensen Huang faced heightened scrutiny during congressional hearings. Meanwhile, public anger intensified regarding massive data centers, industry finances, and tech executives visiting the White House. With a newly empowered Democratic Congress planning increased accountability, the AI landscape faces a future of strict oversight and shifting industry trends.",
+  "headline": "The 2026 AI Review: Greater Capabilities, Richer Companies, and Mounting Public Frustration",
+  "why": "As AI models evolve into advanced computer-using agents and face increased government scrutiny, developers and users must prepare for tighter regulations and shifting public sentiment surrounding these tools.",
+  "tags": [
+   "AI",
+   "Technology",
+   "Industry News",
+   "Regulation"
+  ]
  },
  {
   "id": "e6d959b1ae83",
@@ -156,7 +226,15 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical…",
   "slug": "2026-12-19-of-course-ai-can-t-make-gta-vi",
-  "summary": null
+  "summary": "Epic Games COO Daniel Vogel recently asserted that artificial intelligence could soon enable a small team of developers to build an open-world game similar to Grand Theft Auto VI in just a few months. Epic CEO Tim Sweeney and other company leaders doubled down on this stance, confirming that generative AI is already being heavily integrated into various pipelines for Fortnite. However, critics argue that such claims overlook the profound human ingenuity, meticulous design, and emotional resonance that make major cultural works successful. While AI can generate individual digital assets, it lacks the ability to authentically replicate complex, human-driven artistic achievements like Rockstar's latest title.",
+  "headline": "Epic Games Executives Claim AI Can Replicate GTA VI, Igniting Debate Over AI in Creative Arts",
+  "why": "This debate highlights the current limitations of generative AI in complex creative workflows, reminding AI tool users that human taste and design are still essential for building truly engaging cultural products.",
+  "tags": [
+   "AI",
+   "Gaming",
+   "Epic Games",
+   "GTA VI"
+  ]
  },
  {
   "id": "628588c4c4ef",

@@ -1,11 +1,11 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 7782460,
+  "total": 7689425,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 865091,
+    "players": 871539,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 519920,
+    "players": 535917,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -24,18 +24,8 @@
     "change": null
    },
    {
-    "name": "Brookhaven 🏡RP",
-    "players": 367302,
-    "place": 4924922222,
-    "genre": "Roleplay & Avatar Sim",
-    "rating": 86,
-    "uid": "1686885941",
-    "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
-    "change": null
-   },
-   {
     "name": "Blox Fruits",
-    "players": 339994,
+    "players": 367329,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -44,8 +34,18 @@
     "change": null
    },
    {
+    "name": "Brookhaven 🏡RP",
+    "players": 353139,
+    "place": 4924922222,
+    "genre": "Roleplay & Avatar Sim",
+    "rating": 86,
+    "uid": "1686885941",
+    "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
+    "change": null
+   },
+   {
     "name": "Murder Mystery 2",
-    "players": 264644,
+    "players": 261372,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 238519,
+    "players": 235473,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 190457,
+    "players": 188183,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -75,7 +75,7 @@
    },
    {
     "name": "[DAY 20 🎁] Adopt Me!",
-    "players": 179894,
+    "players": 175441,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -85,7 +85,7 @@
    },
    {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 153805,
+    "players": 153188,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -95,7 +95,7 @@
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 152809,
+    "players": 152021,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
@@ -111,7 +111,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4354,
+    "likes": 4357,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -141,7 +141,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1120,
+    "likes": 1122,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -161,7 +161,7 @@
     "org": "apple",
     "name": "FLiTo",
     "task": "image to 3d",
-    "likes": 653,
+    "likes": 654,
     "downloads": 0,
     "created": "2026-12-14",
     "new": true
@@ -171,7 +171,7 @@
     "org": "LoyalAI",
     "name": "loyal-6gb",
     "task": "text generation",
-    "likes": 648,
+    "likes": 649,
     "downloads": 265439,
     "created": "2026-12-16",
     "new": true
@@ -181,7 +181,7 @@
     "org": "AtomicChat",
     "name": "Qwen4-35B-A3B-Uncensored-GGUF",
     "task": "image text to text",
-    "likes": 4511,
+    "likes": 4513,
     "downloads": 15903735,
     "created": "2026-12-04",
     "new": true
@@ -213,7 +213,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4354,
+    "likes": 4357,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -243,7 +243,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1120,
+    "likes": 1122,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -259,6 +259,6 @@
     "new": true
    }
   ],
-  "updated": "2026-12-21T04:17:16.201827+00:00"
+  "updated": "2026-12-21T04:31:43.654674+00:00"
  }
 }
