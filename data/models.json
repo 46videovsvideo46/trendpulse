@@ -5,7 +5,7 @@
    "org": "deepseek-ai",
    "name": "DeepSeek-V4.1-Flash-1214",
    "task": "image text to text",
-   "likes": 4423,
+   "likes": 4427,
    "downloads": 134345,
    "created": "2026-12-12",
    "new": true
@@ -15,7 +15,7 @@
    "org": "mistralai",
    "name": "NemoChonk-Nano-95B-A7B-Preview",
    "task": "image text to text",
-   "likes": 2089,
+   "likes": 2092,
    "downloads": 24547,
    "created": "2026-12-16",
    "new": true
@@ -25,7 +25,7 @@
    "org": "meta-models",
    "name": "Muse-Glimmer-1.5-30B",
    "task": "image text to text",
-   "likes": 1206,
+   "likes": 1208,
    "downloads": 24309,
    "created": "2026-12-10",
    "new": true
@@ -35,7 +35,7 @@
    "org": "Qwen",
    "name": "Qwen4-35B-A3B",
    "task": "image text to text",
-   "likes": 11003,
+   "likes": 11007,
    "downloads": 455790,
    "created": "2026-12-03",
    "new": true
@@ -55,7 +55,7 @@
    "org": "apple",
    "name": "FLiTo",
    "task": "image to 3d",
-   "likes": 681,
+   "likes": 682,
    "downloads": 0,
    "created": "2026-12-14",
    "new": true
@@ -65,7 +65,7 @@
    "org": "nvidia",
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
    "task": "text generation",
-   "likes": 581,
+   "likes": 591,
    "downloads": 7907,
    "created": "2026-12-18",
    "new": true
@@ -75,7 +75,7 @@
    "org": "LoyalAI",
    "name": "loyal-6gb",
    "task": "text generation",
-   "likes": 673,
+   "likes": 675,
    "downloads": 302373,
    "created": "2026-12-16",
    "new": true
@@ -85,7 +85,7 @@
    "org": "unsloth",
    "name": "Muse-Glimmer-1.5-30B-GGUF",
    "task": "image text to text",
-   "likes": 541,
+   "likes": 545,
    "downloads": 1540448,
    "created": "2026-12-18",
    "new": true
@@ -95,7 +95,7 @@
    "org": "AtomicChat",
    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
    "task": "image text to text",
-   "likes": 4553,
+   "likes": 4556,
    "downloads": 16469910,
    "created": "2026-12-04",
    "new": true
@@ -105,7 +105,7 @@
    "org": "unsloth",
    "name": "Qwen4-35B-A3B-GGUF",
    "task": "image text to text",
-   "likes": 4495,
+   "likes": 4498,
    "downloads": 40032138,
    "created": "2026-12-03",
    "new": true
@@ -115,7 +115,7 @@
    "org": "ACE-Music",
    "name": "ACE-Music-V1-Flash",
    "task": "text to audio",
-   "likes": 1297,
+   "likes": 1298,
    "downloads": 12592,
    "created": "2026-12-11",
    "new": true
@@ -125,7 +125,7 @@
    "org": "Lightricks",
    "name": "LTX-2.5",
    "task": "image to video",
-   "likes": 16586,
+   "likes": 16587,
    "downloads": 3497587,
    "created": "2026-07-23",
    "new": true
@@ -145,7 +145,7 @@
    "org": "OpenUncensored",
    "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
    "task": "image text to text",
-   "likes": 749,
+   "likes": 750,
    "downloads": 8501,
    "created": "2026-12-14",
    "new": true
@@ -155,7 +155,7 @@
    "org": "AtomicChat",
    "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
    "task": "image text to text",
-   "likes": 598,
+   "likes": 603,
    "downloads": 1335499,
    "created": "2026-12-18",
    "new": true
@@ -165,7 +165,7 @@
    "org": "ISTA-DASLab",
    "name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "task": "image text to text",
-   "likes": 2577,
+   "likes": 2579,
    "downloads": 6395718,
    "created": "2026-12-05",
    "new": true
@@ -175,7 +175,7 @@
    "org": "AtomicChat",
    "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
    "task": "text generation",
-   "likes": 696,
+   "likes": 698,
    "downloads": 614641,
    "created": "2026-12-14",
    "new": true
@@ -205,7 +205,7 @@
    "org": "ideogram-ai",
    "name": "Ideogram-4.6-dev-Comfy",
    "task": "image to image",
-   "likes": 1471,
+   "likes": 1472,
    "downloads": 509410,
    "created": "2026-12-07",
    "new": true
@@ -215,7 +215,7 @@
    "org": "unsloth",
    "name": "NemoChonk-Nano-95B-A7B-Preview-GGUF",
    "task": "",
-   "likes": 365,
+   "likes": 368,
    "downloads": 2414194,
    "created": "2026-12-18",
    "new": true
@@ -295,9 +295,19 @@
    "org": "black-forest-labs",
    "name": "flux-3-image-klein-comfy",
    "task": "image to image",
-   "likes": 5435,
+   "likes": 5436,
    "downloads": 1026350,
    "created": "2026-10-14",
+   "new": true
+  },
+  {
+   "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "org": "nvidia",
+   "name": "Qwen4-35B-A3B-NVFP4",
+   "task": "text generation",
+   "likes": 334,
+   "downloads": 11685,
+   "created": "2026-12-14",
    "new": true
   },
   {
@@ -311,33 +321,13 @@
    "new": true
   },
   {
-   "id": "nvidia/Qwen4-35B-A3B-NVFP4",
-   "org": "nvidia",
-   "name": "Qwen4-35B-A3B-NVFP4",
-   "task": "text generation",
-   "likes": 333,
-   "downloads": 11685,
-   "created": "2026-12-14",
-   "new": true
-  },
-  {
    "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
    "org": "SC117",
    "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
    "task": "image text to text",
-   "likes": 1668,
+   "likes": 1670,
    "downloads": 9687257,
    "created": "2026-12-04",
-   "new": true
-  },
-  {
-   "id": "ideogram-ai/Ideogram-4.6-dev",
-   "org": "ideogram-ai",
-   "name": "Ideogram-4.6-dev",
-   "task": "image to image",
-   "likes": 1443,
-   "downloads": 10746,
-   "created": "2026-12-01",
    "new": true
   },
   {
@@ -351,11 +341,21 @@
    "new": true
   },
   {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "org": "ideogram-ai",
+   "name": "Ideogram-4.6-dev",
+   "task": "image to image",
+   "likes": 1443,
+   "downloads": 10746,
+   "created": "2026-12-01",
+   "new": true
+  },
+  {
    "id": "facebook/sam-3d-body-dinov3",
    "org": "facebook",
    "name": "sam-3d-body-dinov3",
    "task": "",
-   "likes": 3610,
+   "likes": 3611,
    "downloads": 28434,
    "created": "2025-11-17",
    "new": true
@@ -385,7 +385,7 @@
    "org": "baidu",
    "name": "Unlimited-SVG",
    "task": "image text to text",
-   "likes": 3546,
+   "likes": 3547,
    "downloads": 59313,
    "created": "2026-11-25",
    "new": true
@@ -395,7 +395,7 @@
    "org": "facebook",
    "name": "dinov3-vitl16-pretrain-lvd1689m",
    "task": "image feature extraction",
-   "likes": 3672,
+   "likes": 3674,
    "downloads": 588893,
    "created": "2025-08-06",
    "new": true
@@ -445,5 +445,5 @@
   "facebook/sam3": "2026-12-21T04:55:00.499083+00:00",
   "facebook/sam-3d-body-dinov3": "2026-12-21T07:29:40.343919+00:00"
  },
- "updated": "2026-12-21T12:37:12.324315+00:00"
+ "updated": "2026-12-21T13:07:06.461659+00:00"
 }

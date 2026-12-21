@@ -1,5 +1,24 @@
 [
  {
+  "id": "99e08b58fe05",
+  "cat": "roblox",
+  "title": "Eleons Beginner’s Guide – Best Starter, Stat Farm & More",
+  "link": "https://www.destructoid.com/eleons-beginners-guide/",
+  "source": "Destructoid",
+  "published": "2026-12-21T13:00:30+00:00",
+  "image": "https://www.destructoid.com/wp-content/uploads/2026/12/eleons-type-interaction-chart.jpg?resize=1280%2C720&#038;quality=89",
+  "excerpt": "Whether you’re a fan of Evomon, Animon or any other Roblox Pokemon-inspired game, you know that a few tips can drastically speed up your early progression. Here’s my Eleons beginner’s guide of various tips, tricks and advice for your creature-collecting journey. Table of contents Type…",
+  "slug": "2026-12-21-eleons-beginner-s-guide-best-starter-stat-farm-more",
+  "summary": "This beginner's guide for the Roblox game Eleons provides essential advice for players embarking on their creature-collecting journey. It covers key strategies such as selecting the best starter creature and effective stat farming techniques. Utilizing these tips is designed to significantly accelerate early-game progression for fans of Pokémon-inspired Roblox experiences.",
+  "headline": "Eleons Beginner’s Guide: Essential Tips for Roblox's Creature-Collecting Game",
+  "why": "Knowing the best starter and farming methods helps Roblox players save time and level up faster in creature-collection games.",
+  "tags": [
+   "Roblox",
+   "Eleons",
+   "Gaming Guides"
+  ]
+ },
+ {
   "id": "12ce2ce351f0",
   "cat": "ai",
   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -9,7 +28,15 @@
   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
   "excerpt": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers…",
   "slug": "2026-12-21-the-answer-is-no-what-comes-next-after-americans-voted-against-data-ce",
-  "summary": null
+  "summary": "Throughout 2026, widespread public backlash against AI data centers disrupted over $260 billion in projects across the United States. Communities expressed strong opposition regarding land use, noise, pollution from gas generators, and stress on local electricity and water resources. This resistance led at least seven states and hundreds of local governments to implement construction bans or pauses, while dozens of active legal disputes emerged. Meanwhile, tech companies and political figures continue to debate the regulatory future of AI infrastructure heading into 2027.",
+  "headline": "US Communities Push Back Against AI Infrastructure Amid Data Center Opposition",
+  "why": "AI tool users should monitor these developments because local infrastructure bans, regulatory scrutiny, and legal challenges could restrict the compute power needed to expand and run advanced models.",
+  "tags": [
+   "AI",
+   "Data Centers",
+   "Regulation",
+   "Tech Policy"
+  ]
  },
  {
   "id": "590a5bff973c",
@@ -613,7 +640,15 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
   "excerpt": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The…",
   "slug": "2026-12-20-openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
-  "summary": null
+  "summary": "OpenAI demonstrated that its AI models can independently write high-speed inference code for unfamiliar chip architectures, achieving 97 percent of the estimated performance ceiling for a new chip in just 28 hours using only technical documentation. Partnering with ASIC developer Etched, the models also improved throughput for the Kimi K3 model by 14.2 percent and boosted DeepSeek-V3.1 output generation speeds by up to 116 percent. These breakthroughs highlight the self-optimizing feedback loop where artificial intelligence accelerates its own advancement, a phenomenon that has previously prompted safety warnings from competitors like Anthropic.",
+  "headline": "OpenAI Models Accelerate Their Own Hardware Optimization",
+  "why": "This demonstrates that current AI models can autonomously optimize the hardware they run on, directly accelerating the development cycles of future AI tools.",
+  "tags": [
+   "OpenAI",
+   "AI Hardware",
+   "Anthropic",
+   "Etched"
+  ]
  },
  {
   "id": "e82d20139a0d",
@@ -705,7 +740,14 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
   "excerpt": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the…",
   "slug": "2026-12-20-openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved",
-  "summary": null
+  "summary": "OpenAI reports that an internal artificial intelligence model has developed a solution for the Birch and Swinnerton-Dyer conjecture, a complex mathematical challenge unsolved for over six50 years. The company has released a natural-language proof and a Lean formalization on GitHub, focusing on the weak form tied to the $1 million prize from the Clay Mathematics Institute. Independent verification and peer review are still required, as the institute emphasizes that rigorous human understanding and broad acceptance are necessary to validate AI-assisted proofs.",
+  "headline": "OpenAI States Internal AI Model Proposes Solution to Millennium Prize Math Problem",
+  "why": "This development demonstrates how advanced AI models are beginning to tackle complex, long-standing human challenges, signaling potential shifts in how technical problem-solving tools operate.",
+  "tags": [
+   "OpenAI",
+   "Mathematics",
+   "AI Research"
+  ]
  },
  {
   "id": "af258b0fd4e3",
@@ -717,7 +759,15 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
   "excerpt": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to…",
   "slug": "2026-12-20-china-s-world-ai-cooperation-organization-officially-begins-operations",
-  "summary": null
+  "summary": "The World AI Cooperation Organization officially commenced operations with its inaugural council meeting in Shanghai, attended by about 300 representatives from founding member nations. Chinese Vice Foreign Minister Ma Zhaoxu chaired the meeting, where delegates approved operational rules and appointed Chen Jie as the group's first secretary-general. Established in July 2026 by 29 countries including Russia, Brazil, and South Africa without any Western participation, the organization aims to build international consensus and foster practical AI cooperation. China has pledged financial support, training programs, assistance with large AI models, and priority access to its 'Mazu' weather warning system for member states.",
+  "headline": "World AI Cooperation Organization Launches in Shanghai to Shape Global Policy",
+  "why": "This initiative establishes a major non-Western coalition for artificial intelligence development and governance, offering alternative resources, open-source ecosystems, and training that could shift global deployment standards for AI tools.",
+  "tags": [
+   "AI Policy",
+   "China",
+   "Global AI",
+   "International Relations"
+  ]
  },
  {
   "id": "77f0aee425cb",
@@ -729,7 +779,15 @@
   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
   "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
   "slug": "2026-12-20-i-let-openai-s-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
-  "summary": null
+  "summary": "OpenAI has launched Skydive, an advanced computer-use tool available on macOS and Windows for $100-per-month subscribers, with a limited trial for $20-per-month users. Operating via voice input and a live video feed, Skydive can execute multistep tasks on desktop and mirrored smartphone screens at a very fast pace. A tester used the tool to navigate TikTok, edit a video in CapCut, purchase items on Depop, and play Candy Crush. While impressive in its speed and capabilities, the software requires extensive security permissions and a nearby user for monitoring.",
+  "headline": "OpenAI Introduces Skydive, a New High-Speed Computer-Use AI Tool",
+  "why": "Skydive represents a major leap in agentic AI by enabling rapid, voice-controlled computer navigation that will likely influence future software development and automation tools.",
+  "tags": [
+   "AI",
+   "OpenAI",
+   "Skydive",
+   "Software"
+  ]
  },
  {
   "id": "c44dcadb7c63",
@@ -741,7 +799,15 @@
   "image": "",
   "excerpt": "Google Research has introduced Model Specializer , an experimental agent system for agentic LLM fine-tuning. It lets domain experts adapt foundation models to their own data through natural language. The agent checks data, picks metrics, and chooses between fine-tuning and prompt optimization. Google team reports…",
   "slug": "2026-12-20-google-research-unveils-model-specializer-for-agentic-llm-fine-tuning",
-  "summary": null
+  "summary": "Google Research has unveiled Model Specializer, an experimental multi-agent system designed to help domain experts adapt foundation models using natural language. The system operates inside an isolated sandbox, utilizing state gates and an Auditor role to handle data auditing, metric selection, and optimization strategy choices. Across simulated test runs, the framework improved performance on tasks like MedFact claim verification and Civil Comments while preventing context limit failures. The setup process typically requires about five conversational turns and finishes in under 1.5 hours.",
+  "headline": "Google Research Introduces Model Specializer for Agentic LLM Fine-Tuning",
+  "why": "This matters for AI practitioners because it introduces strict guardrails and automated problem-definition steps—such as data splits and metric selection—to lower the barrier for domain experts customizing foundation models.",
+  "tags": [
+   "Google Research",
+   "LLM Fine-Tuning",
+   "Agent Systems",
+   "AI Tools"
+  ]
  },
  {
   "id": "ec58ed4a7e9c",
@@ -793,7 +859,15 @@
   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6.png",
   "excerpt": "Amazon Ergo has 1.1T parameters, yet each token touches only 55B of them. That gap comes from mixture of experts (MoE). It is the design behind most large open-weight models of 2026. Examples include Ergo, MiniMax M4, Mistral 5 and Qwen4. Mixture of experts is…",
   "slug": "2026-12-19-mixture-of-experts-explained-why-a-1-1t-model-only-uses-55b-parameters",
-  "summary": null
+  "summary": "Amazon Ergo features a massive 1.1 trillion parameters, but processes each token using just 55 billion of them. This efficiency is achieved through the mixture of experts (MoE) architecture. MoE serves as the underlying design for numerous large open-weight models released in 2026, including MiniMax M4, Mistral 5, Qwen4, and Ergo itself.",
+  "headline": "Understanding Mixture of Experts: How Amazon Ergo Operates with 55B Active Parameters",
+  "why": "This architectural approach matters to AI users because it enables massive model sizes while maintaining high processing efficiency during inference.",
+  "tags": [
+   "Mixture of Experts",
+   "Amazon Ergo",
+   "AI Architecture",
+   "Open-Weight Models"
+  ]
  },
  {
   "id": "3a6f36470079",
@@ -805,7 +879,15 @@
   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
   "excerpt": "Inworld AI has released Realtime STT-1.5 , a streaming speech-to-text model built for voice agents. Inworld Realtime STT-1.5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. It transcribes…",
   "slug": "2026-12-19-inworld-ai-releases-realtime-stt-1-5-58-ms-speech-to-text-at-0-10-an-h",
-  "summary": null
+  "summary": "Inworld AI has launched Realtime STT-1.5, a streaming speech-to-text model designed specifically for voice agents. The new system combines updated recognition capabilities with SAVA, the company's open-source turn detector. According to Inworld, the model achieves a 58 ms processing speed at a cost of $0.10 per hour. Furthermore, it delivers 34 percent fewer word errors in conversational English compared to its predecessor, STT-1.",
+  "headline": "Inworld AI Debuts Realtime STT-1.5 Speech-to-Text Model",
+  "why": "This release provides developers of AI voice agents with a faster, more accurate, and highly cost-effective transcription tool.",
+  "tags": [
+   "AI",
+   "Speech-to-Text",
+   "Inworld AI",
+   "Voice Agents"
+  ]
  },
  {
   "id": "e9eed15bafa3",
@@ -897,7 +979,15 @@
   "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
   "excerpt": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
   "slug": "2026-12-19-celebrities-aren-t-the-worst-part-of-the-border-control-data-exposures",
-  "summary": null
+  "summary": "Independent researcher Eaton Zveare discovered severe security flaws in the border control and visa systems of six nations, exposing passports and sensitive personal data for millions of travelers. Prominent figures, including government leaders, royals, and executives, were among those impacted by the vulnerabilities, which also allowed potential unauthorized visa manipulation. Although the affected governments have now fixed the issues, millions of travelers received little to no direct notification about the exposure of their information. Meanwhile, the travel industry faces a broader wave of security incidents involving airlines and booking platforms, coinciding with a rise in automated, AI-driven cyberattacks.",
+  "headline": "Border Control Data Exposures Highlight Growing AI Security Risks",
+  "why": "The rise of generative AI and offensive agentic hacking frameworks makes scaling phishing scams and exploiting vulnerabilities easier than ever, increasing the real-world dangers of large-scale data breaches.",
+  "tags": [
+   "Cybersecurity",
+   "Artificial Intelligence",
+   "Data Breach",
+   "Travel"
+  ]
  },
  {
   "id": "72f6cb9016f9",
@@ -909,7 +999,15 @@
   "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
   "excerpt": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
   "slug": "2026-12-19-the-dune-universe-hates-ai-weapons-we-all-should",
-  "summary": null
+  "summary": "Denis Villeneuve's upcoming Dune: Part Three portrays a future where armed conflict is strictly low-tech because thinking machines were outlawed following a historic human rebellion. In Frank Herbert's universe, humanity learned that letting machines manage vital decisions concentrates power among a few technocrats rather than bringing freedom. While modern tech companies and military leaders advocate for machine learning to accelerate combat targeting, science fiction highlights the severe ethical, operational, and logistic dangers of this approach. Relying on automated systems introduces critical vulnerabilities, including heightened error rates, a loss of human institutional knowledge, and dangerous dependencies on third-party infrastructure.",
+  "headline": "How the 'Dune' Universe Rejects AI-Powered Warfare",
+  "why": "This article highlights the dangers of rushing to automate critical tasks with AI, serving as a cautionary tale for anyone building or relying on AI tools for complex problem-solving.",
+  "tags": [
+   "AI",
+   "Gaming",
+   "Tech Trends",
+   "Culture"
+  ]
  },
  {
   "id": "42c86b39ca8d",
@@ -921,7 +1019,15 @@
   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-5-1-scaled.png",
   "excerpt": "Liquid AI has released ParaTTT, a way to parallelize test-time training (TTT) layers that use deep, nonlinear memories. ParaTTT test-time training targets an old trade-off in recurrent language models: expressive memories recall more but train slowly. TL;DR Size: 340M and 1.3B research models. Recurrent memory…",
   "slug": "2026-12-19-liquid-ai-s-parattt-trains-7-3-faster-than-ttt-mlp-with-stronger-recal",
-  "summary": null
+  "summary": "Liquid AI has launched ParaTTT, a parallel training algorithm designed for test-time training layers that utilize deep, nonlinear memories. The algorithm works by estimating an entire sequence of memory updates at once and refining it through chunkwise-parallel passes, allowing it to train 7.3 times faster than standard TTT-MLP. Trained on SlimPajama across 340M and 1.3B parameter scales, the models demonstrated strong recall and outperformed baselines like Gated DeltaNet and Mamba-2 on specific benchmarks. The accompanying repository includes Triton kernels, training scripts, and configurations built on Flash Linear Attention.",
+  "headline": "Liquid AI Drops ParaTTT: A Parallelized Training Algorithm for TTT Layers",
+  "why": "This matters because faster test-time training algorithms help resolve the historical bottleneck of recurrent language models, allowing developers to build models that combine expressive memory with significantly faster training speeds.",
+  "tags": [
+   "Liquid AI",
+   "ParaTTT",
+   "Machine Learning",
+   "Open Source"
+  ]
  },
  {
   "id": "9af0d333f216",
@@ -933,7 +1039,15 @@
   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
   "excerpt": "Meta Superintelligence Labs released Muse Realtime Voice . It is a speech-to-speech model for building voice agents. The model keeps talking while a reasoning model or your own agent works in the background. Developers get it through the Meta Model API at $0.02 per minute.…",
   "slug": "2026-12-19-meta-releases-muse-realtime-voice-speech-to-speech-model-at-0-02-per-m",
-  "summary": null
+  "summary": "Meta Superintelligence Labs has introduced Muse Realtime Voice, a new speech-to-speech model designed to help developers build voice agents. The model features a continuous speaking capability that stays active while a background reasoning model or custom agent processes information. Developers can access the tool via the Meta Model API. Pricing for the service is set at $0.02 per minute.",
+  "headline": "Meta Launches Muse Realtime Voice Speech-to-Speech Model",
+  "why": "This release provides developers with an affordable, real-time voice integration option for AI agents at $0.02 per minute through the Meta Model API.",
+  "tags": [
+   "Meta",
+   "Voice AI",
+   "Speech-to-Speech",
+   "API"
+  ]
  },
  {
   "id": "72d4ca2fb81e",
@@ -945,7 +1059,15 @@
   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI.png",
   "excerpt": "Three of the artificial intelligence market’s leading players today released new models that set performance records in their respective categories. Gemini Helium is a midrange, general-purpose AI from Google LLC. OpenAI Group PBC, in turn, introduced a model called GPT‑Live‑1.2 that can ingest video footage…",
   "slug": "2026-12-19-foundation-friday-google-openai-and-meta-release-new-ai-models",
-  "summary": null
+  "summary": "Google has launched Gemini Helium, a midrange large language model designed to improve coding and business task automation while cutting costs. OpenAI introduced GPT-Live-1.2 to power ChatGPT's voice mode, adding full-duplex video processing capabilities that allow it to analyze footage and respond simultaneously. Meanwhile, Meta released Muse Glimmer 1.5, a 30-billion-parameter open-source model optimized to run on standard consumer PCs and hardware. Each of these new releases sets performance records within their respective market categories.",
+  "headline": "Google, OpenAI, and Meta Debut Record-Breaking Artificial Intelligence Models",
+  "why": "These releases introduce practical improvements like consumer-hardware compatibility, simultaneous video-and-voice processing, and more cost-efficient coding workflows that developers can immediately leverage.",
+  "tags": [
+   "AI Models",
+   "Google",
+   "OpenAI",
+   "Meta"
+  ]
  },
  {
   "id": "2cdcfbd5f187",
@@ -1097,7 +1219,15 @@
   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Pixabay-1.jpg",
   "excerpt": "Thinking Machines Labs Inc. has opened access to Inkling Interaction, a large language model that uses so-called branched forks to process prompts. The company stated on Thursday that the LLM is designed for lengthy user sessions. A business analyst, for example, could have the model…",
   "slug": "2026-12-18-thinking-machines-debuts-multimodal-inkling-interaction-model",
-  "summary": null
+  "summary": "Thinking Machines Labs has released access to its new large language model, Inkling Interaction, which utilizes branched forks for handling prolonged user sessions. The multimodal system employs a mixture of experts architecture totaling 410 billion parameters, activating 11.6 billion per prompt, and features a context compaction mechanism to manage token limits. It relies on background agent-like branches to execute complex tasks in parallel without pausing the main user session. Additionally, the model incorporates a Meta-sourced vision encoder and a dMel audio technology to process visual and verbal instructions efficiently. A free trial edition with usage limits is currently available in the U.S., with a production-ready API version planned for the near future.",
+  "headline": "Thinking Machines Launches Inkling Interaction Multimodal LLM",
+  "why": "This matters because the model's branched-fork architecture and background task delegation help eliminate workflow bottlenecks during long AI sessions.",
+  "tags": [
+   "AI",
+   "LLM",
+   "Thinking Machines",
+   "Multimodal"
+  ]
  },
  {
   "id": "d62a01499d2c",
