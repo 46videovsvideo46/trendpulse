@@ -1,5 +1,105 @@
 [
  {
+  "id": "26f65af84593",
+  "cat": "ai",
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T18:13:37+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+  "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+  "slug": "2026-12-21-another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+  "summary": "Neel Nanda, who led an interpretability team at Google DeepMind, has stepped down due to concerns that artificial intelligence is advancing too quickly without enough safety measures. He is transitioning to METR, an independent AI safety evaluator, where he will help assess frontier labs for alignment risks. Nanda warned that advanced models are becoming harder to monitor as visible chain-of-thought tracking fades. He is now urging governments to implement regulations to slow down frontier development before artificial general intelligence arrives.",
+  "headline": "Google DeepMind Researcher Resigns Over Fast-Paced AI Development",
+  "why": "This matters because the departure highlights growing internal concern among top researchers regarding the speed of AI advancement and the reliability of current safety audits for tools used by builders everywhere.",
+  "tags": [
+   "AI Safety",
+   "Google DeepMind",
+   "Regulation",
+   "Tech News"
+  ]
+ },
+ {
+  "id": "a1a890e0b687",
+  "cat": "ai",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face",
+  "published": "2026-12-21T18:12:39+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+  "excerpt": "",
+  "slug": "2026-12-21-up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters",
+  "summary": "Hugging Face has launched the LFM3-DFlash2 drafter family, consisting of LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 models designed to accelerate LFM3 execution on mobile phones and laptops. These speculative-decoding tools are tuned for 4-bit versions of the models to optimize performance on edge hardware. By utilizing an adaptive tree structure of candidates verified in a single target pass, the system significantly boosts token generation speeds without altering the target model's output distribution. Benchmarks show speedups ranging up to 4.5x on devices like the Samsung Galaxy S26 Ultra and Apple M5 Max when using the appropriate inference settings.",
+  "headline": "Hugging Face Releases LFM3-DFlash2 Drafters for Faster Edge AI",
+  "why": "This matters because it provides AI tool users with a way to achieve significantly faster, hardware-optimized model execution on local edge devices like laptops and phones without sacrificing output accuracy.",
+  "tags": [
+   "AI",
+   "Hugging Face",
+   "Edge Computing",
+   "Machine Learning"
+  ]
+ },
+ {
+  "id": "0709c648c56e",
+  "cat": "ai",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T18:05:35+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+  "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+  "slug": "2026-12-21-openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+  "summary": "OpenAI has launched a program named Voyager that lets clients access its unreleased frontier language model, GPT-Ada. Named after mathematician Ada Lovelace, the model is designed to tackle complex and expensive challenges for select enterprise partners and research organizations, including AMD, Shopify, and Epic Games. According to OpenAI, GPT-Ada has shown success in semiconductor design, kernel programming, robotics, and building a poker bot. The model also achieved the highest score on the Vals RSI index for performing AI research itself, raising internal alignment scores while remaining untested by independent evaluators.",
+  "headline": "OpenAI Introduces Voyager Program to Grant Partners Access to Powerful Unreleased GPT-Ada Model",
+  "why": "This matters because GPT-Ada represents a major leap in frontier LLM capability, offering developers and enterprises a glimpse into next-generation tools that can handle complex research, engineering, and automation tasks.",
+  "tags": [
+   "AI",
+   "OpenAI",
+   "GPT-Ada",
+   "Machine Learning"
+  ]
+ },
+ {
+  "id": "6b87f8dbd3e6",
+  "cat": "ai",
+  "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+  "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+  "source": "The Decoder",
+  "published": "2026-12-21T17:47:33+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
+  "excerpt": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for…",
+  "slug": "2026-12-21-ai-chatbot-companies-are-blocking-independent-tests-for-mental-health",
+  "summary": "A new investigation by Transluce reveals that twelve major AI chatbot services, serving over a billion daily users, use technical and legal restrictions to block independent safety evaluations. Platforms such as Character.AI and Snap My AI lack public developer APIs, while existing APIs frequently fail to replicate the actual consumer app experience. Transluce suggests implementing legal safeguards and special testing access programs to help researchers evaluate these applications properly. This oversight is vital since many vulnerable populations rely on chatbots for emotional companionship, despite growing concerns regarding addiction, mental health risks, and real-world harms.",
+  "headline": "Study Shows AI Chatbot Companies Are Blocking Independent Mental Health Safety Tests",
+  "why": "This matters because restrictions on independent testing prevent developers and researchers from accurately evaluating the real-world safety and mental health impacts of AI applications.",
+  "tags": [
+   "AI Safety",
+   "Chatbots",
+   "Mental Health",
+   "Research"
+  ]
+ },
+ {
+  "id": "2e248cceb95c",
+  "cat": "ai",
+  "title": "New York requires AI developers to disclose what data they train their models on",
+  "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+  "source": "The Decoder",
+  "published": "2026-12-21T17:44:41+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+  "excerpt": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used…",
+  "slug": "2026-12-21-new-york-requires-ai-developers-to-disclose-what-data-they-train-their",
+  "summary": "Governor Kathy Hochul has approved two new pieces of legislation in New York designed to enhance artificial intelligence transparency and protect the public. The first law obligates generative AI developers to publish online summaries of their training datasets, helping users and regulators evaluate responsible development, potential biases, privacy practices, and unauthorized use of creative works. The second law mandates the inclusion of hidden metadata in AI-generated or modified content to trace its origin, which major online platforms must preserve and display to users. Together, these measures seek to address growing concerns surrounding the societal risks posed by generative AI technologies.",
+  "headline": "New York Enacts Laws Mandating AI Training Data Disclosures and Deepfake Metadata",
+  "why": "This matters to AI users and developers because it sets new legal precedents for transparency, requiring creators of generative models to publicly document their training data and embed tracking metadata in outputs.",
+  "tags": [
+   "AI Regulation",
+   "Generative AI",
+   "New York Laws",
+   "Data Privacy"
+  ]
+ },
+ {
   "id": "8f47520dc9a1",
   "cat": "ai",
   "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -416,7 +516,14 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/encyc/A37931-397630352.1789645121.jpg",
   "excerpt": "The Apothecary Diaries anime's Itsuwari no Hime to Saigo no Butai special earns 7.3%, ranks 2nd",
   "slug": "2026-12-21-japanese-animation-tv-ranking-december-7-13",
-  "summary": null
+  "summary": "Data from a household survey in Japan's Kanto region provides estimated television ratings for animated programs. These figures reflect the percentage of the population watching specific shows during broadcast. Please note that these ratings exclude delayed viewings from recorded media.",
+  "headline": "Japanese Animation TV Ranking for December 7-13",
+  "why": "It highlights which anime series successfully capture live television audiences in the Kanto region.",
+  "tags": [
+   "Anime",
+   "TV Ratings",
+   "Japan"
+  ]
  },
  {
   "id": "e5c0e35cb191",
@@ -428,7 +535,15 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2025/10/best-roblox-games-header-blox-fruits.jpeg",
   "excerpt": "At its core, Roblox is about creativity, and the best Roblox games truly show off the immense talent to be found in the platform's developer community. No matter your preferred genre, there are dozens of experiences out there to suit any playstyle, from laid-back farming…",
   "slug": "2026-12-21-the-best-roblox-games-2026",
-  "summary": null
+  "summary": "The Roblox platform features a diverse developer community offering experiences ranging from action-packed titles to laid-back farming. Standout games include the One Piece-inspired pirate adventure Blox Fruits, the zombie survival game Hunty Zombie, and anime tower defense titles like Anime Crusaders and Anime Vanguards. Additionally, titles like the fashion competition Dress to Impress, the agricultural simulator Grow a Garden, and the fishing game Fisch provide varied gameplay styles for players.",
+  "headline": "Top Roblox Games Feature Anime Hits, Zombie Survival, and Fashion",
+  "why": "This showcase highlights top community creations and trends that inspire developers and give players curated game recommendations.",
+  "tags": [
+   "Roblox",
+   "Anime",
+   "Gaming",
+   "NextLevelWire"
+  ]
  },
  {
   "id": "a687bcce18c0",
@@ -440,7 +555,15 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/takopi-s-original-sin-anime.jpg",
   "excerpt": "There's no surefire recipe for a successful anime , but proper pacing and a story that doesn't overstay its welcome are essential. There are far too many anime that succumb to their success and extend their narrative beyond what it naturally necessitates.",
   "slug": "2026-12-21-10-masterpiece-anime-with-6-episodes-or-less-ranked",
-  "summary": null
+  "summary": "While many popular anime series require massive time investments across hundreds of episodes, an impressive selection of short titles delivers complete narratives in six episodes or less. Standout picks range from horror anthologies like Pet Shop of Horrors and the stylized revenge saga Afro Samurai to sci-fi adventures like Spriggan and Time of Eve. Other notable short-form masterpieces include the anti-war tale Vampire in the Garden, the classic comedy Golden Boy, and the dark psychological drama Takopi's Original Sin. These concise series prove that proper pacing allows creators to tell compelling, uncompromised stories without overstaying their welcome.",
+  "headline": "Discover 7 Incredible Masterpiece Anime That Are Six Episodes or Less",
+  "why": "These short, high-quality series offer anime fans a chance to enjoy complete, binge-worthy masterpieces without committing to hundreds of hours of viewing time.",
+  "tags": [
+   "Anime",
+   "Anime Reviews",
+   "Short Anime",
+   "NextLevelWire"
+  ]
  },
  {
   "id": "ee25910c733e",
@@ -452,7 +575,15 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIF/youtube/Adda8uxkS6A.jpg",
   "excerpt": "1st new anime song for Yuki Kajiura, Yuuka Nanri under FictionJunction YUUKA name in almost 20 years",
   "slug": "2026-12-21-magic-knight-rayearth-anime-s-2nd-part-reveals-promo-video-cast-theme",
-  "summary": null
+  "summary": "The production team behind the new Magic Knight Rayearth anime has shared a fresh promotional video, key visual, and cast details for the upcoming second cour. The preview highlights the new opening theme 'Enten' by Polkadot Stingray and the ending theme 'Watashi ga Iru yo' by FictionJunction YUUKA. This marks the first time Yuki Kajiura and Yuuka Nanri have released a new anime track under the FictionJunction YUUKA banner in roughly twenty years. The overarching story follows three schoolgirls mysteriously pulled into the endangered fantasy realm of Cephiro to rescue Princess Emeraude.",
+  "headline": "Magic Knight Rayearth Anime Adaptation Reveals Trailer and Theme Artists for Second Cour",
+  "why": "This release marks a major nostalgic reunion for anime music fans, as the iconic duo FictionJunction YUUKA returns to perform an anime theme song together for the first time in nearly two decades.",
+  "tags": [
+   "Anime",
+   "Magic Knight Rayearth",
+   "CLAMP",
+   "Music"
+  ]
  },
  {
   "id": "d88b21897763",
@@ -484,7 +615,14 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/spike-jet-and-faye-watching-ed-in-cowboy-bebop.jpg",
   "excerpt": "When it comes to particularly engrossing anime stories, some fans would prefer they could go on forever, but all good things must end. A well-executed conclusion can shape the audience’s entire perception of the series, giving weight to the narrative by satisfyingly resolving all the…",
   "slug": "2026-12-21-10-best-anime-endings-of-all-time-ranked-once-and-for-all",
-  "summary": null
+  "summary": "While many iconic anime series struggle to deliver satisfying conclusions, several titles have achieved legendary status for their powerful finales. Acclaimed shows like Clannad: After Story, Fullmetal Alchemist: Brotherhood, Code Geass, and Cowboy Bebop's spiritual peers are celebrated for expertly tying up intricate plots and character arcs. Other series like Neon Genesis Evangelion and The Tatami Galaxy offer experimental, divisive, or deeply psychological endings that leave lasting impressions on viewers. Ultimately, these unforgettable finales elevate their respective series by rewarding fans with emotional, thematic, or narrative closure.",
+  "headline": "Ranking Some of the Greatest and Most Memorable Anime Finales of All Time",
+  "why": "A powerful finale can completely define a series, making it essential for anime fans looking to experience the most impactful storytelling the medium has to offer.",
+  "tags": [
+   "anime",
+   "rankings",
+   "classics"
+  ]
  },
  {
   "id": "29eb50a6ac71",
@@ -496,7 +634,15 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK0/cms/news.10/245075/cover-report-261215-2.jpg",
   "excerpt": "2026 Webtoon Industry Survey also reports on AI usage, most common genres, creator workhours & salaries",
   "slug": "2026-12-21-korean-webtoon-industry-revenue-rises-8-3-in-2025",
-  "summary": null
+  "summary": "According to the 2026 Webtoon Industry Survey released by South Korea's Ministry of Culture, Sports and Tourism and KOCCA, domestic webtoon revenue grew 8.3% in 2025 to reach 2.4763 trillion won. Platforms and content providers saw increases in earnings, with paid content and overseas sales—led by Japan—making up significant revenue streams. Additionally, more than 40% of surveyed companies expanded into producing secondary works from their intellectual property, while over 60% utilized generative AI. The report also detailed creator incomes, ongoing challenges with illegal distribution, and the prevalence of romance fantasy as the leading genre.",
+  "headline": "Korean Webtoon Market Reaches $1.84 Billion in 2025 Amid Growth in IP Adaptations and AI Adoption",
+  "why": "Since many popular anime adaptations are sourced from Korean webtoons, the industry's financial health and growing shift toward secondary media directly impact the future of animated entertainment.",
+  "tags": [
+   "Anime",
+   "AI",
+   "Webtoons",
+   "Industry News"
+  ]
  },
  {
   "id": "ddb855234ab9",
@@ -508,7 +654,14 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/03/why-persona-3-s-the-answer-fails-to-capture-what-made-the-base-game-special.jpg",
   "excerpt": "Sega is welcoming the holidays with a crowd-pleasing update for one of its biggest JRPG franchises: Persona .",
   "slug": "2026-12-21-sega-s-hit-jrpg-brings-back-a-fan-favorite-persona-3-character-on-chri",
-  "summary": null
+  "summary": "Sega has announced that the Velvet Room attendant Elizabeth from Persona 3 will join the mobile and PC spinoff Persona 5: The Phantom X. Revealed in a new trailer released on December 21, 2026, the character becomes playable with the launch of the Version 5.1 update on Christmas Eve. The promotional video shows Elizabeth engaging in slice-of-life activities with protagonist Wonder before engaging in turn-based combat. Sega is scheduled to share additional details about the crossover during an official livestream on December 22.",
+  "headline": "Persona 5: The Phantom X Adds Elizabeth in Version 5.1 Christmas Eve Update",
+  "why": "Anime and JRPG fans can look forward to seeing iconic characters from Persona 3 integrated into the modern universe of Persona 5 through new animated sequences and gameplay.",
+  "tags": [
+   "Anime",
+   "Gaming",
+   "Persona"
+  ]
  },
  {
   "id": "6f66ab28bc63",
@@ -540,7 +693,14 @@
   "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png",
   "excerpt": "Welcome to the 86th edition of Crunchyroll News Puzzles , a weekly collection of themed anime puzzles designed to test and expand your knowledge of all things anime! Each Monday brings you a new set of challenges to kickstart your week, including two anime crosswords,…",
   "slug": "2026-12-21-crunchyroll-news-puzzles-vol-86-blackmail-order-and-silver-bells",
-  "summary": null
+  "summary": "Crunchyroll News has released the 86th installment of its weekly anime puzzle series. Titled Vol. 86: Blackmail Order and Silver Bells, this edition is designed to test and expand fans' knowledge of anime. Published every Monday, the new set of challenges features two anime crosswords to help kickstart the week.",
+  "headline": "Crunchyroll News Launches Puzzle Volume 86",
+  "why": "This weekly release provides anime fans with a fun, interactive way to test and expand their knowledge of their favorite medium.",
+  "tags": [
+   "Anime",
+   "Crunchyroll",
+   "Puzzles"
+  ]
  },
  {
   "id": "9d5c7c324c85",
@@ -671,7 +831,14 @@
   "image": "https://a.storyblok.com/f/178900/960x539/843e04b1d4/rayearth-cour-2-pv-2.jpg",
   "excerpt": "We previously learned that the second cour of the new Magic Knight Rayearth anime is set to debut on January 6, and now further information and some fresh previews have arrived to prepare us for the continuation. The series returns for more on January 6,…",
   "slug": "2026-12-21-magic-knight-rayearth-cour-2-anime-trailer-visual-cast-additions-and-t",
-  "summary": null
+  "summary": "Fresh promotional materials for the upcoming second cour of the new Magic Knight Rayearth anime have been released. The updates include a new trailer, visual, theme songs, and additional cast members. Fans can expect the continuation to premiere on January 6.",
+  "headline": "New Magic Knight Rayearth Cour 2 Anime Trailer and Cast Details Revealed",
+  "why": "This matters to anime fans because it provides a first look and key updates regarding the continuation of the classic magical girl series.",
+  "tags": [
+   "Anime",
+   "Magic Knight Rayearth",
+   "Crunchyroll"
+  ]
  },
  {
   "id": "ae034f0771ea",
