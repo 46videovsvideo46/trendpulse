@@ -1,7 +1,7 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 7503867,
+  "total": 7508726,
   "top": [
    {
     "name": "Anime Pixel Legends",
@@ -15,7 +15,7 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 544311,
+    "players": 553701,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -35,7 +35,7 @@
    },
    {
     "name": "Murder Mystery 2",
-    "players": 393445,
+    "players": 397445,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 227336,
+    "players": 227571,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 180413,
+    "players": 180275,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -85,7 +85,7 @@
    },
    {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 148253,
+    "players": 148153,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -95,7 +95,7 @@
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 142708,
+    "players": 142657,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
@@ -259,6 +259,6 @@
     "new": true
    }
   ],
-  "updated": "2026-12-21T05:39:27.169335+00:00"
+  "updated": "2026-12-21T05:41:02.626558+00:00"
  }
 }
