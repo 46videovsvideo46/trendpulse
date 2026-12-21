@@ -27,6 +27,8 @@ CATEGORIES = {
             ("Roblox DevForum", "https://devforum.roblox.com/c/updates/announcements/36.rss"),
             ("Dexerto", "https://www.dexerto.com/roblox/feed/"),
             ("Pocket Tactics", "https://www.pockettactics.com/roblox/feed"),
+            ("PCGamesN", "https://www.pcgamesn.com/roblox/feed"),
+            ("Destructoid", "https://www.destructoid.com/tag/roblox/feed/"),
         ],
     },
     "ai": {
@@ -40,6 +42,11 @@ CATEGORIES = {
             ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
             ("OpenAI", "https://openai.com/news/rss.xml"),
             ("Google AI", "https://blog.google/technology/ai/rss/"),
+            ("Wired", "https://www.wired.com/feed/tag/ai/latest/rss"),
+            ("The Decoder", "https://the-decoder.com/feed/"),
+            ("MarkTechPost", "https://www.marktechpost.com/feed/"),
+            ("ZDNET", "https://www.zdnet.com/topic/artificial-intelligence/rss.xml"),
+            ("SiliconANGLE", "https://siliconangle.com/category/ai/feed/"),
         ],
     },
 }
