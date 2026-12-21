@@ -50,6 +50,17 @@ def fetch(session, log):
                           json={"metrics": [{"name": "activeUsers"}]})
         rt.raise_for_status()
         now = _rows(rt.json())
+        live = []
+        try:
+            rd = session.post(API.format(prop, "runRealtimeReport"), headers=h, timeout=30, json={
+                "dimensions": [{"name": "country"}, {"name": "city"}, {"name": "deviceCategory"},
+                               {"name": "unifiedScreenName"}],
+                "metrics": [{"name": "activeUsers"}, {"name": "screenPageViews"}], "limit": 15})
+            rd.raise_for_status()
+            live = [{"country": c, "city": ci, "device": d, "page": pg, "users": int(u), "views": int(v)}
+                    for c, ci, d, pg, u, v in _rows(rd.json())]
+        except Exception as ex:
+            log(f"analytics live detail fail: {ex}")
         last7 = {"startDate": "7daysAgo", "endDate": "today"}
         reqs = [
             {"dateRanges": [{"startDate": "today", "endDate": "today", "name": "today"},
@@ -82,6 +93,7 @@ def fetch(session, log):
         daily = {d: (int(u), int(v)) for d, u, v in _rows(rep[1])}
         res = {
             "now": int(now[0][0]) if now else 0,
+            "live": live,
             **totals,
             "daily": [{"date": d, "users": u, "views": v} for d, (u, v) in sorted(daily.items())],
             "pages": [{"path": p, "views": int(v)} for p, v in _rows(rep[2])],

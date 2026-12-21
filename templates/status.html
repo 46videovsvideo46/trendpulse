@@ -175,6 +175,14 @@ a{color:var(--acc);text-decoration:none}
     var live = el("div", "live"); live.appendChild(el("span", "dot ok")); live.appendChild(el("b", null, n(v.now)));
     live.appendChild(el("span", "muted", "на сайте за последние 30 минут (на " + new Date(upd).toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" }) + ")"));
     V.appendChild(live);
+    if (v.live && v.live.length) {
+      V.appendChild(el("div", "sub", "Кто на сайте сейчас"));
+      var DEV = { desktop: "💻", mobile: "📱", tablet: "📱" };
+      v.live.forEach(function (x) {
+        row(V, (DEV[x.device] || "❔") + " " + x.country + (x.city && x.city !== "(not set)" ? ", " + x.city : "") + " — " + x.page,
+          x.users + " чел.");
+      });
+    }
     var g = el("div", "vgrid");
     [["Сегодня", v.today], ["Вчера", v.yesterday], ["7 дней", v.d7]].forEach(function (x) {
       var c = el("div"); c.appendChild(el("span", null, x[0])); c.appendChild(el("b", null, n(x[1].users)));
