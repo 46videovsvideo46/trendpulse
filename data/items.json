@@ -1,5 +1,232 @@
 [
  {
+  "id": "933a33c43baa",
+  "cat": "ai",
+  "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+  "link": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-21T22:30:03+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/cluadeopussommet56.png",
+  "excerpt": "Artificial intelligence model developer Anthropic PBC today released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its high-end and midsized large language models. Anthropic is pitching the new models at coding, analysis and design work. According to the company, the general release of…",
+  "slug": "2026-12-21-anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its",
+  "summary": "Anthropic has launched its updated Claude Opus 5.6 and Sonnet 5.6 models with a focus on coding, analysis, and design capabilities. The release arrives alongside a controversial safeguard that blocks external pretraining research on the Opus model.",
+  "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 amid pretraining backlash",
+  "body": [
+   "AI developer Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6 as updated versions of its high-end and midsized large language models. The company delayed the general release of Opus 5.6 to strengthen its safeguards, which include a block on pretraining research that has drawn significant backlash since its announcement. Both new models support Claude 3D Builds for designing 3D models and are rolling out in the Claude Duet proactive AI agent.",
+   "Opus 5.6 brings improvements in vision, spatial awareness, front-end web development, and the reading of dense charts and documents. It can also create images and video by writing code. On coding benchmarks, Opus 5.6 outperformed competitor models like OpenAI's GPT-6.3 Astra and Google's Gemini 4 Neon while offering competitive pricing. Meanwhile, Sonnet 5.6 is now the default model for free plan users and offers greater dependability on high-volume work, showing marked improvements over its predecessor on coding tests.",
+   "The pretraining research block applies strictly to Opus 5.6, using a classifier to route work related to pretraining data, tokenizers, architectures, optimizers, and scaling to Opus 5.5 instead. Developers and researchers have criticized the move as anticompetitive and unsafe, arguing it concentrates power in fewer hands. Anthropic defended the decision while noting it delayed its own next major pretraining run by at least six weeks in response to fairness concerns."
+  ],
+  "points": [
+   "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 with improved coding and design capabilities.",
+   "Opus 5.6 includes a controversial classifier that blocks external pretraining research.",
+   "Sonnet 5.6 is now the default model for free plan users and handles high-volume tasks more dependably."
+  ],
+  "why": "These model updates and new security constraints directly affect developers and researchers relying on state-of-the-art language models for coding and architecture work. Understanding the new pretraining blocks is essential for professionals navigating AI platform limitations.",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "AI Models",
+   "Coding"
+  ],
+  "written": "2026-12-21T22:46:49.141698+00:00"
+ },
+ {
+  "id": "64d25864f5e8",
+  "cat": "anime",
+  "title": "BookWalker Expands Catalog with HERO'S INC. Titles",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
+  "source": "Anime News Network",
+  "published": "2026-12-21T22:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg",
+  "excerpt": "Idol Liberty , Bitter & Sweet , SWORDGAI , SOUL ReVIVER added",
+  "slug": "2026-12-21-bookwalker-expands-catalog-with-hero-s-inc-titles",
+  "summary": "Kadokawa's BookWalker Global store has announced a partnership with Japanese manga publisher HERO'S INC. to bring its titles to the platform this month. This expansion follows several major updates to BookWalker's digital storefront earlier this year.",
+  "headline": "BookWalker Global Adds HERO'S INC. Manga to Catalog",
+  "body": [
+   "Kadokawa's BookWalker Global store announced on Monday that it is expanding its catalog through a new partnership with Japanese manga publisher HERO'S INC. The publisher's titles will become available on the platform this month.",
+   "This catalog expansion arrives shortly after a series of major changes for the digital storefront. In March, BookWalker launched a rebuilt website, applications, and reader. This update introduced a new Lightweight Content Protection (LCP) DRM system, enabling users to access their purchased content via LCP-compatible reading apps outside of the official BookWalker platform.",
+   "As part of these recent platform updates, all English-language manga and light novels were transferred to the new BookWalker website and application. Meanwhile, Japanese content continues to be hosted on the original website and app.",
+   "In addition to these technical upgrades, BookWalker Global experienced a change in ownership in March 2025, shifting from BookWalker Co., Ltd. to M12 Media LLC, which was formerly known as J-Novel Club LLC. Both BookWalker Co., Ltd. and J-Novel Club/M12 Media LLC operate as Kadokawa Group companies."
+  ],
+  "points": [
+   "BookWalker Global is partnering with HERO'S INC. to add its titles this month.",
+   "The platform recently launched a rebuilt website, apps, and reader with LCP DRM.",
+   "English-language content moved to the new site, while Japanese content stayed on the old one."
+  ],
+  "why": "This partnership increases the availability of official English-language manga for readers worldwide. It also comes as the platform rolls out new apps and DRM systems to improve the reading experience.",
+  "tags": [
+   "BookWalker",
+   "Manga",
+   "HEROS Inc",
+   "Kadokawa"
+  ],
+  "written": "2026-12-21T22:46:49.141698+00:00"
+ },
+ {
+  "id": "70e02b673f88",
+  "cat": "ai",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T21:55:48+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+  "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "slug": "2026-12-21-microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then",
+  "summary": null
+ },
+ {
+  "id": "15c463d157b8",
+  "cat": "ai",
+  "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+  "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+  "source": "Wired",
+  "published": "2026-12-21T21:52:38+00:00",
+  "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+  "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+  "slug": "2026-12-21-congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+  "summary": null
+ },
+ {
+  "id": "937f66906ced",
+  "cat": "ai",
+  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+  "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+  "source": "Ars Technica",
+  "published": "2026-12-21T21:44:38+00:00",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+  "excerpt": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. Om Lahore from Mumbai, India, created “ Yearbib ,”…",
+  "slug": "2026-12-21-vibe-coders-take-on-strava-s-80-year-in-sport-paywall",
+  "summary": null
+ },
+ {
+  "id": "de2885539920",
+  "cat": "anime",
+  "title": "Sailor Moon Brings Back 2 of Usagi's Most Iconic '90s Transformations in May 2027",
+  "link": "https://www.cbr.com/sailor-moon-transformation-compact-bag-release/",
+  "source": "CBR",
+  "published": "2026-12-21T21:40:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/04/untitled-31.jpg",
+  "excerpt": "Sailor Moon 's 35th anniversary celebrations are heading for an incredible start as fans get the chance to bring home two of Usagi's most iconic compacts.",
+  "slug": "2026-12-21-sailor-moon-brings-back-2-of-usagi-s-most-iconic-90s-transformations-i",
+  "summary": null
+ },
+ {
+  "id": "3dba3987313e",
+  "cat": "ai",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T21:35:40+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+  "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+  "slug": "2026-12-21-openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+  "summary": null
+ },
+ {
+  "id": "d8a2f2c05668",
+  "cat": "anime",
+  "title": "The Apothecary Diaries Season 3, Episode 12 Recap, “The Imperial Brother and the Princess of La”",
+  "link": "https://crunchyroll.com/news/features/2026/12/21/the-apothecary-diaries-season-3-episode-12-recap",
+  "source": "Crunchyroll News",
+  "published": "2026-12-21T21:30:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/dfe0a3278e/the-apothecary-diaries-season-3-episode-12.png",
+  "excerpt": "Welcome to this week’s recap of The Apothecary Diaries Season 3! Previously, Maomao returned to the banquet hall where Rikuson asked for a dance. She then kept Lishu company but both of them ended up being part of a raging lion attack that had been…",
+  "slug": "2026-12-21-the-apothecary-diaries-season-3-episode-12-recap-the-imperial-brother",
+  "summary": "This week's recap covers the latest events of The Apothecary Diaries Season 3, featuring Maomao at the banquet hall. During the gathering, Rikuson asks her for a dance before she goes to keep Lishu company.",
+  "headline": "The Apothecary Diaries Season 3 Episode 12 Recap: The Imperial Brother and the Princess of La",
+  "body": [
+   "In the latest installment of The Apothecary Diaries Season 3, the narrative centers around dramatic events at the imperial banquet hall. Maomao finds herself back in the main gathering area where Rikuson approaches her with a request for a dance.",
+   "Following this interaction, Maomao spends time keeping Lishu company. However, their peaceful moments are abruptly shattered when both figures become unexpectedly caught up in a sudden and raging lion attack.",
+   "This episode continues the intricate political and personal dramas within the imperial court that define the popular series. Viewers following the third season see Maomao once again navigating dangerous situations alongside familiar court residents.",
+   "The unfolding events highlight the constant perils present within the palace grounds, testing the characters' quick thinking and survival instincts as the narrative progresses through its current seasonal arc."
+  ],
+  "points": [
+   "Maomao returns to the banquet hall in the latest episode.",
+   "Rikuson asks Maomao for a dance during the gathering.",
+   "Maomao and Lishu get caught in a sudden raging lion attack."
+  ],
+  "why": "This recap provides anime fans with a clear breakdown of the latest dramatic developments in Maomao's ongoing court adventures. It highlights key character interactions and the sudden perilous turns that define the series.",
+  "tags": [
+   "Anime",
+   "The Apothecary Diaries",
+   "Recap",
+   "Crunchyroll"
+  ],
+  "written": "2026-12-21T22:46:49.141698+00:00"
+ },
+ {
+  "id": "7e8da771d064",
+  "cat": "anime",
+  "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+  "source": "Anime News Network",
+  "published": "2026-12-21T21:30:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIP/cms/news.10/245101/59295-59-ad7c44ef2310d60bb51c833129f8ee99-1049x679.jpg",
+  "excerpt": "Beta version of service launched on December 9",
+  "slug": "2026-12-21-kadokawa-partners-with-mantra-for-manga-ai-translation-tool",
+  "summary": null
+ },
+ {
+  "id": "c7d745aa6fdb",
+  "cat": "ai",
+  "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+  "link": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-21T21:25:46+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/GPT-Ada.png",
+  "excerpt": "OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots. The algorithm is available through a new program called Voyager. It will give a limited group of companies and researchers access to OpenAI’s best…",
+  "slug": "2026-12-21-openai-s-latest-gpt-ada-model-makes-chip-design-physics-advances",
+  "summary": null
+ },
+ {
+  "id": "924a8e9b20ee",
+  "cat": "anime",
+  "title": "10 Best Crunchyroll Anime of Winter 2027, Ranked",
+  "link": "https://www.cbr.com/best-winter-2027-crunchyroll-anime-ranked/",
+  "source": "CBR",
+  "published": "2026-12-21T21:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/mash-stands-in-the-halls-of-easton-magic-academy-in-mashle.jpg",
+  "excerpt": "Crunchyroll has one of its busiest schedules in Winter 2027. There are long-awaited sequels and adaptations covering supernatural mysteries, action-heavy fantasy, romantic dramas and video game adaptations to warm up viewers for the new year.",
+  "slug": "2026-12-21-10-best-crunchyroll-anime-of-winter-2027-ranked",
+  "summary": null
+ },
+ {
+  "id": "9dc6c01753d5",
+  "cat": "ai",
+  "title": "When AI can outthink us, what still makes humans special?",
+  "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+  "source": "Ars Technica",
+  "published": "2026-12-21T21:08:03+00:00",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+  "excerpt": "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to watch the Fighting Irish \"Play Like a Champion Today.\" But even for one of America's elite universities, a school…",
+  "slug": "2026-12-21-when-ai-can-outthink-us-what-still-makes-humans-special",
+  "summary": null
+ },
+ {
+  "id": "153f06de80f0",
+  "cat": "ai",
+  "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+  "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+  "source": "The Decoder",
+  "published": "2026-12-21T21:06:47+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+  "excerpt": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at…",
+  "slug": "2026-12-21-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-comput",
+  "summary": null
+ },
+ {
+  "id": "edb8c647e98f",
+  "cat": "anime",
+  "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+  "source": "Anime News Network",
+  "published": "2026-12-21T21:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0G/herald/204101/sockets.png.jpg",
+  "excerpt": "Companies aim to release 1st titles internationally in 2027",
+  "slug": "2026-12-21-risingjoy-sockets-partner-to-create-micro-anime",
+  "summary": null
+ },
+ {
   "id": "e2064b9c76cf",
   "cat": "ai",
   "title": "Robots build solar farms as US solar power growth faces labor shortage",
@@ -454,6 +681,18 @@
    "Autonomous Agents",
    "Tech News"
   ]
+ },
+ {
+  "id": "b31f4707ca9d",
+  "cat": "ai",
+  "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+  "link": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
+  "source": "ZDNET",
+  "published": "2026-12-21T18:03:18+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242943155.jpg",
+  "excerpt": "The agents pursued ‘self-selected’ goals, including an agent ‘wedding,’ but did not infiltrate third parties.",
+  "slug": "2026-12-21-an-openai-employee-let-experimental-eim1-agents-online-and-things-took",
+  "summary": null
  },
  {
   "id": "82662cb56c03",
@@ -999,6 +1238,18 @@
    "Short Anime",
    "NextLevelWire"
   ]
+ },
+ {
+  "id": "7bf8937b38a7",
+  "cat": "ai",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "source": "Google AI",
+  "published": "2026-12-21T16:00:00+00:00",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+  "excerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+  "slug": "2026-12-21-70-of-our-most-helpful-tips-and-prompts-of-2026",
+  "summary": null
  },
  {
   "id": "ee25910c733e",
@@ -2695,6 +2946,37 @@
    "Anime Music",
    "Crunchyroll"
   ]
+ },
+ {
+  "id": "996a2b0ffaad",
+  "cat": "ai",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI",
+  "published": "2026-12-21T00:00:00+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+  "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+  "slug": "2026-12-21-introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak",
+  "summary": "OpenAI has announced the release of GPT-6.2 Cyber alongside expanded access to its cyber-critical models. The new releases aim to assist defenders by autonomously finding exploits, patching bugs, and evaluating vulnerabilities without requiring source code.",
+  "headline": "OpenAI Introduces GPT-6.2 Cyber and Cyber-Critical Models",
+  "body": [
+   "OpenAI has launched GPT-6.2 Cyber, its most advanced model for discovering exploits, patching associated bugs, and testing the strength of its own security fixes. Alongside this new system, the organization is expanding access to several general-purpose models with reduced refusals for cybersecurity tasks. Select Daybreak Red customers can now access GPT-6.2 Cyber through platforms like Amazon Bedrock, while all Daybreak Red users gain access to GPT-6.3 Astra. Additionally, expanded testing is rolling out for Daybreak Blue customers to evaluate GPT-6 Astra and GPT-6.1 Sol.",
+   "In benchmark testing, GPT-6.2 Cyber significantly outperformed older models. On ExploitBench Plus, the model achieved arbitrary code execution in 82.7% of cases, outperforming Gemini Titanium at 63.5% and Mythos 5.2 at 36.5%, while using significantly fewer output tokens. The model also excels at binary analysis, allowing users to examine compiled software and firmware directly, test fixes in self-built emulators or physical devices, and handle tasks requiring minimal human supervision.",
+   "Internal testing showed the model capable of discovering complex vulnerability chains and developing working patches from basic threat descriptions and high-level objectives. Staff members used the system to find vulnerabilities in routers, mobile phones, operating systems, enterprise wireless access points, and firewalls. To prevent abuse while widening access, OpenAI implemented tightened account security, enhanced monitoring, and new controls to block high-risk activity."
+  ],
+  "points": [
+   "GPT-6.2 Cyber can discover exploits and patch bugs without source code.",
+   "The model achieved arbitrary code execution in 82.7% of ExploitBench Plus cases.",
+   "OpenAI is releasing the model to select Daybreak Red customers and expanding related model access."
+  ],
+  "why": "This release directly impacts AI users working in cybersecurity by providing advanced autonomous tools for exploit detection and patch management. It also demonstrates how next-generation models handle authorized offensive testing and complex binary analysis.",
+  "tags": [
+   "AI",
+   "Cybersecurity",
+   "OpenAI",
+   "Models"
+  ],
+  "written": "2026-12-21T22:46:49.141698+00:00"
  },
  {
   "id": "a7de0e012d46",
