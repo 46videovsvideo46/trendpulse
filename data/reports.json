@@ -1,11 +1,11 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 7566880,
+  "total": 7559958,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 882993,
+    "players": 888154,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 538539,
+    "players": 539287,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -25,7 +25,7 @@
    },
    {
     "name": "Blox Fruits",
-    "players": 438654,
+    "players": 439792,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -35,7 +35,7 @@
    },
    {
     "name": "Murder Mystery 2",
-    "players": 375355,
+    "players": 385626,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -45,7 +45,7 @@
    },
    {
     "name": "Brookhaven 🏡RP",
-    "players": 315455,
+    "players": 313086,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 220847,
+    "players": 224981,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 181885,
+    "players": 180165,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -75,7 +75,7 @@
    },
    {
     "name": "[DAY 20 🎁] Adopt Me!",
-    "players": 166508,
+    "players": 165178,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -85,7 +85,7 @@
    },
    {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 149450,
+    "players": 149443,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -95,7 +95,7 @@
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 144879,
+    "players": 144440,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
@@ -127,16 +127,6 @@
     "new": true
    },
    {
-    "id": "Qwen/Qwen4-35B-A3B",
-    "org": "Qwen",
-    "name": "Qwen4-35B-A3B",
-    "task": "image text to text",
-    "likes": 10951,
-    "downloads": 439362,
-    "created": "2026-12-03",
-    "new": true
-   },
-   {
     "id": "meta-models/Muse-Glimmer-1.5-30B",
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
@@ -144,6 +134,16 @@
     "likes": 1133,
     "downloads": 14907,
     "created": "2026-12-10",
+    "new": true
+   },
+   {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "name": "Qwen4-35B-A3B",
+    "task": "image text to text",
+    "likes": 10951,
+    "downloads": 439362,
+    "created": "2026-12-03",
     "new": true
    },
    {
@@ -229,16 +229,6 @@
     "new": true
    },
    {
-    "id": "Qwen/Qwen4-35B-A3B",
-    "org": "Qwen",
-    "name": "Qwen4-35B-A3B",
-    "task": "image text to text",
-    "likes": 10951,
-    "downloads": 439362,
-    "created": "2026-12-03",
-    "new": true
-   },
-   {
     "id": "meta-models/Muse-Glimmer-1.5-30B",
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
@@ -246,6 +236,16 @@
     "likes": 1133,
     "downloads": 14907,
     "created": "2026-12-10",
+    "new": true
+   },
+   {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "name": "Qwen4-35B-A3B",
+    "task": "image text to text",
+    "likes": 10951,
+    "downloads": 439362,
+    "created": "2026-12-03",
     "new": true
    },
    {
@@ -259,6 +259,6 @@
     "new": true
    }
   ],
-  "updated": "2026-12-21T05:26:09.420647+00:00"
+  "updated": "2026-12-21T05:30:39.418159+00:00"
  }
 }

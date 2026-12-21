@@ -724,7 +724,15 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/Build-a-Bank-codes-3.jpg",
   "excerpt": "December 18, 2026: We added four new [Co-op] Build a Bank codes to our list, checked our existing codes, and removed some expired codes It's time to set up a new business. Head into your empty lot, then use these Build a Bank codes to…",
   "slug": "2026-12-18-build-a-bank-codes-december-2026",
-  "summary": null
+  "summary": "Developer AverageDevStudios has released four new promotional codes for the Roblox experience Build a Bank. Players can redeem these freebies to earn extra cash, helping them expand their in-game banking businesses, hire staff, and stop thieves. Outdated codes have also been removed from the active list. Additional game information, community chat, and future code drops can be found on the official Discord server linked via the game's Roblox page.",
+  "headline": "New December 2026 Codes Released for Roblox Build a Bank",
+  "why": "These promotional codes provide Roblox players with free in-game cash to help them build, expand, and protect their virtual banks more quickly.",
+  "tags": [
+   "Roblox",
+   "Build a Bank",
+   "Codes",
+   "Gaming"
+  ]
  },
  {
   "id": "a06f15540060",
@@ -815,7 +823,15 @@
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
   "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
   "slug": "2026-12-18-how-we-built-intelligent-ui-in-chatgpt",
-  "summary": null
+  "summary": "OpenAI has introduced Intelligent UI, an upgraded system enabling ChatGPT to dynamically generate customized interactive user interfaces for individual responses. The team previously experimented with inline HTML and prebuilt cards to transcend plain Markdown, but found HTML too slow and prone to mobile app crashes, while static cards lacked the flexibility to handle complex comparisons. To overcome these constraints, OpenAI implemented a new response pipeline featuring a server-side compiler, client runtime, and platform-native renderers. This architecture is designed to deliver the rich formatting of web pages alongside the swift rendering and responsiveness of standard conversational chat.",
+  "headline": "OpenAI Details Intelligent UI Architecture to Bring Custom Interfaces to ChatGPT",
+  "why": "This shift allows AI users to receive responsive, bespoke visual tools and layouts tailored to their exact prompts rather than being confined to basic text or rigid cards.",
+  "tags": [
+   "OpenAI",
+   "ChatGPT",
+   "Intelligent UI",
+   "Generative AI"
+  ]
  },
  {
   "id": "3aeade938fba",
@@ -827,7 +843,15 @@
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
   "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
   "slug": "2026-12-18-introducing-gpt-live-1-2-with-full-duplex-video",
-  "summary": null
+  "summary": "OpenAI has introduced GPT-Live-1.2, a new voice model that supports simultaneous listening, speaking, and seeing via full-duplex video and screen sharing. The update is rolling out as the default voice model for Plus, Pro, Business, Enterprise, Free, and Go users on iOS and Android, alongside 15 new spoken languages. Developers can also integrate the model and its video capabilities directly through the OpenAI API. Additionally, the system features improved audio perception in noisy environments, better instruction following, and higher scores across multiple video and voice benchmarks.",
+  "headline": "OpenAI Launches GPT-Live-1.2 Featuring Native Full-Duplex Video and Screen Sharing",
+  "why": "This release brings real-time multimodal capabilities—such as live camera feeds and screen sharing—directly to mainstream AI users and developers building interactive voice applications.",
+  "tags": [
+   "AI",
+   "OpenAI",
+   "ChatGPT",
+   "Technology"
+  ]
  },
  {
   "id": "e86c773126ef",
@@ -839,6 +863,14 @@
   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
   "excerpt": "",
   "slug": "2026-12-18-arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language",
-  "summary": null
+  "summary": "Recent Hugging Face testing on NVIDIA's Nemotron 3.5 Transcribe model shows that using Arabic prompts instead of English significantly improves Arabic speech-to-text accuracy. On a 6,189-clip test set, employing an Arabic instruction reduced the word error rate by 19.9%. Further experiments demonstrated that both the language of the instruction and its specific wording directly impact transcription outcomes. While the English prompt occasionally outputted incorrect writing systems like Tamil, the Arabic instruction successfully yielded the correct script.",
+  "headline": "Testing NVIDIA Nemotron 3.5 Transcribe Reveals Arabic Prompts Cut Error Rates",
+  "why": "This matters because it highlights how instruction language and wording critically affect the reliability of multimodal AI models, proving that prompt engineering applies to speech architecture just as much as text.",
+  "tags": [
+   "AI",
+   "Speech-to-Text",
+   "NVIDIA",
+   "Prompt Engineering"
+  ]
  }
 ]
