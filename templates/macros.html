@@ -45,3 +45,24 @@
 </tbody>
 </table>
 {% endmacro %}
+
+{% macro anime_rows(rows, mode="next") %}
+<table class="tbl">
+<thead><tr><th>Anime</th>{% if mode == "next" %}<th class="r">Episode</th><th class="r">Airs</th>{% else %}<th class="r">Score</th><th class="r hide-s">Members</th><th class="r">Next ep</th>{% endif %}</tr></thead>
+<tbody>
+{% for a in rows %}
+<tr>
+  <td><a class="game" {% if a.has_page %}href="/anime/shows/{{ a.slug }}/"{% else %}href="{{ a.site_url }}" target="_blank" rel="noopener nofollow"{% endif %}>{% if a.cover %}<img src="{{ a.cover }}" alt="" loading="lazy" class="cover">{% endif %}<span>{{ a.title }}<small>{{ a.format }}{% if a.studio %} · {{ a.studio }}{% endif %}</small></span></a></td>
+  {% if mode == "next" %}
+  <td class="r num">{{ a.ep }}{% if a.episodes %}<small class="muted">/{{ a.episodes }}</small>{% endif %}</td>
+  <td class="r"><span data-ts="{{ a.at }}" data-fmt="{{ 'time' if mode == 'next' else '' }}">{{ a.at|utc('%H:%M UTC') }}</span><br><small class="muted" data-cd="{{ a.at }}"></small></td>
+  {% else %}
+  <td class="r num">{{ a.score ~ '%' if a.score else '—' }}</td>
+  <td class="r hide-s">{{ a.popularity|num }}</td>
+  <td class="r">{% if a.next_at %}Ep {{ a.next_ep }}<br><small class="muted" data-cd="{{ a.next_at }}"></small>{% else %}—{% endif %}</td>
+  {% endif %}
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endmacro %}

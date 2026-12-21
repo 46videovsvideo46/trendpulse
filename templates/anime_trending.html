@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "macros.html" import anime_rows with context %}
+{% block title %}Trending Anime Right Now: Top 50 This Week — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}The 50 anime people are watching and talking about right now, with scores, popularity and the next episode countdown.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>Trending anime right now</h1>
+  <p>The 50 anime getting the most attention this week, based on AniList activity. Last update: {{ av.updated|ago }}. See also the <a href="/anime/schedule/">weekly release schedule</a>.</p>
+</section>
+<section class="box">{{ anime_rows(av.trending, "trend") }}</section>
+{% endblock %}

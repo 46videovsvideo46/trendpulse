@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "macros.html" import anime_rows with context %}
+{% block title %}{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} Release Date &amp; Time{% else %}{{ s.title }}: Episodes, Score &amp; Release Info{% endif %} — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}{% if s.upcoming %}{{ s.title }} episode {{ s.next_ep }} comes out on {{ s.next_at|utc('%B %d, %Y at %H:%M UTC') }}. Countdown, episode schedule, score and popularity.{% else %}{{ s.title }}{% if s.studio %} by {{ s.studio }}{% endif %}: episode list, score, popularity and release information.{% endif %}{% endblock %}
+{% block og %}<meta property="og:type" content="article">{% if s.banner or s.cover %}<meta property="og:image" content="{{ s.banner or s.cover }}">{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"TVSeries","name":s.title,"alternateName":s.romaji or none,"url":canonical,"image":s.cover or none,"genre":s.genres,"numberOfEpisodes":s.episodes or none,"startDate":s.start or none,"productionCompany":({"@type":"Organization","name":s.studio} if s.studio else none)}|tojson }}</script>
+{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/anime/schedule/">Anime schedule</a> · <a href="/anime/trending/">Trending anime</a></p>
+  <div class="ghead">
+    {% if s.cover %}<img src="{{ s.cover }}" alt="{{ s.title }} cover" width="92" height="130" class="cover-big">{% endif %}
+    <div>
+      <h1>{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} release date &amp; time{% else %}{{ s.title }}{% endif %}</h1>
+      <p class="muted">{% if s.romaji and s.romaji != s.title %}{{ s.romaji }} · {% endif %}{{ s.format }}{% if s.studio %} · {{ s.studio }}{% endif %}{% if s.season %} · {{ s.season }} {{ s.year }}{% endif %}</p>
+    </div>
+  </div>
+
+  {% if s.upcoming %}
+  <div class="countdown">
+    <span>Episode {{ s.next_ep }}{% if s.episodes %} of {{ s.episodes }}{% endif %} airs</span>
+    <b data-ts="{{ s.next_at }}">{{ s.next_at|utc }}</b>
+    <em data-cd="{{ s.next_at }}"></em>
+    <small class="muted">Shown in <span class="tzname">UTC</span>. Streaming sites may publish a little later.</small>
+  </div>
+  {% endif %}
+
+  <div class="stats">
+    {% if s.score %}<div><span>Score</span><b>{{ s.score }}%</b></div>{% endif %}
+    <div><span>Members</span><b>{{ s.popularity|num }}</b></div>
+    <div><span>Episodes</span><b{% if not s.episodes %} class="sm"{% endif %}>{{ s.episodes or ('Ongoing' if s.status == 'Releasing' else 'TBA') }}</b></div>
+    <div><span>Status</span><b class="sm">{{ s.status }}</b></div>
+    {% if s.duration %}<div><span>Episode length</span><b class="sm">{{ s.duration }} min</b></div>{% endif %}
+  </div>
+
+  <p class="summary">
+    {% set kind = {"TV": "TV anime series", "TV SHORT": "short-form TV anime", "MOVIE": "anime film", "ONA": "web anime (ONA)", "OVA": "OVA anime", "SPECIAL": "anime special", "MUSIC": "anime music video"}.get(s.format, "anime") %}
+    <strong>{{ s.title }}</strong> is {{ 'an' if kind[:1] in 'aeiouAEIOU' else 'a' }} {{ kind }}{% if s.studio %} produced by {{ s.studio }}{% endif %}{% if s.start %} that started on {{ (s.start ~ "T00:00:00+00:00")|date }}{% endif %}.
+    {% if s.genres %}Genres: {{ s.genres|join(', ') }}.{% endif %}
+    {% if s.upcoming %} The next episode, <strong>episode {{ s.next_ep }}</strong>, is scheduled for <strong>{{ s.next_at|utc('%A, %B %d at %H:%M UTC') }}</strong>{% if s.episodes %}, leaving {{ s.episodes - s.next_ep }} more episode{{ 's' if s.episodes - s.next_ep != 1 }} after it{% endif %}.{% elif s.status == 'Finished' %} The series has finished airing{% if s.episodes %} with {{ s.episodes }} episodes{% endif %}.{% endif %}
+    {% if s.score %} It holds an average score of {{ s.score }}% from {{ s.popularity|num }} members on AniList{% if s.score >= 85 %}, which puts it among the best-rated shows of its season{% endif %}.{% endif %}
+  </p>
+
+  {% if s.aired_list or s.upcoming %}
+  <h2 class="sec">Episode release dates</h2>
+  <table class="tbl">
+    <thead><tr><th>Episode</th><th class="r">Release (your time)</th><th class="r hide-s">UTC</th></tr></thead>
+    <tbody>
+    {% if s.upcoming %}<tr><td><strong>Episode {{ s.next_ep }}</strong> <em class="new">NEXT</em></td><td class="r"><span data-ts="{{ s.next_at }}">{{ s.next_at|utc }}</span></td><td class="r hide-s">{{ s.next_at|utc('%b %d, %H:%M') }}</td></tr>{% endif %}
+    {% for ep, at in s.aired_list[:30] %}<tr><td>Episode {{ ep }}</td><td class="r"><span data-ts="{{ at }}">{{ at|utc }}</span></td><td class="r hide-s">{{ at|utc('%b %d, %H:%M') }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+
+  {% set c = chart(s.pop_series, "AniList members, by day", unit="members") %}
+  {% if c %}<h2 class="sec">Popularity over time</h2>{{ c|safe }}{% endif %}
+
+  <p><a class="btn" href="{{ s.site_url }}" target="_blank" rel="noopener nofollow">View {{ s.title }} on AniList →</a></p>
+  <p class="muted">Schedule and stats from AniList, checked every 2 hours.</p>
+</article>
+{% if similar %}
+<section class="box"><h2 class="sec">Similar anime</h2>{{ anime_rows(similar, "trend") }}</section>
+{% endif %}
+{% endblock %}

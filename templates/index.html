@@ -1,8 +1,8 @@
 {% extends "base.html" %}
-{% from "macros.html" import card, game_rows, model_rows with context %}
+{% from "macros.html" import card, game_rows, model_rows, anime_rows with context %}
 {% block body %}
 <section class="hero">
-  <h1>What's hot in Roblox &amp; AI <span class="live">● live</span></h1>
+  <h1>What's hot in Roblox, AI &amp; anime <span class="live">● live</span></h1>
   <p>{{ site.SITE_TAGLINE }}.{% if rv %} Right now <strong>{{ rv.total|num }}</strong> people are playing the top Roblox games we track.{% endif %}</p>
 </section>
 
@@ -25,6 +25,12 @@
       {{ game_rows(rv.rising[:5]) }}
     </div>
     {% endif %}
+    {% endif %}
+    {% if av and av.popular_next %}
+    <div class="box">
+      <h2 class="sec">Next anime episodes <a href="/anime/schedule/">schedule →</a></h2>
+      {{ anime_rows(av.popular_next[:6]) }}
+    </div>
     {% endif %}
     {% if models.rows %}
     <div class="box">

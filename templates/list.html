@@ -1,12 +1,18 @@
 {% extends "base.html" %}
-{% from "macros.html" import card with context %}
+{% from "macros.html" import card, anime_rows with context %}
 {% block title %}{{ spec.title }} News — {{ site.SITE_NAME }}{% endblock %}
 {% block desc %}{{ spec.description }}{% endblock %}
 {% block body %}
 <section class="hero small">
   <h1>{{ spec.title }} news</h1>
-  <p>{{ spec.description }}{% if cat == 'roblox' %} See also <a href="/roblox/trending/">today's most played games</a>.{% else %} See also <a href="/ai/trending-models/">trending AI models</a>.{% endif %}</p>
+  <p>{{ spec.description }}{% if cat == 'roblox' %} See also <a href="/roblox/trending/">today's most played games</a>.{% elif cat == 'anime' %} See also the <a href="/anime/schedule/">weekly release schedule</a> and <a href="/anime/trending/">trending anime</a>.{% else %} See also <a href="/ai/trending-models/">trending AI models</a>.{% endif %}</p>
 </section>
+{% if cat == 'anime' and av and av.popular_next %}
+<section class="box">
+  <h2 class="sec">Next big episodes <a href="/anime/schedule/">full schedule →</a></h2>
+  {{ anime_rows(av.popular_next[:8]) }}
+</section>
+{% endif %}
 <div class="cards row">
   {% for i in items %}{{ card(i) }}{% else %}<p>No stories yet — check back soon.</p>{% endfor %}
 </div>

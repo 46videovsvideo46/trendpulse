@@ -2,7 +2,7 @@
 import os
 
 SITE_NAME = (os.getenv("SITE_NAME") or "NextLevelWire")
-SITE_TAGLINE = "Roblox & AI news, live trends and daily data reports"
+SITE_TAGLINE = "Roblox, AI & anime news, live trends and daily data reports"
 # Full public URL, no trailing slash. Set to your domain once you have it.
 SITE_URL = (os.getenv("SITE_URL") or "https://nextlevelwire.com").rstrip("/")
 CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
@@ -32,6 +32,7 @@ CATEGORIES = {
     "roblox": {
         "title": "Roblox",
         "description": "Roblox updates, events, new games and creator news.",
+        "audience": "Roblox players and creators",
         "feeds": [
             ("Roblox DevForum", "https://devforum.roblox.com/c/updates/announcements/36.rss"),
             ("Dexerto", "https://www.dexerto.com/roblox/feed/"),
@@ -43,6 +44,7 @@ CATEGORIES = {
     "ai": {
         "title": "AI",
         "description": "New AI models, tools and research, explained briefly.",
+        "audience": "people who use AI tools",
         "feeds": [
             ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
             ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
@@ -56,6 +58,18 @@ CATEGORIES = {
             ("MarkTechPost", "https://www.marktechpost.com/feed/"),
             ("ZDNET", "https://www.zdnet.com/topic/artificial-intelligence/rss.xml"),
             ("SiliconANGLE", "https://siliconangle.com/category/ai/feed/"),
+        ],
+    },
+    "anime": {
+        "title": "Anime",
+        "description": "Anime news, new seasons, trailers and announcements.",
+        "audience": "anime fans",
+        "feeds": [
+            ("Anime News Network", "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=w"),
+            ("Crunchyroll News", "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/en-US/rss"),
+            ("Anime Corner", "https://animecorner.me/feed/"),
+            ("CBR", "https://www.cbr.com/feed/category/anime/"),
+            ("Siliconera", "https://www.siliconera.com/category/anime/feed/"),
         ],
     },
 }

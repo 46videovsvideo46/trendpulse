@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "macros.html" import anime_rows with context %}
+{% block title %}Anime Release Schedule This Week: Episode Times &amp; Countdowns — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}When do new anime episodes come out? This week's anime airing schedule with release times in your timezone and live countdowns, updated every 2 hours.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>Anime release schedule this week</h1>
+  <p>Every new episode airing in the next 7 days, with times shown in <strong class="tzname">your local time</strong> and a live countdown. Updated every 2 hours. Times are the original Japanese broadcast; streaming sites may publish a bit later.</p>
+  <p class="jump">{% for day in av.days %}<a href="#d{{ loop.index }}">{{ day.split(',')[0] }}</a>{% endfor %} <a href="/anime/trending/">Trending anime</a></p>
+</section>
+{% for day, rows in av.days.items() %}
+<section class="box" id="d{{ loop.index }}">
+  <h2 class="sec">{{ day }} <span class="muted">(UTC day)</span></h2>
+  {{ anime_rows(rows) }}
+</section>
+{% endfor %}
+{% endblock %}

@@ -32,6 +32,8 @@
       <a href="/roblox/trending/"{% if path == 'roblox/trending' or path.startswith('roblox/games') %} class="on"{% endif %}>Top Games</a>
       <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
       <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>
+      <a href="/anime/"{% if path.startswith('anime') %} class="on"{% endif %}>Anime</a>
+      <a href="/anime/schedule/"{% if path == 'anime/schedule' %} class="on"{% endif %}>Anime Schedule</a>
       <a href="/reports/"{% if path.startswith('reports') %} class="on"{% endif %}>Daily Reports</a>
     </nav>
   </div>
@@ -43,9 +45,10 @@
   <div class="wrap">
     <p><strong>{{ site.SITE_NAME }}</strong> — {{ site.SITE_TAGLINE }}. Updated automatically several times a day.</p>
     <p><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
-    <p class="muted">Not affiliated with Roblox Corporation. Game data from public Roblox listings; model data from Hugging Face. News summaries link to and credit the original publishers.</p>
+    <p class="muted">Not affiliated with Roblox Corporation. Game data from public Roblox listings; model data from Hugging Face; anime data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>. News summaries link to and credit the original publishers.</p>
   </div>
 </footer>
 <script src="/static/chart.js" defer></script>
+<script src="/static/time.js" defer></script>
 </body>
 </html>
