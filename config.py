@@ -13,6 +13,9 @@ ADSENSE_CLIENT = (os.getenv("ADSENSE_CLIENT") or "")
 # Google Search Console HTML-tag verification code (content="..." value).
 GSC_VERIFICATION = (os.getenv("GSC_VERIFICATION") or "")
 
+# Bing Webmaster Tools msvalidate.01 code.
+BING_VERIFICATION = (os.getenv("BING_VERIFICATION") or "")
+
 # Google Analytics 4 measurement id, e.g. "G-XXXXXXXXXX". Empty = no analytics.
 GA_ID = (os.getenv("GA_ID") or "")
 
