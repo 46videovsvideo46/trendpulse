@@ -31,8 +31,14 @@ S = requests.Session()
 S.headers["User-Agent"] = C.USER_AGENT
 
 
+WARNINGS = []
+
+
 def log(*a):
-    print(time.strftime("%H:%M:%S"), *a, flush=True)
+    msg = " ".join(str(x) for x in a)
+    print(time.strftime("%H:%M:%S"), msg, flush=True)
+    if "fail" in msg.lower():
+        WARNINGS.append(msg[:200])
 
 
 def load(name, default):
@@ -425,7 +431,7 @@ def build(items, rv, models, reports, gstore, astore):
 
     shutil.copytree(ROOT / "static", SITE / "static")
     (SITE / "404.html").write_text(rebase(env.get_template("404.html").render(**g, canonical=C.SITE_URL, path="404")), "utf-8")
-    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {C.SITE_URL}/sitemap.xml\n")
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /status/\nSitemap: {C.SITE_URL}/sitemap.xml\n")
     if C.ADSENSE_CLIENT:
         pub = C.ADSENSE_CLIENT.replace("ca-", "")
         (SITE / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
@@ -444,9 +450,40 @@ def build(items, rv, models, reports, gstore, astore):
         (SITE / "CNAME").write_text(C.SITE_URL.split("//")[1])
     if C.INDEXNOW_KEY:
         (SITE / f"{C.INDEXNOW_KEY}.txt").write_text(C.INDEXNOW_KEY)
+    write_status(env, g, items, rv, games, mods, av, len(urls))
     log(f"built {len(urls)} pages ({len(games)} games, {len(mods)} models, "
         f"{len(av['shows']) if av else 0} anime) -> {SITE}")
     verify(len(urls), games, mods, av)
+
+
+def write_status(env, g, items, rv, games, mods, av, n_pages):
+    """Private status app: /status/ (not in sitemap, disallowed in robots) + /stats.json."""
+    day_ago = NOW - timedelta(hours=24)
+    summ = [i for i in items if i["summary"]]
+    by_cat = {c: {"title": s["title"], "total": sum(1 for i in summ if i["cat"] == c),
+                  "today": sum(1 for i in summ if i["cat"] == c and datetime.fromisoformat(i["published"]) > day_ago)}
+              for c, s in C.CATEGORIES.items()}
+    stats = {
+        "updated": NOW.isoformat(), "pages": n_pages, "articles": len(summ),
+        "articles_24h": sum(v["today"] for v in by_cat.values()), "waiting": len(items) - len(summ),
+        "categories": by_cat, "games": len(games), "models": len(mods),
+        "anime": len(av["shows"]) if av else 0,
+        "roblox_players": rv["total"] if rv else 0,
+        "top_games": [{"name": x["clean"], "players": x["players"], "url": f"/roblox/games/{x['slug']}/"}
+                      for x in games if x["active"]][:5],
+        "rising": [{"name": x["name"], "change": x["change"], "players": x["players"]} for x in (rv or {}).get("rising", [])[:3]],
+        "next_anime": [{"title": a["title"], "ep": a["ep"], "at": a["at"]} for a in (av or {}).get("popular_next", [])[:4]],
+        "latest": [{"title": i.get("headline") or i["title"], "cat": i["cat"], "published": i["published"],
+                    "url": f"/news/{i['slug']}/"} for i in summ[:6]],
+        "warnings": WARNINGS[-10:],
+        "settings": {"adsense": bool(C.ADSENSE_CLIENT), "analytics": bool(C.GA_ID),
+                     "search_console": bool(C.GSC_VERIFICATION), "bing": bool(C.BING_VERIFICATION),
+                     "llm": bool(C.LLM_API_KEY)},
+    }
+    (SITE / "stats.json").write_text(json.dumps(stats, ensure_ascii=False), "utf-8")
+    out = SITE / "status" / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(rebase(env.get_template("status.html").render(**g, path="status", canonical=f"{C.SITE_URL}/status/")), "utf-8")
 
 
 def verify(n_pages, games, mods, av=None):
@@ -454,7 +491,7 @@ def verify(n_pages, games, mods, av=None):
     problems = []
     for f in ("index.html", "roblox/index.html", "ai/index.html", "privacy/index.html", "about/index.html",
               "contact/index.html", "sitemap.xml", "robots.txt", "feed.xml", "static/style.css", "static/chart.js",
-              "static/time.js", "anime/index.html"):
+              "static/time.js", "anime/index.html", "stats.json", "status/index.html"):
         p = SITE / f
         if not p.exists() or p.stat().st_size < 50:
             problems.append(f"missing or empty: {f}")

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>NLW Пульт</title>
+<link rel="manifest" href="/static/app.webmanifest">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/app-icon-192.png">
+<meta name="theme-color" content="#0e1015">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NLW Пульт">
+<style>
+:root{--bg:#0e1015;--card:#171a22;--ink:#eef0f5;--muted:#9aa1b2;--line:#262a36;--acc:#8b7fff;--ok:#34d399;--warn:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:var(--acc);text-decoration:none}
+.app{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;margin:6px 0 14px}
+.top h1{font-size:20px;margin:0;display:flex;align-items:center;gap:8px}
+.top h1 img{width:28px;height:28px;border-radius:8px}
+.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;font-weight:600;cursor:pointer}
+.hero{border-radius:16px;padding:16px;margin-bottom:12px;background:var(--card);border:1px solid var(--line)}
+.hero.ok{border-color:rgba(52,211,153,.5)}.hero.warn{border-color:rgba(251,191,36,.6)}.hero.bad{border-color:rgba(248,113,113,.7)}
+.hero b{font-size:18px;display:block}.hero p{margin:4px 0 0;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.ok .dot,.dot.ok{background:var(--ok)}.warn .dot,.dot.warn{background:var(--warn)}.bad .dot,.dot.bad{background:var(--bad)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.tile span{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.tile b{font-size:24px;font-variant-numeric:tabular-nums}.tile small{color:var(--muted);display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.card h2{font-size:15px;margin:0 0 8px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.row:first-of-type{border-top:0}.row .r{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.runs{display:flex;gap:4px;margin:6px 0 2px}.runs i{flex:1;height:22px;border-radius:4px;background:var(--line)}
+.runs i.ok{background:var(--ok)}.runs i.bad{background:var(--bad)}.runs i.run{background:var(--acc);animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.4}}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.links a{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--ink);font-weight:600;font-size:14px}
+.links a small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.muted{color:var(--muted);font-size:13px}.warnline{color:var(--warn);font-size:13px;padding:4px 0}
+.tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:6px;color:#fff}
+.tag.roblox{background:#e2231a}.tag.ai{background:#0d9488}.tag.anime{background:#db2777}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <h1><img src="/static/icon.svg" alt="">NLW Пульт</h1>
+    <button class="btn" id="reload">↻ Обновить</button>
+  </div>
+  <div class="hero" id="health"><b>Загрузка…</b><p>&nbsp;</p></div>
+  <div class="grid" id="tiles"></div>
+  <div class="card" id="robot"><h2>🤖 Робот (последние запуски)</h2><div class="runs" id="runbar"></div><div id="runinfo" class="muted"></div></div>
+  <div class="card" id="visits"><h2>👀 Посещаемость</h2><div id="visitsbody" class="muted"></div></div>
+  <div class="card"><h2>📰 Последние статьи</h2><div id="latest"></div></div>
+  <div class="card"><h2>🎮 Топ Roblox сейчас</h2><div id="games"></div></div>
+  <div class="card"><h2>📺 Ближайшие серии аниме</h2><div id="anime"></div></div>
+  <div class="card" id="warncard" hidden><h2>⚠️ Предупреждения последнего запуска</h2><div id="warns"></div></div>
+  <div class="card"><h2>🔗 Быстрые ссылки</h2>
+    <div class="links">
+      <a href="/" target="_blank">🌐 Сайт<small>nextlevelwire.com</small></a>
+      <a href="https://analytics.google.com/" target="_blank" rel="noopener">📈 Analytics<small>посетители</small></a>
+      <a href="https://adsense.google.com/" target="_blank" rel="noopener">💰 AdSense<small>доход и проверка</small></a>
+      <a href="https://search.google.com/search-console?resource_id=https%3A%2F%2Fnextlevelwire.com%2F" target="_blank" rel="noopener">🔍 Search Console<small>Google поиск</small></a>
+      <a href="https://www.bing.com/webmasters" target="_blank" rel="noopener">🅱️ Bing<small>Webmaster</small></a>
+      <a href="https://github.com/{{ site.GITHUB_REPO }}/actions" target="_blank" rel="noopener">⚙️ GitHub<small>запуски робота</small></a>
+      <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener">☁️ Cloudflare<small>домен и почта</small></a>
+      <a href="https://aistudio.google.com/" target="_blank" rel="noopener">🧠 Gemini<small>ключ и лимиты</small></a>
+    </div>
+  </div>
+  <p class="muted" id="foot"></p>
+</div>
+<script>
+(function () {
+  var REPO = "{{ site.GITHUB_REPO }}";
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function n(x) { x = +x || 0; return x >= 1e6 ? (x / 1e6).toFixed(1) + "M" : x >= 1e4 ? (x / 1e3).toFixed(1) + "K" : x.toLocaleString("ru-RU"); }
+  function ago(iso) {
+    var m = Math.round((Date.now() - new Date(iso)) / 60000);
+    return m < 1 ? "только что" : m < 60 ? m + " мин назад" : m < 1440 ? Math.floor(m / 60) + " ч " + (m % 60) + " мин назад" : Math.floor(m / 1440) + " дн назад";
+  }
+  function until(ts) {
+    var s = ts - Date.now() / 1000; if (s <= 0) return "вышла";
+    var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    return "через " + (d ? d + "д " : "") + h + "ч " + m + "м";
+  }
+  function safeHref(u) { return /^\/[^\/]/.test(u) ? u : "/"; }
+  function row(parent, left, right, href) {
+    var r = el("div", "row"), l = href ? el("a", "l", left) : el("span", "l", left);
+    if (href) { l.href = safeHref(href); l.target = "_blank"; }
+    r.appendChild(l); r.appendChild(el("span", "r", right)); parent.appendChild(r); return l;
+  }
+  function tile(label, value, sub) {
+    var t = el("div", "tile"); t.appendChild(el("span", null, label)); t.appendChild(el("b", null, value));
+    if (sub) t.appendChild(el("small", null, sub)); $("tiles").appendChild(t);
+  }
+  var state = { stats: null, runs: null, statsErr: false, runsErr: false };
+
+  function health() {
+    var h = $("health"), s = state.stats, runs = state.runs, lvl = "ok", title = "Всё работает", msg = [];
+    if (state.statsErr) { lvl = "bad"; title = "Сайт не отвечает"; msg.push("Не удалось загрузить данные сайта."); }
+    if (s) {
+      var hrs = (Date.now() - new Date(s.updated)) / 3600000;
+      msg.push("Сайт обновлён " + ago(s.updated) + ".");
+      if (hrs > 6) { lvl = "bad"; title = "Сайт давно не обновлялся"; }
+      else if (hrs > 3.5) { if (lvl === "ok") { lvl = "warn"; title = "Обновление задерживается"; } }
+    }
+    if (runs) {
+      var done = runs.filter(function (r) { return r.status === "completed"; }), fails = 0;
+      for (var i = 0; i < done.length && done[i].conclusion !== "success"; i++) fails++;
+      if (fails >= 3) { lvl = "bad"; title = "Робот падает " + fails + " раза подряд"; msg.push("Нужно позвать Claude."); }
+      else if (fails > 0 && lvl === "ok") { lvl = "warn"; title = "Последний запуск с ошибкой"; msg.push("Один сбой подряд — обычно сам проходит."); }
+    }
+    h.className = "hero " + lvl; h.textContent = "";
+    var b = el("b"); b.appendChild(el("span", "dot")); b.appendChild(document.createTextNode(title)); h.appendChild(b);
+    h.appendChild(el("p", null, msg.join(" ")));
+  }
+
+  function drawStats() {
+    var s = state.stats; if (!s) return;
+    $("tiles").textContent = "";
+    tile("Страниц на сайте", n(s.pages), "в карте сайта для Google");
+    tile("Статей", n(s.articles), "+" + s.articles_24h + " за сутки");
+    tile("Игр Roblox", n(s.games), n(s.roblox_players) + " играют сейчас");
+    tile("Аниме / нейросети", s.anime + " / " + s.models, "страниц с данными");
+    var L = $("latest"); L.textContent = "";
+    (s.latest || []).forEach(function (a) {
+      var l = row(L, "", ago(a.published), a.url);
+      l.appendChild(el("span", "tag " + a.cat, a.cat === "ai" ? "AI" : a.cat === "anime" ? "Аниме" : "Roblox"));
+      l.appendChild(document.createTextNode(a.title));
+    });
+    var G = $("games"); G.textContent = "";
+    (s.top_games || []).forEach(function (g, i) { row(G, (i + 1) + ". " + g.name, n(g.players), g.url); });
+    (s.rising || []).slice(0, 2).forEach(function (g) { row(G, "🚀 " + g.name, "+" + g.change + "%"); });
+    var A = $("anime"); A.textContent = "";
+    (s.next_anime || []).forEach(function (a) { row(A, a.title + " — серия " + a.ep, until(a.at)); });
+    var W = $("warns"); W.textContent = "";
+    (s.warnings || []).forEach(function (w) { W.appendChild(el("div", "warnline", w)); });
+    $("warncard").hidden = !(s.warnings || []).length;
+    var V = $("visitsbody"); V.textContent = "";
+    if (s.settings && s.settings.analytics) {
+      V.appendChild(el("p", null, "Google Analytics подключён. Посетителей в реальном времени смотри в приложении Google Analytics или по кнопке ниже."));
+    } else {
+      V.appendChild(el("p", null, "Счётчик посещений ещё не подключён. Пришли Claude номер Google Analytics (G-…) — и посетители появятся в Analytics."));
+    }
+    var a = el("a", "btn", "📈 Открыть Google Analytics"); a.href = "https://analytics.google.com/"; a.target = "_blank"; a.rel = "noopener";
+    V.appendChild(a);
+    var st = s.settings || {}, parts = [["AdSense", st.adsense], ["Search Console", st.search_console], ["Bing", st.bing], ["Gemini", st.llm], ["Analytics", st.analytics]];
+    var p = el("p", "muted"); p.style.marginTop = "10px";
+    parts.forEach(function (x) { var d = el("span", "dot " + (x[1] ? "ok" : "warn")); p.appendChild(d); p.appendChild(document.createTextNode(x[0] + "  ")); });
+    V.appendChild(p);
+  }
+
+  function drawRuns() {
+    var bar = $("runbar"), info = $("runinfo"); bar.textContent = ""; info.textContent = "";
+    if (state.runsErr) { info.textContent = "GitHub сейчас не отвечает — попробуй позже."; return; }
+    var runs = (state.runs || []).slice().reverse();
+    runs.forEach(function (r) {
+      bar.appendChild(el("i", r.status !== "completed" ? "run" : r.conclusion === "success" ? "ok" : "bad"));
+    });
+    var last = state.runs && state.runs[0];
+    if (last) {
+      var ok = state.runs.filter(function (r) { return r.conclusion === "success"; }).length;
+      info.textContent = (last.status !== "completed" ? "Сейчас работает (начал " + ago(last.run_started_at || last.created_at) + ")" :
+        "Последний запуск " + ago(last.updated_at) + ": " + (last.conclusion === "success" ? "успешно" : "ошибка")) +
+        ". Успешных " + ok + " из " + state.runs.length + ". Запуск каждые 2 часа.";
+    }
+  }
+
+  function load() {
+    $("reload").disabled = true;
+    var p1 = fetch("/stats.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { state.stats = j; state.statsErr = false; }, function () { state.statsErr = true; });
+    var p2 = fetch("https://api.github.com/repos/" + REPO + "/actions/runs?per_page=12", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { state.runs = j.workflow_runs || []; state.runsErr = false; }, function () { state.runsErr = true; });
+    Promise.all([p1, p2]).then(function () {
+      drawStats(); drawRuns(); health();
+      $("foot").textContent = "Проверено " + new Date().toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" }) + ". Обновляется само каждые 5 минут.";
+      $("reload").disabled = false;
+    });
+  }
+  $("reload").addEventListener("click", load);
+  load(); setInterval(load, 300000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
+})();
+</script>
+</body>
+</html>
