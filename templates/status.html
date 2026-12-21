@@ -44,6 +44,15 @@ a{color:var(--acc);text-decoration:none}
 .links a{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--ink);font-weight:600;font-size:14px}
 .links a small{display:block;color:var(--muted);font-weight:400;font-size:12px}
 .muted{color:var(--muted);font-size:13px}.warnline{color:var(--warn);font-size:13px;padding:4px 0}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:2px 0 10px}
+.vgrid div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px}
+.vgrid span{display:block;font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase}
+.vgrid b{font-size:20px;font-variant-numeric:tabular-nums}.vgrid small{display:block;color:var(--muted);font-size:11px}
+.live{display:flex;align-items:center;gap:10px;margin-bottom:10px}.live b{font-size:34px;font-variant-numeric:tabular-nums}
+.live .dot{width:12px;height:12px;animation:p 1.6s infinite}
+.vchart{position:relative;margin:4px 0 8px}.vchart svg{display:block;width:100%;height:auto}
+.vchart .tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-size:12px;white-space:nowrap;transform:translate(-50%,-100%);display:none}
+.sub{font-size:12px;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.04em;margin:12px 0 2px}
 .tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:6px;color:#fff}
 .tag.roblox{background:#e2231a}.tag.ai{background:#0d9488}.tag.anime{background:#db2777}
 </style>
@@ -145,7 +154,8 @@ a{color:var(--acc);text-decoration:none}
     (s.warnings || []).forEach(function (w) { W.appendChild(el("div", "warnline", w)); });
     $("warncard").hidden = !(s.warnings || []).length;
     var V = $("visitsbody"); V.textContent = "";
-    if (s.settings && s.settings.analytics) {
+    if (s.visits) { drawVisits(V, s.visits, s.updated); }
+    else if (s.settings && s.settings.analytics) {
       V.appendChild(el("p", null, "Google Analytics подключён. Посетителей в реальном времени смотри в приложении Google Analytics или по кнопке ниже."));
     } else {
       V.appendChild(el("p", null, "Счётчик посещений ещё не подключён. Пришли Claude номер Google Analytics (G-…) — и посетители появятся в Analytics."));
@@ -156,6 +166,63 @@ a{color:var(--acc);text-decoration:none}
     var p = el("p", "muted"); p.style.marginTop = "10px";
     parts.forEach(function (x) { var d = el("span", "dot " + (x[1] ? "ok" : "warn")); p.appendChild(d); p.appendChild(document.createTextNode(x[0] + "  ")); });
     V.appendChild(p);
+  }
+
+  var CH = { "Organic Search": "Поиск Google / Bing", "Direct": "Прямые заходы", "Referral": "Ссылки с других сайтов",
+    "Organic Social": "Соцсети", "Unassigned": "Не определено", "Organic Video": "Видео (YouTube)", "Email": "Почта" };
+  function ddmm(d) { return d.slice(6, 8) + "." + d.slice(4, 6); }
+  function drawVisits(V, v, upd) {
+    var live = el("div", "live"); live.appendChild(el("span", "dot ok")); live.appendChild(el("b", null, n(v.now)));
+    live.appendChild(el("span", "muted", "на сайте за последние 30 минут (на " + new Date(upd).toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" }) + ")"));
+    V.appendChild(live);
+    var g = el("div", "vgrid");
+    [["Сегодня", v.today], ["Вчера", v.yesterday], ["7 дней", v.d7]].forEach(function (x) {
+      var c = el("div"); c.appendChild(el("span", null, x[0])); c.appendChild(el("b", null, n(x[1].users)));
+      c.appendChild(el("small", null, n(x[1].views) + " просмотров")); g.appendChild(c);
+    });
+    V.appendChild(g);
+    V.appendChild(el("div", "muted", "За 28 дней: " + n(v.d28.users) + " посетителей, " + n(v.d28.views) + " просмотров"));
+    if (v.daily && v.daily.length) {
+      V.appendChild(el("div", "sub", "Посетители по дням (14 дней)"));
+      var box = el("div", "vchart"), W = 520, H = 150, pad = 18, d = v.daily, N = d.length;
+      var max = Math.max(1, Math.max.apply(null, d.map(function (x) { return x.users; })));
+      var ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg");
+      svg.setAttribute("viewBox", "0 0 " + W + " " + (H + pad)); svg.setAttribute("role", "img");
+      svg.setAttribute("aria-label", "Посетители по дням");
+      var bw = W / N, tip = el("div", "tip");
+      d.forEach(function (x, i) {
+        var h = Math.max(x.users ? 3 : 1, x.users / max * (H - 6)), r = document.createElementNS(ns, "rect");
+        r.setAttribute("x", i * bw + 1); r.setAttribute("width", Math.max(2, bw - 2)); r.setAttribute("y", H - h);
+        r.setAttribute("height", h); r.setAttribute("rx", 3); r.setAttribute("fill", x.users ? "#8b7fff" : "#262a36");
+        svg.appendChild(r);
+        var hit = document.createElementNS(ns, "rect");
+        hit.setAttribute("x", i * bw); hit.setAttribute("width", bw); hit.setAttribute("y", 0); hit.setAttribute("height", H + pad);
+        hit.setAttribute("fill", "transparent");
+        hit.addEventListener("pointerenter", function () {
+          tip.textContent = ddmm(x.date) + ": " + x.users + " чел., " + x.views + " просм.";
+          tip.style.left = Math.min(85, Math.max(15, (i + 0.5) / N * 100)) + "%";
+          tip.style.top = Math.max(0, (H - h) / (H + pad) * 100) + "%"; tip.style.display = "block";
+        });
+        hit.addEventListener("pointerleave", function () { tip.style.display = "none"; });
+        svg.appendChild(hit);
+        if (i === 0 || i === N - 1 || i === Math.floor(N / 2)) {
+          var t = document.createElementNS(ns, "text"); t.setAttribute("x", i * bw + bw / 2); t.setAttribute("y", H + 14);
+          t.setAttribute("text-anchor", "middle"); t.setAttribute("fill", "#9aa1b2"); t.setAttribute("font-size", "12");
+          t.textContent = ddmm(x.date); svg.appendChild(t);
+        }
+      });
+      box.appendChild(svg); box.appendChild(tip); V.appendChild(box);
+    }
+    function list(title, rows, label, val) {
+      if (!rows || !rows.length) return;
+      V.appendChild(el("div", "sub", title));
+      rows.forEach(function (r) { row(V, label(r), val(r)); });
+    }
+    list("Откуда приходят (7 дней)", v.sources, function (r) { return CH[r.name] || r.name; }, function (r) { return n(r.users) + " чел."; });
+    list("Популярные страницы (7 дней)", v.pages, function (r) { return r.path; }, function (r) { return n(r.views); });
+    list("Страны (7 дней)", v.countries, function (r) { return r.name; }, function (r) { return n(r.users) + " чел."; });
+    if (!v.d28.users) V.appendChild(el("p", "muted", "Пока пусто — сайт новый, первые посетители из Google появятся через 1–3 недели."));
+    V.appendChild(el("p", "muted", "Цифры обновляются вместе с сайтом, раз в 2 часа."));
   }
 
   function drawRuns() {

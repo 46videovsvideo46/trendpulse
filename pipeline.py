@@ -21,6 +21,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 import charts
 import config as C
 import entities
+import ga
 import anime
 
 ROOT = Path(__file__).parent
@@ -475,6 +476,7 @@ def write_status(env, g, items, rv, games, mods, av, n_pages):
         "next_anime": [{"title": a["title"], "ep": a["ep"], "at": a["at"]} for a in (av or {}).get("popular_next", [])[:4]],
         "latest": [{"title": i.get("headline") or i["title"], "cat": i["cat"], "published": i["published"],
                     "url": f"/news/{i['slug']}/"} for i in summ[:6]],
+        "visits": ga.fetch(S, log),
         "warnings": WARNINGS[-10:],
         "settings": {"adsense": bool(C.ADSENSE_CLIENT), "analytics": bool(C.GA_ID),
                      "search_console": bool(C.GSC_VERIFICATION), "bing": bool(C.BING_VERIFICATION),
