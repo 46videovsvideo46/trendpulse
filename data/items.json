@@ -1,5 +1,45 @@
 [
  {
+  "id": "8af37b5c416b",
+  "cat": "ai",
+  "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+  "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+  "source": "The Decoder",
+  "published": "2026-12-21T17:09:23+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+  "excerpt": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for…",
+  "slug": "2026-12-21-openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-vide",
+  "summary": "OpenAI has revealed GPT-Ada, an experimental coding model built to dramatically speed up 3D game development by generating editable assets, environments, and animations. Debuting under the new OpenAI Voyager early access program, the model assists with technical pipelines across software like Unreal Engine, Unity, and Blender while leaving stylistic control to human creators. To demonstrate its power, a small team used the model to build two functional games in two weeks, cutting complex multi-day modeling and destruction tasks down to just hours. The system also leverages extended persistent reasoning sessions lasting roughly 12 hours to deliver significantly higher-fidelity 3D assets and visual effects.",
+  "headline": "OpenAI Introduces GPT-Ada to Accelerate 3D Video Game Creation",
+  "why": "It shows that AI is advancing from simple text and image generation into automated, production-ready 3D modeling, physics rigging, and rapid game prototyping.",
+  "tags": [
+   "OpenAI",
+   "Game Development",
+   "GPT-Ada",
+   "3D Modeling"
+  ]
+ },
+ {
+  "id": "d7185ea5b9e1",
+  "cat": "ai",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "Hugging Face",
+  "published": "2026-12-21T17:08:49+00:00",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+  "excerpt": "",
+  "slug": "2026-12-21-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-je",
+  "summary": "NVIDIA Isaac Sim now supports native APIs for Microduck, allowing developers to build and test robot applications in a simulated office café environment. A hardware-in-the-loop setup uses a Jetson Orin Nano running local language and vision models, including NVIDIA Nemotron 3.5 Bolt and Cosmos 3 Edge, alongside Pollen's robot controller. The system processes text requests and camera observations to control the robot, using the exact same interface for both simulated and physical hardware. Developers can evaluate performance, repeat scenarios under controlled conditions, and stream data via WebRTC.",
+  "headline": "NVIDIA Isaac Sim Integrates Native APIs for Agentic Control of Microduck",
+  "why": "This integration demonstrates how local edge AI models and vision-language systems can be tested reliably in simulation before deployment on physical edge hardware.",
+  "tags": [
+   "Robotics",
+   "AI Agents",
+   "Simulation",
+   "Edge AI"
+  ]
+ },
+ {
   "id": "b165f0bf6061",
   "cat": "ai",
   "title": "Dalpha raises $35M to build AI that can predict human behavior",
@@ -17,6 +57,26 @@
    "Funding",
    "Behavioral AI",
    "Machine Learning"
+  ]
+ },
+ {
+  "id": "24f7cebdd11c",
+  "cat": "ai",
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T17:00:00+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+  "excerpt": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+  "slug": "2026-12-21-earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+  "summary": "Vienna-based startup Earendil has released Pi Roam, a new platform that lets multiple users cooperatively build, share, and run AI agents. The company also announced a $25 million seed funding round led by USV, Accel, and Balderton to expand its team and commercialize its open-source software. Pi Roam functions as an agentic operating system where users can securely launch applications, assign roles, and dynamically spin up temporary software like games or editors. Alongside this release, Earendil offers a paid infrastructure service called Radius to support its open-source business model.",
+  "headline": "Earendil Launches Pi Roam and Secures $25M Seed Funding",
+  "why": "This matters because developers and enterprises utilizing AI tools gain a cost-effective, highly customizable, and open-source alternative to vendor-locked model harnesses.",
+  "tags": [
+   "Roblox",
+   "AI",
+   "Software",
+   "Funding"
   ]
  },
  {
@@ -2252,7 +2312,15 @@
   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2022/09/Adopt-Me-Shut-Down.jpg",
   "excerpt": "Adopt Me! has shut down in the Netherlands and Belgium to comply with those countries' restrictions on Roblox loot boxes, the game's creators announced via a blog post on the hit Roblox game's official website.",
   "slug": "2026-12-18-adopt-me-shut-down-in-2-countries-due-to-roblox-loot-box-restrictions",
-  "summary": null
+  "summary": "The popular Roblox experience Adopt Me! has blocked access for players in the Netherlands and Belgium to comply with local restrictions on loot boxes. Developers Uplift Games stated that this action is part of a Roblox-led effort to follow regional legislation. The game relies heavily on purchasing random egg hatches with Robux or in-game money, creating regulatory hurdles that force the shutdown. Creators are exploring ways to modify the experience for these regions without ruining the core gameplay, promising that players will not lose items or login streaks.",
+  "headline": "Adopt Me! Shuts Down in Netherlands and Belgium Due to Loot Box Laws",
+  "why": "This matters because it sets a major precedent for Roblox titles relying on random-chance mechanics, signaling that more top games could soon be blocked in regions with strict anti-loot box laws.",
+  "tags": [
+   "Adopt Me",
+   "Roblox",
+   "Gaming Law",
+   "Loot Boxes"
+  ]
  },
  {
   "id": "c603aed591e9",
@@ -2264,7 +2332,15 @@
   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2021/03/roblox-adopt-me.jpg",
   "excerpt": "If you - like just about everyone else over the age seven - are still trying to figure out what Roblox is, the short version is that it's basically a game development platform. Some of the top creators on Roblox are getting big payouts, and…",
   "slug": "2026-12-18-roblox-s-adopt-me-devs-are-starting-a-studio-to-minimize-overwork-and",
-  "summary": null
+  "summary": "The creators of the popular Roblox experience Adopt Me have established a new independent studio called Uplift Games. Comprising 40 remote staff members in North America and the UK, the company aims to prioritize employee health and reduce overwork. Founders NewFissy and Bethink stated that the new corporate structure provides global staff with strong benefits, including healthcare and flexible working conditions. The team will continue supporting Adopt Me while building new metaverse experiences for Roblox and similar platforms.",
+  "headline": "Adopt Me Creators Launch Uplift Games Studio to Combat Burnout",
+  "why": "This transition shows how top Roblox creators can scale successful experiences into sustainable businesses that offer stable careers and benefits for developers.",
+  "tags": [
+   "Adopt Me",
+   "Uplift Games",
+   "Roblox Developers",
+   "Metaverse"
+  ]
  },
  {
   "id": "1cac844554ff",
@@ -2276,7 +2352,14 @@
   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2021/03/roblox-adopt-me.jpg",
   "excerpt": "Roblox is one of those things, man. By which I mean that, despite being a videogame, it doesn't really come into the view of us hardcore videogame enthusiasts all that often - yet it's so massive as to make every single one of the games…",
   "slug": "2026-12-18-adopt-me-roblox-s-most-popular-game-has-been-played-20-billion-times",
-  "summary": null
+  "summary": "The popular Roblox pet-raising experience Adopt Me has achieved a major milestone by becoming the first game on the platform to reach 20 billion total visits. A visit on Roblox functions similarly to a YouTube view, counting each time a player loads into the experience. This massive player count puts the game's traffic far above the platform's traditional competitors and even the most-watched YouTube videos. Meanwhile, developers have also confirmed upcoming plans to introduce voice chat to the platform for prospective investors.",
+  "headline": "Adopt Me Becomes First Roblox Game to Surpass 20 Billion Visits",
+  "why": "This milestone highlights the massive scale and enduring popularity of user-generated content on Roblox, showcasing the massive audience reach possible for creators on the platform.",
+  "tags": [
+   "Adopt Me",
+   "Roblox",
+   "Milestones"
+  ]
  },
  {
   "id": "2eef5e54d0f9",
@@ -2328,7 +2411,15 @@
   "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
   "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
   "slug": "2026-12-18-a-kill-switch-for-ai-chips-is-a-security-nightmare",
-  "summary": null
+  "summary": "US Commerce Department Secretary Howard Lutnick stated that the government is drafting a rule to compel US chipmakers to include tracking software and a remote kill switch in advanced AI processors to prevent illegal shipments to China. While Nvidia has proposed using its Fleet Intelligence software to monitor non-US GPU usage, the company's security leadership has firmly rejected backdoors and kill switches. Cybersecurity experts warn that incorporating remote shutdown features creates dangerous vulnerabilities that malicious actors could exploit to disable hardware on a large scale. Furthermore, analysts note the irony of the US government mandating backdoor capabilities after previously criticizing foreign manufacturers for similar surveillance risks.",
+  "headline": "Proposed US Rule for AI Chip Kill Switches Sparks Cybersecurity Concerns",
+  "why": "AI developers and infrastructure managers rely heavily on high-end chips to run models, and government-mandated remote kill switches introduce severe security vulnerabilities that malicious actors could exploit to disable critical hardware.",
+  "tags": [
+   "AI Chips",
+   "Cybersecurity",
+   "Export Controls",
+   "Nvidia"
+  ]
  },
  {
   "id": "6dab8baee8c6",
@@ -2360,7 +2451,15 @@
   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Chainsaw-Showdown-on-Capitol-Hill.png",
   "excerpt": "Congress and state legislators are finally catching up to the concerns of their constituents about artificial intelligence’s actual and potential harms. This week, four states sued AI labs such as OpenAI, Anthropic and Google on what they view as their lax model safety practices. Also,…",
   "slug": "2026-12-18-ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-g",
-  "summary": null
+  "summary": "Legislators and government agencies are stepping up oversight of artificial intelligence, with four states suing AI labs over safety practices and Google agreeing to a $1 billion FTC settlement allowing students to disable AI modes. Meanwhile, major funding rounds continue across the sector, including investments in Perplexity, Databricks, Clickhouse, and Goodfire. Major technology companies, such as Google and OpenAI, also released a wave of new models alongside the rapid growth of physical AI initiatives. Additionally, enterprises are confronting serious concerns that AI and quantum computing threaten current and post-quantum digital encryption methods.",
+  "headline": "Regulatory Crackdowns, Major Funding Rounds, and Encryption Fears Shape the AI Landscape",
+  "why": "AI developers and enterprise tool users must navigate an increasingly strict regulatory environment and prepare for critical data security overhauls as encryption vulnerabilities emerge.",
+  "tags": [
+   "AI Regulation",
+   "Funding",
+   "Encryption",
+   "Tech Models"
+  ]
  },
  {
   "id": "b258db2c432a",
@@ -2491,7 +2590,15 @@
   "image": "",
   "excerpt": "Google DeepMind has released EmbeddingGemma for Biomedicine , an open multimodal embedding model for health AI developers. It maps medical images, clinical text and single-cell gene expression into 1 shared vector space. The model runs on hospital servers, workstations or fully offline , so sensitive…",
   "slug": "2026-12-18-google-deepmind-releases-embeddinggemma-for-biomedicine-embedding-mode",
-  "summary": null
+  "summary": "Google DeepMind has introduced EmbeddingGemma for Biomedicine, a multimodal embedding model designed to map clinical text, medical images, and gene expression into a single vector space. Derived from EmbeddingGemma 2 and part of the Health AI Developer Foundations collection, it operates locally on hospital servers and workstations to protect sensitive patient records. The checkpoint combines text, vision, and audio encoders totaling multiple parameter sizes that output 768-dimensional vectors. In self-reported evaluations, the model outperformed MedSigLIP on nearly all tested imaging and clinical text tasks and significantly improved retrieval-augmented generation accuracy.",
+  "headline": "Google DeepMind Launches EmbeddingGemma for Biomedicine Open Model",
+  "why": "This open multimodal model provides AI developers with a local, unified tool to handle diverse medical data types, streamlining retrieval-augmented generation and search pipelines while maintaining data privacy.",
+  "tags": [
+   "Google DeepMind",
+   "Health AI",
+   "Embedding Models",
+   "Open Source"
+  ]
  },
  {
   "id": "fe6c0c3958cd",
@@ -2582,7 +2689,15 @@
   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/savitar.png",
   "excerpt": "Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating system for energy and utility…",
   "slug": "2026-12-18-savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy",
-  "summary": null
+  "summary": "Savitar Enterprises has successfully raised $45 million in new funding provided by RMB Capitalworks. The capital will be utilized to drive the international growth of the company's AI-native operating system designed for the energy and utilities sectors. The platform combines field engineering, process automation, and predictive analytics models to help operators inspect, maintain, and protect critical infrastructure. Following three consecutive years of 45% annual growth, the company plans to use the investment to expand its footprint in the United States and the Middle East while strengthening its engineering teams in India.",
+  "headline": "Savitar Enterprises Secures $45 Million to Scale Artificial Intelligence Operating System",
+  "why": "This funding highlights the growing commercial viability of specialized enterprise AI systems that bridge digital data models with physical infrastructure management.",
+  "tags": [
+   "Artificial Intelligence",
+   "Energy & Utilities",
+   "Funding",
+   "Enterprise Tech"
+  ]
  },
  {
   "id": "29cd48446550",
@@ -2594,7 +2709,15 @@
   "image": "https://www.destructoid.com/wp-content/uploads/2026/12/Ten-Shadows-Legendary-16-Points.png?resize=90%2C90&#038;quality=89",
   "excerpt": "Check out our Roblox Calamity Cursed Technique tier list below for the best Techniques in PVP and PVE with all passives in mind. You can also find a list of all Specials, Clans, Perks and Flaws in Calamity below the tier list. Feel free to…",
   "slug": "2026-12-18-calamity-cursed-technique-tier-list-clan-special-perk-more",
-  "summary": null
+  "summary": "Players can consult a new tier list for Roblox Calamity to find the top Cursed Techniques for both PVP and PVE gameplay. The guide evaluates all available techniques while factoring in every passive ability. Additionally, the resource outlines a complete catalog of Clans, Specials, Perks, and Flaws featured in the game.",
+  "headline": "Roblox Calamity Cursed Technique and Feature Tier List Guide",
+  "why": "This guide helps Roblox players optimize their character builds and choose the best abilities for competitive and cooperative gameplay.",
+  "tags": [
+   "Roblox",
+   "Calamity",
+   "Tier List",
+   "Gaming"
+  ]
  },
  {
   "id": "2d01740fb775",
@@ -2638,7 +2761,14 @@
   "image": "",
   "excerpt": "Key Takeaways Kilo Code’s v7 rewrite moved its VS Code extension onto an OpenCode-based core. Some users rolled back to v5, citing bugs, slowdowns and missing features. OpenCode, the engine under Kilo v7, is MIT-licensed and model-agnostic. Cline and Zoo Code are the 2 successors…",
   "slug": "2026-12-18-leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to",
-  "summary": null
+  "summary": "Following a rocky v7 rollout for VS Code that sparked performance issues, high memory usage, and user complaints, many developers are exploring alternatives to Kilo Code. To help users navigate these changes, five distinct open-source and developer-focused coding agents have emerged as viable replacements. The alternatives include OpenCode, Cline, Zoo Code, Claude Code, and Aider, each offering different surfaces, pricing models, and architectural approaches. These options range from direct open-source terminal tools and model-maker agents to community-driven forks designed to bypass the issues seen in recent Kilo releases.",
+  "headline": "Moving Away From Kilo Code? Here Are 5 AI Coding Agents to Try",
+  "why": "Developers relying on AI coding assistants need reliable tools that avoid unexpected gateway markups and performance bottlenecks. Evaluating these alternative agents helps technical users find stable, well-maintained environments for their programming workflows.",
+  "tags": [
+   "AI Coding",
+   "Developer Tools",
+   "Open Source"
+  ]
  },
  {
   "id": "7937d54a3be5",
