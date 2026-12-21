@@ -1,11 +1,11 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 9684885,
+  "total": 9677354,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 857210,
+    "players": 856725,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Murder Mystery 2",
-    "players": 630765,
+    "players": 630211,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -25,7 +25,7 @@
    },
    {
     "name": "Brookhaven 🏡RP",
-    "players": 579733,
+    "players": 578590,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -35,17 +35,17 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 472632,
+    "players": 479828,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
     "uid": "10563114921",
     "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
-    "change": -8
+    "change": -6
    },
    {
     "name": "Blox Fruits",
-    "players": 298293,
+    "players": 298292,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 279934,
+    "players": 279933,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "[DAY 21 🎁] Adopt Me!",
-    "players": 255992,
+    "players": 255217,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -75,17 +75,17 @@
    },
    {
     "name": "[🏆] RIVALS",
-    "players": 232009,
+    "players": 230877,
     "place": 17625359962,
     "genre": "Shooter",
     "rating": 94,
     "uid": "6035872082",
     "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Webp/noFilter",
-    "change": 64
+    "change": 63
    },
    {
     "name": "Snipe For Animals",
-    "players": 224168,
+    "players": 222426,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -95,13 +95,13 @@
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 222296,
+    "players": 220403,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
     "uid": "7326934954",
     "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Webp/noFilter",
-    "change": 44
+    "change": 43
    }
   ],
   "rising": [
@@ -127,33 +127,33 @@
    },
    {
     "name": "[❄️UPD] Ride an E-Scooter ",
-    "players": 9400,
+    "players": 9517,
     "place": 139937308216582,
     "genre": "Simulation",
     "rating": 84,
     "uid": "10772853881",
     "icon": "https://tr.rbxcdn.com/180DAY-7519d672c88acb2d65f360788030f1ac/150/150/Image/Webp/noFilter",
-    "change": 186
+    "change": 189
    },
    {
     "name": "[🧊] Clean The Ice",
-    "players": 7705,
+    "players": 7774,
     "place": 71731359089772,
     "genre": "Simulation",
     "rating": 76,
     "uid": "10778706496",
     "icon": "https://tr.rbxcdn.com/180DAY-cc0b438e9d33a6514f7a0886926a5e58/150/150/Image/Webp/noFilter",
-    "change": 185
+    "change": 188
    },
    {
     "name": "Mouse Hide & Seek",
-    "players": 40226,
+    "players": 40125,
     "place": 94916318916766,
     "genre": "Party & Casual",
     "rating": 83,
     "uid": "10780276483",
     "icon": "https://tr.rbxcdn.com/180DAY-df3f98e168c5fc317367fb70caf90320/150/150/Image/Webp/noFilter",
-    "change": 160
+    "change": 159
    }
   ],
   "models": [
@@ -186,7 +186,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2147,
+    "likes": 2148,
     "downloads": 24547,
     "created": "2026-12-16",
     "license": "other",
@@ -304,7 +304,7 @@
     "org": "apple",
     "name": "FLiTo",
     "task": "image to 3d",
-    "likes": 706,
+    "likes": 707,
     "downloads": 0,
     "created": "2026-12-14",
     "license": "apple-amlr",
@@ -345,7 +345,7 @@
     "org": "unsloth",
     "name": "Muse-Glimmer-1.5-30B-GGUF",
     "task": "image text to text",
-    "likes": 586,
+    "likes": 587,
     "downloads": 1540448,
     "created": "2026-12-18",
     "license": "apache-2.0",
@@ -416,7 +416,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2147,
+    "likes": 2148,
     "downloads": 24547,
     "created": "2026-12-16",
     "license": "other",
@@ -504,6 +504,6 @@
     "new": true
    }
   ],
-  "updated": "2026-12-21T18:53:39.925747+00:00"
+  "updated": "2026-12-21T18:57:07.970278+00:00"
  }
 }
