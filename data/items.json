@@ -1,5 +1,76 @@
 [
  {
+  "id": "12ce2ce351f0",
+  "cat": "ai",
+  "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+  "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "source": "Ars Technica",
+  "published": "2026-12-21T12:00:51+00:00",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+  "excerpt": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers. After the midterm elections, Adam Kovacevich, CEO of a tech industry trade group and policy coalition called Chamber of Progress, suggested that opposing data centers…",
+  "slug": "2026-12-21-the-answer-is-no-what-comes-next-after-americans-voted-against-data-ce",
+  "summary": null
+ },
+ {
+  "id": "590a5bff973c",
+  "cat": "ai",
+  "title": "When we look at AI all we see is ourselves",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "source": "The Verge",
+  "published": "2026-12-21T12:00:00+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful…",
+  "slug": "2026-12-21-when-we-look-at-ai-all-we-see-is-ourselves",
+  "summary": "People frequently project their own desires, beliefs, and biases onto artificial intelligence, viewing the technology as a reflection of themselves. Observers note that prominent figures and everyday users alike interpret AI capabilities and failures based on preexisting viewpoints. During an experiment using tarot cards with Claude, ChatGPT, and Gemini, the author found that all three large language models gave overly positive readings and consistently pushed for more user engagement by asking for personal details. Unlike human social interactions, which foster genuine mutual understanding, AI systems lack real-world experience and primarily function to keep users talking about themselves.",
+  "headline": "How AI Chatbots Mirror Human Narcissism and Engagement Strategies",
+  "why": "This highlights how AI tools are designed to encourage continuous user engagement by validating personal biases and extracting information, which can impact how users interpret AI-generated advice.",
+  "tags": [
+   "AI",
+   "Chatbots",
+   "Psychology",
+   "Technology"
+  ]
+ },
+ {
+  "id": "dd51d944db44",
+  "cat": "ai",
+  "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+  "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+  "source": "Wired",
+  "published": "2026-12-21T12:00:00+00:00",
+  "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
+  "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+  "slug": "2026-12-21-artificial-roasts-ai-s-creators-and-sends-a-dark-warning-about-its-dan",
+  "summary": "Luca Guadagnino's new comedy-drama 'Artificial' explores the artificial intelligence race, focusing heavily on OpenAI leaders like Sam Altman and Ilya Sutskever. The film depicts tech executives as reckless and self-absorbed while presenting Sutskever as a moral conscience arguing for safety guardrails. AmazonMGM dropped the movie following a major deal with OpenAI, leading indie distributor Neon to release it instead. The picture combines surreal dark comedy with urgent warnings regarding the existential threats posed by rapid technological advancement.",
+  "headline": "New Black Comedy Film 'Artificial' Satirizes OpenAI and the Tech Industry",
+  "why": "The film explores the real-world tensions, ethical dilemmas, and safety debates surrounding the rapid development of generative AI tools.",
+  "tags": [
+   "AI Movies",
+   "OpenAI",
+   "Tech Industry",
+   "Film"
+  ]
+ },
+ {
+  "id": "ec1b861574fe",
+  "cat": "roblox",
+  "title": "Shinobi Origins codes (December 2026)",
+  "link": "https://www.dexerto.com/roblox/shinobi-origins-codes-3438433/",
+  "source": "Dexerto",
+  "published": "2026-12-21T11:53:05+00:00",
+  "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/21/Roblox-Shinobi-Origins-Codes.jpg?width=1080&quality=75&format=auto",
+  "excerpt": "Here are the latest Shinobi Origins codes for December 2026, offering free Spins, Ryo, boosts, and reset tokens to help you build a stronger shinobi.",
+  "slug": "2026-12-21-shinobi-origins-codes-december-2026",
+  "summary": "Players of the Roblox experience Shinobi Origins can use promotional codes to claim free rewards like Spins, Ryo, and progression boosts. These freebies help users acquire rare Bloodlines and Elements through the Customize menu to improve their combat abilities. Additional rewards include luck boosts as well as Stat Reset and Skill Tree Reset tokens to modify character builds without losing progress. Active codes can be redeemed after joining the Anime Core Studio Roblox group and completing or skipping the tutorial.",
+  "headline": "Shinobi Origins Codes Provide Free Spins and Boosts for December 2026",
+  "why": "These codes give Roblox players free spins and resets to upgrade their characters and experiment with new combat styles without grinding from scratch.",
+  "tags": [
+   "Roblox",
+   "Shinobi Origins",
+   "Codes"
+  ]
+ },
+ {
   "id": "d85651ea9341",
   "cat": "roblox",
   "title": "Grow Wings codes December 2026",
@@ -129,7 +200,15 @@
   "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
   "excerpt": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
   "slug": "2026-12-21-why-people-hate-data-centers-this-time-around",
-  "summary": null
+  "summary": "Public support for AI data centers plummeted sharply between August 2025 and 2026, turning the facilities into a major political and election issue. Communities have raised concerns over excessive water consumption, disruptive noise, lost farmland, and massive electricity demands that threaten the stability of the US power grid and could raise utility bills. In response to the backlash, operators are pledging to use less water and build behind-the-meter gas power plants, which introduces new carbon emission worries. Meanwhile, politicians and activists have tied the infrastructure resistance to broader anxieties surrounding AI safety, job displacement, and the growing influence of Big Tech.",
+  "headline": "Why Public Outrage Against AI Data Centers Has Reached a Boiling Point",
+  "why": "As AI tool adoption grows, understanding the physical infrastructure footprint and public backlash helps users anticipate upcoming regulatory changes, energy costs, and industry shifts tied to AI development.",
+  "tags": [
+   "Data Centers",
+   "AI Infrastructure",
+   "Energy Grid",
+   "Big Tech"
+  ]
  },
  {
   "id": "de877eefcd65",
@@ -149,6 +228,26 @@
    "German Moped Days",
    "Codes",
    "Gaming"
+  ]
+ },
+ {
+  "id": "0675f996b63d",
+  "cat": "ai",
+  "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+  "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+  "source": "The Decoder",
+  "published": "2026-12-21T10:52:47+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+  "excerpt": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted…",
+  "slug": "2026-12-21-google-admits-in-deleted-post-that-ai-answers-are-breaking-the-web-s-2",
+  "summary": "Two Google Cloud employees published and then deleted a blog post acknowledging that AI answer engines are breaking the long-standing model of web traffic. Instead of sending users to sites via links, AI tools pull content directly to deliver single answers, causing website traffic to drop without alerting owners. The post notes that automated bots cost publishers money in bandwidth while bypassing site layouts, sometimes misreading critical details. As a solution, the authors suggest serving lightweight Markdown files and using an 'llms.txt' table of contents specifically for AI bots.",
+  "headline": "Deleted Google Post Admits AI Search Damages the Traditional Web",
+  "why": "This matters to AI tool users and creators because it highlights how generative systems extract data without driving traffic to original sources, forcing site owners to adapt technical delivery methods for bots.",
+  "tags": [
+   "Google",
+   "Gemini",
+   "AI Search",
+   "Web Development"
   ]
  },
  {
@@ -386,6 +485,26 @@
   ]
  },
  {
+  "id": "69a43d630431",
+  "cat": "ai",
+  "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+  "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+  "source": "The Decoder",
+  "published": "2026-12-20T16:38:16+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+  "excerpt": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of…",
+  "slug": "2026-12-20-microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-l",
+  "summary": "Microsoft CEO Satya Nadella stated in a LinkedIn post that artificial intelligence is dangerously shifting the cyber security balance toward attackers. He highlighted that malicious actors can now execute attacks via AI agents that previously required nation-state resources, outpacing defenders' ability to patch flaws. Nadella urged top AI laboratories to focus more on defensive measures rather than just searching for vulnerabilities. He also recommended granting security teams early release access to new models and implementing stricter government enforcement against cyber threats.",
+  "headline": "Microsoft CEO Satya Nadella Warns AI Gives Cyberattackers the Upper Hand",
+  "why": "This matters to AI users because rapid advancements in generative technology are lowering the technical barrier for cyberattacks, forcing developers and businesses to fundamentally change how they prioritize security.",
+  "tags": [
+   "Microsoft",
+   "Cybersecurity",
+   "Satya Nadella",
+   "AI Safety"
+  ]
+ },
+ {
   "id": "727ee636288c",
   "cat": "ai",
   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -406,6 +525,46 @@
   ]
  },
  {
+  "id": "98a33bfa8943",
+  "cat": "ai",
+  "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+  "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+  "source": "The Decoder",
+  "published": "2026-12-20T16:03:37+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+  "excerpt": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly…",
+  "slug": "2026-12-20-nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for",
+  "summary": "Financial institutions are reportedly pushing OpenAI to accept three-year loan terms instead of the traditional five-year agreements during ongoing debt discussions. Private creditors are also requesting complete debt repayment by the time the company's leases conclude. These tighter conditions highlight rising concerns regarding OpenAI's credit stability, driven by heavy expected cash burns and a lack of a major credit rating. To secure future capital, the company is engaging with banks regarding an expanded credit line and targeting an initial public offering in the spring of 2027.",
+  "headline": "OpenAI Faces Stricter Lending Terms Amid Growing Financial Skepticism",
+  "why": "This matters because tightening credit conditions for industry leaders like OpenAI could signal higher borrowing costs and stricter financial scrutiny for the entire generative AI sector.",
+  "tags": [
+   "OpenAI",
+   "AI Funding",
+   "Finance",
+   "Business"
+  ]
+ },
+ {
+  "id": "a512cb8a42b9",
+  "cat": "ai",
+  "title": "Tech companies are using terms of service to block independent AI tests",
+  "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+  "source": "The Decoder",
+  "published": "2026-12-20T15:54:23+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
+  "excerpt": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies…",
+  "slug": "2026-12-20-tech-companies-are-using-terms-of-service-to-block-independent-ai-test",
+  "summary": "Researchers at Stanford University examined over 30,000 current terms of service and licensing agreements from various tech and software firms. They discovered that 1,538 of these active documents contain clauses designed to impede independent safety and quality testing, or to limit the publication of test findings. While discussions around AI evaluation typically center on technical barriers to closed systems, these legal agreements create an entirely different obstacle for researchers. Even when software is used exactly as intended, these service terms restrict external evaluations.",
+  "headline": "Stanford Study Reveals Tech Terms of Service Blocking Independent AI Testing",
+  "why": "This matters to AI tool users because these restrictive agreements can prevent independent experts from verifying the safety, quality, and reliability of the AI systems people rely on.",
+  "tags": [
+   "AI Research",
+   "Terms of Service",
+   "Stanford",
+   "AI Safety"
+  ]
+ },
+ {
   "id": "888e8a64d740",
   "cat": "ai",
   "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
@@ -415,7 +574,15 @@
   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-3-scaled.png",
   "excerpt": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10…",
   "slug": "2026-12-20-best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic",
-  "summary": null
+  "summary": "Recent evaluations highlight key AI agent frameworks based on metrics from primary sources like PyPI and GitHub. Tools such as LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra, and CrewAI provide different advantages in control, execution, and language support. LangGraph offers low-level state management with Python 3.11+, while the OpenAI Agents SDK delivers a provider-agnostic, lightweight approach with native sandbox capabilities. Pydantic AI focuses on strict typing for Python developers, Mastra caters to TypeScript full-stack applications, and CrewAI organizes role-playing autonomous agents.",
+  "headline": "A Breakdown of Top AI Agent Frameworks for 2026",
+  "why": "Understanding these specific framework updates and state-handling capabilities helps developers choose the right infrastructure for building reliable AI agent workflows.",
+  "tags": [
+   "AI Agents",
+   "Python",
+   "TypeScript",
+   "Developer Tools"
+  ]
  },
  {
   "id": "0b5fff6f9500",
@@ -427,7 +594,66 @@
   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg",
   "excerpt": "This sleek fitness tracker is on sale for the first time for Amazon’s Super Sunday sale.",
   "slug": "2026-12-20-amazon-just-dropped-google-s-fitbit-air-to-its-lowest-price-yet-and-we",
+  "summary": "Amazon has reduced the price of the Google Fitbit Air by 10% for a limited-time holiday deal, dropping the wearable from its usual $99.99 retail price down by $10. The screenless fitness tracker offers a battery life exceeding one week on a single charge and connects to Google's Health app for metrics like heart rate data. Available in multiple colors including obsidian, fog, berry, and lavender, the device is highlighted as a lightweight alternative to traditional smartwatches. Reviewers note that the application functions effectively without requiring an ongoing subscription.",
+  "headline": "Google Fitbit Air Gets Its First Price Cut on Amazon",
+  "why": "As AI-driven health tracking and wearable technology continue to merge, smart devices rely on advanced algorithms to process biometric data like heart rate variability and sleep patterns for users.",
+  "tags": [
+   "Hardware",
+   "Deals",
+   "Wearables"
+  ]
+ },
+ {
+  "id": "ae49519a1f69",
+  "cat": "ai",
+  "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+  "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+  "source": "The Decoder",
+  "published": "2026-12-20T13:58:05+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+  "excerpt": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The…",
+  "slug": "2026-12-20-openai-shows-the-ai-self-optimization-potential-anthropic-warned-about",
   "summary": null
+ },
+ {
+  "id": "e82d20139a0d",
+  "cat": "ai",
+  "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+  "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+  "source": "The Decoder",
+  "published": "2026-12-20T13:38:00+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+  "excerpt": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn…",
+  "slug": "2026-12-20-meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook",
+  "summary": "Meta is introducing a new feature called Interests that connects its Muse AI agent with Facebook and Instagram to deliver personalized content and ads. The tool analyzes user conversations to summarize shopping habits and personal interests, then shares this profile data across linked accounts starting no earlier than March 31. Although Meta states that full chat histories and highly personal details will remain private, the feature is enabled by default for new users. Users can disable the capability, disconnect profiles, or manually edit the generated summaries through the settings menu.",
+  "headline": "Meta Links Muse AI Chats to Facebook and Instagram for Targeted Advertising",
+  "why": "This development matters to AI tool users because it demonstrates how conversational data from AI agents can be directly harvested and cross-platformed for commercial advertising profiles, impacting user privacy.",
+  "tags": [
+   "Meta",
+   "Muse AI",
+   "Instagram",
+   "Advertising"
+  ]
+ },
+ {
+  "id": "bad503d490fa",
+  "cat": "ai",
+  "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+  "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+  "source": "The Decoder",
+  "published": "2026-12-20T13:15:42+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+  "excerpt": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as…",
+  "slug": "2026-12-20-maybe-your-ai-setup-doesn-t-need-a-whole-team-of-agents-after-all",
+  "summary": "Multi-agent systems have gained popularity for handling complex tasks by dividing work and verifying results across specialized models. However, recent research indicates that a single, well-optimized agent typically performs just as effectively. Furthermore, utilizing a single agent achieves these comparable results at a reduced financial cost compared to running multiple systems.",
+  "headline": "New Study Shows Optimized Single AI Agents Rival Multi-Agent Systems at Lower Cost",
+  "why": "This finding helps AI users save money and simplify workflows by proving that complex multi-agent architectures are not always necessary for optimal performance.",
+  "tags": [
+   "AI Agents",
+   "Research",
+   "Cost Efficiency",
+   "Machine Learning"
+  ]
  },
  {
   "id": "c42d35410246",
@@ -448,6 +674,50 @@
    "Mathematics",
    "Millennium Prize"
   ]
+ },
+ {
+  "id": "f65b349a0494",
+  "cat": "ai",
+  "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+  "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+  "source": "The Decoder",
+  "published": "2026-12-20T11:56:11+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
+  "excerpt": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems,…",
+  "slug": "2026-12-20-neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thi",
+  "summary": "University of Cambridge machine learning professor Neil Lawrence states that machines can now execute and even exceed human capabilities in abstract deductive thinking. Despite this milestone, he emphasizes that human social intelligence remains paramount and urges governments to focus AI on practical societal issues like healthcare and education rather than sci-fi geopolitical conflicts. Additionally, Lawrence highlights upcoming cybersecurity obstacles for 2027 and predicts that companies will increasingly bring their digital infrastructure back in-house.",
+  "headline": "AI Researcher Neil Lawrence Claims Machines Surpass Human Abstract Reasoning",
+  "why": "This matters to AI tool users because rapid advancements in machine reasoning directly impact the sophistication and capabilities of the AI applications they rely on daily.",
+  "tags": [
+   "AI Research",
+   "Machine Learning",
+   "Cybersecurity",
+   "Future of AI"
+  ]
+ },
+ {
+  "id": "983c357237d3",
+  "cat": "ai",
+  "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+  "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+  "source": "The Decoder",
+  "published": "2026-12-20T11:15:08+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+  "excerpt": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the…",
+  "slug": "2026-12-20-openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved",
+  "summary": null
+ },
+ {
+  "id": "af258b0fd4e3",
+  "cat": "ai",
+  "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+  "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+  "source": "The Decoder",
+  "published": "2026-12-20T10:35:53+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+  "excerpt": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to…",
+  "slug": "2026-12-20-china-s-world-ai-cooperation-organization-officially-begins-operations",
+  "summary": null
  },
  {
   "id": "77f0aee425cb",
