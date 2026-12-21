@@ -1,5 +1,167 @@
 [
  {
+  "id": "e2064b9c76cf",
+  "cat": "ai",
+  "title": "Robots build solar farms as US solar power growth faces labor shortage",
+  "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+  "source": "Ars Technica",
+  "published": "2026-12-21T20:29:59+00:00",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+  "excerpt": "Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way. One such company, Maximo Robotics , has deployed a construction physical AI platform that enables large…",
+  "slug": "2026-12-21-robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+  "summary": "Maximo Robotics is using physical AI and heavy tracked robots to help install solar panels amid a labor shortage. The company's technology allows a single human worker and a robot to handle up to 600 solar panels per day.",
+  "headline": "Maximo Robotics Deploys Physical AI to Address US Solar Labor Shortage",
+  "body": [
+   "As total US solar power installations are projected to double over the next five years, the industry continues to face significant labor constraints. To help meet this demand, clean energy companies are turning to automation. Maximo Robotics, a spinoff from utility company The AES Corporation, has developed a physical AI construction platform designed to tackle heavy-duty solar farm installation work.",
+   "The system utilizes large tracked robots equipped with industrial robotic arms and a proprietary software called MaxIQ. This setup allows the machines to autonomously navigate rows of a solar farm and place heavy panels with millimeter-level precision. Human workers then focus on attaching the placed modules. According to the company, this setup boosts manual installation rates per worker-shift hour by 2.5 times, with hybrid teams reaching over 600 modules per day.",
+   "Operating physical AI in open field environments presents unique safety challenges compared to isolated factory cells. To address this, Maximo Robotics integrated built-in safety mechanisms such as obstacle detection, work area exclusion zones, speed limits, and a restriction against moving backward. The company notes that heavy outdoor construction requires purpose-built tooling rather than generalized humanoid robots, which currently lack the necessary strength and capability.",
+   "The deployment arrives as the US solar sector struggles with hiring difficulties and labor deficits, with the Solar Energy Industries Association projecting capacity to double between 2026 and 2031 despite a shortage of hundreds of thousands of construction workers. Maximo Robotics reports completing over 300,000 tasks by October 2026 and aims to significantly scale its operations to help multiply workforce productivity."
+  ],
+  "points": [
+   "Maximo Robotics uses physical AI and heavy tracked robots to automatically place solar panels.",
+   "A single robot paired with a human coworker can install up to 600 solar panels in a single day.",
+   "The technology aims to offset ongoing labor shortages and worker deficits in the US solar construction industry."
+  ],
+  "why": "This story demonstrates how physical AI and specialized robotics are being successfully deployed in unstructured outdoor environments to solve real-world labor shortages. AI users can see a practical application of autonomous software like MaxIQ working alongside humans to multiply workforce productivity.",
+  "tags": [
+   "Physical AI",
+   "Robotics",
+   "Solar Energy",
+   "Automation"
+  ],
+  "written": "2026-12-21T20:48:38.281950+00:00"
+ },
+ {
+  "id": "eb29bfbc2ec2",
+  "cat": "anime",
+  "title": "Black Clover Season 2 Says Goodbye This Week with a Major Time Skip",
+  "link": "https://www.cbr.com/black-clover-season-2-finale-time-skip/",
+  "source": "CBR",
+  "published": "2026-12-21T20:20:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/asta-wields-his-sword-while-using-his-new-devil-union-form-in-black-clover-season-2-episode-12.png",
+  "excerpt": "2026 is almost over, and with it comes the end of Black Clover Season 2.",
+  "slug": "2026-12-21-black-clover-season-2-says-goodbye-this-week-with-a-major-time-skip",
+  "summary": "The second season of Black Clover concludes this week with its thirteenth episode on Crunchyroll. The season finale features the aftermath of Asta's battle against Lucifero and introduces a major time skip.",
+  "headline": "Black Clover Season 2 Finale Airs This Week With a Major Time Skip",
+  "body": [
+   "Black Clover Season 2, Episode 13 is scheduled to premiere on Crunchyroll on Saturday, Dec. 26, 2026. Serving as the season finale, the episode follows the conclusion of Asta's intense battle against the villain Lucifero, allowing the Magic Knights and the Black Bulls to recover as the Spade Kingdom begins rebuilding.",
+   "According to the official synopsis, the finale moves forward one year and three months later. During this time skip, Asta is now 18 years old and attends an awards ceremony for his military achievements, earning the title of First Class Senior Magic Knight. The episode also shows Asta making another marriage proposal to Sister and restating his goal to become the Magic Emperor, before an unexpected figure arrives.",
+   "Ahead of the finale, Season 2 has maintained strong viewer ratings. Episode 12, titled \"The King of Devils and the Boys with No Magic,\" earned a 9.8 out of 10 on IMDb based on 25,000 user ratings. Reviewers praised the episode for blending action with core thematic elements regarding Asta's lack of magical power.",
+   "Originally created by Yuki Tabata, the Black Clover manga is available digitally via Viz Media and Manga Plus. Fans can stream the entirety of Season 1 and Season 2 on Crunchyroll, with the Season 2 English dub airing on a weekly schedule since its October premiere."
+  ],
+  "points": [
+   "Black Clover Season 2, Episode 13 premieres on Crunchyroll on Dec. 26, 2026.",
+   "The finale features a one-year and three-three-month time skip where Asta is 18 years old.",
+   "Asta receives an award for his military achievements and is named First Class Senior Magic Knight."
+  ],
+  "why": "This season finale marks a major milestone for the popular fantasy series by advancing the storyline with a significant time skip. It gives followers of Asta and Yuno's journey a fresh look at the characters' growth after the defeat of Lucifero.",
+  "tags": [
+   "Black Clover",
+   "Crunchyroll",
+   "Anime",
+   "Asta"
+  ],
+  "written": "2026-12-21T20:48:38.281950+00:00"
+ },
+ {
+  "id": "b0e7b232a28f",
+  "cat": "ai",
+  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+  "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "source": "TechCrunch",
+  "published": "2026-12-21T20:14:47+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+  "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+  "slug": "2026-12-21-google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-t",
+  "summary": "Google removed a Google Cloud blog post that admitted AI search features lead to fewer clicks on original web sources, blaming the removal on an editorial lapse. The deleted article highlighted a messaging conflict between Google's Cloud and Search divisions regarding how AI tools impact website traffic.",
+  "headline": "Google apologizes for deleted blog post admitting AI search traffic drops",
+  "body": [
+   "Google has apologized for what it called an editorial lapse after removing a Google Cloud blog post that acknowledged that AI search tools result in far fewer people clicking through to original sources. The post, first reported by Search Engine Roundtable, was written to market Google Cloud services to publishers. It suggested that website owners use Google tools to serve stripped-down text versions of their pages to AI bots more cheaply.",
+   "A Google spokesperson explained that the company pulled the article because its framing did not reflect official Google Search guidance. While the Search division has consistently dismissed external research showing that AI answers hurt web traffic and claimed organic click volume remains stable, the Cloud division's marketing material was built on the premise that traffic declines are real.",
+   "This incident underscores a broader internal disconnect at the tech giant concerning the effects of AI search features. Although Google Search leadership maintains that clicks from AI features remain valuable and total traffic is stable, the company previously noted slowing Search ad revenue growth in October and plans to scale ads in AI Overviews and AI Mode.",
+   "The deleted post also used language describing the traditional exchange between websites and crawlers as a breaking contract. This wording emerged around the same time publishers like Penske Media Corporation pursued legal action regarding AI content usage and web traffic, adding further sensitivity to how Google publicly discusses the impact of its AI systems on the web ecosystem."
+  ],
+  "points": [
+   "Google deleted a Cloud blog post that admitted AI search tools reduce clicks to original sources.",
+   "The company blamed the removal on an editorial lapse and stated the post contradicted official Search guidance.",
+   "The incident exposed a messaging conflict between Google's Cloud and Search divisions regarding AI web traffic impacts."
+  ],
+  "why": "This story reveals how internal AI messaging can conflict across business units, which is crucial for developers and creators relying on official platform guidance. It provides transparency on how major tech firms handle the real-world publishing impacts of AI search automation.",
+  "tags": [
+   "AI",
+   "Google",
+   "SEO"
+  ],
+  "written": "2026-12-21T20:48:38.281950+00:00"
+ },
+ {
+  "id": "f3436fda255a",
+  "cat": "ai",
+  "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+  "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+  "source": "ZDNET",
+  "published": "2026-12-21T20:01:35+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/9059ab14-f950-45e6-b72b-3b3f7fcefd4c.jpg",
+  "excerpt": "Samsung appears to be planning to give Galaxy phones a new wake word.",
+  "slug": "2026-12-21-your-android-phone-could-wake-to-hey-chatgpt-soon-what-we-know",
+  "summary": null
+ },
+ {
+  "id": "cc38bbe8c61f",
+  "cat": "anime",
+  "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
+  "source": "Anime News Network",
+  "published": "2026-12-21T20:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEA/cms/news.9/230464/animejapan-2025-.jpg",
+  "excerpt": "Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide",
+  "slug": "2026-12-21-parrot-analytics-anime-contributed-us-5-04-billion-in-global-streaming",
+  "summary": "A recent report reveals that anime generated US$5.04 billion in global streaming revenue for Netflix in 2025. Meanwhile, the worldwide anime industry reached a record 4.45 trillion yen, driven by strong overseas growth.",
+  "headline": "Anime Contributed $5.04 Billion to Netflix Revenue Globally in 2025",
+  "body": [
+   "According to data from Parrot Analytics, anime streaming revenue worldwide surged by 47.5% between 2023 and 2025, adding an increase of US$2.61 billion. Regionally, revenue grew by 37% in North America to reach US$3.06 billion. Significant gains were also recorded in other parts of the world, with Europe seeing an 88% rise to US$1.91 billion, Latin America experiencing a 108% increase to US$1.05 billion, and Asia growing by 18% to US$1.88 billion.",
+   "Parallel to these streaming figures, the Association of Japanese Animations (AJA) presented its annual industry report during the TIFFCOM trade event in Tokyo. The AJA announced that the overall global anime market expanded by 15.8% to a record 4.45 trillion yen, which equates to roughly US$28.2 billion. This figure encompasses domestic growth of 14.1% alongside overseas market growth of 17.2%. Notably, 2025 marked the fourth year that the international market surpassed the domestic Japanese market.",
+   "The comprehensive market calculation by AJA includes traditional media formats like television, film, home video, and streaming, as well as merchandising, live events, music releases, and international licensing. Studio revenue also benefited, with overseas business accounting for 27.9% of studio earnings. Masahiro Hasegawa, editor-in-chief of the report, noted that an increasing number of production companies are securing equity positions in their titles to retain intellectual property rights and secure a larger share of overseas profits."
+  ],
+  "points": [
+   "Anime generated US$5.04 billion in global streaming revenue for Netflix in 2025.",
+   "The overall global anime market reached a record 4.45 trillion yen.",
+   "Overseas markets surpassed domestic Japanese revenue for the fourth year."
+  ],
+  "why": "These statistics highlight the massive worldwide popularity of anime and show how international streaming and merchandising success directly impacts the studios behind your favorite series. Understanding these financial trends gives fans a clearer picture of how production companies secure funding and retain intellectual property rights.",
+  "tags": [
+   "Anime",
+   "Industry",
+   "Netflix",
+   "Streaming"
+  ],
+  "written": "2026-12-21T20:48:38.281950+00:00"
+ },
+ {
+  "id": "d312b6f11bfc",
+  "cat": "ai",
+  "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
+  "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+  "source": "ZDNET",
+  "published": "2026-12-21T19:47:31+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/buildingsgrowthGettyImages-2272042684.jpg",
+  "excerpt": "New research shows that 83% of small and medium businesses with AI agents forecast growth over the next year – versus 67% of SMBs without agents.",
+  "slug": "2026-12-21-94-of-smb-leaders-using-ai-say-it-saves-their-teams-meaningful-time",
+  "summary": null
+ },
+ {
+  "id": "8b3acfb08fb3",
+  "cat": "ai",
+  "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+  "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+  "source": "ZDNET",
+  "published": "2026-12-21T19:42:34+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2306944118.jpg",
+  "excerpt": "The company said its six-week training pause did not apply to these releases.",
+  "slug": "2026-12-21-anthropic-launches-opus-5-6-and-sonnet-5-6-with-cryptography-restricti",
+  "summary": null
+ },
+ {
   "id": "03f0f5320e88",
   "cat": "ai",
   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -30,6 +192,18 @@
    "3D Modeling"
   ],
   "written": "2026-12-21T19:45:11.927547+00:00"
+ },
+ {
+  "id": "142a1f058bc8",
+  "cat": "ai",
+  "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+  "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+  "source": "The Decoder",
+  "published": "2026-12-21T19:28:37+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+  "excerpt": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI…",
+  "slug": "2026-12-21-openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive",
+  "summary": null
  },
  {
   "id": "5d589a2e6ed1",
