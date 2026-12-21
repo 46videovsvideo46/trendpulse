@@ -1,11 +1,11 @@
 {
  "2026-12-21": {
   "date": "2026-12-21",
-  "total": 7508726,
+  "total": 6765449,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 897801,
+    "players": 873834,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Steal An Egg",
-    "players": 553701,
+    "players": 566539,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -25,7 +25,7 @@
    },
    {
     "name": "Blox Fruits",
-    "players": 439185,
+    "players": 352895,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -35,7 +35,7 @@
    },
    {
     "name": "Murder Mystery 2",
-    "players": 397445,
+    "players": 315658,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -45,7 +45,7 @@
    },
    {
     "name": "Brookhaven 🏡RP",
-    "players": 305152,
+    "players": 261193,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -55,7 +55,7 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 227571,
+    "players": 230008,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
@@ -65,7 +65,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 180275,
+    "players": 166551,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 96,
@@ -75,7 +75,7 @@
    },
    {
     "name": "[DAY 20 🎁] Adopt Me!",
-    "players": 165289,
+    "players": 149255,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -84,23 +84,23 @@
     "change": null
    },
    {
+    "name": "[🏆] RIVALS",
+    "players": 144686,
+    "place": 17625359962,
+    "genre": "Shooter",
+    "rating": 94,
+    "uid": "6035872082",
+    "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Webp/noFilter",
+    "change": null
+   },
+   {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 148153,
+    "players": 137285,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
     "uid": "5750914919",
     "icon": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/150/150/Image/Webp/noFilter",
-    "change": null
-   },
-   {
-    "name": "99 Nights in the Forest 🔦",
-    "players": 142657,
-    "place": 79546208627805,
-    "genre": "Survival",
-    "rating": 91,
-    "uid": "7326934954",
-    "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Webp/noFilter",
     "change": null
    }
   ],
@@ -111,7 +111,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4361,
+    "likes": 4378,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -121,7 +121,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2037,
+    "likes": 2048,
     "downloads": 20465,
     "created": "2026-12-16",
     "new": true
@@ -131,7 +131,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1134,
+    "likes": 1155,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -141,7 +141,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 10951,
+    "likes": 10962,
     "downloads": 439362,
     "created": "2026-12-03",
     "new": true
@@ -151,7 +151,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Flash-422B-A24B-Preview",
     "task": "image text to text",
-    "likes": 757,
+    "likes": 760,
     "downloads": 5548,
     "created": "2026-12-16",
     "new": true
@@ -161,7 +161,7 @@
     "org": "apple",
     "name": "FLiTo",
     "task": "image to 3d",
-    "likes": 656,
+    "likes": 665,
     "downloads": 0,
     "created": "2026-12-14",
     "new": true
@@ -171,29 +171,9 @@
     "org": "LoyalAI",
     "name": "loyal-6gb",
     "task": "text generation",
-    "likes": 649,
+    "likes": 657,
     "downloads": 265439,
     "created": "2026-12-16",
-    "new": true
-   },
-   {
-    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "org": "AtomicChat",
-    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
-    "task": "image text to text",
-    "likes": 4517,
-    "downloads": 15903735,
-    "created": "2026-12-04",
-    "new": true
-   },
-   {
-    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-    "org": "unsloth",
-    "name": "Qwen4-35B-A3B-GGUF",
-    "task": "image text to text",
-    "likes": 4479,
-    "downloads": 38873202,
-    "created": "2026-12-03",
     "new": true
    },
    {
@@ -201,8 +181,28 @@
     "org": "nvidia",
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "task": "text generation",
-    "likes": 500,
+    "likes": 530,
     "downloads": 4868,
+    "created": "2026-12-18",
+    "new": true
+   },
+   {
+    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "name": "Qwen4-35B-A3B-Uncensored-GGUF",
+    "task": "image text to text",
+    "likes": 4526,
+    "downloads": 15903735,
+    "created": "2026-12-04",
+    "new": true
+   },
+   {
+    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "org": "unsloth",
+    "name": "Muse-Glimmer-1.5-30B-GGUF",
+    "task": "image text to text",
+    "likes": 512,
+    "downloads": 950703,
     "created": "2026-12-18",
     "new": true
    }
@@ -213,7 +213,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4361,
+    "likes": 4378,
     "downloads": 121760,
     "created": "2026-12-12",
     "new": true
@@ -223,7 +223,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2037,
+    "likes": 2048,
     "downloads": 20465,
     "created": "2026-12-16",
     "new": true
@@ -233,7 +233,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1134,
+    "likes": 1155,
     "downloads": 14907,
     "created": "2026-12-10",
     "new": true
@@ -243,7 +243,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 10951,
+    "likes": 10962,
     "downloads": 439362,
     "created": "2026-12-03",
     "new": true
@@ -253,12 +253,12 @@
     "org": "mistralai",
     "name": "NemoChonk-Flash-422B-A24B-Preview",
     "task": "image text to text",
-    "likes": 757,
+    "likes": 760,
     "downloads": 5548,
     "created": "2026-12-16",
     "new": true
    }
   ],
-  "updated": "2026-12-21T05:41:02.626558+00:00"
+  "updated": "2026-12-21T07:29:40.343919+00:00"
  }
 }
