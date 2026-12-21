@@ -43,6 +43,7 @@ jobs:
           GA_ID: ${{ vars.GA_ID }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           GA_SA_JSON: ${{ secrets.GA_SA_JSON }}
+          GA_OAUTH_JSON: ${{ secrets.GA_OAUTH_JSON }}
           GA_PROPERTY: ${{ vars.GA_PROPERTY }}
           SUMMARIES_PER_RUN: ${{ vars.SUMMARIES_PER_RUN }}
         run: python pipeline.py

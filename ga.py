@@ -1,7 +1,8 @@
 """Visitor numbers from Google Analytics 4 (Data API) for the private status app.
 
-Needs repo secret GA_SA_JSON (service-account key with Viewer access to the
-property) and repo variable GA_PROPERTY (numeric property id). Any failure
+Needs repo secret GA_OAUTH_JSON (owner's OAuth grant: client_id, client_secret,
+refresh_token; read-only scope) or GA_SA_JSON (service-account key with Viewer
+access to the property) and repo variable GA_PROPERTY (numeric property id). Any failure
 returns None so the site build never breaks because of analytics.
 """
 import json
@@ -10,11 +11,22 @@ import os
 API = "https://analyticsdata.googleapis.com/v1beta/properties/{}:{}"
 
 
-def _token(info):
-    from google.oauth2 import service_account
+SCOPE = "https://www.googleapis.com/auth/analytics.readonly"
+
+
+def _token():
+    """Prefer the owner's OAuth grant (GA_OAUTH_JSON); fall back to the service account."""
     from google.auth.transport.requests import Request
-    cr = service_account.Credentials.from_service_account_info(
-        info, scopes=["https://www.googleapis.com/auth/analytics.readonly"])
+    oauth = os.getenv("GA_OAUTH_JSON")
+    if oauth:
+        from google.oauth2.credentials import Credentials
+        o = json.loads(oauth)
+        cr = Credentials(None, refresh_token=o["refresh_token"], client_id=o["client_id"],
+                         client_secret=o["client_secret"], token_uri="https://oauth2.googleapis.com/token",
+                         scopes=[SCOPE])
+    else:
+        from google.oauth2 import service_account
+        cr = service_account.Credentials.from_service_account_info(json.loads(os.getenv("GA_SA_JSON")), scopes=[SCOPE])
     cr.refresh(Request())
     return cr.token
 
@@ -28,12 +40,12 @@ def _rows(rep):
 
 
 def fetch(session, log):
-    raw, prop = os.getenv("GA_SA_JSON"), (os.getenv("GA_PROPERTY") or "").strip()
-    if not raw or not prop:
-        log("analytics: skipped (GA_SA_JSON / GA_PROPERTY not set)")
+    prop = (os.getenv("GA_PROPERTY") or "").strip()
+    if not (os.getenv("GA_OAUTH_JSON") or os.getenv("GA_SA_JSON")) or not prop:
+        log("analytics: skipped (no GA credentials / GA_PROPERTY)")
         return None
     try:
-        h = {"Authorization": f"Bearer {_token(json.loads(raw))}"}
+        h = {"Authorization": f"Bearer {_token()}"}
         rt = session.post(API.format(prop, "runRealtimeReport"), headers=h, timeout=30,
                           json={"metrics": [{"name": "activeUsers"}]})
         rt.raise_for_status()
