@@ -2,7 +2,7 @@ name: Update site
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours
+    - cron: "17 */2 * * *"   # every 2 hours
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -37,6 +37,7 @@ jobs:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          SUMMARIES_PER_RUN: ${{ vars.SUMMARIES_PER_RUN }}
         run: python pipeline.py
       - name: Save collected data
         run: |
