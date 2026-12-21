@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% from "macros.html" import game_rows with context %}
+{% block title %}{{ gm.clean }} Player Count: How Many People Play Right Now? — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}{{ gm.clean }} has {{ "{:,}".format(gm.players) }} players{% if gm.active %} right now{% endif %}. Live player count, 7-day chart, peak players, rating and stats for this Roblox game.{% endblock %}
+{% block og %}<meta property="og:type" content="article">{% if gm.icon %}<meta property="og:image" content="{{ gm.icon }}">{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"VideoGame","name":gm.clean,"url":canonical,"image":gm.icon or none,"genre":gm.genre or none,"gamePlatform":"Roblox","author":({"@type":"Organization" if gm.creator_type == "Group" else "Person","name":gm.creator} if gm.creator else none),"aggregateRating":({"@type":"AggregateRating","ratingValue":gm.rating,"bestRating":100,"worstRating":0,"ratingCount":1} if gm.rating else none)}|tojson }}</script>
+{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/roblox/trending/">Top Roblox games</a> · <a href="/roblox/games/">All games</a></p>
+  <div class="ghead">
+    {% if gm.icon %}<img src="{{ gm.icon }}" alt="{{ gm.clean }} icon" width="96" height="96">{% endif %}
+    <div>
+      <h1>{{ gm.clean }} player count</h1>
+      <p class="muted">{% if gm.genre %}{{ gm.genre }}{% if gm.genre2 %} · {{ gm.genre2 }}{% endif %}{% endif %}{% if gm.creator %} · by {{ gm.creator }}{% endif %}</p>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div><span>{% if gm.active %}Playing now{% else %}Last seen with{% endif %}</span><b>{{ gm.players|num }}</b>{% if gm.change is not none %}<em class="chg {{ 'up' if gm.change >= 0 else 'down' }}">{{ '+' if gm.change >= 0 }}{{ gm.change }}% in 24h</em>{% endif %}</div>
+    <div><span>Peak we recorded</span><b>{{ gm.peak|num }}</b><em class="muted">{{ gm.peak_ts|date }}</em></div>
+    {% if gm.rank %}<div><span>Most played rank</span><b>#{{ gm.rank }}</b><em class="muted">on Roblox right now</em></div>{% endif %}
+    {% if gm.rating %}<div><span>Rating</span><b>{{ gm.rating }}%</b><em class="muted">likes vs dislikes</em></div>{% endif %}
+    {% if gm.visits %}<div><span>Total visits</span><b>{{ gm.visits|num }}</b></div>{% endif %}
+    {% if gm.favorites %}<div><span>Favorites</span><b>{{ gm.favorites|num }}</b></div>{% endif %}
+  </div>
+
+  <p class="summary">
+    {% if gm.active %}Right now <strong>{{ "{:,}".format(gm.players) }}</strong> people are playing {{ gm.clean }}{% if gm.rank %}, making it the <strong>#{{ gm.rank }}</strong> most played game on Roblox{% endif %}.{% else %}{{ gm.clean }} is no longer on the Roblox charts we track. When we last saw it on {{ gm.last_seen|date }}, it had {{ "{:,}".format(gm.players) }} players.{% endif %}
+    {% if gm.week_lo is not none and gm.week|length > 3 %}{% set hrs = ((gm.week[-1][0] - gm.week[0][0]).total_seconds() / 3600)|round|int %} Over the past {% if hrs < 48 %}{{ hrs }} hours{% else %}{{ (hrs / 24)|round|int }} days{% endif %} its player count ranged from {{ gm.week_lo|num }} to {{ gm.week_hi|num }}.{% endif %}
+    {% if gm.change is not none %} Compared with 24 hours ago, the game is <strong>{{ 'up' if gm.change >= 0 else 'down' }} {{ gm.change|abs }}%</strong>{% if gm.change >= 25 %}, one of the fastest growing games today{% elif gm.change <= -25 %}, a sharp drop that often follows the end of an event or update{% endif %}.{% endif %}
+    {% if gm.visits %} It has been visited {{ gm.visits|num }} times{% if gm.created %} since it was created on {{ (gm.created ~ "T00:00:00+00:00")|date }}{% endif %}{% if gm.updated %}, and was last updated on {{ (gm.updated ~ "T00:00:00+00:00")|date }}{% endif %}.{% endif %}
+    {% if gm.max_players %} Each server holds up to {{ gm.max_players }} players.{% endif %}
+  </p>
+
+  {% set c1 = chart(gm.week, "Players over the last days (every 2 hours, UTC)", hourly=True) %}
+  {% if c1 %}<h2 class="sec">Player count, recent days</h2>{{ c1|safe }}{% endif %}
+  {% set c2 = chart(gm.days, "Daily peak players") %}
+  {% if c2 %}<h2 class="sec">Daily peak players</h2>{{ c2|safe }}{% endif %}
+  {% if not c1 and not c2 %}<p class="muted">We started tracking this game recently. Its player chart will appear after a few updates.</p>{% endif %}
+
+  {% if gm.days %}
+  <h2 class="sec">Daily stats</h2>
+  <table class="tbl">
+    <thead><tr><th>Date (UTC)</th><th class="r">Peak players</th><th class="r">Average</th></tr></thead>
+    <tbody>{% for t, v in gm.days|reverse %}{% if loop.index <= 30 %}{% set raw = gm.daily[t.strftime('%Y-%m-%d')] %}<tr><td>{{ t.strftime('%b %d, %Y') }}</td><td class="r num">{{ "{:,}".format(v) }}</td><td class="r">{{ "{:,}".format((raw[1] / raw[2])|round|int) if raw[2] else '—' }}</td></tr>{% endif %}{% endfor %}</tbody>
+  </table>
+  {% endif %}
+
+  {% if gm.desc %}<h2 class="sec">About the game</h2><blockquote class="desc">{{ gm.desc|truncate(400) }}</blockquote><p class="muted">From the game's description on Roblox.</p>{% endif %}
+
+  <p><a class="btn" href="https://www.roblox.com/games/{{ gm.place }}" target="_blank" rel="noopener nofollow">▶ Play {{ gm.clean }} on Roblox</a></p>
+  <p class="muted">Player counts come from the public Roblox charts and are checked every 2 hours. {{ site.SITE_NAME }} is not affiliated with Roblox or the game's creators.</p>
+</article>
+{% if similar %}
+<section class="box">
+  <h2 class="sec">Other popular {{ gm.genre }} games</h2>
+  {{ game_rows(similar) }}
+</section>
+{% endif %}
+{% endblock %}

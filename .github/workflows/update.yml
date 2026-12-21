@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["templates/**", "static/**", "pipeline.py", "config.py", ".github/workflows/**"]
+    paths: ["templates/**", "static/**", "*.py", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -57,3 +57,22 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Notify search engines and post to social
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          BSKY_HANDLE: ${{ vars.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHANNEL: ${{ vars.TG_CHANNEL }}
+        run: sleep 30 && python promote.py
+      - name: Save promotion state
+        run: |
+          git config user.name "trendpulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "promotion state $(date -u +%F-%H%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push -q && break
+            echo "push retry $i"; sleep $((i * 5))
+          done

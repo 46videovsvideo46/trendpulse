@@ -43,7 +43,7 @@ nav a.on,nav a:hover{color:var(--ink);background:var(--bg);text-decoration:none}
 .tbl{width:100%;border-collapse:collapse;font-size:14px}
 .tbl th{text-align:left;color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;padding:6px 4px;border-bottom:1px solid var(--line)}
 .tbl td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:middle}
-.tbl tr:last-child td{border-bottom:0}.r{text-align:right}.num{font-variant-numeric:tabular-nums;font-weight:600}
+.tbl tr:last-child td{border-bottom:0}.r,.tbl .r{text-align:right}.num{font-variant-numeric:tabular-nums;font-weight:600}
 .rank{color:var(--muted);width:26px}
 .game,.model{display:flex;align-items:center;gap:10px;color:var(--ink)}
 .game img{width:38px;height:38px;border-radius:9px;flex:none;background:var(--line)}
@@ -64,3 +64,27 @@ nav a.on,nav a:hover{color:var(--ink);background:var(--bg);text-decoration:none}
 .source{border-top:1px solid var(--line);padding-top:12px;font-size:15px}
 .archive{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 32px;line-height:2.1}
 .foot{border-top:1px solid var(--line);margin-top:40px;padding:20px 0;font-size:14px;color:var(--muted);background:var(--card)}
+/* entity pages */
+.ghead{display:flex;gap:16px;align-items:center;margin-bottom:8px}.ghead img{border-radius:18px;flex:none;background:var(--line)}
+.ghead h1{margin:0 0 4px}.ghead p{margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.stats>div{background:var(--bg);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.stats span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.stats b{font-size:24px;font-variant-numeric:tabular-nums;line-height:1.2}.stats b.sm{font-size:16px}
+.stats em{font-style:normal;font-size:13px}
+.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:700;padding:10px 18px;border-radius:10px;margin:8px 0}
+.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.desc{margin:0;padding:10px 16px;border-left:3px solid var(--line);color:var(--muted);font-size:15px}
+/* charts: one series, thin line, recessive grid */
+.chart{position:relative;margin:8px 0 18px}
+.chart svg{width:100%;height:auto;display:block;touch-action:pan-y}
+.chart .g{stroke:var(--line);stroke-width:1}
+.chart .yl{fill:var(--muted);font-size:12px;text-anchor:end;font-variant-numeric:tabular-nums}
+.chart .xl{fill:var(--muted);font-size:12px}
+.chart .ln{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .area{fill:var(--acc);opacity:.1}
+.chart .cross{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.chart .dot{fill:var(--acc);stroke:var(--card);stroke-width:2}
+.chart .hit{fill:transparent;cursor:crosshair}
+.chart .tip{position:absolute;transform:translate(-50%,-100%);background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:8px;pointer-events:none;white-space:nowrap;line-height:1.35}
+.chart figcaption{font-size:12px;color:var(--muted);margin-top:4px}

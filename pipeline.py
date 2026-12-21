@@ -18,7 +18,9 @@ import feedparser
 import requests
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+import charts
 import config as C
+import entities
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -306,12 +308,17 @@ def fetch_models(store):
     for m in r.json():
         mid = m["id"]
         seen.setdefault(mid, NOW.isoformat())
+        tags = m.get("tags") or []
+        lic = next((x.split(":", 1)[1] for x in tags if x.startswith("license:")), "")
         rows.append({"id": mid, "org": mid.split("/")[0], "name": mid.split("/")[-1],
                      "task": (m.get("pipeline_tag") or "").replace("-", " "),
                      "likes": m.get("likes", 0), "downloads": m.get("downloads", 0),
                      "created": (m.get("createdAt") or "")[:10],
+                     "license": lic, "library": m.get("library_name") or "",
+                     "tags": [x for x in tags if ":" not in x][:12],
                      "new": NOW - datetime.fromisoformat(seen[mid]) < timedelta(days=2)})
     store.update(rows=rows, first_seen=seen, updated=NOW.isoformat())
+    entities.update_models(store, rows, NOW)
     log(f"models: {len(rows)}")
     return store
 
@@ -355,12 +362,15 @@ def rebase(text):
     return re.sub(r'((?:href|src)=")/(?!/)', rf"\1{BASE}/", text) if BASE else text
 
 
-def build(items, rv, models, reports):
+def build(items, rv, models, reports, gstore):
     if SITE.exists():
         shutil.rmtree(SITE)
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
     env.filters.update(num=fmt_num, date=fmt_date, ago=ago)
-    g = dict(site=C, now=NOW, cats=C.CATEGORIES)
+    games = entities.game_pages(gstore, load("roblox.json", {}), NOW)
+    mods = entities.model_pages(models, NOW)
+    g = dict(site=C, now=NOW, cats=C.CATEGORIES, gslug={x["uid"]: x["slug"] for x in games},
+             mslug={m["id"]: m["slug"] for m in mods}, chart=charts.line_chart)
     urls = []
 
     def page(path, tpl, priority="0.6", **ctx):
@@ -388,6 +398,16 @@ def build(items, rv, models, reports):
         if it["summary"]:
             related = [i for i in by_cat[it["cat"]] if i["id"] != it["id"]][:6]
             page(f"news/{it['slug']}", "article.html", "0.7", it=it, related=related)
+    for gm in games:
+        similar = [x for x in games if x["uid"] != gm["uid"] and x["genre"] == gm["genre"] and x["active"]][:6]
+        page(f"roblox/games/{gm['slug']}", "game.html", "0.8", gm=gm, similar=similar)
+    if games:
+        page("roblox/games", "games_index.html", "0.8", games=games)
+    for m in mods:
+        similar = [x for x in mods if x["id"] != m["id"] and x["task"] == m["task"]][:6]
+        page(f"ai/models/{m['slug']}", "model.html", "0.7", m=m, similar=similar)
+    if mods:
+        page("ai/models", "models_index.html", "0.7", mods=mods)
     for day, rep in reports.items():
         page(f"reports/{day}", "report.html", "0.8", rep=rep)
     page("reports", "reports.html", "0.7", reports=list(reports.values()))
@@ -413,7 +433,40 @@ def build(items, rv, models, reports):
         f"<link>{C.SITE_URL}</link><description>{html.escape(C.SITE_TAGLINE)}</description>{rss}</channel></rss>", "utf-8")
     if C.SITE_URL.startswith("https://") and "example.com" not in C.SITE_URL:
         (SITE / "CNAME").write_text(C.SITE_URL.split("//")[1])
-    log(f"built {len(urls)} pages -> {SITE}")
+    if C.INDEXNOW_KEY:
+        (SITE / f"{C.INDEXNOW_KEY}.txt").write_text(C.INDEXNOW_KEY)
+    log(f"built {len(urls)} pages ({len(games)} games, {len(mods)} models) -> {SITE}")
+    verify(len(urls), games, mods)
+
+
+def verify(n_pages, games, mods):
+    """Refuse to publish a broken build: the deploy step never runs if this raises."""
+    problems = []
+    for f in ("index.html", "roblox/index.html", "ai/index.html", "privacy/index.html", "about/index.html",
+              "contact/index.html", "sitemap.xml", "robots.txt", "feed.xml", "static/style.css", "static/chart.js"):
+        p = SITE / f
+        if not p.exists() or p.stat().st_size < 50:
+            problems.append(f"missing or empty: {f}")
+    if n_pages < 20:
+        problems.append(f"only {n_pages} pages")
+    home = (SITE / "index.html").read_text("utf-8") if (SITE / "index.html").exists() else ""
+    if "</html>" not in home or 'class="card' not in home:
+        problems.append("home page incomplete")
+    if C.ADSENSE_CLIENT and C.ADSENSE_CLIENT not in home:
+        problems.append("AdSense tag missing")
+    for x in games[:3]:
+        if not (SITE / "roblox/games" / x["slug"] / "index.html").exists():
+            problems.append(f"game page missing: {x['slug']}")
+    for x in mods[:3]:
+        if not (SITE / "ai/models" / x["slug"] / "index.html").exists():
+            problems.append(f"model page missing: {x['slug']}")
+    for p in SITE.rglob("*.html"):
+        if "{{" in p.read_text("utf-8")[:200000]:
+            problems.append(f"unrendered template in {p.relative_to(SITE)}")
+            break
+    if problems:
+        raise SystemExit("BUILD CHECK FAILED:\n  " + "\n  ".join(problems))
+    log("build check: OK")
 
 
 def main():
@@ -421,6 +474,7 @@ def main():
     hist = load("roblox.json", {})
     models = load("models.json", {})
     reports = load("reports.json", {})
+    gstore = load("games.json", {})
     if "--build" not in sys.argv:
         for name, fn in (("news", lambda: fetch_news(items)), ("roblox", lambda: fetch_roblox(hist)),
                          ("models", lambda: fetch_models(models))):
@@ -428,6 +482,10 @@ def main():
                 fn()
             except Exception as ex:
                 log(f"{name} step failed: {ex}")
+        try:
+            entities.update_games(gstore, hist, NOW, S, log)
+        except Exception as ex:
+            log(f"games step failed: {ex}")
         summarize(items)
         items = prune(items)
         rv = roblox_view(hist)
@@ -436,9 +494,10 @@ def main():
         save("roblox.json", hist)
         save("models.json", models)
         save("reports.json", reports)
+        save("games.json", gstore)
     else:
         rv = roblox_view(hist)
-    build(items, rv, models, reports)
+    build(items, rv, models, reports, gstore)
 
 
 if __name__ == "__main__":

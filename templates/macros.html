@@ -19,7 +19,7 @@
 {% for g in rows %}
 <tr>
   <td class="rank">{{ loop.index }}</td>
-  <td><a class="game" href="https://www.roblox.com/games/{{ g.place }}" target="_blank" rel="noopener nofollow">{% if g.icon %}<img src="{{ g.icon }}" alt="" loading="lazy">{% endif %}<span>{{ g.name }}<small>{{ g.genre }}</small></span></a></td>
+  <td><a class="game" {% if g.uid in gslug %}href="/roblox/games/{{ gslug[g.uid] }}/"{% else %}href="https://www.roblox.com/games/{{ g.place }}" target="_blank" rel="noopener nofollow"{% endif %}>{% if g.icon %}<img src="{{ g.icon }}" alt="" loading="lazy">{% endif %}<span>{{ g.name }}<small>{{ g.genre }}</small></span></a></td>
   <td class="r num">{{ g.players|num }}</td>
   {% if show_change %}<td class="r">{% if g.change is not none %}<span class="chg {{ 'up' if g.change >= 0 else 'down' }}">{{ '+' if g.change >= 0 }}{{ g.change }}%</span>{% else %}<span class="muted">—</span>{% endif %}</td>{% endif %}
   <td class="r hide-s">{% if g.rating %}{{ g.rating }}%{% else %}—{% endif %}</td>
@@ -36,7 +36,7 @@
 {% for m in rows %}
 <tr>
   <td class="rank">{{ loop.index }}</td>
-  <td><a class="model" href="https://huggingface.co/{{ m.id }}" target="_blank" rel="noopener nofollow"><span>{{ m.name }}<small>{{ m.org }}{% if m.new %} <em class="new">NEW</em>{% endif %}</small></span></a></td>
+  <td><a class="model" {% if m.id in mslug %}href="/ai/models/{{ mslug[m.id] }}/"{% else %}href="https://huggingface.co/{{ m.id }}" target="_blank" rel="noopener nofollow"{% endif %}><span>{{ m.name }}<small>{{ m.org }}{% if m.new %} <em class="new">NEW</em>{% endif %}</small></span></a></td>
   {% if not compact %}<td class="hide-s">{{ m.task or '—' }}</td>{% endif %}
   <td class="r num">{{ m.likes|num }}</td>
   <td class="r num">{{ m.downloads|num }}</td>

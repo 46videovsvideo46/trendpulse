@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros.html" import model_rows with context %}
+{% block title %}{{ m.name }} by {{ m.org }}: Stats, License &amp; Popularity — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}{{ m.name }} is {% if m.task %}a {{ m.task }} {% endif %}AI model by {{ m.org }} with {{ m.likes|num }} likes and {{ m.downloads|num }} downloads on Hugging Face. License, tags and popularity trend.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/ai/trending-models/">Trending AI models</a> · <a href="/ai/models/">All models</a></p>
+  <h1>{{ m.name }}</h1>
+  <p class="muted">by <strong>{{ m.org }}</strong>{% if m.task %} · {{ m.task }}{% endif %}</p>
+  <div class="stats">
+    <div><span>Likes</span><b>{{ m.likes|num }}</b></div>
+    <div><span>Downloads (30 days)</span><b>{{ m.downloads|num }}</b></div>
+    {% if m.license %}<div><span>License</span><b class="sm">{{ "custom" if m.license in ["other", "unknown"] else m.license }}</b></div>{% endif %}
+    {% if m.created %}<div><span>Released</span><b class="sm">{{ (m.created ~ "T00:00:00+00:00")|date }}</b></div>{% endif %}
+  </div>
+  <p class="summary">
+    <strong>{{ m.name }}</strong> is {% if m.task %}a <strong>{{ m.task }}</strong> {% endif %}model published by {{ m.org }} on Hugging Face{% if m.created %} on {{ (m.created ~ "T00:00:00+00:00")|date }}{% endif %}.
+    {% if m.on_chart %}It is currently on the Hugging Face trending list{% else %}It was on the Hugging Face trending list until {{ m.last_seen|date }}{% endif %}, with {{ "{:,}".format(m.likes) }} likes and {{ "{:,}".format(m.downloads) }} downloads in the last 30 days.
+    {% if m.license and m.license not in ['other', 'unknown'] %} It is released under the <strong>{{ m.license }}</strong> license{% if m.license in ['mit', 'apache-2.0', 'bsd-3-clause'] %}, which allows commercial use{% endif %}.{% elif m.license %} It uses a custom license, so check the model card before commercial use.{% endif %}
+    {% if m.library %} Library: {{ m.library }}.{% endif %}
+  </p>
+  {% set c = chart(m.likes_series, "Likes on Hugging Face, by day", unit="likes") %}
+  {% if c %}<h2 class="sec">Popularity over time</h2>{{ c|safe }}{% endif %}
+  {% if m.tags %}<p class="tags">{% for t in m.tags %}<span>#{{ t }}</span>{% endfor %}</p>{% endif %}
+  <p><a class="btn" href="https://huggingface.co/{{ m.id }}" target="_blank" rel="noopener nofollow">Open {{ m.name }} on Hugging Face →</a></p>
+  <p class="muted">Stats from the public Hugging Face API, checked every 2 hours.</p>
+</article>
+{% if similar %}
+<section class="box"><h2 class="sec">Similar {{ m.task or 'AI' }} models</h2>{{ model_rows(similar) }}</section>
+{% endif %}
+{% endblock %}

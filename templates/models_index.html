@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "macros.html" import model_rows with context %}
+{% block title %}All Trending AI Models We Track — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Stats, licenses and popularity for {{ mods|length }} AI models that trended on Hugging Face.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>AI models we track</h1>
+  <p>{{ mods|length }} open AI models that recently trended on Hugging Face, with likes, downloads, license and popularity history.</p>
+</section>
+<section class="box">{{ model_rows(mods) }}</section>
+{% endblock %}

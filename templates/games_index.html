@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "macros.html" import game_rows with context %}
+{% block title %}All Roblox Games We Track: Player Counts &amp; Stats — {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Player counts, charts and stats for {{ games|length }} popular Roblox games, updated every 2 hours.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>All Roblox games we track</h1>
+  <p>{{ games|length }} games with live player counts, history charts and stats. Games stay listed for {{ 45 }} days after they leave the Roblox charts.</p>
+</section>
+{% set live = games|selectattr("active")|list %}
+{% set gone = games|rejectattr("active")|list %}
+<section class="box">
+  <h2 class="sec">On the charts now ({{ live|length }})</h2>
+  {{ game_rows(live) }}
+</section>
+{% if gone %}
+<section class="box">
+  <h2 class="sec">Recently left the charts ({{ gone|length }})</h2>
+  {{ game_rows(gone, false) }}
+</section>
+{% endif %}
+{% endblock %}

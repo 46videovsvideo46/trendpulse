@@ -16,6 +16,9 @@ GSC_VERIFICATION = (os.getenv("GSC_VERIFICATION") or "")
 # Google Analytics 4 measurement id, e.g. "G-XXXXXXXXXX". Empty = no analytics.
 GA_ID = (os.getenv("GA_ID") or "")
 
+# IndexNow key (public by design: it is also served as /<key>.txt).
+INDEXNOW_KEY = "3a6b8a13639eb9266f9ddfe026b42fca"
+
 # Any OpenAI-compatible chat API. Default is Google Gemini's free tier.
 LLM_API_KEY = (os.getenv("LLM_API_KEY") or "")
 LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai")

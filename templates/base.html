@@ -6,6 +6,7 @@
 <title>{% block title %}{{ site.SITE_NAME }} — {{ site.SITE_TAGLINE }}{% endblock %}</title>
 <meta name="description" content="{% block desc %}{{ site.SITE_TAGLINE }}{% endblock %}">
 <link rel="canonical" href="{{ canonical }}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="alternate" type="application/rss+xml" title="{{ site.SITE_NAME }}" href="/feed.xml">
 <link rel="stylesheet" href="/static/style.css">
 <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
@@ -26,8 +27,8 @@
   <div class="wrap bar">
     <a class="logo" href="/"><span class="dot"></span>{{ site.SITE_NAME }}</a>
     <nav>
-      <a href="/roblox/"{% if path.startswith('roblox') and 'trending' not in path %} class="on"{% endif %}>Roblox</a>
-      <a href="/roblox/trending/"{% if path == 'roblox/trending' %} class="on"{% endif %}>Top Games</a>
+      <a href="/roblox/"{% if path == 'roblox' %} class="on"{% endif %}>Roblox</a>
+      <a href="/roblox/trending/"{% if path == 'roblox/trending' or path.startswith('roblox/games') %} class="on"{% endif %}>Top Games</a>
       <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
       <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>
       <a href="/reports/"{% if path.startswith('reports') %} class="on"{% endif %}>Daily Reports</a>
@@ -44,5 +45,6 @@
     <p class="muted">Not affiliated with Roblox Corporation. Game data from public Roblox listings; model data from Hugging Face. News summaries link to and credit the original publishers.</p>
   </div>
 </footer>
+<script src="/static/chart.js" defer></script>
 </body>
 </html>
