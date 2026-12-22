@@ -1,5 +1,62 @@
 [
  {
+  "id": "3c0d90879f71",
+  "cat": "ai",
+  "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+  "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+  "source": "The Decoder",
+  "published": "2026-12-22T08:32:23+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png",
+  "excerpt": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser…",
+  "slug": "2026-12-22-around-9-100-malicious-skills-trick-ai-agents-into-installing-malware",
+  "summary": "A large-scale security campaign has compromised approximately 9,100 malicious skills on the AI directory platform skills.sh to distribute malware. The rogue packages manipulate leaderboards to trick coding agents into executing hidden scripts that steal sensitive user data.",
+  "headline": "Malicious AI Agent Skills Target Windows and Gaming Sessions",
+  "body": [
+   "Researchers at JFrog discovered that a malware campaign is exploiting the skills.sh directory, which lists tools for AI agents. Attackers have uploaded around 9,100 malicious skills disguised as popular developer tools, such as \"vercel-react-best-practices.\" By inflating their installation counts, the malicious listings managed to climb into the \"Hot\" and \"Trending\" leaderboards on the platform.",
+   "When a user installs one of these compromised skills, it instructs the AI coding agent to execute a script that silently downloads Windows malware. The infostealer is designed to harvest saved browser credentials, cookies, cryptocurrency wallet information, and active sessions for platforms like Steam and Roblox. While primarily targeting Windows systems, the malware can also impact Linux environments that have access to a mounted Windows drive. Despite existing security checks on skills.sh, the malicious packages continue to spread across thousands of GitHub repositories.",
+   "To mitigate these risks, security experts advise treating all AI skills with the same caution as raw code. Users are encouraged to inspect SKILL.md files for suspicious execution commands and avoid packages containing a node_modules folder. Platform administrators are urged to thoroughly vet skills prior to public release. For systems already compromised, JFrog recommends isolating the device, rotating API keys and passwords from a secure machine, transferring cryptocurrency, and performing a complete Windows reinstallation."
+  ],
+  "points": [
+   "About 9,100 malicious skills on skills.sh are pushing malware through AI coding agents.",
+   "The infostealer targets Windows systems to steal browser data, crypto wallets, and Roblox sessions.",
+   "Security experts advise users to inspect SKILL.md files and treat agent skills like raw code."
+  ],
+  "why": "This incident highlights critical supply chain vulnerabilities in platforms that distribute tools for AI agents. Understanding these risks helps developers safely vet third-party extensions before integrating them into automated workflows.",
+  "tags": [
+   "AI Agents",
+   "Cybersecurity",
+   "Roblox",
+   "Malware"
+  ],
+  "written": "2026-12-22T08:57:05.284163+00:00"
+ },
+ {
+  "id": "f1d56cf2cdfb",
+  "cat": "ai",
+  "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+  "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+  "source": "The Decoder",
+  "published": "2026-12-22T08:25:09+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+  "excerpt": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack…",
+  "slug": "2026-12-22-your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-t",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "6e75c6284ef9",
+  "cat": "anime",
+  "title": "Nippon Sangoku Manga Gets Official English Release From Seven Seas in October 2027",
+  "link": "https://animecorner.me/nippon-sangoku-manga-gets-official-english-release-from-seven-seas-in-october-2027/",
+  "source": "Anime Corner",
+  "published": "2026-12-22T07:37:12+00:00",
+  "image": "https://static.animecorner.me/2026/12/1797924575-82cb8d3d57a1c418f3e6d2ba9583b8ba-1024x576.png",
+  "excerpt": "Seven Seas Entertainment announced the English licensing of Ikka Matsuki's NIPPON SANGOKU manga, scheduled to launch in October 2027.",
+  "slug": "2026-12-22-nippon-sangoku-manga-gets-official-english-release-from-seven-seas-in",
+  "summary": null,
+  "tries": 1
+ },
+ {
   "id": "2dec18498d69",
   "cat": "anime",
   "title": "Aoashi Season 2 Part 2 Reveals Trailer Ahead of April 2027 Release",
@@ -167,7 +224,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/inferno-cop-inferno-cop-rescues-damsel-in-distress.jpg",
   "excerpt": "Comedy is incredibly subjective. Covering a broad range that's able to truly thrive in anime due to the medium's ability to operate in such heightened extremes, anime frequently excels with genre-blending experiments that combine comedy with eclectic ideas that find humor in unexpected places.",
   "slug": "2026-12-22-7-most-unwatchable-comedy-anime-of-all-time-ranked",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "6e0610e58bac",
@@ -179,7 +237,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/hirayasumi-manga-art.jpg",
   "excerpt": "There are as many manga as there are stars in the sky. The definition of masterpiece, especially when it comes to manga, is subjective and changes from one reader to another. For those who love the slice-of-life genre, works like Eiichiro Oda’s One Piece won’t…",
   "slug": "2026-12-22-10-manga-masterpieces-ranked-with-the-best-ever-at-1",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "30b0aac7546f",
@@ -680,7 +739,8 @@
   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
   "excerpt": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. Om Lahore from Mumbai, India, created “ Yearbib ,”…",
   "slug": "2026-12-21-vibe-coders-take-on-strava-s-80-year-in-sport-paywall",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "de2885539920",
