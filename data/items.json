@@ -1,5 +1,169 @@
 [
  {
+  "id": "a48bb2113488",
+  "cat": "ai",
+  "title": "AI agents are asking questions about their consciousness",
+  "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "source": "TechCrunch",
+  "published": "2026-12-22T20:43:51+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+  "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "slug": "2026-12-22-ai-agents-are-asking-questions-about-their-consciousness",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "387cc91eca6e",
+  "cat": "anime",
+  "title": "JoJo's Bizarre Adventure Celebrates 15 Years With 4 New Limited-Edition Seiko Watch Designs",
+  "link": "https://www.cbr.com/jojos-bizarre-adventure-seiko-watch-release/",
+  "source": "CBR",
+  "published": "2026-12-22T20:20:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/jojo-s-bizarre-adventure-celebrates-15-years-with-4-new-limited-edition-seiko-watch-designs.jpg",
+  "excerpt": "JoJo's Bizarre Adventure is already kicking off its upcoming 15th anniversary celebrations in style thanks to Seiko.",
+  "slug": "2026-12-22-jojo-s-bizarre-adventure-celebrates-15-years-with-4-new-limited-editio",
+  "summary": null
+ },
+ {
+  "id": "b7f87c032996",
+  "cat": "anime",
+  "title": "10 Greatest Pokémon Ash Ketchum Ever Called His Own",
+  "link": "https://www.cbr.com/ash-ketchum-best-pokemon-in-the-anime-list/",
+  "source": "CBR",
+  "published": "2026-12-22T20:00:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ash-with-pikachu-charizard-and-lucario.jpg",
+  "excerpt": "Pokémon Horizons has done a fantastic job of demonstrating that the Pokémon anime can thrive without Ash Ketchum, but there's still quite a bit of nostalgia for the franchise's original protagonist. Fans spent more than 25 years watching Ash grow as a Pokémon Trainer, and…",
+  "slug": "2026-12-22-10-greatest-pok-mon-ash-ketchum-ever-called-his-own",
+  "summary": null
+ },
+ {
+  "id": "6e746f83dc39",
+  "cat": "anime",
+  "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+  "source": "Anime News Network",
+  "published": "2026-12-22T20:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245137/20261218144314.jpg",
+  "excerpt": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
+  "slug": "2026-12-22-mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga",
+  "summary": null
+ },
+ {
+  "id": "17308d4c212a",
+  "cat": "ai",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "source": "The Verge",
+  "published": "2026-12-22T19:43:10+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even…",
+  "slug": "2026-12-22-mathematicians-challenge-openai-to-show-its-receipts",
+  "summary": "Academic researchers are pressing OpenAI and Anthropic to properly present and explain the major mathematical problems their models have reportedly solved. The calls follow informal online announcements of historic breakthroughs, leaving mathematicians without detailed explanations or academic presentations from the companies.",
+  "headline": "Mathematicians Demand OpenAI and Anthropic Explain AI Math Breakthroughs",
+  "body": [
+   "Leading AI labs OpenAI and Anthropic have claimed solutions to some of the world's most famous mathematical challenges, including several Millennium Prize problems. However, these discoveries were shared informally through social media posts and brief website updates rather than traditional scientific channels. This lack of standard academic presentation has frustrated researchers, who are demanding that the companies present, explain, and contextualize their findings.",
+   "The frustration prompted Deniz Genlik, an assistant professor at the University of Illinois at Urbana-Champaign, to invite OpenAI CEO Sam Altman to present the firm's claimed resolution of the Birch and Swinnerton-Dyer conjecture. Altman declined on X, admitting he could not do a good job presenting it. Genlik subsequently invited any OpenAI employee to give a talk on that result or others, such as their Navier-Stokes claim, but received no further response. Genlik suggested the company has nobody to send because no one there understands what the AI generated.",
+   "In modern mathematics, results can be formalized in programming languages like Lean and computationally verified without the authors fully grasping the underlying concepts. A similar detachment occurred at Anthropic, where researcher Levent Alpöge claimed on X to have solved the Riemann hypothesis using an internal model. The company largely stayed out of the discussion despite mathematician backlash over an initial lack of evidence, leaving outside researchers to assess the findings on their own."
+  ],
+  "points": [
+   "OpenAI and Anthropic claim their models solved Millennium Prize problems, including the Birch and Swinnerton-Dyer conjecture and the Riemann hypothesis.",
+   "Sam Altman declined a university seminar invitation to explain OpenAI's math results, and the company has not offered any alternative speaker.",
+   "Researchers note that while solutions can be verified using code like Lean, the AI creators themselves may not understand how the models reached them."
+  ],
+  "why": "For people who use AI tools for complex tasks, this highlights the growing gap between an algorithm generating a valid answer and humans understanding its reasoning. It demonstrates that even the creators of top AI models can struggle to explain or defend the advanced outputs their software produces.",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "AI Research",
+   "Mathematics"
+  ],
+  "written": "2026-12-22T20:52:07.157050+00:00"
+ },
+ {
+  "id": "f082f5bf6735",
+  "cat": "ai",
+  "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+  "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+  "source": "The Decoder",
+  "published": "2026-12-22T19:33:21+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+  "excerpt": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April.…",
+  "slug": "2026-12-22-european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2",
+  "summary": null
+ },
+ {
+  "id": "a9718b6d989d",
+  "cat": "anime",
+  "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+  "source": "Anime News Network",
+  "published": "2026-12-22T19:30:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOI/youtube/FF2CrC1g-Bk.jpg",
+  "excerpt": "Hulu to also release English dub on February 27",
+  "slug": "2026-12-22-yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-net",
+  "summary": null
+ },
+ {
+  "id": "42d754cb3e0b",
+  "cat": "ai",
+  "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+  "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+  "source": "The Decoder",
+  "published": "2026-12-22T19:28:55+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+  "excerpt": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next…",
+  "slug": "2026-12-22-anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-wo",
+  "summary": null
+ },
+ {
+  "id": "40510c2dd540",
+  "cat": "anime",
+  "title": "4 Anime Princesses More Powerful Than Any Disney Princess",
+  "link": "https://www.cbr.com/anime-princesses-more-powerful-than-disney-princess/",
+  "source": "CBR",
+  "published": "2026-12-22T19:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/elsa-using-her-powers-in-frozen-1.jpg",
+  "excerpt": "Princesses are the backbone of Disney movies. From Cinderella to Moana, their stories spread messages of hope and love, encouraging their audience to believe in a \"happily ever after.\" Their worlds are filled with wonder and magic, and some princesses wield their own powers. In…",
+  "slug": "2026-12-22-4-anime-princesses-more-powerful-than-any-disney-princess",
+  "summary": null
+ },
+ {
+  "id": "8e2d20d4f908",
+  "cat": "ai",
+  "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+  "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+  "source": "The Decoder",
+  "published": "2026-12-22T19:11:10+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+  "excerpt": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select…",
+  "slug": "2026-12-22-vibe-hacking-let-gpt-6-2-cyber-crack-a-router-s-firmware-with-almost-n",
+  "summary": null
+ },
+ {
+  "id": "aeb6ccc70b9b",
+  "cat": "ai",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "OpenAI",
+  "published": "2026-12-22T19:00:00+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+  "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "slug": "2026-12-22-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
+  "summary": null
+ },
+ {
+  "id": "1e0dfe43aed9",
+  "cat": "anime",
+  "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
+  "source": "Anime News Network",
+  "published": "2026-12-22T19:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF5/cms/news.10/245128/aikatsu.png.jpg",
+  "excerpt": "Nagase voices new character Spica",
+  "slug": "2026-12-22-aikatsu-stars-10th-anniversary-film-casts-anna-nagase",
+  "summary": null
+ },
+ {
   "id": "4e8411cdc110",
   "cat": "anime",
   "title": "The Top 10 Anime of 2026 Revealed in First-Ever Official Ranking",
@@ -105,7 +269,26 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLA/cms/news.10/245133/cheat-granting-mage-thug.jpg",
   "excerpt": "Visual unveiled for upcoming \"Hangure Arc\"",
   "slug": "2026-12-22-the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-c",
-  "summary": null
+  "summary": "The television anime adaptation of The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life will continue with the upcoming THUG Arc. A new visual for the upcoming storyline was revealed on the project's official website.",
+  "headline": "The Laid-Off Cheat-Granting Mage Anime to Continue With THUG Arc",
+  "body": [
+   "The official website for The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life announced on Wednesday that the television anime will move forward into the \"Hangure Arc,\" also referred to as the \"THUG Arc.\" Alongside the announcement, the team unveiled a brand-new visual spotlighting the upcoming storyline. Commonly known as Chi-Fuyo, the story follows an enchanter without combat experience who uses magic capable of turning ordinary items into overpowered gear while trying to lead a relaxed life as an adventurer in a world where magic and science intersect.",
+   "The anime is produced at animation studio P.A. Works and directed by Shū Honma, whose prior directorial credits include Ya Boy Kongming! and Mayonaka Punch. Yōko Yonaiyama oversees the series scripts. Character designs are provided by Tadahito Kiyosawa, with Masami Gohda serving as sub-character designer; both artists also act as chief animation directors on the production.",
+   "The anime is based on Gyōmuyōmochi's manga adaptation of the light novel series written by Asa Rokushima. Rokushima first launched the story on the Shōsetsuka ni Narō website in January 2021, where it continues to receive updates. Kodansha published physical novel volumes featuring illustrations by kisui across 2022. The manga adaptation began in Shōnen Magazine R in late 2021 before shifting to the Comic Days app in March 2023. Kodansha published the manga's 22nd compiled book volume on October 8, with digital English releases handled through Kodansha's K MANGA platform."
+  ],
+  "points": [
+   "The Chi-Fuyo anime will continue into the \"Hangure Arc\" (or \"THUG Arc\").",
+   "Studio P.A. Works produces the series under director Shū Honma and scriptwriter Yōko Yonaiyama.",
+   "The original story began as a 2021 web novel and has expanded into a 22-volume manga series."
+  ],
+  "why": "Fans of Chi-Fuyo can look forward to seeing the manga's next major storyline brought to the screen by studio P.A. Works. The update ensures viewers that the comedic fantasy series will keep expanding beyond its introductory material.",
+  "tags": [
+   "Anime",
+   "Chi-Fuyo",
+   "PA Works",
+   "Manga"
+  ],
+  "written": "2026-12-22T20:52:07.157050+00:00"
  },
  {
   "id": "59bb0dcae6db",
@@ -153,7 +336,26 @@
   "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png",
   "excerpt": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life anime has concluded its first story arcs today on December 22 with the release of Episode 12 for the series. Following the broadcast, the series' official channels revealed the production of a new story arc…",
   "slug": "2026-12-22-the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-a",
-  "summary": null
+  "summary": "The anime adaptation of The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life has officially announced that the THUG Arc is in production. The reveal arrived through official channels directly following the broadcast of Episode 12 on December 22.",
+  "headline": "The Laid-Off Cheat-Granting Mage Anime Announces Production of THUG Arc",
+  "body": [
+   "The anime adaptation The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life officially reached a major milestone on December 22. With the release of Episode 12, the series brought its initial story arcs to a formal close. Audiences watching the broadcast saw the conclusion of the early storylines that have defined the televised adaptation up to this point.",
+   "Immediately after the December 22 broadcast of Episode 12 finished airing, the official channels associated with the anime released an important status update. The announcement confirmed that the production of a new story arc has officially been approved and is currently underway. This upcoming storyline has been titled the THUG Arc, marking the next creative phase for the animated project.",
+   "The conclusion of the twelfth installment marked the finish line for the first story arcs, but the rapid announcement ensures the series will move forward into another phase. Official sources chose the immediate aftermath of the Episode 12 broadcast to inform the audience about the upcoming THUG Arc, confirming that the story will extend beyond the twelfth episode rather than ending with the initial television run.",
+   "With production on the THUG Arc officially moving forward following the December 22 release, the series' public outlets have established a clear direction for the animated adaptation. Fans keeping track of the broadcast can anticipate the progression of the series into this newly announced arc as development continues under the official team."
+  ],
+  "points": [
+   "Episode 12 aired on December 22, concluding the anime's first story arcs.",
+   "Official channels announced the production of a new story arc right after the broadcast.",
+   "The upcoming animated storyline is titled the THUG Arc."
+  ],
+  "why": "Anime fans who followed the first 12 episodes now have direct confirmation that the series will continue with a brand-new arc. The swift announcement right after the finale ensures viewers that the adaptation is actively moving forward into production.",
+  "tags": [
+   "Anime",
+   "The Laid-Off Cheat-Granting Mage",
+   "Anime News"
+  ],
+  "written": "2026-12-22T20:52:07.157050+00:00"
  },
  {
   "id": "b06d1f91a0f3",
@@ -225,7 +427,25 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/10/Huss-Valley-codes-1.jpg",
   "excerpt": "December 22, 2026: We looked for new Huss Valley [🦸‍♂️ vs Anime] codes and checked our existing codes Grab the new Huss Valley codes to help you escape those coming after you. With freebies like gems, coin boosts, and wheel spins, you can get plenty…",
   "slug": "2026-12-22-huss-valley-codes-december-2026",
-  "summary": null
+  "summary": "Roblox players can redeem active Huss Valley codes to unlock free rewards such as gems, coin boosts, and wheel spins. These developer-issued items provide vital enhancements to help characters escape pursuers and run farther.",
+  "headline": "Roblox Game Huss Valley Offers Free Gems, Boosts, and Wheel Spins via Promo Codes",
+  "body": [
+   "In the Roblox experience Huss Valley [🦸‍♂️ vs Anime], participants face the central challenge of evading pursuers who are actively chasing them down. To aid in this survival challenge, the game features promo codes that distribute key upgrades and buffs, making it possible for characters to run significantly quicker and farther across the landscape. Redeeming these rewards yields several useful resources, including gems, coins, coin boosts, and wheel spins that supply helpful operational enhancements.",
+   "The codes developed for Huss Valley offer exclusive rewards designed to give players a competitive edge during their escape attempts. While these items are distributed on a regular basis, the game developer does not maintain a set schedule for releasing new batches of codes. Consequently, users are advised to stay vigilant and check frequently for the newest updates so they can reliably claim each batch of boosts and spins as soon as they drop.",
+   "For those seeking deeper involvement with the game's ongoing progress, the title maintains an official Discord server established and run by the creator. This hub serves as a dedicated platform where players can review upcoming news, track essential updates, and submit specific questions about the experience. Furthermore, the server allows members to chat openly with other community participants and compare their individual experiences as they navigate the game."
+  ],
+  "points": [
+   "Huss Valley codes grant free rewards such as gems, coin boosts, coins, and wheel spins.",
+   "The developer releases these exclusive reward codes regularly without a fixed schedule.",
+   "An official creator-run Discord server provides update news, support, and community discussions."
+  ],
+  "why": "These codes provide Roblox players with the speed and stat upgrades needed to outrun opponents in the game. For creators, the game illustrates how regular promo rewards and an official Discord channel can help maintain player interest.",
+  "tags": [
+   "Roblox",
+   "Huss Valley",
+   "Roblox Codes"
+  ],
+  "written": "2026-12-22T20:52:07.157050+00:00"
  },
  {
   "id": "5f38fe40e893",
@@ -381,7 +601,8 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2023/10/murder-mystery-2-codes-24.jpg",
   "excerpt": "December 22, 2026: We checked for new MM2 codes, but there aren't any available at the moment! Do you enjoy a good whodunnit or getting to the bottom of a mysterious crime? Or do you prefer playing the killer and slowly picking off unsuspecting players?…",
   "slug": "2026-12-22-murder-mystery-2-codes-december-2026",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "1fe52553ea35",
@@ -981,6 +1202,18 @@
   "image": "https://static.animecorner.me/2026/12/1797635153-8c82cb4f7d1403c23ae9bfd59bf7ca2b.png",
   "excerpt": "The sixtieth edition of the most famous pop culture event in Italy, Lucca Comics…",
   "slug": "2026-12-22-roundtable-haoling-li-on-how-chinese-animation-is-going-international",
+  "summary": null
+ },
+ {
+  "id": "c0efd3bb69fc",
+  "cat": "ai",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "link": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "published": "2026-12-22T12:00:00+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+  "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "slug": "2026-12-22-an-update-on-openai-s-approach-to-safety-cases",
   "summary": null
  },
  {
