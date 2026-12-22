@@ -1,5 +1,135 @@
 [
  {
+  "id": "30b0aac7546f",
+  "cat": "anime",
+  "title": "5 Most Powerful Anime Instant-Death Abilities, Ranked",
+  "link": "https://www.cbr.com/most-powerful-anime-instant-death-abilities-ranked/",
+  "source": "CBR",
+  "published": "2026-12-22T02:25:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/light-yagami-smiles-as-he-holds-the-death-note-while-speaking-to-ryuk-in-death-note-1.jpg",
+  "excerpt": "The sheer variety of anime abilities potentially matches, or even eclipses, those popularized by the Western comics industry. From elemental powers and abstract concepts to unrelenting physical force, characters have often dominated the battlefield with their combat prowess. That said, not every ability can inflict…",
+  "slug": "2026-12-22-5-most-powerful-anime-instant-death-abilities-ranked",
+  "summary": "Anime features many unique combat abilities, but only a select few grant characters the power to instantly eliminate opponents. A recent breakdown explores five of the most potent and terrifying instant-death techniques across popular series.",
+  "headline": "Ranking Five of the Most Powerful Instant-Death Powers in Anime",
+  "body": [
+   "Anime series frequently showcase extraordinary powers that dominate the battlefield, though very few abilities can instantly end a target's life. Characters who wield these lethal cheat-codes often bypass traditional scaling, sometimes achieving overwhelming victory without standard physical strength. Examining these top-tier techniques reveals the diverse ways creators handle ultimate lethality.",
+   "Several prominent anime feature memorable instant-death mechanics tied to specific lore and combat styles. In Jujutsu Kaisen, Hiromi Higuruma's Executioner's Sword—summoned via his Deadly Sentencing domain—can instantly kill its target and even target specific souls, though it ultimately missed Sukuna. Over in Bleach, Yamamoto's Zanka no Tachi: North technique compresses massive fiery Reiatsu into a single white-hot slash that instantly vaporizes anything in its path, effortlessly defeating Royd Lloyd. Meanwhile, Dragon Ball Super introduces Hakai, a signature technique used by Gods of Destruction like Beerus to completely delete targets from existence, though it requires specific training to master.",
+   "Other series approach instant death through supernatural items or overarching character concepts. The Death Note requires only basic literacy and knowledge of a target's name and face, inflicting an unstoppable supernatural heart attack within forty seconds if no other cause is specified. Finally, Yogiri Takatou from My Instant Death Ability Is So Overpowered transcends typical combat tropes by allowing him to effortlessly eliminate anyone simply by imagining their death, operating automatically without complex conditions."
+  ],
+  "points": [
+   "Hiromi Higuruma's Executioner's Sword in JJK can bypass multiple souls to target a specific entity.",
+   "Yamamoto's Zanka no Tachi: North in Bleach vaporizes anything in its path with condensed fiery Reiatsu.",
+   "Yogiri Takatou eliminates targets automatically just by thinking about their death."
+  ],
+  "why": "These abilities represent the ultimate escalation of shonen power scaling, showing how different series handle absolute lethality. Understanding these techniques gives anime fans a fresh perspective on the mechanics behind some of the medium's most defining battles.",
+  "tags": [
+   "Anime",
+   "Jujutsu Kaisen",
+   "Dragon Ball",
+   "Bleach"
+  ],
+  "written": "2026-12-22T02:57:20.043943+00:00"
+ },
+ {
+  "id": "5a3b3ae5b700",
+  "cat": "ai",
+  "title": "Agent harness developer Earendil raises $25M in seed funding",
+  "link": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-22T01:52:46+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Earendil.png",
+  "excerpt": "Earendil Inc., a provider of open-source tools for building artificial intelligence agents, today announced that it has raised $25 million in seed funding. USV, Accel and Balderton led the round. They were joined by more than a half-dozen angel investors, including Shopify AB co-founder Tobi…",
+  "slug": "2026-12-22-agent-harness-developer-earendil-raises-25m-in-seed-funding",
+  "summary": "Vienna-based Earendil has secured $25 million in seed funding led by USV, Accel, and Balderton to support its open-source AI agent tools. The company plans to use the fresh capital to expand its team as it continues developing software that transforms large language models into active agents.",
+  "headline": "Earendil Secures $25M Seed Funding for AI Agent Tools",
+  "body": [
+   "Earendil, a Vienna-based provider of open-source tools for building artificial intelligence agents, has raised $25 million in seed funding. The funding round was led by USV, Accel, and Balderton, with participation from several angel investors, including Shopify co-founder Tobi Lütke and Cohere co-founder Ivan Zhang. The company intends to use the new capital to grow its team.",
+   "The startup commercializes an open-source harness called Pi, which converts large language models into agents. Pi lets developers interact with LLMs through the command line, manages prompt data, and connects to external tools. Users can streamline their sessions by turning frequent prompts into slash commands or packing detailed instructions into Pi extensions.",
+   "Earlier this year, the company introduced Pi Durable to support long-running AI agent sessions by automatically recovering from failures. This upgraded version includes built-in SQLite for saving session information and Node.js for running JavaScript code used to control external applications. Alongside the funding announcement, Earendil launched Pi Roam, which allows users to remotely access agents powered by Pi Durable and collaborate in real-time.",
+   "To monetize its open-source software, Earendil offers a paid cloud service named Radius. The platform simplifies the setup of remote agents while providing cost management features like LLM budget caps, usage monitoring, and prompt data removal to lower inference expenses."
+  ],
+  "points": [
+   "Earendil raised $25 million in a seed round led by USV, Accel, and Balderton.",
+   "The startup builds Pi, an open-source harness that turns large language models into operational agents.",
+   "New releases include Pi Durable for long sessions and Pi Roam for remote agent access."
+  ],
+  "why": "These developer tools directly impact how you build, manage, and scale AI agents in your daily workflows. The platform's new funding and feature expansions provide better reliability, remote access, and cost control for your LLM projects.",
+  "tags": [
+   "AI Agents",
+   "Open Source",
+   "Funding",
+   "Developer Tools"
+  ],
+  "written": "2026-12-22T02:57:20.043943+00:00"
+ },
+ {
+  "id": "ba48a8b84e93",
+  "cat": "ai",
+  "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+  "link": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-22T01:44:02+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-22-08-41-09.png",
+  "excerpt": "Meta Platforms Inc. is teaching its Muse artificial intelligence agents to talk to one another and collaborate with a new update called Muse Network. Announced by Meta Chief AI Officer Alexandr Wang, the new feature allows users to connect their personal Muse agents with those…",
+  "slug": "2026-12-22-meta-s-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-o",
+  "summary": "Meta Platforms has introduced Muse Network, a new update that allows personal artificial intelligence agents to communicate and work together behind the scenes. The feature is designed to help users coordinate tasks like dinner dates, travel plans, and school pickups through their AI assistants.",
+  "headline": "Meta Launches Muse Network to Let AI Agents Collaborate on Shared Goals",
+  "body": [
+   "Meta Platforms Inc. has rolled out a new update called Muse Network, which enables its Muse artificial intelligence agents to talk to one another and collaborate on shared tasks. Announced by Meta Chief AI Officer Alexandr Wang, the feature lets individuals connect their personal AI agents with those of friends, family, and colleagues to manage behind-the-scenes logistics.",
+   "To utilize the network, users set up their own Muse based on personal preferences and send an invite to another user via Facebook or Instagram mutual connections. Once accepted, the agents can coordinate shared goals, such as planning a surprise birthday party, organizing school pickups, or scheduling a dinner date, by comparing calendars and exchanging available times without exposing unrelated private information.",
+   "Meta has incorporated several privacy and safety mechanisms into the system. Each connection operates under specific sharing rules, and agents use isolated sandboxes while requiring separate reviewer agents to check proposed replies. Additionally, users must approve interactions and can review all conversations their agents conduct with others.",
+   "Alongside Muse Network, Meta introduced Shared Spaces, allowing agents to collaborate on items like shopping lists and trip planners with individuals outside the immediate Muse Network. While rival startups have explored agent-to-agent communication, Meta's integration leverages its existing social media ecosystem."
+  ],
+  "points": [
+   "Meta introduced Muse Network to let personal AI agents talk and collaborate.",
+   "Users can connect agents to coordinate schedules, trips, and family logistics.",
+   "New safety measures include isolated sandboxes, reviewer agents, and custom sharing rules."
+  ],
+  "why": "As multi-agent AI systems become more prevalent, understanding how these tools handle cross-agent communication, privacy rules, and automated coordination is vital for developers and users alike. This update highlights a growing industry shift toward collaborative artificial intelligence that operates across different user ecosystems.",
+  "tags": [
+   "Meta",
+   "AI Agents",
+   "Muse Network"
+  ],
+  "written": "2026-12-22T02:57:20.043943+00:00"
+ },
+ {
+  "id": "715e4ed639c6",
+  "cat": "anime",
+  "title": "Crunchyroll Confirms My Dress-Up Darling & 7 More Anime Releases for March 2027",
+  "link": "https://www.cbr.com/crunchyroll-march-2027-home-media-release-dates/",
+  "source": "CBR",
+  "published": "2026-12-22T01:25:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/my-dress-up-darling-season-2-is-coming-to-crunchyroll.jpg",
+  "excerpt": "2027 is almost here, and Crunchyroll already has several exciting home video releases planned for next March.",
+  "slug": "2026-12-22-crunchyroll-confirms-my-dress-up-darling-7-more-anime-releases-for-mar",
+  "summary": null
+ },
+ {
+  "id": "a3c7acb54864",
+  "cat": "anime",
+  "title": "5 New Reverse Isekai Anime Worth Watching",
+  "link": "https://www.cbr.com/new-reverse-isekai-anime-worth-watching/",
+  "source": "CBR",
+  "published": "2026-12-22T01:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/sasaki-and-peeps-look-at-a-phone-screen-in-the-sasaki-and-peeps-anime-series.png",
+  "excerpt": "Most isekai anime follow regular humans who find themselves transported to unfamiliar fantasy worlds. Reverse isekai explores what happens when magical creatures, legendary warriors and powerful sorcerers end up in modern society. Watching someone capable of defeating enormous monsters struggle with public transportation or finding…",
+  "slug": "2026-12-22-5-new-reverse-isekai-anime-worth-watching",
+  "summary": null
+ },
+ {
+  "id": "f4fdafd7ae83",
+  "cat": "anime",
+  "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+  "source": "Anime News Network",
+  "published": "2026-12-22T01:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg",
+  "excerpt": "Final volume ships on February 18",
+  "slug": "2026-12-22-madoka-kashihara-roku-tachibana-s-monthly-trilemma-manga-ends",
+  "summary": null
+ },
+ {
   "id": "c0f04779b614",
   "cat": "anime",
   "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Moves to No. 3 in 2nd Weekend",
@@ -9,8 +139,26 @@
   "image": "https://a.storyblok.com/f/178900/960x540/753049c897/the-apothecary-diaries-movie.png",
   "excerpt": "After debuting in second place last weekend , The Apothecary Diaries: The Late Lady's Treasure slipped one spot to No. 3 in its second weekend in Japan, according to box office tracker Kogyo Tsushinsha . The all-new movie in The Apothecary Diaries anime franchise grossed…",
   "slug": "2026-12-22-japan-box-office-the-apothecary-diaries-the-late-lady-s-treasure-moves",
-  "summary": null,
-  "tries": 1
+  "summary": "The new anime film The Apothecary Diaries: The Late Lady's Treasure dropped to the third position during its second weekend in theaters across Japan. Box office tracker Kogyo Tsushinsha reported this latest ranking following the movie's debut in second place last weekend.",
+  "tries": 1,
+  "headline": "The Apothecary Diaries Movie Ranks No. 3 in Japan Box Office",
+  "body": [
+   "The cinematic installment in the popular anime franchise continues its theatrical run in Japan. After launching in the second spot during its opening weekend, the feature slipped just one position to land at No. 3 in its second weekend, according to official data from box office tracker Kogyo Tsushinsha.",
+   "This new production marks an all-new theatrical entry for the growing franchise. Fans of the series have turned out to support the big-screen adaptation, keeping the title competitive within the Japanese box office rankings alongside other major cinematic releases.",
+   "As the theatrical run progresses, the film maintains a strong presence in theaters following its successful opening weekend debut. Further updates regarding total box office earnings and audience metrics will depend on its continued performance in the coming weeks."
+  ],
+  "points": [
+   "The movie ranked No. 3 in its second weekend.",
+   "It debuted in second place last weekend.",
+   "Box office tracker Kogyo Tsushinsha provided the data."
+  ],
+  "why": "This is important for anime fans tracking the commercial success of major franchise adaptations. It highlights the continued theatrical performance of a popular series in Japan.",
+  "tags": [
+   "Anime",
+   "Box Office",
+   "The Apothecary Diaries"
+  ],
+  "written": "2026-12-22T02:57:20.043943+00:00"
  },
  {
   "id": "a71eea19687e",
@@ -3172,6 +3320,18 @@
    "Models"
   ],
   "written": "2026-12-21T22:46:49.141698+00:00"
+ },
+ {
+  "id": "1c9692f31592",
+  "cat": "ai",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source": "OpenAI",
+  "published": "2026-12-21T00:00:00+00:00",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+  "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "slug": "2026-12-21-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
+  "summary": null
  },
  {
   "id": "a7de0e012d46",
