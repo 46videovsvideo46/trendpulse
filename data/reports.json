@@ -1,91 +1,91 @@
 {
  "2026-12-22": {
   "date": "2026-12-22",
-  "total": 10011396,
+  "total": 9926405,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 1040737,
+    "players": 1079575,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
     "uid": "10774764208",
     "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Webp/noFilter",
-    "change": 17
-   },
-   {
-    "name": "Steal An Egg",
-    "players": 599762,
-    "place": 107778070777162,
-    "genre": "Simulation",
-    "rating": 91,
-    "uid": "10563114921",
-    "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
-    "change": -6
+    "change": 26
    },
    {
     "name": "Brookhaven 🎁RP",
-    "players": 590191,
+    "players": 576128,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
     "uid": "1686885941",
     "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
-    "change": 2
+    "change": 0
+   },
+   {
+    "name": "Steal An Egg",
+    "players": 478116,
+    "place": 107778070777162,
+    "genre": "Simulation",
+    "rating": 91,
+    "uid": "10563114921",
+    "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
+    "change": 0
    },
    {
     "name": "Murder Mystery 2",
-    "players": 438434,
+    "players": 426808,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
     "uid": "66654135",
     "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/150/150/Image/Webp/noFilter",
-    "change": -23
-   },
-   {
-    "name": "Blox Fruits",
-    "players": 435203,
-    "place": 2753915549,
-    "genre": "RPG",
-    "rating": 92,
-    "uid": "994732206",
-    "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/150/150/Image/Webp/noFilter",
-    "change": 21
-   },
-   {
-    "name": "[✏️2D TUESDAY] Adopt Me!",
-    "players": 275563,
-    "place": 920587237,
-    "genre": "Roleplay & Avatar Sim",
-    "rating": 86,
-    "uid": "383310974",
-    "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/150/150/Image/Webp/noFilter",
-    "change": 1
+    "change": -32
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 259120,
+    "players": 420217,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
     "uid": "7326934954",
     "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Webp/noFilter",
-    "change": 10
+    "change": 91
+   },
+   {
+    "name": "Blox Fruits",
+    "players": 375107,
+    "place": 2753915549,
+    "genre": "RPG",
+    "rating": 92,
+    "uid": "994732206",
+    "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/150/150/Image/Webp/noFilter",
+    "change": 26
+   },
+   {
+    "name": "[DAY 22 🎁] Adopt Me!",
+    "players": 248817,
+    "place": 920587237,
+    "genre": "Roleplay & Avatar Sim",
+    "rating": 86,
+    "uid": "383310974",
+    "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/150/150/Image/Webp/noFilter",
+    "change": -3
    },
    {
     "name": "[🏆] RIVALS",
-    "players": 254776,
+    "players": 236670,
     "place": 17625359962,
     "genre": "Shooter",
     "rating": 94,
     "uid": "6035872082",
     "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Webp/noFilter",
-    "change": -1
+    "change": 3
    },
    {
     "name": "Snipe For Animals",
-    "players": 219371,
+    "players": 205963,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 95,
@@ -95,7 +95,7 @@
    },
    {
     "name": "Fisch🎄❄️[NORTHERN]",
-    "players": 181689,
+    "players": 171795,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -106,54 +106,54 @@
   ],
   "rising": [
    {
-    "name": "HELMETCAM [NEW MAPS + MOBILE]",
-    "players": 9932,
-    "place": 124079485347539,
-    "genre": "Shooter",
-    "rating": 92,
-    "uid": "10775238060",
-    "icon": "https://tr.rbxcdn.com/180DAY-35be0bbab0613487bdd6a5348e4abadb/150/150/Image/Webp/noFilter",
-    "change": 347
-   },
-   {
     "name": "[🎄] Grow a Garden 🌶️",
-    "players": 47593,
+    "players": 43198,
     "place": 126884695634066,
     "genre": "Simulation",
     "rating": 90,
     "uid": "7436755782",
     "icon": "https://tr.rbxcdn.com/180DAY-66d56c9c5e7dcd977e180fea3974781d/150/150/Image/Webp/noFilter",
-    "change": 95
+    "change": 96
+   },
+   {
+    "name": "99 Nights in the Forest 🔦",
+    "players": 420217,
+    "place": 79546208627805,
+    "genre": "Survival",
+    "rating": 91,
+    "uid": "7326934954",
+    "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Webp/noFilter",
+    "change": 91
+   },
+   {
+    "name": "Retro Tower Defense",
+    "players": 2586,
+    "place": 98936097545088,
+    "genre": "Strategy",
+    "rating": 92,
+    "uid": "7738524573",
+    "icon": "https://tr.rbxcdn.com/180DAY-8bdb63a24c5b2d236cb7ac4dcca771a7/150/150/Image/Webp/noFilter",
+    "change": 89
    },
    {
     "name": "Crash Down a Hill ⛰️",
-    "players": 47658,
+    "players": 49201,
     "place": 117141287453995,
     "genre": "Simulation",
-    "rating": 75,
+    "rating": 76,
     "uid": "10778937218",
     "icon": "https://tr.rbxcdn.com/180DAY-27fdcda48b45df7f48e68dd6c03a702d/150/150/Image/Webp/noFilter",
-    "change": 77
-   },
-   {
-    "name": "THE BLEAK",
-    "players": 55844,
-    "place": 127962920034579,
-    "genre": "Survival",
-    "rating": 92,
-    "uid": "10781882949",
-    "icon": "https://tr.rbxcdn.com/180DAY-540072d3b786e1715d3477a131bebd5d/150/150/Image/Webp/noFilter",
-    "change": 71
+    "change": 82
    },
    {
     "name": "Giftsplosion",
-    "players": 17268,
+    "players": 13928,
     "place": 132335197074703,
     "genre": "Entertainment",
     "rating": 72,
     "uid": "10787667405",
     "icon": "https://tr.rbxcdn.com/180DAY-a5bffb6d89bbd35ad32e51769e2d40e2/150/150/Image/Webp/noFilter",
-    "change": 70
+    "change": 71
    }
   ],
   "models": [
@@ -162,7 +162,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2335,
+    "likes": 2354,
     "downloads": 29753,
     "created": "2026-12-16",
     "license": "other",
@@ -184,11 +184,32 @@
     "new": true
    },
    {
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "org": "meta-models",
+    "name": "Muse-Glimmer-1.5-30B",
+    "task": "image text to text",
+    "likes": 1440,
+    "downloads": 36579,
+    "created": "2026-12-10",
+    "license": "apache-2.0",
+    "library": "transformers",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "muse_glimmer",
+     "image-text-to-text",
+     "conversational",
+     "eval-results",
+     "endpoints_compatible"
+    ],
+    "new": true
+   },
+   {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4647,
+    "likes": 4659,
     "downloads": 152991,
     "created": "2026-12-12",
     "license": "mit",
@@ -208,32 +229,11 @@
     "new": true
    },
    {
-    "id": "meta-models/Muse-Glimmer-1.5-30B",
-    "org": "meta-models",
-    "name": "Muse-Glimmer-1.5-30B",
-    "task": "image text to text",
-    "likes": 1435,
-    "downloads": 36579,
-    "created": "2026-12-10",
-    "license": "apache-2.0",
-    "library": "transformers",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "muse_glimmer",
-     "image-text-to-text",
-     "conversational",
-     "eval-results",
-     "endpoints_compatible"
-    ],
-    "new": true
-   },
-   {
     "id": "Qwen/Qwen4-35B-A3B",
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 11221,
+    "likes": 11238,
     "downloads": 475674,
     "created": "2026-12-03",
     "license": "apache-2.0",
@@ -253,7 +253,7 @@
     "org": "nvidia",
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "task": "text generation",
-    "likes": 806,
+    "likes": 812,
     "downloads": 11344,
     "created": "2026-12-18",
     "license": "other",
@@ -279,7 +279,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Flash-422B-A24B-Preview",
     "task": "image text to text",
-    "likes": 844,
+    "likes": 847,
     "downloads": 7771,
     "created": "2026-12-16",
     "license": "other",
@@ -305,7 +305,7 @@
     "org": "apple",
     "name": "FLiTo",
     "task": "image to 3d",
-    "likes": 819,
+    "likes": 823,
     "downloads": 68196,
     "created": "2026-12-14",
     "license": "apple-amlr",
@@ -324,7 +324,7 @@
     "org": "LoyalAI",
     "name": "loyal-6gb",
     "task": "text generation",
-    "likes": 789,
+    "likes": 795,
     "downloads": 340642,
     "created": "2026-12-16",
     "license": "apache-2.0",
@@ -346,7 +346,7 @@
     "org": "unsloth",
     "name": "Muse-Glimmer-1.5-30B-GGUF",
     "task": "image text to text",
-    "likes": 694,
+    "likes": 696,
     "downloads": 2018639,
     "created": "2026-12-18",
     "license": "apache-2.0",
@@ -368,7 +368,7 @@
     "org": "AtomicChat",
     "name": "Qwen4-35B-A3B-Uncensored-GGUF",
     "task": "image text to text",
-    "likes": 4684,
+    "likes": 4698,
     "downloads": 17052958,
     "created": "2026-12-04",
     "license": "apache-2.0",
@@ -393,7 +393,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2335,
+    "likes": 2354,
     "downloads": 29753,
     "created": "2026-12-16",
     "license": "other",
@@ -415,11 +415,32 @@
     "new": true
    },
    {
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "org": "meta-models",
+    "name": "Muse-Glimmer-1.5-30B",
+    "task": "image text to text",
+    "likes": 1440,
+    "downloads": 36579,
+    "created": "2026-12-10",
+    "license": "apache-2.0",
+    "library": "transformers",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "muse_glimmer",
+     "image-text-to-text",
+     "conversational",
+     "eval-results",
+     "endpoints_compatible"
+    ],
+    "new": true
+   },
+   {
     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 4647,
+    "likes": 4659,
     "downloads": 152991,
     "created": "2026-12-12",
     "license": "mit",
@@ -439,32 +460,11 @@
     "new": true
    },
    {
-    "id": "meta-models/Muse-Glimmer-1.5-30B",
-    "org": "meta-models",
-    "name": "Muse-Glimmer-1.5-30B",
-    "task": "image text to text",
-    "likes": 1435,
-    "downloads": 36579,
-    "created": "2026-12-10",
-    "license": "apache-2.0",
-    "library": "transformers",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "muse_glimmer",
-     "image-text-to-text",
-     "conversational",
-     "eval-results",
-     "endpoints_compatible"
-    ],
-    "new": true
-   },
-   {
     "id": "Qwen/Qwen4-35B-A3B",
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 11221,
+    "likes": 11238,
     "downloads": 475674,
     "created": "2026-12-03",
     "license": "apache-2.0",
@@ -484,7 +484,7 @@
     "org": "nvidia",
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "task": "text generation",
-    "likes": 806,
+    "likes": 812,
     "downloads": 11344,
     "created": "2026-12-18",
     "license": "other",
@@ -506,7 +506,7 @@
     "new": true
    }
   ],
-  "updated": "2026-12-22T16:57:03.289756+00:00"
+  "updated": "2026-12-22T18:57:40.215248+00:00"
  },
  "2026-12-21": {
   "date": "2026-12-21",
