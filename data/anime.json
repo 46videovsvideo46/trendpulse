@@ -84,7 +84,7 @@
    "next_ep": 173,
    "next_at": 1798423200,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "214593": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -127,7 +127,7 @@
    "next_ep": 24,
    "next_at": 1798124400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "218532": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -201,7 +201,7 @@
    "score": null,
    "popularity": 505,
    "favourites": 5,
-   "trending": 1,
+   "trending": 0,
    "genres": [
     "Comedy",
     "Romance"
@@ -212,7 +212,7 @@
    "next_ep": 12,
    "next_at": 1798448400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "207191": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -244,7 +244,7 @@
    "score": 78,
    "popularity": 42678,
    "favourites": 862,
-   "trending": 173,
+   "trending": 138,
    "genres": [
     "Fantasy",
     "Romance"
@@ -255,7 +255,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "209219": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -287,7 +287,7 @@
    "score": 65,
    "popularity": 28558,
    "favourites": 324,
-   "trending": 127,
+   "trending": 123,
    "genres": [
     "Action",
     "Adventure",
@@ -302,7 +302,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "204011": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -334,7 +334,7 @@
    "score": 69,
    "popularity": 27756,
    "favourites": 381,
-   "trending": 64,
+   "trending": 49,
    "genres": [
     "Action",
     "Adventure",
@@ -346,7 +346,7 @@
    "next_ep": 10,
    "next_at": 1798466400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "160803": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -378,7 +378,7 @@
    "score": 65,
    "popularity": 8492,
    "favourites": 88,
-   "trending": 8,
+   "trending": 15,
    "genres": [
     "Action",
     "Fantasy",
@@ -391,7 +391,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213188": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -435,7 +435,7 @@
    "next_ep": 30,
    "next_at": 1798509600,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "206949": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -467,7 +467,7 @@
    "score": 73,
    "popularity": 38379,
    "favourites": 575,
-   "trending": 30,
+   "trending": 154,
    "genres": [
     "Action",
     "Fantasy"
@@ -478,7 +478,7 @@
    "next_ep": 13,
    "next_at": 1798547100,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "209502": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -510,7 +510,7 @@
    "score": 65,
    "popularity": 27810,
    "favourites": 335,
-   "trending": 18,
+   "trending": 74,
    "genres": [
     "Comedy",
     "Romance"
@@ -521,7 +521,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "204656": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -535,7 +535,9 @@
      65
     ]
    },
-   "aired": {},
+   "aired": {
+    "51": 1797945900
+   },
    "slug": "mofusand-204656",
    "title": "mofusand",
    "romaji": "mofusand",
@@ -551,17 +553,17 @@
    "score": 65,
    "popularity": 990,
    "favourites": 26,
-   "trending": 0,
+   "trending": 1,
    "genres": [
     "Slice of Life"
    ],
    "site_url": "https://anilist.co/anime/204656",
    "studio": "Monster's Egg",
    "start": "2025-12-22",
-   "next_ep": 51,
-   "next_at": 1797945900,
+   "next_ep": 52,
+   "next_at": 1798550700,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "200294": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -575,7 +577,9 @@
      65
     ]
    },
-   "aired": {},
+   "aired": {
+    "12": 1797948000
+   },
    "slug": "super-psychic-policeman-chojo-200294",
    "title": "Super Psychic Policeman Chojo",
    "romaji": "Choujun! Choujou Senpai",
@@ -583,7 +587,7 @@
    "color": "",
    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200294-PPEwId1xfGNO.jpg",
    "format": "TV",
-   "status": "Releasing",
+   "status": "Finished",
    "episodes": 12,
    "duration": 24,
    "season": "Fall",
@@ -591,7 +595,7 @@
    "score": 65,
    "popularity": 8726,
    "favourites": 93,
-   "trending": 3,
+   "trending": 5,
    "genres": [
     "Comedy",
     "Slice of Life"
@@ -599,10 +603,10 @@
    "site_url": "https://anilist.co/anime/200294",
    "studio": "Arvo Animation",
    "start": "2026-10-06",
-   "next_ep": 12,
-   "next_at": 1797948000,
+   "next_ep": null,
+   "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "198727": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -616,7 +620,9 @@
      79
     ]
    },
-   "aired": {},
+   "aired": {
+    "11": 1797948000
+   },
    "slug": "chitose-is-in-the-ramune-bottle-2nd-cour-198727",
    "title": "Chitose Is in the Ramune Bottle 2nd Cour",
    "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -624,7 +630,7 @@
    "color": "#bbe4f1",
    "banner": "",
    "format": "TV",
-   "status": "Releasing",
+   "status": "Finished",
    "episodes": 11,
    "duration": 24,
    "season": "Fall",
@@ -640,10 +646,10 @@
    "site_url": "https://anilist.co/anime/198727",
    "studio": "feel.",
    "start": "2026-10-13",
-   "next_ep": 11,
-   "next_at": 1797948000,
+   "next_ep": null,
+   "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "187990": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -657,7 +663,9 @@
      52
     ]
    },
-   "aired": {},
+   "aired": {
+    "11": 1797948000
+   },
    "slug": "battle-spirits-re-zekkai-no-ku-187990",
    "title": "Battle Spirits [Re] Zekkai No Ku",
    "romaji": "Battle Spirits [Re] Zekkai no Kuu",
@@ -681,10 +689,10 @@
    "site_url": "https://anilist.co/anime/187990",
    "studio": "Bandai Namco Pictures",
    "start": "2026-10-06",
-   "next_ep": 11,
-   "next_at": 1797948000,
+   "next_ep": 12,
+   "next_at": 1798552800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "187316": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -698,7 +706,9 @@
      57
     ]
    },
-   "aired": {},
+   "aired": {
+    "12": 1797949800
+   },
    "slug": "suikoden-187316",
    "title": "Suikoden",
    "romaji": "Gensou Suikoden",
@@ -714,7 +724,7 @@
    "score": 57,
    "popularity": 8732,
    "favourites": 97,
-   "trending": 2,
+   "trending": 3,
    "genres": [
     "Action",
     "Adventure",
@@ -723,10 +733,10 @@
    "site_url": "https://anilist.co/anime/187316",
    "studio": "KONAMI animation",
    "start": "2026-10-03",
-   "next_ep": 12,
-   "next_at": 1797949800,
+   "next_ep": 13,
+   "next_at": 1798554600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "207329": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -756,7 +766,7 @@
    "score": 73,
    "popularity": 64569,
    "favourites": 1053,
-   "trending": 62,
+   "trending": 46,
    "genres": [
     "Adventure",
     "Comedy",
@@ -769,7 +779,7 @@
    "next_ep": 12,
    "next_at": 1797951600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "179876": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -810,7 +820,7 @@
    "next_ep": 11,
    "next_at": 1797957900,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "218008": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -851,7 +861,7 @@
    "next_ep": 20,
    "next_at": 1797977160,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "199409": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -881,7 +891,7 @@
    "score": 71,
    "popularity": 871,
    "favourites": 31,
-   "trending": 1,
+   "trending": 3,
    "genres": [
     "Action",
     "Comedy",
@@ -893,7 +903,7 @@
    "next_ep": 25,
    "next_at": 1797991200,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "214974": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -934,7 +944,7 @@
    "next_ep": 27,
    "next_at": 1797991200,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "152677": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -964,7 +974,7 @@
    "score": 69,
    "popularity": 28982,
    "favourites": 407,
-   "trending": 6,
+   "trending": 7,
    "genres": [
     "Comedy",
     "Drama",
@@ -978,7 +988,7 @@
    "next_ep": 12,
    "next_at": 1798029000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "217282": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1018,7 +1028,7 @@
    "next_ep": 10,
    "next_at": 1798030440,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "211778": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1048,7 +1058,7 @@
    "score": 71,
    "popularity": 28192,
    "favourites": 345,
-   "trending": 13,
+   "trending": 18,
    "genres": [
     "Action",
     "Comedy",
@@ -1060,7 +1070,7 @@
    "next_ep": 12,
    "next_at": 1798030800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "176314": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1090,7 +1100,7 @@
    "score": 70,
    "popularity": 18198,
    "favourites": 239,
-   "trending": 15,
+   "trending": 5,
    "genres": [
     "Comedy",
     "Fantasy",
@@ -1102,7 +1112,7 @@
    "next_ep": 12,
    "next_at": 1798030800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "199068": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1132,7 +1142,7 @@
    "score": 59,
    "popularity": 1774,
    "favourites": 22,
-   "trending": 0,
+   "trending": 2,
    "genres": [
     "Action",
     "Comedy",
@@ -1144,7 +1154,7 @@
    "next_ep": 13,
    "next_at": 1798038000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213068": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1185,7 +1195,7 @@
    "next_ep": 12,
    "next_at": 1798039800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "172192": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1215,7 +1225,7 @@
    "score": 69,
    "popularity": 40453,
    "favourites": 550,
-   "trending": 21,
+   "trending": 18,
    "genres": [
     "Action",
     "Adventure",
@@ -1227,7 +1237,7 @@
    "next_ep": 12,
    "next_at": 1798040700,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "122510": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1269,7 +1279,7 @@
    "next_ep": 5,
    "next_at": 1798077600,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "206283": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1312,7 +1322,7 @@
    "next_ep": 2,
    "next_at": 1798081200,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "217624": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1353,7 +1363,7 @@
    "next_ep": 13,
    "next_at": 1798104600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "188034": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1393,7 +1403,7 @@
    "next_ep": 12,
    "next_at": 1798122600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213805": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1423,7 +1433,7 @@
    "score": 84,
    "popularity": 48147,
    "favourites": 1245,
-   "trending": 45,
+   "trending": 44,
    "genres": [
     "Comedy",
     "Drama",
@@ -1436,7 +1446,7 @@
    "next_ep": 13,
    "next_at": 1798124160,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "199594": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1466,7 +1476,7 @@
    "score": 61,
    "popularity": 4930,
    "favourites": 36,
-   "trending": 5,
+   "trending": 3,
    "genres": [
     "Slice of Life"
    ],
@@ -1476,7 +1486,7 @@
    "next_ep": 12,
    "next_at": 1798124400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "180136": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1506,7 +1516,7 @@
    "score": 68,
    "popularity": 83700,
    "favourites": 1655,
-   "trending": 54,
+   "trending": 50,
    "genres": [
     "Action",
     "Fantasy"
@@ -1517,7 +1527,7 @@
    "next_ep": 26,
    "next_at": 1798125960,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "212503": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1547,7 +1557,7 @@
    "score": 65,
    "popularity": 27370,
    "favourites": 349,
-   "trending": 11,
+   "trending": 15,
    "genres": [
     "Action",
     "Adventure",
@@ -1559,7 +1569,7 @@
    "next_ep": 12,
    "next_at": 1798133280,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "202846": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1600,7 +1610,7 @@
    "next_ep": 3,
    "next_at": 1798167600,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "194207": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1630,7 +1640,7 @@
    "score": 52,
    "popularity": 646,
    "favourites": 5,
-   "trending": 1,
+   "trending": 0,
    "genres": [
     "Comedy"
    ],
@@ -1640,7 +1650,7 @@
    "next_ep": 13,
    "next_at": 1798191600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "165159": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1670,7 +1680,7 @@
    "score": 65,
    "popularity": 5134,
    "favourites": 142,
-   "trending": 3,
+   "trending": 0,
    "genres": [
     "Action",
     "Adventure",
@@ -1682,7 +1692,7 @@
    "next_ep": 146,
    "next_at": 1798192800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "203275": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1712,7 +1722,7 @@
    "score": 52,
    "popularity": 15739,
    "favourites": 148,
-   "trending": 10,
+   "trending": 11,
    "genres": [
     "Action",
     "Adventure",
@@ -1724,7 +1734,7 @@
    "next_ep": 9,
    "next_at": 1798200000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "186742": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1754,7 +1764,7 @@
    "score": 66,
    "popularity": 20290,
    "favourites": 224,
-   "trending": 6,
+   "trending": 13,
    "genres": [
     "Action",
     "Sci-Fi"
@@ -1765,7 +1775,7 @@
    "next_ep": 11,
    "next_at": 1798205400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "205909": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1795,7 +1805,7 @@
    "score": 77,
    "popularity": 71484,
    "favourites": 1731,
-   "trending": 54,
+   "trending": 58,
    "genres": [
     "Drama",
     "Romance"
@@ -1806,7 +1816,7 @@
    "next_ep": 12,
    "next_at": 1798209000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "178083": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1836,7 +1846,7 @@
    "score": 78,
    "popularity": 44430,
    "favourites": 824,
-   "trending": 33,
+   "trending": 31,
    "genres": [
     "Action",
     "Drama",
@@ -1849,7 +1859,7 @@
    "next_ep": 13,
    "next_at": 1798215780,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "214703": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1890,7 +1900,7 @@
    "next_ep": 14,
    "next_at": 1798239600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "183231": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1920,7 +1930,7 @@
    "score": 65,
    "popularity": 1897,
    "favourites": 30,
-   "trending": 1,
+   "trending": 2,
    "genres": [
     "Fantasy",
     "Slice of Life"
@@ -1931,7 +1941,7 @@
    "next_ep": 38,
    "next_at": 1798244760,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "214260": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -1973,7 +1983,7 @@
    "next_ep": 26,
    "next_at": 1798246800,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "137683": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2003,7 +2013,7 @@
    "score": 78,
    "popularity": 3221,
    "favourites": 219,
-   "trending": 0,
+   "trending": 2,
    "genres": [
     "Action",
     "Adventure",
@@ -2016,7 +2026,7 @@
    "next_ep": 185,
    "next_at": 1798250400,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "202851": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2046,7 +2056,7 @@
    "score": 76,
    "popularity": 663,
    "favourites": 49,
-   "trending": 0,
+   "trending": 1,
    "genres": [
     "Action",
     "Adventure",
@@ -2058,7 +2068,7 @@
    "next_ep": 30,
    "next_at": 1798254000,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "966": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2088,7 +2098,7 @@
    "score": 78,
    "popularity": 20668,
    "favourites": 1037,
-   "trending": 2,
+   "trending": 1,
    "genres": [
     "Comedy",
     "Ecchi",
@@ -2100,7 +2110,7 @@
    "next_ep": 1367,
    "next_at": 1798270200,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "8687": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2130,7 +2140,7 @@
    "score": 77,
    "popularity": 8239,
    "favourites": 391,
-   "trending": 0,
+   "trending": 1,
    "genres": [
     "Adventure",
     "Comedy",
@@ -2142,7 +2152,7 @@
    "next_ep": 947,
    "next_at": 1798272000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "195571": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2172,7 +2182,7 @@
    "score": 67,
    "popularity": 21559,
    "favourites": 285,
-   "trending": 11,
+   "trending": 8,
    "genres": [
     "Action",
     "Drama",
@@ -2184,7 +2194,7 @@
    "next_ep": 12,
    "next_at": 1798273800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "235": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2214,7 +2224,7 @@
    "score": 82,
    "popularity": 82566,
    "favourites": 6067,
-   "trending": 17,
+   "trending": 22,
    "genres": [
     "Adventure",
     "Comedy",
@@ -2227,7 +2237,7 @@
    "next_ep": 1225,
    "next_at": 1798275600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "212799": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2257,7 +2267,7 @@
    "score": 71,
    "popularity": 8871,
    "favourites": 76,
-   "trending": 4,
+   "trending": 11,
    "genres": [
     "Drama",
     "Fantasy",
@@ -2269,7 +2279,7 @@
    "next_ep": 12,
    "next_at": 1798277100,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "205907": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2299,7 +2309,7 @@
    "score": null,
    "popularity": 966,
    "favourites": 13,
-   "trending": 4,
+   "trending": 2,
    "genres": [
     "Adventure",
     "Drama",
@@ -2313,7 +2323,7 @@
    "next_ep": 6,
    "next_at": 1798279200,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "195604": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2343,7 +2353,7 @@
    "score": 88,
    "popularity": 122914,
    "favourites": 4487,
-   "trending": 127,
+   "trending": 131,
    "genres": [
     "Action",
     "Fantasy"
@@ -2354,7 +2364,7 @@
    "next_ep": 13,
    "next_at": 1798293600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "199007": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2384,7 +2394,7 @@
    "score": 58,
    "popularity": 13814,
    "favourites": 123,
-   "trending": 14,
+   "trending": 10,
    "genres": [
     "Action",
     "Comedy",
@@ -2398,7 +2408,7 @@
    "next_ep": 12,
    "next_at": 1798295400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "203473": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2428,7 +2438,7 @@
    "score": 52,
    "popularity": 8420,
    "favourites": 69,
-   "trending": 4,
+   "trending": 5,
    "genres": [
     "Horror",
     "Mystery",
@@ -2440,7 +2450,7 @@
    "next_ep": 12,
    "next_at": 1798296300,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "191656": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2470,7 +2480,7 @@
    "score": 75,
    "popularity": 67543,
    "favourites": 1340,
-   "trending": 73,
+   "trending": 80,
    "genres": [
     "Comedy",
     "Ecchi",
@@ -2482,7 +2492,7 @@
    "next_ep": 12,
    "next_at": 1798299000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "204269": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2522,7 +2532,7 @@
    "next_ep": 38,
    "next_at": 1798322400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213298": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2560,7 +2570,7 @@
    "next_ep": 13,
    "next_at": 1798322400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "185646": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2600,7 +2610,7 @@
    "next_ep": 90,
    "next_at": 1798326000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "202957": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2641,7 +2651,7 @@
    "next_ep": 47,
    "next_at": 1798327800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "216860": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2681,7 +2691,7 @@
    "next_ep": 13,
    "next_at": 1798330560,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "206523": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2721,7 +2731,7 @@
    "next_ep": 39,
    "next_at": 1798331400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "155723": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2751,7 +2761,7 @@
    "score": 69,
    "popularity": 630,
    "favourites": 48,
-   "trending": 1,
+   "trending": 0,
    "genres": [
     "Action",
     "Fantasy"
@@ -2762,7 +2772,7 @@
    "next_ep": 437,
    "next_at": 1798336800,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213356": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2792,7 +2802,7 @@
    "score": 77,
    "popularity": 710,
    "favourites": 37,
-   "trending": 1,
+   "trending": 4,
    "genres": [
     "Action",
     "Adventure",
@@ -2804,7 +2814,7 @@
    "next_ep": 28,
    "next_at": 1798336800,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "206215": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2834,7 +2844,7 @@
    "score": null,
    "popularity": 372,
    "favourites": 18,
-   "trending": 0,
+   "trending": 1,
    "genres": [
     "Action",
     "Adventure",
@@ -2846,7 +2856,7 @@
    "next_ep": 7,
    "next_at": 1798336800,
    "country": "CN",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "189123": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2876,7 +2886,7 @@
    "score": 83,
    "popularity": 59190,
    "favourites": 1253,
-   "trending": 61,
+   "trending": 62,
    "genres": [
     "Romance",
     "Slice of Life",
@@ -2888,7 +2898,7 @@
    "next_ep": 12,
    "next_at": 1798356600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213657": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2918,7 +2928,7 @@
    "score": 73,
    "popularity": 12378,
    "favourites": 150,
-   "trending": 15,
+   "trending": 10,
    "genres": [
     "Action",
     "Comedy",
@@ -2930,7 +2940,7 @@
    "next_ep": 12,
    "next_at": 1798358400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213658": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -2960,7 +2970,7 @@
    "score": 83,
    "popularity": 5579,
    "favourites": 84,
-   "trending": 11,
+   "trending": 8,
    "genres": [
     "Sports"
    ],
@@ -2970,7 +2980,7 @@
    "next_ep": 12,
    "next_at": 1798360200,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "118123": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3012,7 +3022,7 @@
    "next_ep": 398,
    "next_at": 1798362000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "219548": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3042,7 +3052,7 @@
    "score": null,
    "popularity": 8630,
    "favourites": 44,
-   "trending": 2,
+   "trending": 4,
    "genres": [
     "Action",
     "Comedy",
@@ -3056,7 +3066,7 @@
    "next_ep": 1,
    "next_at": 1798362000,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "2406": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3097,7 +3107,7 @@
    "next_ep": 2864,
    "next_at": 1798363800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "215835": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3127,7 +3137,7 @@
    "score": 71,
    "popularity": 3439,
    "favourites": 34,
-   "trending": 1,
+   "trending": 4,
    "genres": [
     "Comedy",
     "Slice of Life"
@@ -3138,7 +3148,7 @@
    "next_ep": 13,
    "next_at": 1798372800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "186541": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3168,7 +3178,7 @@
    "score": 68,
    "popularity": 37434,
    "favourites": 523,
-   "trending": 70,
+   "trending": 74,
    "genres": [
     "Action",
     "Comedy",
@@ -3183,7 +3193,7 @@
    "next_ep": 13,
    "next_at": 1798374600,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "206814": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3213,7 +3223,7 @@
    "score": 80,
    "popularity": 35673,
    "favourites": 936,
-   "trending": 35,
+   "trending": 47,
    "genres": [
     "Action",
     "Adventure",
@@ -3225,7 +3235,7 @@
    "next_ep": 12,
    "next_at": 1798380900,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "205896": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3255,7 +3265,7 @@
    "score": 65,
    "popularity": 31745,
    "favourites": 314,
-   "trending": 64,
+   "trending": 62,
    "genres": [
     "Adventure",
     "Fantasy"
@@ -3266,7 +3276,7 @@
    "next_ep": 12,
    "next_at": 1798381800,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "199426": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3296,7 +3306,7 @@
    "score": 62,
    "popularity": 4340,
    "favourites": 43,
-   "trending": 4,
+   "trending": 6,
    "genres": [
     "Action",
     "Drama"
@@ -3307,7 +3317,7 @@
    "next_ep": 13,
    "next_at": 1798382700,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "21": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3337,7 +3347,7 @@
    "score": 87,
    "popularity": 779440,
    "favourites": 112736,
-   "trending": 130,
+   "trending": 158,
    "genres": [
     "Action",
     "Adventure",
@@ -3351,7 +3361,7 @@
    "next_ep": 1181,
    "next_at": 1798985760,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "195516": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3381,7 +3391,7 @@
    "score": 84,
    "popularity": 127047,
    "favourites": 3851,
-   "trending": 116,
+   "trending": 123,
    "genres": [
     "Drama",
     "Mystery"
@@ -3392,7 +3402,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "212888": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3422,7 +3432,7 @@
    "score": 80,
    "popularity": 95879,
    "favourites": 2530,
-   "trending": 84,
+   "trending": 82,
    "genres": [
     "Action",
     "Adventure",
@@ -3435,7 +3445,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "191788": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3465,7 +3475,7 @@
    "score": 84,
    "popularity": 31864,
    "favourites": 661,
-   "trending": 50,
+   "trending": 56,
    "genres": [
     "Sports"
    ],
@@ -3475,7 +3485,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "202250": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3505,7 +3515,7 @@
    "score": 63,
    "popularity": 33987,
    "favourites": 409,
-   "trending": 74,
+   "trending": 77,
    "genres": [
     "Action",
     "Adventure",
@@ -3517,7 +3527,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "221347": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3547,7 +3557,7 @@
    "score": null,
    "popularity": 12312,
    "favourites": 63,
-   "trending": 39,
+   "trending": 34,
    "genres": [
     "Adventure",
     "Sci-Fi",
@@ -3559,7 +3569,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "97940": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3589,7 +3599,7 @@
    "score": 79,
    "popularity": 615563,
    "favourites": 32749,
-   "trending": 70,
+   "trending": 78,
    "genres": [
     "Action",
     "Adventure",
@@ -3602,7 +3612,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "213457": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3632,7 +3642,7 @@
    "score": 82,
    "popularity": 63216,
    "favourites": 1461,
-   "trending": 55,
+   "trending": 66,
    "genres": [
     "Drama",
     "Psychological",
@@ -3645,7 +3655,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "208025": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3675,7 +3685,7 @@
    "score": 66,
    "popularity": 36974,
    "favourites": 724,
-   "trending": 34,
+   "trending": 35,
    "genres": [
     "Comedy",
     "Ecchi",
@@ -3688,7 +3698,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "1735": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3718,7 +3728,7 @@
    "score": 83,
    "popularity": 630929,
    "favourites": 46547,
-   "trending": 44,
+   "trending": 47,
    "genres": [
     "Action",
     "Adventure",
@@ -3733,7 +3743,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "200455": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3775,7 +3785,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "269": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3805,7 +3815,7 @@
    "score": 79,
    "popularity": 545763,
    "favourites": 34660,
-   "trending": 56,
+   "trending": 54,
    "genres": [
     "Action",
     "Adventure",
@@ -3817,7 +3827,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "169581": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3847,7 +3857,7 @@
    "score": 71,
    "popularity": 32890,
    "favourites": 554,
-   "trending": 42,
+   "trending": 44,
    "genres": [
     "Action",
     "Adventure",
@@ -3861,7 +3871,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "180894": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3891,7 +3901,7 @@
    "score": 75,
    "popularity": 25631,
    "favourites": 378,
-   "trending": 24,
+   "trending": 27,
    "genres": [
     "Adventure",
     "Drama",
@@ -3903,7 +3913,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "221348": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3933,7 +3943,7 @@
    "score": null,
    "popularity": 8053,
    "favourites": 33,
-   "trending": 23,
+   "trending": 22,
    "genres": [
     "Action",
     "Comedy",
@@ -3946,7 +3956,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "11061": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -3976,7 +3986,7 @@
    "score": 89,
    "popularity": 867918,
    "favourites": 95380,
-   "trending": 34,
+   "trending": 38,
    "genres": [
     "Action",
     "Adventure",
@@ -3988,7 +3998,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "159042": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4018,7 +4028,7 @@
    "score": 75,
    "popularity": 61477,
    "favourites": 1175,
-   "trending": 38,
+   "trending": 27,
    "genres": [
     "Action",
     "Adventure",
@@ -4030,7 +4040,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "185756": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4060,7 +4070,7 @@
    "score": 71,
    "popularity": 35587,
    "favourites": 507,
-   "trending": 22,
+   "trending": 28,
    "genres": [
     "Adventure",
     "Fantasy"
@@ -4071,7 +4081,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "187402": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4101,7 +4111,7 @@
    "score": 70,
    "popularity": 23857,
    "favourites": 328,
-   "trending": 43,
+   "trending": 25,
    "genres": [
     "Action",
     "Adventure",
@@ -4113,7 +4123,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "209872": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4143,7 +4153,7 @@
    "score": 79,
    "popularity": 20789,
    "favourites": 324,
-   "trending": 30,
+   "trending": 25,
    "genres": [
     "Action",
     "Comedy",
@@ -4155,7 +4165,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "20": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4165,7 +4175,7 @@
      80
     ],
     "2026-12-22": [
-     750504,
+     750740,
      80
     ]
    },
@@ -4183,9 +4193,9 @@
    "season": "Fall",
    "year": 2002,
    "score": 80,
-   "popularity": 750504,
+   "popularity": 750740,
    "favourites": 43990,
-   "trending": 19,
+   "trending": 24,
    "genres": [
     "Action",
     "Adventure",
@@ -4200,7 +4210,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T10:52:47.720409+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "176301": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4230,7 +4240,7 @@
    "score": 88,
    "popularity": 225180,
    "favourites": 11896,
-   "trending": 22,
+   "trending": 30,
    "genres": [
     "Drama",
     "Mystery"
@@ -4241,7 +4251,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "209499": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4390,7 +4400,7 @@
    "score": 87,
    "popularity": 355191,
    "favourites": 29613,
-   "trending": 22,
+   "trending": 27,
    "genres": [
     "Drama",
     "Mystery"
@@ -4401,7 +4411,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "204650": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4431,7 +4441,7 @@
    "score": 72,
    "popularity": 25827,
    "favourites": 410,
-   "trending": 22,
+   "trending": 27,
    "genres": [
     "Action",
     "Mystery",
@@ -4443,7 +4453,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "1535": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4516,7 +4526,7 @@
    "score": 82,
    "popularity": 137735,
    "favourites": 5190,
-   "trending": 30,
+   "trending": 22,
    "genres": [
     "Action",
     "Drama",
@@ -4528,7 +4538,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "16498": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4558,7 +4568,7 @@
    "score": 85,
    "popularity": 1092744,
    "favourites": 86201,
-   "trending": 25,
+   "trending": 32,
    "genres": [
     "Action",
     "Drama",
@@ -4571,7 +4581,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "154587": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4643,7 +4653,7 @@
    "score": 83,
    "popularity": 153351,
    "favourites": 5860,
-   "trending": 23,
+   "trending": 22,
    "genres": [
     "Action",
     "Adventure",
@@ -4656,7 +4666,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "21355": {
    "first_seen": "2026-12-21T17:44:36.530737+00:00",
@@ -4778,7 +4788,7 @@
    "score": null,
    "popularity": 152,
    "favourites": 1,
-   "trending": 1,
+   "trending": 0,
    "genres": [
     "Comedy"
    ],
@@ -4788,7 +4798,7 @@
    "next_ep": 13,
    "next_at": 1798322400,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "210482": {
    "first_seen": "2026-12-21T18:14:33.726921+00:00",
@@ -4967,7 +4977,7 @@
      90
     ],
     "2026-12-22": [
-     752946,
+     753180,
      90
     ]
    },
@@ -4985,9 +4995,9 @@
    "season": "Spring",
    "year": 2009,
    "score": 90,
-   "popularity": 752946,
+   "popularity": 753180,
    "favourites": 72087,
-   "trending": 29,
+   "trending": 22,
    "genres": [
     "Action",
     "Adventure",
@@ -5000,7 +5010,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T10:52:47.720409+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "186497": {
    "first_seen": "2026-12-21T19:19:15.235812+00:00",
@@ -5030,7 +5040,7 @@
    "score": 83,
    "popularity": 97811,
    "favourites": 4271,
-   "trending": 24,
+   "trending": 25,
    "genres": [
     "Comedy",
     "Drama",
@@ -5043,7 +5053,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "19": {
    "first_seen": "2026-12-21T19:19:15.235812+00:00",
@@ -5140,7 +5150,7 @@
      72
     ],
     "2026-12-22": [
-     391258,
+     391390,
      72
     ]
    },
@@ -5158,9 +5168,9 @@
    "season": "Fall",
    "year": 2009,
    "score": 72,
-   "popularity": 391258,
+   "popularity": 391390,
    "favourites": 15068,
-   "trending": 20,
+   "trending": 23,
    "genres": [
     "Action",
     "Adventure",
@@ -5173,7 +5183,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T08:57:05.284163+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "151970": {
    "first_seen": "2026-12-21T20:48:38.281950+00:00",
@@ -5374,7 +5384,7 @@
    "first_seen": "2026-12-22T02:57:20.043943+00:00",
    "daily": {
     "2026-12-22": [
-     184013,
+     184155,
      86
     ]
    },
@@ -5392,7 +5402,7 @@
    "season": "Summer",
    "year": 2026,
    "score": 86,
-   "popularity": 184013,
+   "popularity": 184155,
    "favourites": 7412,
    "trending": 25,
    "genres": [
@@ -5407,7 +5417,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T02:57:20.043943+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "101922": {
    "first_seen": "2026-12-22T04:57:00.199390+00:00",
@@ -5703,7 +5713,7 @@
    "score": null,
    "popularity": 0,
    "favourites": 0,
-   "trending": 56,
+   "trending": 46,
    "genres": [
     "Drama",
     "Fantasy",
@@ -5715,7 +5725,7 @@
    "next_ep": null,
    "next_at": null,
    "country": "JP",
-   "last_seen": "2026-12-22T13:02:28.552718+00:00"
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   },
   "145064": {
    "first_seen": "2026-12-22T13:02:28.552718+00:00",
@@ -5754,14 +5764,48 @@
    "next_at": null,
    "country": "JP",
    "last_seen": "2026-12-22T13:02:28.552718+00:00"
+  },
+  "101280": {
+   "first_seen": "2026-12-22T14:56:56.086164+00:00",
+   "daily": {
+    "2026-12-22": [
+     482506,
+     80
+    ]
+   },
+   "aired": {},
+   "slug": "that-time-i-got-reincarnated-as-a-slime-101280",
+   "title": "That Time I Got Reincarnated as a Slime",
+   "romaji": "Tensei Shitara Slime Datta Ken",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101280-tDxCVJm714nt.jpg",
+   "color": "#5daef1",
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101280-9t7J3774n955.jpg",
+   "format": "TV",
+   "status": "Finished",
+   "episodes": 24,
+   "duration": 24,
+   "season": "Fall",
+   "year": 2018,
+   "score": 80,
+   "popularity": 482506,
+   "favourites": 23127,
+   "trending": 21,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "site_url": "https://anilist.co/anime/101280",
+   "studio": "8-bit",
+   "start": "2018-10-02",
+   "next_ep": null,
+   "next_at": null,
+   "country": "JP",
+   "last_seen": "2026-12-22T14:56:56.086164+00:00"
   }
  },
  "schedule": [
-  {
-   "id": "204011",
-   "ep": 9,
-   "at": 1797861600
-  },
   {
    "id": "160803",
    "ep": 12,
@@ -6186,59 +6230,74 @@
    "id": "206949",
    "ep": 13,
    "at": 1798547100
+  },
+  {
+   "id": "204656",
+   "ep": 52,
+   "at": 1798550700
+  },
+  {
+   "id": "187990",
+   "ep": 12,
+   "at": 1798552800
+  },
+  {
+   "id": "187316",
+   "ep": 13,
+   "at": 1798554600
   }
  ],
  "trending": [
-  "207191",
   "21",
+  "206949",
+  "207191",
   "195604",
-  "209219",
   "195516",
+  "209219",
   "212888",
-  "202250",
   "191656",
   "97940",
+  "202250",
   "186541",
-  "204011",
-  "205896",
-  "207329",
-  "189123",
-  "269",
-  "221430",
+  "209502",
   "213457",
-  "180136",
+  "189123",
+  "205896",
   "205909",
   "191788",
-  "213805",
+  "269",
+  "180136",
+  "204011",
   "1735",
-  "187402",
-  "169581",
-  "221347",
-  "159042",
   "206814",
+  "207329",
+  "221430",
+  "169581",
+  "213805",
   "11061",
   "208025",
-  "178083",
-  "195539",
-  "206949",
-  "209872",
-  "113415",
-  "189046",
-  "200455",
-  "154587",
+  "221347",
   "16498",
-  "21355",
-  "180894",
-  "186497",
-  "182205",
-  "210482",
-  "221348",
-  "161645",
+  "178083",
   "176301",
   "185756",
+  "200455",
+  "159042",
+  "161645",
+  "180894",
   "204650",
-  "145064",
-  "172192"
+  "178789",
+  "186497",
+  "187402",
+  "209872",
+  "20",
+  "6702",
+  "235",
+  "5114",
+  "182205",
+  "195539",
+  "221348",
+  "101280"
  ],
- "updated": "2026-12-22T13:02:28.552718+00:00"
+ "updated": "2026-12-22T14:56:56.086164+00:00"
 }
