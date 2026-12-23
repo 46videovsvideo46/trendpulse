@@ -1,5 +1,132 @@
 [
  {
+  "id": "b27e0b251c0c",
+  "cat": "ai",
+  "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+  "link": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-23T00:36:26+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Rodrigo-Liang-CEO-of-SambaNova-AI-Factories-2026.png",
+  "excerpt": "Inference may be the future, but the financial returns have been too slow for investors’ tastes. SambaNova Systems offers high-speed inference, built partially on existing infrastructure. Its approach is to maximize the hardware investments customers have already made while increasing the output of AI models.…",
+  "slug": "2026-12-23-ai-inference-meets-infrastructure-reality-as-sambanova-puts-existing-d",
+  "summary": "SambaNova Systems is helping organizations maximize their current hardware investments by using existing data center infrastructure for high-speed AI inference. The company's approach aims to address slow financial returns and make artificial intelligence deployment more economically sustainable.",
+  "headline": "SambaNova Integrates With Existing Data Centers for Faster AI Inference",
+  "body": [
+   "As the artificial intelligence industry shifts its focus from training models to running inference, investors have grown concerned about slow financial returns. Companies are now looking for ways to deploy AI technology sustainably and achieve faster financial payback on their hardware investments.",
+   "SambaNova Systems addresses this challenge by building high-speed inference partially on top of existing infrastructure. According to the company, placing a SambaNova rack next to existing Nvidia hardware can triple total throughput, allowing organizations to improve their overall economics without purchasing entirely new gear.",
+   "In addition, the company utilizes brownfield data centers that avoid the need for new construction, ground-breaking, or liquid cooling systems. By relying on air-cooled technology and extending the lifespan of older infrastructure, SambaNova aims to reduce the time it takes for businesses to see a return on investment and avoid industry bubbles."
+  ],
+  "points": [
+   "SambaNova uses existing infrastructure to deliver high-speed AI inference.",
+   "Pairing a SambaNova rack with Nvidia hardware can triple total throughput.",
+   "Brownfield data centers avoid the need for new construction or liquid cooling."
+  ],
+  "why": "AI tool users need sustainable infrastructure and better economic returns as the industry shifts from training to inference. Understanding how hardware integrations can boost throughput helps developers and organizations deploy models more efficiently.",
+  "tags": [
+   "AI Hardware",
+   "Data Centers",
+   "Inference",
+   "SambaNova"
+  ],
+  "written": "2026-12-23T01:09:49.005665+00:00"
+ },
+ {
+  "id": "491295ea2d92",
+  "cat": "ai",
+  "title": "Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week",
+  "link": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-23T00:21:06+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Kevin-Samuelson-and-Soma-Somasundaram-of-Infor-Infor-Velocity-Week-2025-scaled-e1797985042777.jpg",
+  "excerpt": "Organizations deploying AI agents are rapidly learning that accountability is a critical success factor for the future of autonomous technology and AI deployment. Was the agent authorized to perform a certain task? Why was it allowed to take action? Did that authority remain intact across…",
+  "slug": "2026-12-23-three-insights-you-might-have-missed-from-thecube-s-coverage-of-infor",
+  "summary": null
+ },
+ {
+  "id": "a7bd76676dc6",
+  "cat": "anime",
+  "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+  "source": "Anime News Network",
+  "published": "2026-12-23T00:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/cms/news.10/245105/hacmu-6bwaaiam.jpg",
+  "excerpt": "Manga adaptation of Rin Touma's novels launched on December 21",
+  "slug": "2026-12-23-haruto-shiota-launches-new-k-ky-no-ch-ki-historical-fantasy-manga",
+  "summary": null
+ },
+ {
+  "id": "9397822797d1",
+  "cat": "ai",
+  "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+  "link": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-22T23:43:32+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude-Code.png",
+  "excerpt": "The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Platforms Inc. He built the initial version of…",
+  "slug": "2026-12-22-claude-code-creator-says-ai-coding-tools-are-nearing-software-singular",
+  "summary": null
+ },
+ {
+  "id": "7cc59ca45e24",
+  "cat": "anime",
+  "title": "Legendary 2000s Cartoon Network Anime Celebrates 20 Years With New $699 Release",
+  "link": "https://www.cbr.com/gurren-lagann-prime-1-studio-statue-reveal/",
+  "source": "CBR",
+  "published": "2026-12-22T23:35:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/cartoon-network-logo.jpg",
+  "excerpt": "Gurren Lagann 's Yoko is officially getting the Premium Masterline treatment, and collectors will absolutely adore it.",
+  "slug": "2026-12-22-legendary-2000s-cartoon-network-anime-celebrates-20-years-with-new-699",
+  "summary": null
+ },
+ {
+  "id": "71c99954f31e",
+  "cat": "anime",
+  "title": "10 Classic Shojo Beat Manga to Read in 2027",
+  "link": "https://www.cbr.com/classic-shojo-beat-manga-every-fan-should-read-2027/",
+  "source": "CBR",
+  "published": "2026-12-22T23:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/kamisama-kiss-manga-on-viz-media.jpg",
+  "excerpt": "2026 was a breakout year for the shojo genre. From classic titles like Red River and Hana-Kimi getting their long-awaited anime adaptations to modern masterpieces like In the Clear Moonlit Dusk getting animated, it was a year every shojo fan enjoyed. And now it seems…",
+  "slug": "2026-12-22-10-classic-shojo-beat-manga-to-read-in-2027",
+  "summary": null
+ },
+ {
+  "id": "686fc66e5e0c",
+  "cat": "anime",
+  "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+  "source": "Crunchyroll News",
+  "published": "2026-12-22T23:15:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1948x1040/1683db1840/my-bias-is-obsessed-with-me.png",
+  "excerpt": "Updated on December 22, 2026 : Announcement trailer and staff information added to the article. The official X (formerly Twitter) account for the My Bias is Obsessed with Me ( Oshi no Ichizu Sugiru Shūchaku o, Watashi wa Mada Shiranai in Japanese) manga announced today…",
+  "slug": "2026-12-22-my-bias-is-obsessed-with-me-tv-anime-announced-for-april-2027",
+  "summary": null
+ },
+ {
+  "id": "e58b93891d3f",
+  "cat": "anime",
+  "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+  "source": "Anime News Network",
+  "published": "2026-12-22T23:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g21/cms/news.10/245138/hzztkkwakaakvm7.jpg",
+  "excerpt": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
+  "slug": "2026-12-22-misuho-kobota-launches-new-isekai-fire-fantasy-manga",
+  "summary": null
+ },
+ {
+  "id": "21babb00ff7f",
+  "cat": "ai",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "source": "The Verge",
+  "published": "2026-12-22T22:54:35+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this…",
+  "slug": "2026-12-22-grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-featu",
+  "summary": null
+ },
+ {
   "id": "20663886e4dd",
   "cat": "anime",
   "title": "LEGO Keeps Howl's Moving Castle's 286-Piece Calcifer Set Alive for 6 More Months",
@@ -614,7 +741,24 @@
   "image": "https://a.storyblok.com/f/178900/960x539/d11e0fad13/nia-liston-ed.jpg",
   "excerpt": "Nia Liston's adventures continue on January 5! The ongoing anime adaptation of Nia Liston: The Merciless Maiden has launched a new visual for the debut of the anime's second cour, featuring Nia preparing for action in front of a soaring airship. Check it out, courtesy…",
   "slug": "2026-12-22-nia-liston-the-merciless-maiden-anime-shares-high-flying-second-cour-v",
-  "summary": null
+  "summary": "The ongoing anime adaptation of Nia Liston: The Merciless Maiden has released a brand-new visual ahead of its upcoming return. Fans can expect the second cour of the series to premiere on January 5.",
+  "headline": "Nia Liston: The Merciless Maiden Anime Reveals Second Cour Visual",
+  "body": [
+   "The ongoing anime adaptation of Nia Liston: The Merciless Maiden has officially released a fresh visual to build excitement for the upcoming episodes. This new promotional artwork gives viewers a glimpse at what is to come as the series prepares to launch its second cour.",
+   "The newly revealed visual showcases the main character, Nia, getting ready for action. In the background of the image, a large airship can be seen soaring through the sky, hinting at the high-flying adventures that will define the upcoming arc of the show.",
+   "Viewers won't have to wait much longer to see how these events unfold on screen. The second cour of Nia Liston: The Merciless Maiden is scheduled to make its official debut on January 5, continuing the ongoing story and adventures of the merciless maiden."
+  ],
+  "points": [
+   "Nia Liston: The Merciless Maiden revealed a new visual.",
+   "The artwork features Nia preparing for action in front of a soaring airship.",
+   "The second cour of the anime premieres on January 5."
+  ],
+  "why": "This update gives anime fans a clear look at the upcoming second cour and confirms the exact return date for the series. Viewers following the ongoing adaptation can now mark their calendars for the January premiere.",
+  "tags": [
+   "Anime",
+   "Nia Liston"
+  ],
+  "written": "2026-12-23T01:09:49.005665+00:00"
  },
  {
   "id": "c1fade95e7b7",
@@ -825,7 +969,25 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2025/05/pixel-blade-codes.jpg",
   "excerpt": "December 22, 2026: We added three new Pixel Blade codes to our list offering free wishes! Pixel Blade codes can help you get a head start, making those early dungeons a breeze. You need to gear up and head into some dungeons in search of…",
   "slug": "2026-12-22-pixel-blade-codes-december-2026",
-  "summary": null
+  "summary": "Developer Frost Blade Games has released three new codes for Pixel Blade, giving players free wishes to help with early dungeons. These promotional codes provide valuable items like coins, chests, and wooden swords to assist users on their adventures.",
+  "headline": "New Pixel Blade Codes Drop with Free Wishes for Roblox Players",
+  "body": [
+   "Roblox players diving into the dungeon-crawling experience of Pixel Blade have a new way to gain an advantage. Three fresh codes have been added to the game, granting free wishes that make tackling early dungeons much easier. Navigating these dark, enemy-filled locations requires proper preparation and gear.",
+   "Pixel Blade codes serve as one of the best methods for acquiring essential items such as coins, chests, and wooden swords. Developer Frost Blade Games typically distributes these freebies whenever the game reaches specific milestones, though there is no fixed release schedule for future codes.",
+   "Players searching for the latest announcements can check the official Frost Blade Games Roblox group. Additionally, the Fudge Days Discord server serves as the primary hub where the developer shares updates and news regarding the experience, providing another avenue for tracking down new rewards."
+  ],
+  "points": [
+   "Three new Pixel Blade codes offer free wishes",
+   "Codes help players acquire coins, chests, and wooden swords",
+   "Frost Blade Games releases new codes upon hitting milestones"
+  ],
+  "why": "These codes give Roblox players essential free items to survive dangerous dungeons. Creators can also look at how milestone-based rewards help engage communities.",
+  "tags": [
+   "Pixel Blade",
+   "Roblox codes",
+   "Frost Blade Games"
+  ],
+  "written": "2026-12-23T01:09:49.005665+00:00"
  },
  {
   "id": "d06ce4079344",
@@ -933,7 +1095,23 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/11/practical-basketball-codes-header-pt.jpeg",
   "excerpt": "December 22, 2026: We added two new [CHRISTMAS!] Practical Basketball codes to our list for 30k coins! We also checked our existing code Use our Practical Basketball codes to fill your pockets with currency and tickets, helping you build the strongest (and snazziest) baller on…",
   "slug": "2026-12-22-practical-basketball-codes-december-2026",
-  "summary": null
+  "summary": "Two new Christmas codes have been added to Practical Basketball for December 2026, granting players 30k coins. These codes help players gain currency and tickets to progress in the game.",
+  "headline": "Practical Basketball Adds Two New Christmas Codes",
+  "body": [
+   "Practical Basketball has received two new Christmas codes for December 2026, giving players a total of 30k coins. The developers, Practical's Games, release these special passwords to reward player loyalty with items like coins, tickets, and boosts, often coinciding with major updates, social milestones, and bug fixes.\n\nThe game features in-depth controls and real basketball rules, requiring players to spend time practicing or use codes for progression boosts to build a strong baller. Redeeming these codes offers a way to get extra currency and tickets to customize profiles with new banners.\n\nWhile the game does have a Discord server for announcements, updates, leaks, and polls, it does not feature a dedicated codes channel. Instead, players typically rely on tracked code lists to find the latest freebies without searching through the community server."
+  ],
+  "points": [
+   "Two new Christmas codes added in December 2026",
+   "Codes reward players with 30k coins",
+   "Created by developer Practical's Games"
+  ],
+  "why": "These codes give Roblox players free currency to progress faster and customize their characters in Practical Basketball. Creators can also look at how promotional codes are used to drive engagement and reward player loyalty.",
+  "tags": [
+   "Roblox",
+   "Practical Basketball",
+   "Codes"
+  ],
+  "written": "2026-12-23T01:09:49.005665+00:00"
  },
  {
   "id": "5b5ba53f5ce3",
