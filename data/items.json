@@ -1,5 +1,157 @@
 [
  {
+  "id": "6c0ddd2485f4",
+  "cat": "ai",
+  "title": "This $99 phone has a vibe-codable OS",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "source": "The Verge",
+  "published": "2026-12-23T10:39:56+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS,…",
+  "slug": "2026-12-23-this-99-phone-has-a-vibe-codable-os",
+  "summary": "Immortal Protocols has announced the $99 Violet Phone, a new mobile device that runs on an open-source operating system designed for AI coding. The device arrives with only six pre-installed apps, requiring users to build their own software or third-party alternatives.",
+  "headline": "Immortal Protocols Unveils $99 Violet Phone With AI-Codable OS",
+  "body": [
+   "Immortal Protocols has introduced the Violet Phone, a $99 device that offers an alternative to traditional operating systems like iOS, Android, and Linux. Instead of standard platforms, the phone runs VioletOS on the seL4 microkernel and allows users to vibe-code almost all of its software. The device serves as a familiar hardware alternative to AI pins, giving users the ability to tinker with the operating system and build applications from scratch.",
+   "Out of the box, the phone includes just six applications: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. Because popular services like YouTube, WhatsApp, and Spotify are missing, users must create their own compatible third-party clients. To build these applications, users need a Mac computer running a free Violet companion app. An interactive web demo is also available for those who want to test the system before purchasing.",
+   "The physical hardware is based on the Motorola Moto G Play from 2024. It features a 6.5-inch 90Hz display, a 50-megapixel main camera, an 8-megapixel front camera, and a headphone jack. Internal specifications include a Snapdragon 680 chip, 4GB of RAM, 64GB of storage, and a 5,000mAh battery. The device supports 4G LTE data-only via T-Mobile, but currently lacks support for standard phone calls and text messages.",
+   "Limited deliveries for the device are scheduled to begin by Christmas. However, due to its current communication limitations and reliance on custom app creation, the manufacturer notes it is not yet a replacement for a standard smartphone."
+  ],
+  "points": [
+   "The Violet Phone costs $99 and runs the open-source VioletOS on the seL4 microkernel.",
+   "It comes with only six pre-installed apps, requiring users to vibe-code alternatives or build third-party clients.",
+   "The hardware is based on the Motorola Moto G Play and currently supports data-only T-Mobile service without calls or texts."
+  ],
+  "why": "This device highlights how AI-driven coding is expanding into dedicated consumer hardware, allowing users to build their own software interfaces. It provides AI enthusiasts with a physical sandbox to test and create custom mobile applications from scratch.",
+  "tags": [
+   "AI",
+   "Hardware",
+   "Mobile",
+   "Tech News"
+  ],
+  "written": "2026-12-23T10:54:18.243598+00:00"
+ },
+ {
+  "id": "2c8fb06d7db2",
+  "cat": "ai",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "source": "Wired",
+  "published": "2026-12-23T10:30:00+00:00",
+  "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+  "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "slug": "2026-12-23-a-former-student-tricked-me-for-a-new-york-times-story-about-ai-he-mis",
+  "summary": null
+ },
+ {
+  "id": "f970d8fa4dc3",
+  "cat": "anime",
+  "title": "From Far Away Anime Reveals New Theme Songs in Cour 2 Trailer",
+  "link": "https://crunchyroll.com/news/latest/2026/12/23/from-far-away-anime-releases-cour-2-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-23T10:23:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1460x821/31110ce5ca/from-far-away.jpg",
+  "excerpt": "The official website for the From Far Away anime released a trailer today for the second cour, which is set to commence on January 3 next year. As featured in the trailer, boy band ONE N' ONLY performs \"Light The Dark\" for the new opening…",
+  "slug": "2026-12-23-from-far-away-anime-reveals-new-theme-songs-in-cour-2-trailer",
+  "summary": null
+ },
+ {
+  "id": "603bc730d719",
+  "cat": "anime",
+  "title": "SEKIRO: NO DEFEAT TV Anime Reveals Main Trailer, Opening Song and January 6 Premiere",
+  "link": "https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/",
+  "source": "Anime Corner",
+  "published": "2026-12-23T10:22:23+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798021286-1fb5e208f944c95c1bda8e092bcac064-1024x576.png",
+  "excerpt": "SEKIRO: NO DEFEAT TV anime has revealed its main trailer, confirming a January 6, 2027 premiere date and the opening theme song “KIN-GYO” by KITAMI.",
+  "slug": "2026-12-23-sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-januar",
+  "summary": null
+ },
+ {
+  "id": "b26ac1a189fc",
+  "cat": "anime",
+  "title": "Medalist Movie Reveals Main Trailer, Visual and Theme Song by Tatsuya Kitani",
+  "link": "https://animecorner.me/medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-kitani/",
+  "source": "Anime Corner",
+  "published": "2026-12-23T10:06:07+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798020344-00de7dd82e5eddcfc1eda612afc32ce9.png",
+  "excerpt": "The Medalist anime movie has revealed its main trailer and key visual, along with the announcement of its theme song by Tatsuya Kitani.",
+  "slug": "2026-12-23-medalist-movie-reveals-main-trailer-visual-and-theme-song-by-tatsuya-k",
+  "summary": null
+ },
+ {
+  "id": "1a991cd78e9d",
+  "cat": "anime",
+  "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
+  "source": "Anime News Network",
+  "published": "2026-12-23T10:05:17+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/herald/204152/sekiro.png.jpg",
+  "excerpt": "Staff also apologizes for being unclear on how earlier film is compilation of TV version",
+  "slug": "2026-12-23-sekiro-no-defeat-tv-anime-s-new-video-reveals-opening-song-january-6-d",
+  "summary": null
+ },
+ {
+  "id": "4f967eccb12a",
+  "cat": "anime",
+  "title": "Sekiro: No Defeat Anime Series Premieres January 6, 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/23/sekiro-no-defeat-anime-series-january-6-2027-premiere-main-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-23T10:02:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/2237x1342/60cb526fe6/sekiro-no-defeat.png",
+  "excerpt": "The official website and accounts for the Sekiro: No Defeat , the anime adaptation of the Sekiro: Shadows Die Twice game developed by FromSoftware, announced today that the eight-episode series is scheduled to premiere in Japan on January 6, 2027. A new main trailer was…",
+  "slug": "2026-12-23-sekiro-no-defeat-anime-series-premieres-january-6-2027",
+  "summary": null
+ },
+ {
+  "id": "120b27cc71ac",
+  "cat": "anime",
+  "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
+  "source": "Anime News Network",
+  "published": "2026-12-23T09:36:41+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/youtube/PJ4aA6R8LNM.jpg",
+  "excerpt": "ONE N' ONLY perform the new opening song \"Light the Dark,\" CROWN HEAD perform new ending song \"Hanarenaide\"",
+  "slug": "2026-12-23-from-far-away-anime-s-new-video-reveals-2nd-part-s-theme-songs",
+  "summary": null
+ },
+ {
+  "id": "571edb1c5f8d",
+  "cat": "anime",
+  "title": "Medalist Anime Film Reveals New Trailer, Tatsuya Kitani Theme Song",
+  "link": "https://crunchyroll.com/news/latest/2026/12/23/medalist-anime-film-tatsuya-kitani-theme-song-trailer-visual",
+  "source": "Crunchyroll News",
+  "published": "2026-12-23T09:30:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/4d783f7a2b/medalist-film.jpg",
+  "excerpt": "A brand-new trailer was released today for the upcoming Medalist anime film, previewing theme song \"Yakan Hiko\" by Tatsuya Kitani ( JUJUTSU KAISEN Season 2 OP), along with a new visual before a February 19, 2027 theatrical release in Japan. Medalist Anime Film Main Trailer…",
+  "slug": "2026-12-23-medalist-anime-film-reveals-new-trailer-tatsuya-kitani-theme-song",
+  "summary": null
+ },
+ {
+  "id": "ae4581917ece",
+  "cat": "anime",
+  "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
+  "source": "Anime News Network",
+  "published": "2026-12-23T09:23:23+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/youtube/vZ4RVDnM6OI.jpg",
+  "excerpt": "Kitani performs \"Yakan Hikō\" for film opening on February 19",
+  "slug": "2026-12-23-medalist-anime-film-s-full-trailer-unveils-tatsuya-kitani-s-theme-song",
+  "summary": null
+ },
+ {
+  "id": "1f0cc22be813",
+  "cat": "anime",
+  "title": "How Not to Summon a Demon Lord ULT Anime Premieres in 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/23/how-not-to-summon-a-demon-lord-season-3-anime-2027-premiere",
+  "source": "Crunchyroll News",
+  "published": "2026-12-23T09:01:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/394897f780/how-not-to-summon-a-demon-lord-season-2.jpg",
+  "excerpt": "The official website for the How Not to Summon a Demon Lord anime revealed today that the upcoming third season, subtitled \"ULT,\" will begin airing in 2027. A recap video for the second season was also released. How Not to Summon a Demon Lord Ω…",
+  "slug": "2026-12-23-how-not-to-summon-a-demon-lord-ult-anime-premieres-in-2027",
+  "summary": null
+ },
+ {
   "id": "23a17f09ac8e",
   "cat": "ai",
   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
@@ -295,8 +447,28 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLC/cms/news.10/245127/slime.jpg",
   "excerpt": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
   "slug": "2026-12-23-that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts",
-  "summary": null,
-  "tries": 1
+  "summary": "Bandai Namco Filmworks has announced the specific release schedule for the remaining parts of That Time I Got Reincarnated as a Slime Season 4. Additionally, the studio revealed the first promotional video, key visual, and main cast for the Clayman's Revenge spinoff anime.",
+  "tries": 1,
+  "headline": "Slime Franchise Reveals Season 4 Schedule and Clayman's Revenge Cast",
+  "body": [
+   "During a recent update, Bandai Namco Filmworks shared the teaser visual for the third cour of That Time I Got Reincarnated as a Slime Season 4 alongside the broadcast timeline for the remaining episodes. The fourth season spans a total of five cours, with the third and fourth cours scheduled to air back-to-back starting in July 2027. The fifth and final cour will follow in April 2028. Animation studio 8-Bit continues to handle the production, with Miho Okasaki returning to voice the main protagonist, Rimuru Tempest.",
+   "Alongside the main series updates, the franchise revealed the initial key visual, first promotional video, and cast for the television adaptation of Wataru Kajika's That Time I Got Reincarnated as a Slime: Clayman's Revenge spinoff manga. Takehito Koyasu reprises his role to voice the character Clayman. Kentarō Sugimoto is directing the project at 8-Bit, while Yūji Haibara oversees the series scripts. Character designs are being managed by Asumi Hashimoto and Hideki Sakai.",
+   "The original light novel series by Fuse concluded with its 23rd volume in November 2025 following its initial serialization on the Shōsetsuka ni Narō website. The broader media franchise has expanded significantly since the first television anime adaptation premiered in October 2018, encompassing multiple television seasons, original video projects, and theatrical films.",
+   "The Clayman's Revenge spinoff manga launched in April 2022 with a story created by Fuse and is digitally distributed in English by Kodansha's K MANGA service. The narrative follows the Marionette Master after the events of the Walpurgis Festival as his theater opens for another act. Kodansha is set to publish the 10th compiled book volume of the manga on January 7."
+  ],
+  "points": [
+   "Season 4 features five cours total, with parts three and four airing in July 2027 and part five in April 2028.",
+   "Takehito Koyasu returns to voice Clayman in the new Clayman's Revenge spinoff anime directed by Kentarō Sugimoto.",
+   "Studio 8-Bit handles the animation production for the fourth season with protagonist voice actor Miho Okasaki returning."
+  ],
+  "why": "These announcements provide anime fans with a clear broadcast roadmap for the highly anticipated fourth season of a major fantasy franchise. Furthermore, the introduction of the Clayman's Revenge anime adaptation expands the screen presence of the universe into new spinoff territory.",
+  "tags": [
+   "Slime",
+   "Anime",
+   "8-Bit",
+   "Clayman's Revenge"
+  ],
+  "written": "2026-12-23T10:54:18.243598+00:00"
  },
  {
   "id": "7c66567c3933",
@@ -2071,7 +2243,7 @@
   "excerpt": "December 22, 2026: We added a new 100 Days At Sea code to our list for a dragon egg! After surviving 99 Nights in the Forest, we're all ready to embark on our next challenge, but some 100 Days At Sea codes would be very…",
   "slug": "2026-12-22-100-days-at-sea-codes-december-2026",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "b1379ec46d43",
