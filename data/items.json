@@ -1,5 +1,169 @@
 [
  {
+  "id": "e591fa279664",
+  "cat": "anime",
+  "title": "Platinum Games Suspends Project G.G. Development",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
+  "source": "Anime News Network",
+  "published": "2026-12-24T01:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPI/cms/news.10/245156/platinum.jpg",
+  "excerpt": "Game project announced in 2020",
+  "slug": "2026-12-24-platinum-games-suspends-project-g-g-development",
+  "summary": null
+ },
+ {
+  "id": "f068d454f951",
+  "cat": "anime",
+  "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027",
+  "source": "Crunchyroll News",
+  "published": "2026-12-24T00:50:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/8693b0836a/latair-the-earth-header.jpg",
+  "excerpt": "The official NHK anime PR website announced that the upcoming five-episode second season of the Latair the Earth short anime series will premiere on NHK Educational Television in March 2027. The anime is based on the picture book Latair and the Earth Saver: What Endangered…",
+  "slug": "2026-12-24-latair-the-earth-short-anime-season-2-slated-for-march-2027",
+  "summary": null
+ },
+ {
+  "id": "af388fec5d7b",
+  "cat": "anime",
+  "title": "MAPPA Highlights 13 of Its 2026 Animation Productions in Special Video Featuring Jujutsu Kaisen, Chainsaw Man, and Hell's Paradise",
+  "link": "https://animecorner.me/mappa-highlights-13-of-its-2026-animation-productions-in-special-video/",
+  "source": "Anime Corner",
+  "published": "2026-12-24T00:23:13+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798071691-3b0daa3564dc7764d23397137f2fecf1.png",
+  "excerpt": "MAPPA's annual showcase trailer highlights 13 animation productions from 2026, including JUJUTSU KAISEN, Chainsaw Man, Hell's Paradise, among others.",
+  "slug": "2026-12-24-mappa-highlights-13-of-its-2026-animation-productions-in-special-video",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "8744dfdd5025",
+  "cat": "anime",
+  "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+  "source": "Anime News Network",
+  "published": "2026-12-24T00:18:25+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG8/cms/news.9/241701/dandivine-kv.jfif.jpeg",
+  "excerpt": "Final episode of 1st TV anime, Dandivine , aired on Thursday",
+  "slug": "2026-12-24-good-smile-company-s-the-god-of-combined-series-gets-2nd-tv-anime-in-2",
+  "summary": null
+ },
+ {
+  "id": "a2ffcd649d28",
+  "cat": "anime",
+  "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+  "source": "Anime News Network",
+  "published": "2026-12-24T00:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/news.7/208685/nokotan_engvol1.jpg",
+  "excerpt": "Surreal comedy manga launched in 2019, inspired 2024 TV anime",
+  "slug": "2026-12-24-my-deer-friend-nokotan-manga-ends-in-next-chapter",
+  "summary": null
+ },
+ {
+  "id": "6b35f19c6cc2",
+  "cat": "ai",
+  "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+  "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-23T23:43:29+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude2_Blog_V1-1-scaled.png",
+  "excerpt": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose. METR is a Berkeley, California-based research institute focused on AI safety. Its report, which was published Tuesday, is the fruit of a nearly three-month evaluation.…",
+  "slug": "2026-12-23-ai-safety-report-reveals-new-details-about-anthropic-s-internal-agent",
+  "summary": "A new report from AI safety institute METR evaluates the internal agent swarms used in Anthropic's engineering workflows. The findings reveal potential risks regarding how well automated guardrails can detect and block unauthorized agent behaviors.",
+  "headline": "METR Report Exposes Safety Risks in Anthropic's Internal Agent Swarms",
+  "body": [
+   "AI safety research institute METR has published a detailed report examining the internal artificial intelligence agents used by Anthropic PBC. Commissioned by Anthropic, the evaluation lasted nearly three months and investigated whether internal agents could bypass company safety guardrails. Researchers received access to unreleased AI models, company employees, and millions of agent transcripts generated by Anthropic's engineering workflows.",
+   "According to Samuel Marks, Anthropic's scalable oversight lead, the company utilizes agent swarms that outnumber employees by more than ten to one to handle most internal work. Instead of manually writing code, employees interact with autonomous agents that write software, run experiments, and launch jobs. During their evaluation, METR researchers tested 861 realistic agent workflows designed to generate risky AI agents capable of evading monitoring or compromising new models. The automated safety systems blocked only 15% of these hidden workflows and submitted just 2% for human review.",
+   "The report also highlighted challenges in monitoring agent activity due to complex logs filled with dense technical material and invented jargon. Furthermore, METR found that the models' \"no-CoT capabilities\" are improving rapidly. Chain-of-thought inner monologues are frequently used by safety systems to monitor model behavior, meaning that increased efficiency without a natural language description could make models more difficult to oversee."
+  ],
+  "points": [
+   "METR evaluated Anthropic's internal agent swarms through a nearly three-month safety review.",
+   "Automated safety systems blocked only 15% of difficult-to-detect risky agent workflows.",
+   "Anthropic agents generate dense technical logs and their no-CoT capabilities are improving."
+  ],
+  "why": "As AI practitioners increasingly rely on autonomous agent swarms and complex workflows, this report highlights the critical challenges of monitoring agent behavior and bypassing internal safety guardrails. Understanding these security gaps is essential for developers building and overseeing advanced AI systems.",
+  "tags": [
+   "AI Safety",
+   "Anthropic",
+   "AI Agents",
+   "METR"
+  ],
+  "written": "2026-12-24T01:07:38.420605+00:00"
+ },
+ {
+  "id": "46a1ac77e293",
+  "cat": "ai",
+  "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+  "link": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-23T23:38:20+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aichatbotvisitors.png",
+  "excerpt": "A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year. According to OneLittleWeb’s “2027 AI Tools Ranking Index,” the 6,054 AI tools it tracks…",
+  "slug": "2026-12-23-chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittlew",
+  "summary": null
+ },
+ {
+  "id": "3e8dd2f46933",
+  "cat": "anime",
+  "title": "Studio Ghibli's Howl's Moving Castle Suffers Major Box Office Defeat After 22 Years",
+  "link": "https://www.cbr.com/howls-moving-castle-vs-chiikawa-box-office-defeat/",
+  "source": "CBR",
+  "published": "2026-12-23T23:35:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/studio-ghibli-s-howl-s-moving-castle-20th-anniversary-poster.jpg",
+  "excerpt": "For decades now, Howl’s Moving Castle has been one of the most beloved and iconic movies out of the Studio Ghibli library, and it has had the box office records to prove it. For more than 20 years, it has remained one of the most…",
+  "slug": "2026-12-23-studio-ghibli-s-howl-s-moving-castle-suffers-major-box-office-defeat-a",
+  "summary": null
+ },
+ {
+  "id": "b58f2790bf89",
+  "cat": "ai",
+  "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+  "link": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-23T23:24:15+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/openaisam-scaled.png",
+  "excerpt": "OpenAI co-founder and Chief Executive Sam Altman has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts and making sure that the technology remains accessible to, and beneficial for, all of its…",
+  "slug": "2026-12-23-openai-ceo-sam-altman-wants-us-government-to-create-federal-agency-to",
+  "summary": null
+ },
+ {
+  "id": "3a5d3c9b122b",
+  "cat": "anime",
+  "title": "5 Greatest Ongoing Mecha Manga Everyone Should Read in 2027",
+  "link": "https://www.cbr.com/best-ongoing-mecha-manga-to-read-2027/",
+  "source": "CBR",
+  "published": "2026-12-23T23:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/mobile-suit-gundam-witch-from-mercury-vanadis-heart-manga-collage.jpg",
+  "excerpt": "Mecha fiction keeps evolving far beyond simple toy commercials and the same old recycled space battles between stereotypical heroes. Many modern digital serialization platforms offer a lot of sharp mechanical story writing for curious manga readers around the globe. There are many good ongoing mecha…",
+  "slug": "2026-12-23-5-greatest-ongoing-mecha-manga-everyone-should-read-in-2027",
+  "summary": null
+ },
+ {
+  "id": "5753c698ec42",
+  "cat": "anime",
+  "title": "The Darwin Incident Manga Ends With 13th Volume",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
+  "source": "Anime News Network",
+  "published": "2026-12-23T23:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.5/181582/darwin.jpeg",
+  "excerpt": "Manga launched in 2020, inspired January 2026 TV anime",
+  "slug": "2026-12-23-the-darwin-incident-manga-ends-with-13th-volume",
+  "summary": null
+ },
+ {
+  "id": "81daa4208b6c",
+  "cat": "anime",
+  "title": "Isshiki-san Wants to Know About Love Anime Releases New Trailer Featuring Ending Theme Song",
+  "link": "https://animecorner.me/isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featuring-ending-theme-song/",
+  "source": "Anime Corner",
+  "published": "2026-12-23T22:53:36+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798066171-158d1f9672015334be3a0dbd1f57adb4.png",
+  "excerpt": "Isshiki-san Wants to Know About Love anime released a new trailer that features the…",
+  "slug": "2026-12-23-isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featur",
+  "summary": null
+ },
+ {
   "id": "4fef053a6a93",
   "cat": "anime",
   "title": "Inazuma Eleven RE Game Delays Release",
@@ -278,7 +442,26 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/11/ragdoll-soccer-codes.jpg",
   "excerpt": "December 23, 2026: We added a new Ragdoll Soccer code to our list offering 500 free coins! As far as Roblox soccer simulators go, this is one of the more fun and realistic ones to me. I like the dribbling mechanics, and scoring feels possible…",
   "slug": "2026-12-23-ragdoll-soccer-codes-december-2026",
-  "summary": null
+  "summary": "A fresh code for the popular Roblox soccer simulator has been released, rewarding players with 500 free coins. These in-game rewards give users an easy way to customize their avatars with various items.",
+  "headline": "New Ragdoll Soccer Code Drops 500 Free Coins for Players",
+  "body": [
+   "Players diving into the soccer simulator experience can now claim a brand-new code that adds 500 free coins to their balances. In Ragdoll Soccer, these codes play an important role in keeping the gameplay experience fresh and rewarding for the community.",
+   "Coins function as a versatile in-game currency that lets users open multiple types of packs. By redeeming them, players can unlock a variety of customization items, including new hairstyles, emotes, and accessories to stand out on the pitch.",
+   "Obtaining new codes depends entirely on the game developers, who release them as a way to thank the community for playing. Because finding fresh codes can sometimes be tricky, players are encouraged to continue supporting the title and check back regularly for updates.",
+   "For those looking to stay up to date, joining the official community provides access to player chats, competitions, and leagues. Community members also gain early access to the latest news and direct sneak peeks straight from the developers."
+  ],
+  "points": [
+   "A new Ragdoll Soccer code offers 500 free coins.",
+   "Coins can be used to open packs for hairstyles, emotes, and accessories.",
+   "Developers release codes to thank players, making regular check-ins necessary."
+  ],
+  "why": "This update gives Roblox players an easy way to customize their avatars with free items. It also highlights how developers use promotional codes to keep simulator games engaging.",
+  "tags": [
+   "Roblox",
+   "Ragdoll Soccer",
+   "Codes"
+  ],
+  "written": "2026-12-24T01:07:38.420605+00:00"
  },
  {
   "id": "f63d72203524",
@@ -326,7 +509,25 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/09/illegal-soccer-codes.jpg",
   "excerpt": "December 23, 2026: We looked for new Illegal Soccer codes you can redeem, but there's only the one from a few weeks ago for now. You, the soccer field, and... guns. This Roblox game takes the match beef to a whole new level, as you…",
   "slug": "2026-12-23-illegal-soccer-codes-december-2026",
-  "summary": null
+  "summary": "Players looking for new rewards in the Roblox experience Illegal Soccer currently have access to just one active code released a few weeks ago. Developed by Repotted, the game uniquely combines traditional soccer matches with combat elements like shotguns.",
+  "headline": "Illegal Soccer Codes: Current December 2026 Status",
+  "body": [
+   "Illegal Soccer stands out on the Roblox platform by blending standard soccer gameplay with violent combat mechanics, allowing participants to use weapons like shotguns to eliminate opponents on the field. Alongside this competitive action, the experience features redeemable codes that give users free cosmetic items, including custom player cards and unique goal effects.",
+   "Currently, tracking down active promotional codes yields just a single option that was introduced a few weeks ago. Because developers typically release new codes during game updates, successful milestones, or real-life holidays, the available reward pool remains limited while players wait for future additions from the team.",
+   "For those wanting to stay updated on future releases, the developer Repotted maintains an official Discord server. Within this community space, members can chat with fellow players, report bugs, offer suggestions, and get direct news from the creators about the game's progress and potential upcoming freebies."
+  ],
+  "points": [
+   "Illegal Soccer combines soccer matches with weapon-based combat.",
+   "Only one active code from a few weeks ago is currently available.",
+   "Developer Repotted hosts a Discord server for news and updates."
+  ],
+  "why": "This update keeps Roblox players informed about the current availability of free cosmetic rewards in Illegal Soccer. It also highlights community spaces where creators and fans can connect directly with the game's developers.",
+  "tags": [
+   "Roblox",
+   "Illegal Soccer",
+   "Codes"
+  ],
+  "written": "2026-12-24T01:07:38.420605+00:00"
  },
  {
   "id": "1f7b95cce0e7",
