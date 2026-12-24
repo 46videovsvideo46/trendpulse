@@ -1,5 +1,139 @@
 [
  {
+  "id": "aa30d4af6223",
+  "cat": "ai",
+  "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+  "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+  "source": "MarkTechPost",
+  "published": "2026-12-24T06:45:15+00:00",
+  "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-2-1-scaled.png",
+  "excerpt": "Last week, Google DeepMind released Gemini Helium . Gemini Helium is a fast, closed-weight multimodal model from Google for coding, subagents and high-volume work. It keeps Hydrogen’s $1.50/$7.50 pricing but scores 5 points higher on the Artificial Analysis Intelligence Index . For developers, the practical…",
+  "slug": "2026-12-24-google-releases-gemini-helium-1m-context-at-1-50-7-50",
+  "summary": "Google DeepMind has introduced Gemini Helium, a new closed-weight multimodal model tailored for coding and high-volume tasks. The system maintains a 1-million-token context window while matching previous pricing structures.",
+  "headline": "Google Launches Gemini Helium With 1 Million Context Window",
+  "body": [
+   "Google DeepMind has officially released Gemini Helium, a fast, closed-weight multimodal model designed specifically for coding, subagents, and high-volume workflows. Adapted from Gemini 4 Hydrogen, the new model accepts various input types, including text, images, audio, video, and documents, while providing text outputs.",
+   "A key feature of the release is improved efficiency. According to Google and independent data from Artificial Analysis, Helium achieves the same top performance scores as its predecessor while using over 40 percent fewer output tokens. The model scored five points higher on the Artificial Analysis Intelligence Index while keeping the same pricing model of $1.50 per million input tokens and $7.50 per million output tokens.",
+   "Developers can configure the model using minimal, low, medium, high, or xhigh settings, with high set as the default and minimal newly restored. Increased thinking levels raise performance scores, token counts, and waiting times together. In subagent testing, Helium reached 18.9 percent on SWE-sweep when using the Antigravity CLI with parallel subagents, where Google positions Gemini 4 Neon as the planner and Helium as the executor.",
+   "The model is currently live in the Gemini API, Google AI Studio, Antigravity, the Gemini app, Gemini for business, and AI Mode for paid subscribers. Standard rates are subject to batch and flex discounts that halve both input and output costs, though a free tier is also available with data usage terms for product improvement."
+  ],
+  "points": [
+   "Gemini Helium maintains a 1 million context window and costs $1.50 per million input tokens and $7.50 per million output tokens.",
+   "The model scores 5 points higher on the Artificial Analysis Intelligence Index than Hydrogen while using significantly fewer output tokens.",
+   "It supports flexible thinking levels and is available across the Gemini API, AI Studio, and various Google business applications."
+  ],
+  "why": "This release directly impacts AI users and developers by offering higher intelligence and token efficiency at the same price point. The improved performance in coding and subagents helps teams build more capable automated workflows.",
+  "tags": [
+   "Google",
+   "Gemini",
+   "AI Models",
+   "Coding"
+  ],
+  "written": "2026-12-24T07:11:10.183348+00:00"
+ },
+ {
+  "id": "12990fb52360",
+  "cat": "ai",
+  "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+  "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+  "source": "MarkTechPost",
+  "published": "2026-12-24T06:13:54+00:00",
+  "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-191108-1-1-scaled.png",
+  "excerpt": "OpenAI has released GPT-6.2 Cyber , a security model that finds exploits, writes patches and red teams its fixes. It reached arbitrary code execution (ACE) in 82.7% of ExploitBench Plus cases . Google’s Gemini Titanium reached 63.5%. For developers, the bigger change is binary work:…",
+  "slug": "2026-12-24-openai-releases-gpt-6-2-cyber-82-7-on-exploitbench-plus",
+  "summary": "OpenAI has introduced GPT-6.2 Cyber, a specialized security model capable of finding vulnerabilities, writing patches, and red teaming its own fixes. The system achieved an arbitrary code execution rate of 82.7% on ExploitBench Plus, outperforming competing models.",
+  "headline": "OpenAI Launches GPT-6.2 Cyber Security Model with 82.7% on ExploitBench",
+  "body": [
+   "OpenAI has released GPT-6.2 Cyber, a new security-focused variant derived from GPT-6.2 Astra designed for authorized cybersecurity operations. According to the system card, the model is rated as Critical for cybersecurity under the company's Preparedness Framework. Training for the system utilized reinforcement learning focused on identifying vulnerabilities using either source code or compiled binaries, while extra reward signals were implemented to minimize refusals on authorized tasks.",
+   "In practical operations, the model executes a continuous loop of discovering flaws, proving them, patching the code, and then attacking its own patches. It is capable of processing disassembler output or raw bytes, and has occasionally generated its own emulators to run firmware. A key feature for developers is its ability to handle binary work by patching compiled software even when source code is unavailable.",
+   "Performance-wise, GPT-6.2 Cyber reached arbitrary code execution in 82.7% of cases on ExploitBench Plus, while Google’s Gemini Titanium reached 63.5%. The model outperformed all other cyber evaluations compared against GPT-6.2 Astra in its system card. Pricing is set at $40 per million input tokens and $200 per million output tokens, with higher rates for requests exceeding 272,000 input tokens. Access is currently restricted to select Daybreak Red customers, including availability through Amazon Bedrock, and requires specific API approval."
+  ],
+  "points": [
+   "GPT-6.2 Cyber scored 82.7% on ExploitBench Plus for arbitrary code execution.",
+   "The model can patch compiled software directly without needing source code.",
+   "Access is currently limited to select Daybreak Red customers with API approval."
+  ],
+  "why": "This release introduces advanced automated vulnerability patching and binary analysis capabilities that directly impact how developers handle software security workflows. Understanding the pricing, token efficiency, and restricted access requirements helps AI practitioners evaluate new enterprise security tooling.",
+  "tags": [
+   "OpenAI",
+   "Cybersecurity",
+   "AI Models"
+  ],
+  "written": "2026-12-24T07:11:10.183348+00:00"
+ },
+ {
+  "id": "d72bf7150886",
+  "cat": "anime",
+  "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+  "source": "Anime News Network",
+  "published": "2026-12-24T06:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245113/hazukashiibyouki.png.jpg",
+  "excerpt": "Manga launches on December 27",
+  "slug": "2026-12-24-ry-koshino-launches-new-hazukashii-by-ki-de-wa-arimasen-manga",
+  "summary": null
+ },
+ {
+  "id": "0234f05cadc9",
+  "cat": "anime",
+  "title": "MAPPA's Fall in Love, You False Angels Anime Confirms April 2027 Netflix Release, Reveals Christmas Visual",
+  "link": "https://animecorner.me/mappas-fall-in-love-you-false-angels-anime-confirms-april-2027-netflix-release-reveals-christmas-visual/",
+  "source": "Anime Corner",
+  "published": "2026-12-24T05:58:15+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798091102-6f58f75419635411c8a106737d850dac-1024x576.png",
+  "excerpt": "Fall in Love, You False Angels anime revealed a new Christmas Illustration and confirmed an April 2027 premiere, streaming exclusively on Netflix worldwide.",
+  "slug": "2026-12-24-mappa-s-fall-in-love-you-false-angels-anime-confirms-april-2027-netfli",
+  "summary": null
+ },
+ {
+  "id": "f39d56b44c6e",
+  "cat": "anime",
+  "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+  "source": "Anime News Network",
+  "published": "2026-12-24T05:20:40+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/youtube/r1gQWb8MxTY.jpg",
+  "excerpt": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
+  "slug": "2026-12-24-shiritsu-para-no-maru-k-k-web-anime-shorts-get-tv-anime-run",
+  "summary": null
+ },
+ {
+  "id": "06dffbb6b888",
+  "cat": "anime",
+  "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
+  "source": "Anime News Network",
+  "published": "2026-12-24T05:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSA/cms/news.10/245158/kawaiidoumei.jpg",
+  "excerpt": "Manga about 2 girls finding shared love of cute things launched in June 2025",
+  "slug": "2026-12-24-fumika-minami-s-kawaii-d-mei-manga-ends-in-2-chapters",
+  "summary": null
+ },
+ {
+  "id": "9ce3c9512104",
+  "cat": "anime",
+  "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+  "source": "Anime News Network",
+  "published": "2026-12-24T04:26:25+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245192/koiseyo-christmasvisual.jpg",
+  "excerpt": "New Christmas visual for anime also unveiled",
+  "slug": "2026-12-24-fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut",
+  "summary": null
+ },
+ {
+  "id": "bddf27867166",
+  "cat": "anime",
+  "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+  "source": "Anime News Network",
+  "published": "2026-12-24T04:21:48+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNK/cms/news.10/245193/shinigami-visual.jpg",
+  "excerpt": "Kurumiya's manga about god of death confronting her own impending end",
+  "slug": "2026-12-24-shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april",
+  "summary": null
+ },
+ {
   "id": "d9a7d2526fb9",
   "cat": "anime",
   "title": "Gundam Brings Back Its Highest-End Model Kit With the Ultimate RX-78-2 Release",
@@ -548,8 +682,27 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/06/10-best-jiraiya-quotes-in-naruto.jpg",
   "excerpt": "Naruto has officially brought back Jiraiya in a brand new role in its latest release, placing the character at the center of a supernatural storyline.",
   "slug": "2026-12-23-naruto-officially-brings-back-jiraiya-for-a-brand-new-adventure-in-stu",
-  "summary": null,
-  "tries": 1
+  "summary": "Tencent's Naruto Mobile is bringing back Jiraiya as an A-Rank playable character in a supernatural Yokai Tales update. Original Japanese voice actor Hochu Otsuka returns to voice the new variant, which will be available to players starting December 25, 2026.",
+  "tries": 1,
+  "headline": "Naruto Mobile Adds Jiraiya [Yokai Tales] as Playable Character",
+  "body": [
+   "Tencent has announced that Jiraiya will join the roster of Naruto Mobile on December 25, 2026, as an A-Rank playable character for the Yokai Tales version. Original Japanese voice actor Hochu Otsuka returns to record fresh dialogue for the character. Players can obtain Jiraiya [Yokai Tales] for free by redeeming him through the in-game Limited-Time Green Stones Shop.",
+   "Yokai Tales is an alternate universe setting within Naruto Mobile that reimagines characters as spirits and mythical beings, following previous themes like Jianghu Legend and The Realm of Eternal Night. The storyline portrays Jiraiya as a former Sea Deity and Dragon God who was exiled for saving mortals from a tidal wave. He now wanders the spirit realm with a young disciple Naruto, who appears as a Nine-Tailed Fox spirit.",
+   "The character's moveset features ninjutsu such as Fire Style, Earth Style, and Toad Oil attacks, alongside Sage Mode to boost mobility and the Rasengan for combos. His ultimate attack summons the giant toad Gamabunta and attacks opponents with fire. Other characters featured in the Yokai Tales storyline include Tsunade, Shizune, Minato, Kushina, and Orochimaru.",
+   "International fans will soon access these variants when Naruto Mobile launches globally on iOS and Android as Naruto: Ninja Duel in 2027. The worldwide release was confirmed for next year following announcements at New York Comic Con and Jump Festa 2027."
+  ],
+  "points": [
+   "Jiraiya arrives as an A-Rank playable character in Naruto Mobile on Dec. 25, 2026.",
+   "Original voice actor Hochu Otsuka returns to voice the Yokai Tales variant.",
+   "The global version, Naruto: Ninja Duel, launches internationally for iOS and Android in 2027."
+  ],
+  "why": "This update introduces a fresh supernatural spin on classic characters with original voice acting for international and mobile players. It also paves the way for the global release of Naruto: Ninja Duel next year.",
+  "tags": [
+   "Naruto",
+   "Anime",
+   "Mobile Games"
+  ],
+  "written": "2026-12-24T07:11:10.183348+00:00"
  },
  {
   "id": "d986a0416d40",
@@ -1054,7 +1207,27 @@
   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/09/kaiju-alpha-codes.jpg",
   "excerpt": "December 23, 2026: We added two new Kaiju Alpha codes to our list to help you boost your level by a hefty chunk! The meteor's got nothing on you - and neither do the other dinosaurs - when you have Kaiju Alpha codes to boost…",
   "slug": "2026-12-23-kaiju-alpha-codes-december-2026",
-  "summary": null
+  "summary": "Two new codes have been added to Kaiju Alpha to help players boost their levels and stats. These active rewards provide bonuses for both experience and cells in the game.",
+  "headline": "New Kaiju Alpha Codes Released for Roblox",
+  "body": [
+   "Two fresh codes have been made available for the Roblox experience Kaiju Alpha. These promotional additions are designed to give players a significant level boost and help them improve their stats while navigating confrontations with giant dinosaurs and other beasts.",
+   "The rewards provided by these codes focus primarily on experience and cell boosts. These bonuses help players recover and grow stronger after difficult battles against opponents much larger than themselves, making every encounter more beneficial for character progression.",
+   "For players looking to find additional codes, options include checking the game's social media pages, visiting the official Discord server, or joining the Sulu Oppa Roblox community group. The Discord server also provides access to developer Q&As, game news, community competitions, and giveaways.",
+   "Kaiju Alpha is part of the broader Roblox ecosystem where players can utilize redeemable freebies across multiple experiences. Keeping track of active lists helps users stay updated on the latest bonuses and maintain an advantage in their favorite games."
+  ],
+  "points": [
+   "Two new Kaiju Alpha codes were recently added.",
+   "Codes provide experience and cell boosts for character progression.",
+   "Players can find more codes via the game's Discord or Sulu Oppa Roblox group."
+  ],
+  "why": "These new codes give Roblox players a direct way to accelerate their leveling and stat growth in Kaiju Alpha. Creators and players alike can also look to the game's community channels for future updates and promotional drops.",
+  "tags": [
+   "Roblox",
+   "Kaiju Alpha",
+   "Codes",
+   "Gaming"
+  ],
+  "written": "2026-12-24T07:11:10.183348+00:00"
  },
  {
   "id": "8e7dfeb90e57",
@@ -1342,7 +1515,8 @@
   "image": "https://www.destructoid.com/wp-content/uploads/2026/12/Monarch.png?resize=90%2C90&#038;quality=89",
   "excerpt": "There are three main aspects you want to optimize and combine starting from character creation. I’ll guide you through the best options for each category and the best combos. Here’s my Ascendia Online race, lineage and blessing tier list . Table of contents Ascendia Online…",
   "slug": "2026-12-23-ascendia-online-tier-list-best-race-lineage-blessing",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "f41ad30aeca1",
