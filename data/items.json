@@ -1,5 +1,29 @@
 [
  {
+  "id": "2a246725d1dc",
+  "cat": "anime",
+  "title": "Lord of Mysteries Season 2 New Trailer, Visual and January 16 Premiere With Simultaneous English Dub Revealed",
+  "link": "https://animecorner.me/lord-of-mysteries-season-2-new-trailer-key-visual-january-16-premiere/",
+  "source": "Anime Corner",
+  "published": "2026-12-24T08:07:59+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798098819-ba958ebf93019b4598954e515c22593a-1024x576.png",
+  "excerpt": "Lord of Mysteries Season 2 premieres worldwide on January 16, 2027, with an English dub launching the same day overseas.",
+  "slug": "2026-12-24-lord-of-mysteries-season-2-new-trailer-visual-and-january-16-premiere",
+  "summary": null
+ },
+ {
+  "id": "fc7213170cf4",
+  "cat": "anime",
+  "title": "SEKIRO: NO DEFEAT Movie vs. TV Anime: What's Different and Which Should You Watch?",
+  "link": "https://animecorner.me/sekiro-no-defeat-movie-vs-tv-anime/",
+  "source": "Anime Corner",
+  "published": "2026-12-24T07:11:27+00:00",
+  "image": "https://static.animecorner.me/2025/12/1765913793-9b81920d8c9572d77df51f2d272a839d.png",
+  "excerpt": "The SEKIRO: NO DEFEAT movie was an edited version of the TV anime. Here's what's different and which version to watch in 2027.",
+  "slug": "2026-12-24-sekiro-no-defeat-movie-vs-tv-anime-what-s-different-and-which-should-y",
+  "summary": null
+ },
+ {
   "id": "aa30d4af6223",
   "cat": "ai",
   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
@@ -738,7 +762,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/2ab724b0-d3a1-40dc-92b2-348451f9758a.JPEG",
   "excerpt": "Solo Leveling ’s sequel webtoon series just introduced its new villain, and it’s a surprising crossover with the upcoming Beyond the System film.",
   "slug": "2026-12-23-solo-leveling-ragnarok-season-3-officially-drops-new-movie-crossover",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "99cf47f2c5d0",
@@ -953,7 +978,7 @@
   "excerpt": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
   "slug": "2026-12-23-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "891658336edf",
@@ -989,8 +1014,27 @@
   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
   "excerpt": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\" Clarke and his fellow judges are drowning…",
   "slug": "2026-12-23-avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better",
-  "summary": null,
-  "tries": 1
+  "summary": "Judge Barry Clarke, head of the Employment Tribunals in England and Wales, has released official guidance and prompting tips to manage a massive influx of AI-generated claims. While recognizing the value of AI for people without legal representation, the court warned that unchecked tools are creating inaccurate filings and overwhelming judges.",
+  "tries": 1,
+  "headline": "UK Employment Judge Issues Prompting Guidance After Surge in AI Legal Filings",
+  "body": [
+   "Employment tribunals across England and Wales are dealing with an unprecedented flood of AI-written documents, severely slowing down court operations. Judge Barry Clarke, the president of the tribunals, reported that complex filings such as interim relief requests have jumped from roughly 20 per year to dozens every week. In addition, lengthy requests for reconsideration often arrive mere minutes after decisions are published, demonstrating that claimants are generating automated responses without carefully reviewing the judgments.",
+   "Clarke noted that AI models frequently invent legal authorities, misstate statutes, misdescribe documents, and suggest claims that the tribunal cannot legally hear. Furthermore, claimants frequently submit AI-written arguments that they cannot explain themselves. In response, Clarke issued an 18-page guidance document alongside sample prompts and standing instructions. These instructions direct users to tell AI tools to avoid American phrasing, keep answers brief, avoid legal jargon, and never fabricate cases, quotations, or facts. The guidelines also advise users to instruct chatbots not to act as flattery machines that validate weak claims.",
+   "Despite these issues, Clarke emphasized that generative AI can be beneficial when applied properly. The tools can support individuals who lack legal representation, people with disabilities, and individuals whose native language is not English. However, litigants remain fully responsible for the contents of their submissions and must understand what they file. Claimants are required to verify information on trusted legal websites and must truthfully disclose their AI usage if asked by the court, or risk facing sanctions."
+  ],
+  "points": [
+   "Interim relief filings in Great Britain jumped from 20 a year to dozens weekly due to AI-generated submissions.",
+   "Judge Barry Clarke issued 18 pages of guidance, including sample prompts designed to curb AI fabrications and sycophancy.",
+   "Claimants remain personally responsible for their legal filings and face court sanctions if they fail to disclose AI use when questioned."
+  ],
+  "why": "This development highlights effective prompting practices for anyone relying on AI tools to handle complex or high-stakes writing tasks. It also reinforces that users, rather than the software developers or chatbots, remain fully accountable for any errors produced by artificial intelligence.",
+  "tags": [
+   "AI Prompting",
+   "Legal Tech",
+   "Artificial Intelligence",
+   "UK Law"
+  ],
+  "written": "2026-12-24T08:58:36.138471+00:00"
  },
  {
   "id": "3d75e234a37c",
@@ -1159,7 +1203,26 @@
   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
   "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
   "slug": "2026-12-23-palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-thr",
-  "summary": null
+  "summary": "Cybersecurity defense leader Palo Alto Networks has announced its acquisition of Israeli startup Terra Security. The purchase is designed to strengthen defenses against a recent surge in AI-driven cyberattacks.",
+  "headline": "Palo Alto Networks Acquires Terra Security to Combat AI Threats",
+  "body": [
+   "Cybersecurity giant Palo Alto Networks announced on Wednesday that it is acquiring Israeli startup Terra Security for an undisclosed sum, though reports estimate the deal at $550 million. Palo Alto plans to integrate Terra's software directly into its existing suite of enterprise products.",
+   "Terra Security specializes in tools that let companies stress-test their web applications and networks. The startup uses a combination of human experts and AI agents to simulate cyberattacks, helping organizations discover security flaws so they can patch them before malicious actors exploit them.",
+   "The acquisition addresses a growing need to defend against sophisticated, AI-driven cyberattacks. These attacks have increased in recent months due to the widespread availability of new open-source hacking tools. Palo Alto CEO Nikesh Arora stated that the purchase will help businesses find and fix vulnerabilities before attackers can weaponize them."
+  ],
+  "points": [
+   "Palo Alto Networks is buying Terra Security.",
+   "Terra uses AI agents and humans to simulate cyberattacks.",
+   "The acquisition aims to counter rising AI-driven threats."
+  ],
+  "why": "As AI tools become more capable, they are increasingly used by malicious actors to launch automated cyberattacks. This acquisition highlights how major cybersecurity providers are incorporating AI testing and defense mechanisms to protect digital infrastructure.",
+  "tags": [
+   "AI Security",
+   "Cybersecurity",
+   "Palo Alto Networks",
+   "Terra Security"
+  ],
+  "written": "2026-12-24T08:58:36.138471+00:00"
  },
  {
   "id": "b8fac8582062",
@@ -1311,7 +1374,8 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/Gh7uSZi5bbE.jpg",
   "excerpt": "Announcement trailer streamed",
   "slug": "2026-12-23-a-returner-s-magic-should-be-special-anime-gets-3rd-season",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "244a7a2aec68",
@@ -1516,7 +1580,7 @@
   "excerpt": "There are three main aspects you want to optimize and combine starting from character creation. I’ll guide you through the best options for each category and the best combos. Here’s my Ascendia Online race, lineage and blessing tier list . Table of contents Ascendia Online…",
   "slug": "2026-12-23-ascendia-online-tier-list-best-race-lineage-blessing",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "f41ad30aeca1",
@@ -1756,7 +1820,25 @@
   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/Roblox-Ascendia-Online-Codes.jpg?width=1080&quality=75&format=auto",
   "excerpt": "Here are the latest Ascendia Online codes for December 2026, offering free Race Spins, Lineage Spins, Blessing Spins, and temporary drop-rate boosts.",
   "slug": "2026-12-23-ascendia-online-codes-december-2026",
-  "summary": null
+  "summary": "Roblox players can claim free rewards in Ascendia Online with 16 active codes confirmed this December. The available codes offer free spins and temporary drop-rate boosts to help players customize their character builds without excessive grinding.",
+  "headline": "Ascendia Online Confirms 16 Active Reward Codes for December 2026",
+  "body": [
+   "Building an optimal character in the Roblox experience Ascendia Online often requires numerous rerolls, making free promotional codes essential for players progressing through the game's floors. As of December 23, 2026, 16 active codes have been verified for the title. These promotional items grant players free spins and rate multipliers, offering a straightforward way to refine character builds without spending hours grinding for baseline resources.",
+   "The available rewards focus primarily on customizing player attributes through three distinct spin types. Race Spins enable users to change their character's race, while Lineage Spins provide opportunities to roll for a different lineage. Both selections directly affect baseline statistics, passive bonuses, and overarching combat styles. Additionally, Blessing Spins let adventurers reroll their assigned blessings to unlock alternative abilities. Alongside reroll currencies, certain codes grant temporary 3x Drop Rate boosts, which increase the likelihood of acquiring valuable equipment and loot when defeating hostile enemies and floor bosses.",
+   "Players can redeem these codes either during initial character creation or at any time through the in-game settings menu. Because build optimization relies heavily on securing specific trait combinations, tracking developer drops is key to maintaining a steady supply of rerolls. The development team frequently publishes announcements, project news, and upcoming code releases through the official Ascendia Online Discord server's dedicated update channels."
+  ],
+  "points": [
+   "Developers confirmed 16 active codes offering spins and drop-rate boosts as of December 23, 2026.",
+   "Codes award Race, Lineage, and Blessing Spins alongside temporary 3x Drop Rate multipliers.",
+   "Players can redeem rewards directly during character creation or via the in-game settings menu."
+  ],
+  "why": "These codes allow players to test and optimize character builds quickly without being held back by repetitive early-game grinding. For creators, the system demonstrates how offering varied reroll currencies can keep players engaged with layered progression mechanics.",
+  "tags": [
+   "Roblox",
+   "Ascendia Online",
+   "Gaming Codes"
+  ],
+  "written": "2026-12-24T08:58:36.138471+00:00"
  },
  {
   "id": "72ca9e46c8cf",
@@ -1888,7 +1970,27 @@
   "image": "https://www.destructoid.com/wp-content/uploads/2026/12/Fire_882157.png?resize=90%2C90&#038;quality=89",
   "excerpt": "The first gym leader fight in Vinetune Town is Dream Keeper Marin and the entire challenge is filled with Flora Eleons. I’ll guide you through the fight and show you which are the best move types and specific Eleons to bring. Here’s how to beat…",
   "slug": "2026-12-23-eleons-dream-keeper-marin-guide-first-gym-leader",
-  "summary": null
+  "summary": "Players facing the first gym leader challenge in Vinetune Town must battle Dream Keeper Marin and her Flora-type Eleons. A new guide explains the ideal move types and specific Eleons needed to secure a victory.",
+  "headline": "How to Defeat Vinetune Town Gym Leader Marin in Eleons",
+  "body": [
+   "The opening gym leader challenge in Vinetune Town sets the stage for new players diving into Eleons. This initial test puts challengers up against Dream Keeper Marin, whose lineup consists entirely of Flora Eleons.",
+   "Overcoming this first major hurdle requires the right strategy. The available guide breaks down the essential encounter, highlighting the most effective move types to use against Marin's Flora-heavy team.",
+   "In addition to general move types, the walkthrough points out specific Eleons that players should bring into battle to make the Vinetune Town gym challenge much more manageable. Preparing with these recommended creatures ensures a smoother path through the encounter.",
+   "Gym leader battles serve as important milestones in monster-taming adventures. Defeating Dream Keeper Marin marks the official start of the gym progression journey in the game, testing whether players have grasped basic type matchups."
+  ],
+  "points": [
+   "Dream Keeper Marin is the first gym leader located in Vinetune Town.",
+   "Her entire challenge and team consist of Flora Eleons.",
+   "The guide outlines the best move types and specific Eleons to bring."
+  ],
+  "why": "This matters to Roblox players because many popular experiences draw inspiration from classic monster-battling games and gym progressions. Knowing how to optimize your team for early challenges helps you progress faster.",
+  "tags": [
+   "Roblox",
+   "Eleons",
+   "Gaming",
+   "Guides"
+  ],
+  "written": "2026-12-24T08:58:36.138471+00:00"
  },
  {
   "id": "21581aaf66cc",
