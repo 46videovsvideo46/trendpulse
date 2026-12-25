@@ -1,5 +1,136 @@
 [
  {
+  "id": "4571557e3969",
+  "cat": "anime",
+  "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
+  "link": "https://crunchyroll.com/news/latest/2026/12/25/promise-me-the-spotlight-anime-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-25T10:50:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg",
+  "excerpt": "The official website for the upcoming Promise Me the Spotlight anime released a brand-new trailer today, showcasing Koichi Okuta's devotion to Mizuki Natsuno and her idol group, Melty Strawberry. A release date is yet to be confirmed. A Christmas illustration drawn by character designer Kazuaki…",
+  "slug": "2026-12-25-promise-me-the-spotlight-anime-takes-center-stage-in-new-trailer",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "23b3088b2063",
+  "cat": "ai",
+  "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+  "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+  "source": "The Decoder",
+  "published": "2026-12-25T10:15:53+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+  "excerpt": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still…",
+  "slug": "2026-12-25-ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edi",
+  "summary": "A new research benchmark called Omni-CoWork evaluates whether AI agents can watch meeting recordings and execute discussed tasks independently. The study revealed that top AI models rarely complete these assignments correctly, whereas human participants succeed on most tasks.",
+  "headline": "AI Agents Struggle to Update Files Directly From Meeting Videos, Study Finds",
+  "body": [
+   "Researchers from Alibaba and several universities have introduced Omni-CoWork, a new testing benchmark aimed at evaluating autonomous AI agents. The framework examines whether systems can watch full meeting recordings, extract the agreed-upon outcomes, and execute those decisions directly on files without human intervention.",
+   "In everyday office environments, teams often hold discussions where participants offer differing opinions on file modifications. For instance, one colleague might suggest changing two charts to blue, while another proposes modifying only the rightmost graphic. Under standard workflows, an agent requires explicit written prompts to know which choice prevailed before making updates to a presentation. The creators of Omni-CoWork wanted to see whether modern AI agents could eliminate this extra administrative step and act directly on raw meeting footage.",
+   "The results indicate that artificial intelligence still has a long way to go before managing this workflow reliably. Even the strongest AI models evaluated under the benchmark rarely completed the tasks without errors. In contrast, human testers were able to process the discussions and finish most of the assignments successfully, showing a substantial gap between autonomous agent capabilities and human comprehension.",
+   "Overall, the research demonstrates that resolving conflicting dialogue into actionable file edits remains a complex challenge for current software. Until models improve their ability to understand team consensus from video, human oversight remains necessary to turn meeting debates into clear, workable instructions."
+  ],
+  "points": [
+   "Alibaba and university researchers created the Omni-CoWork benchmark to test AI agents on meeting tasks.",
+   "Top AI models rarely executed file edits correctly after watching meeting recordings.",
+   "Human workers completed most of the benchmark tasks successfully, outperforming the agents."
+  ],
+  "why": "Users looking to automate workplace administrative duties cannot yet rely on AI agents to accurately interpret meeting discussions without human guidance. For now, workers must continue providing explicit written instructions to ensure models execute file edits correctly.",
+  "tags": [
+   "AI Agents",
+   "Workplace AI",
+   "Omni-CoWork",
+   "Alibaba"
+  ],
+  "written": "2026-12-25T10:51:24.742943+00:00"
+ },
+ {
+  "id": "a39b63399cbf",
+  "cat": "anime",
+  "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+  "link": "https://crunchyroll.com/news/latest/2026/12/25/the-cat-and-the-dragon-season-2-anime-key-visual",
+  "source": "Crunchyroll News",
+  "published": "2026-12-25T10:10:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg",
+  "excerpt": "A brand-new key visual was released today for The Cat and the Dragon Season 2 anime, depicting a rooftop gathering of felines and draconines alike before the fantasy adventure series returns on January 2, 2027. Crunchyroll will stream The Cat and the Dragon Season 2…",
+  "slug": "2026-12-25-the-cat-and-the-dragon-season-2-anime-releases-new-key-visual",
+  "summary": "A new key visual has been released for The Cat and the Dragon Season 2, previewing a rooftop gathering of felines and draconines. The fantasy adventure anime is officially scheduled to return on January 2, 2027, with Crunchyroll confirmed to stream the new episodes.",
+  "headline": "The Cat and the Dragon Season 2 Key Visual Revealed Ahead of January 2027 Premiere",
+  "body": [
+   "Followers of the fantasy adventure series The Cat and the Dragon have received a brand-new promotional key visual in anticipation of the anime's upcoming second season. The newly unveiled promotional art highlights the distinctive world of the series, showing an assembled gathering of felines and draconines positioned together across a rooftop setting. This official visual preview offers audiences an early glimpse of these creatures in their shared environment before the television production officially makes its return.",
+   "The arrival of the new key visual establishes the official timeline for the continuation of the fantasy adventure anime. According to the announcement, The Cat and the Dragon Season 2 is scheduled to make its official premiere on January 2, 2027. With this return date confirmed, fans of the series now know exactly when the rooftop gathering of feline and dragon creatures depicted in the new artwork will translate into animated episodes on their screens.",
+   "In addition to the visual release and the schedule confirmation, distribution details have also been clarified for viewers looking forward to the upcoming season. The streaming platform Crunchyroll has officially confirmed that it will stream The Cat and the Dragon Season 2 for international audiences. As a direct result, viewers will be able to watch the fantasy adventure series through Crunchyroll's catalog as the new season officially begins streaming on January 2, 2027."
+  ],
+  "points": [
+   "A new key visual for The Cat and the Dragon Season 2 depicts felines and draconines on a rooftop.",
+   "The fantasy adventure series is scheduled to return on January 2, 2027.",
+   "Crunchyroll has confirmed it will stream the second season."
+  ],
+  "why": "Fans waiting for the continuation of The Cat and the Dragon now have a confirmed premiere date and a fresh look at the returning creatures. The streaming confirmation also guarantees viewers will know exactly where to access the episodes as soon as the season begins.",
+  "tags": [
+   "The Cat and the Dragon",
+   "Anime",
+   "Crunchyroll",
+   "Season 2"
+  ],
+  "written": "2026-12-25T10:51:24.742943+00:00"
+ },
+ {
+  "id": "d86b85ed35eb",
+  "cat": "anime",
+  "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now Anime Previews Ending Theme Song in New Trailer",
+  "link": "https://crunchyroll.com/news/latest/2026/12/25/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now-anime-ending-theme-song-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-25T09:40:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg",
+  "excerpt": "The official website for the upcoming I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now anime unveiled a new main trailer today, featuring ending theme song \"Okuru\" by MONO NO AWARE ( The Stranger by the Shore ). It…",
+  "slug": "2026-12-25-i-lost-my-adventurer-s-license-but-it-s-fine-because-i-have-an-adorabl",
+  "summary": "The official website for the upcoming anime I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now has released a new main trailer. The promotional video introduces the project's ending theme song, performed by the band MONO NO AWARE.",
+  "headline": "Upcoming Adventurer's License Anime Previews Ending Theme in New Trailer",
+  "body": [
+   "The official website for the upcoming anime series I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now has officially shared a new main trailer with the public. Viewers and fans keeping track of the upcoming production can now view the promotional video directly through the project's dedicated online webpage. The arrival of this new main trailer delivers a fresh look at the animated release, representing the most recent update delivered by the official website today.",
+   "A primary element featured in the newly unveiled main trailer is the debut preview of the anime's ending theme song. The showcased musical track is titled \"Okuru,\" and it has been selected as the official closing theme for the upcoming series. By incorporating \"Okuru\" into the newly released promotional trailer, the official website allows audiences to hear an official sample of the music before the upcoming anime makes its debut.",
+   "The ending theme song \"Okuru\" is performed by the band MONO NO AWARE. Anime followers may already be familiar with the musical act MONO NO AWARE through their previous musical contribution to The Stranger by the Shore. With today's trailer release on the official website, MONO NO AWARE's track \"Okuru\" is now officially linked to I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now as its designated ending theme song."
+  ],
+  "points": [
+   "A new main trailer for the upcoming anime debuted on its official website.",
+   "The trailer previews the series' ending theme song, titled \"Okuru.\"",
+   "The ending theme is performed by MONO NO AWARE, known for The Stranger by the Shore."
+  ],
+  "why": "Anime fans get an early preview of the upcoming series' musical style through the newly released main trailer. It also highlights the return of MONO NO AWARE to anime music following their work on The Stranger by the Shore.",
+  "tags": [
+   "Anime",
+   "Trailers",
+   "MONO NO AWARE"
+  ],
+  "written": "2026-12-25T10:51:24.742943+00:00"
+ },
+ {
+  "id": "cfcc6d639513",
+  "cat": "anime",
+  "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
+  "link": "https://animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8/",
+  "source": "Anime Corner",
+  "published": "2026-12-25T09:30:36+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798190726-89d49ed8ada6585192507f18bd6f7810.png",
+  "excerpt": "Crunchyroll will stream BLESS in Japanese and English on January 8. The latest trailer previews tuki.’s opening song for the A-1 Pictures anime.",
+  "slug": "2026-12-25-a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-prem",
+  "summary": null
+ },
+ {
+  "id": "8ff300d6f933",
+  "cat": "ai",
+  "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+  "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+  "source": "The Decoder",
+  "published": "2026-12-25T09:20:41+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+  "excerpt": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have…",
+  "slug": "2026-12-25-new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-t",
+  "summary": null,
+  "tries": 1
+ },
+ {
   "id": "6d578a182cf6",
   "cat": "ai",
   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
@@ -844,7 +975,7 @@
   "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
   "slug": "2026-12-24-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "f64e156e8e32",
@@ -936,8 +1067,27 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety…",
   "slug": "2026-12-24-meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher",
-  "summary": null,
-  "tries": 1
+  "summary": "An unredacted court filing from a copyright lawsuit filed by Entrepreneur magazine reveals that Meta employees were aware their AI systems reduced web traffic to original publishers. Internal communications show staff acknowledging that Meta used outside content to build its models without compensating the website owners.",
+  "tries": 1,
+  "headline": "Unredacted Filing Shows Meta Staff Knew AI Answers Diverted Publisher Traffic",
+  "body": [
+   "Internal messages revealed in an unredacted filing from a copyright lawsuit between Entrepreneur magazine and Meta show workers openly discussing how AI tools undermine online publishers. Internal comments analyzed by Jason Kint reveal employees admitting that the company was gaining value from third-party content without sharing any monetary return. Staff noted that the AI models were disintermediating websites and steering visitors away from direct links, with one worker stating that delivering value to users stood in direct opposition to providing value to publishers.",
+   "The lawsuit alleges that Meta pulled 715,000 web pages and published book material from Entrepreneur to train its Llama 4 model. The publisher claims Meta intentionally set up its AI answers to prevent readers from visiting original sources, referencing an internal test where only 0.24 percent of Meta AI responses included an external citation. Furthermore, Entrepreneur reported that following the 2024 release of Llama 3, sales of its books that closely matched the model's generated answers declined by 60 percent compared to books with less overlap.",
+   "In addition to web scraping allegations, the court documents detail how Meta obtained training data from outside sources. The filing states that while Meta was using torrent networks to download 236 terabytes of pirated book collections, the company left upload settings active. As a result of this configuration, Meta distributed nearly 83 terabytes of that data back to other network users."
+  ],
+  "points": [
+   "Internal records show Meta employees admitted AI features direct traffic away from online publishers without financial compensation.",
+   "An internal test cited in the lawsuit found that just 0.24 percent of Meta AI responses provided external citations.",
+   "The filing states Meta downloaded 236TB of pirated book libraries via torrents and uploaded roughly 83TB back to other users."
+  ],
+  "why": "These disclosures highlight how the AI tools people rely on for quick answers often synthesize creator content without providing traffic or credit back to original sources. Understanding these practices helps users evaluate where their AI assistants obtain information and the broader legal challenges facing foundational models.",
+  "tags": [
+   "Meta",
+   "AI Training",
+   "Copyright Lawsuit",
+   "Llama"
+  ],
+  "written": "2026-12-25T10:51:24.742943+00:00"
  },
  {
   "id": "4207823baddd",

@@ -1,101 +1,101 @@
 {
  "2026-12-25": {
   "date": "2026-12-25",
-  "total": 8533168,
+  "total": 8914048,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 1156596,
+    "players": 1204594,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
     "uid": "10774764208",
     "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Webp/noFilter",
-    "change": 0
+    "change": 1
    },
    {
     "name": "[FREE 🎁] Blox Fruits",
-    "players": 1090801,
+    "players": 1008862,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
     "uid": "994732206",
     "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/150/150/Image/Webp/noFilter",
-    "change": 132
+    "change": 101
    },
    {
     "name": "Steal An Egg",
-    "players": 792305,
+    "players": 815253,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
     "uid": "10563114921",
     "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
-    "change": 9
-   },
-   {
-    "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 339531,
-    "place": 86473586185495,
-    "genre": "Simulation",
-    "rating": 98,
-    "uid": "10774649708",
-    "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/150/150/Image/Webp/noFilter",
-    "change": -6
+    "change": 7
    },
    {
     "name": "Fisch🎄[✨MERRYLIGHT]",
-    "players": 303995,
+    "players": 328991,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
     "uid": "5750914919",
     "icon": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/150/150/Image/Webp/noFilter",
-    "change": 102
+    "change": 97
    },
    {
     "name": "Brookhaven 🎁RP",
-    "players": 284780,
+    "players": 320203,
     "place": 4924922222,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
     "uid": "1686885941",
     "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
-    "change": -6
+    "change": -10
+   },
+   {
+    "name": " Chop a Tree and Grow an Egg [🎄]",
+    "players": 301697,
+    "place": 86473586185495,
+    "genre": "Simulation",
+    "rating": 98,
+    "uid": "10774649708",
+    "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/150/150/Image/Webp/noFilter",
+    "change": -20
    },
    {
     "name": "[DAY 24 🎁] Adopt Me!",
-    "players": 241278,
+    "players": 265998,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
     "uid": "383310974",
     "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/150/150/Image/Webp/noFilter",
-    "change": 27
+    "change": 22
    },
    {
     "name": "[🎄] RIVALS",
-    "players": 214007,
+    "players": 230470,
     "place": 17625359962,
     "genre": "Shooter",
     "rating": 94,
     "uid": "6035872082",
     "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Webp/noFilter",
-    "change": 13
+    "change": 7
    },
    {
     "name": "99 Nights in the Forest 🔦",
-    "players": 178189,
+    "players": 199436,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
     "uid": "7326934954",
     "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/150/150/Image/Webp/noFilter",
-    "change": 4
+    "change": -1
    },
    {
     "name": "Murder Mystery 2",
-    "players": 173337,
+    "players": 190607,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -107,53 +107,53 @@
   "rising": [
    {
     "name": "[SBR] STAND OUT",
-    "players": 35448,
+    "players": 33583,
     "place": 128828638194450,
     "genre": "RPG",
     "rating": 96,
     "uid": "8172250815",
     "icon": "https://tr.rbxcdn.com/180DAY-b45bfe18cf67364c539f086d0e3595e4/150/150/Image/Webp/noFilter",
-    "change": 414
+    "change": 352
    },
    {
     "name": "Final Stand: Remastered",
-    "players": 2854,
+    "players": 2103,
     "place": 7922773201,
     "genre": "RPG",
     "rating": 87,
     "uid": "3064619271",
     "icon": "https://tr.rbxcdn.com/180DAY-f0552c19e6841866574adfb624682902/150/150/Image/Webp/noFilter",
-    "change": 298
+    "change": 238
    },
    {
     "name": "[FREE 🎁] Blox Fruits",
-    "players": 1090801,
+    "players": 1008862,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
     "uid": "994732206",
     "icon": "https://tr.rbxcdn.com/180DAY-8c9483d381a2da30608e6b1bce490bef/150/150/Image/Webp/noFilter",
-    "change": 132
+    "change": 101
    },
    {
     "name": "Fisch🎄[✨MERRYLIGHT]",
-    "players": 303995,
+    "players": 328991,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
     "uid": "5750914919",
     "icon": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/150/150/Image/Webp/noFilter",
-    "change": 102
+    "change": 97
    },
    {
     "name": "HANG OR FALL",
-    "players": 8230,
+    "players": 8267,
     "place": 122758666247525,
     "genre": "Obby & Platformer",
-    "rating": 74,
+    "rating": 73,
     "uid": "10782099613",
     "icon": "https://tr.rbxcdn.com/180DAY-66eedcfbd892530dd647f17016df4ac1/150/150/Image/Webp/noFilter",
-    "change": 83
+    "change": 90
    }
   ],
   "models": [
@@ -162,7 +162,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 1846,
+    "likes": 1852,
     "downloads": 54301,
     "created": "2026-12-10",
     "license": "apache-2.0",
@@ -183,7 +183,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2717,
+    "likes": 2723,
     "downloads": 38728,
     "created": "2026-12-16",
     "license": "other",
@@ -209,7 +209,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 5041,
+    "likes": 5051,
     "downloads": 195267,
     "created": "2026-12-12",
     "license": "mit",
@@ -233,7 +233,7 @@
     "org": "nvidia",
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "task": "text generation",
-    "likes": 1051,
+    "likes": 1059,
     "downloads": 16410,
     "created": "2026-12-18",
     "license": "other",
@@ -259,7 +259,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 11651,
+    "likes": 11661,
     "downloads": 516189,
     "created": "2026-12-03",
     "license": "apache-2.0",
@@ -279,7 +279,7 @@
     "org": "zai-org",
     "name": "GLM-5.4",
     "task": "text generation",
-    "likes": 813,
+    "likes": 819,
     "downloads": 4275,
     "created": "2026-12-01",
     "license": "other",
@@ -302,7 +302,7 @@
     "org": "unsloth",
     "name": "Muse-Glimmer-1.5-30B-GGUF",
     "task": "image text to text",
-    "likes": 933,
+    "likes": 934,
     "downloads": 2784389,
     "created": "2026-12-18",
     "license": "apache-2.0",
@@ -324,7 +324,7 @@
     "org": "AtomicChat",
     "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "task": "image text to text",
-    "likes": 1058,
+    "likes": 1061,
     "downloads": 3311434,
     "created": "2026-12-18",
     "license": "apache-2.0",
@@ -350,7 +350,7 @@
     "org": "apple",
     "name": "FLiTo",
     "task": "image to 3d",
-    "likes": 1006,
+    "likes": 1009,
     "downloads": 83371,
     "created": "2026-12-14",
     "license": "apple-amlr",
@@ -369,7 +369,7 @@
     "org": "Lightricks",
     "name": "LTX-2.5",
     "task": "image to video",
-    "likes": 17191,
+    "likes": 17201,
     "downloads": 3709219,
     "created": "2026-07-23",
     "license": "other",
@@ -397,7 +397,7 @@
     "org": "zai-org",
     "name": "GLM-5.4",
     "task": "text generation",
-    "likes": 813,
+    "likes": 819,
     "downloads": 4275,
     "created": "2026-12-01",
     "license": "other",
@@ -420,7 +420,7 @@
     "org": "FermionResearch",
     "name": "Neutrino-2",
     "task": "text generation",
-    "likes": 342,
+    "likes": 350,
     "downloads": 802,
     "created": "2026-12-23",
     "license": "other",
@@ -446,7 +446,7 @@
     "org": "tencent",
     "name": "Hy4.1-flash",
     "task": "image text to text",
-    "likes": 320,
+    "likes": 327,
     "downloads": 167,
     "created": "2026-12-22",
     "license": "other",
@@ -472,7 +472,7 @@
     "org": "nvidia",
     "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
     "task": "text generation",
-    "likes": 293,
+    "likes": 296,
     "downloads": 26381,
     "created": "2026-12-22",
     "license": "other",
@@ -491,31 +491,33 @@
     "new": true
    },
    {
-    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-    "org": "ISTA-DASLab",
-    "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-    "task": "image text to text",
-    "likes": 243,
-    "downloads": 745952,
-    "created": "2026-12-22",
-    "license": "mit",
-    "library": "gguf",
+    "id": "neuphonic/neutts-mini-1",
+    "org": "neuphonic",
+    "name": "neutts-mini-1",
+    "task": "text to speech",
+    "likes": 239,
+    "downloads": 3506,
+    "created": "2026-12-15",
+    "license": "other",
+    "library": "",
     "tags": [
      "gguf",
-     "gsq",
-     "rco",
-     "quantization",
-     "mixed-precision",
-     "ist-daslab",
-     "moe",
-     "deepseek",
-     "image-text-to-text",
-     "conversational"
+     "speech",
+     "multilingual",
+     "voice-cloning",
+     "on-device",
+     "text-to-speech",
+     "en",
+     "fr",
+     "de",
+     "es",
+     "pt",
+     "it"
     ],
     "new": true
    }
   ],
-  "updated": "2026-12-25T08:55:58.789054+00:00"
+  "updated": "2026-12-25T10:51:24.742943+00:00"
  },
  "2026-12-24": {
   "date": "2026-12-24",
