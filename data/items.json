@@ -1,5 +1,65 @@
 [
  {
+  "id": "29ed37c9c56d",
+  "cat": "anime",
+  "title": "10 Best Anime Christmas Episodes of All Time",
+  "link": "https://www.cbr.com/best-anime-christmas-episodes-all-time-list/",
+  "source": "CBR",
+  "published": "2026-12-25T04:45:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/gintama-christmas-banner-1.jpg",
+  "excerpt": "Christmas is finally here, and while there are plenty of ways to celebrate, one of the best ways to ring in the holidays is to watch anime Christmas episodes. Many popular anime series, including Dr. Stone and Cardcaptor Sakura , have featured Christmas episodes, and…",
+  "slug": "2026-12-25-10-best-anime-christmas-episodes-of-all-time",
+  "summary": null
+ },
+ {
+  "id": "19f14026d25d",
+  "cat": "anime",
+  "title": "6 Months Later, Mushoku Tensei Fans Finally Get the Perfect Streaming Update",
+  "link": "https://www.cbr.com/mushoku-tensei-season-3a-dub-hulu-release-date/",
+  "source": "CBR",
+  "published": "2026-12-25T04:10:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/mushoku-tensei-s-young-rudeus-greyrat-holding-out-a-wand.jpg",
+  "excerpt": "The adventures of young Rudeus Greyrat are about to be even more accessible to audiences in 2027. Mushoku Tensei 's third season dub is officially making its way to another streaming platform in the new year.",
+  "slug": "2026-12-25-6-months-later-mushoku-tensei-fans-finally-get-the-perfect-streaming-u",
+  "summary": null
+ },
+ {
+  "id": "695a39590ed0",
+  "cat": "anime",
+  "title": "Seven Seas Entertainment Reveals New Manga, Light Novels and More in Licensing Event",
+  "link": "https://crunchyroll.com/news/latest/2026/12/25/seven-seas-entertainment-12-days-of-licenses-titles",
+  "source": "Crunchyroll News",
+  "published": "2026-12-25T03:54:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/9a33f309d1/seven-seas-logo.jpg",
+  "excerpt": "On December 9, Seven Seas Entertainment kicked off its 12 Days of Licenses event, which had the publisher announcing new acquisitions every weekday until the final reveal on December 24. The event resulted in everything from new manga to new light novels and beyond, and…",
+  "slug": "2026-12-25-seven-seas-entertainment-reveals-new-manga-light-novels-and-more-in-li",
+  "summary": null
+ },
+ {
+  "id": "50b3938cf126",
+  "cat": "anime",
+  "title": "Promise Me the Spotlight Anime Releases New Trailer",
+  "link": "https://animecorner.me/promise-me-the-spotlight-anime-releases-new-trailer/",
+  "source": "Anime Corner",
+  "published": "2026-12-25T03:16:14+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798168378-d893fd3bacbdfd7a9800ebbd4f6e4d03.png",
+  "excerpt": "Promise Me the Spotlight anime released a new trailer on Friday. Team TillDawn is…",
+  "slug": "2026-12-25-promise-me-the-spotlight-anime-releases-new-trailer",
+  "summary": null
+ },
+ {
+  "id": "ab190c4a1197",
+  "cat": "anime",
+  "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
+  "source": "Anime News Network",
+  "published": "2026-12-25T03:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/cms/news.10/243469/spotkv.jpg",
+  "excerpt": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
+  "slug": "2026-12-25-promise-me-the-spotlight-anime-streams-1st-promo-video",
+  "summary": null
+ },
+ {
   "id": "e3cbbab07434",
   "cat": "anime",
   "title": "New Fantasy Anime of 2026 Worth Watching",
@@ -10,6 +70,38 @@
   "excerpt": "Fans of fantasy anime have had a lot to be happy about in 2026. Popular shows such as Frieren: Beyond Journey's End and Re:Zero made their way back into the limelight, but several newcomers managed to make their mark. A handful of anime released this…",
   "slug": "2026-12-25-new-fantasy-anime-of-2026-worth-watching",
   "summary": null
+ },
+ {
+  "id": "5640b98c737b",
+  "cat": "ai",
+  "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+  "link": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-25T02:35:08+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-25-09-34-19.png",
+  "excerpt": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. The move comes as China seeks ways to accelerate progress in its chipmaking industry…",
+  "slug": "2026-12-25-china-s-minimax-is-using-its-most-advanced-frontier-model-to-enhance-d",
+  "summary": "Chinese AI model maker MiniMax Group is partnering with four domestic electronic design automation software firms to improve chip design using its M4 frontier model. The initiative arrives as China looks to accelerate its semiconductor industry amid impending U.S. export controls.",
+  "headline": "MiniMax Uses M4 AI Model to Enhance Chinese Chip Design Software",
+  "body": [
+   "Chinese artificial intelligence company MiniMax Group Inc. has announced a collaboration with four domestic electronic design automation software providers to upgrade their systems using AI. The firm is employing its advanced M4 frontier model to design new semiconductors utilizing local tools, and has already successfully validated two kinds of programmable AI chips.",
+   "The company is cooperating with Empyrean Technology to develop AI agents for chip creation, Giga Design Automation for digital chip design, and Primarius Technologies and Xpeedic on advanced analog chip architectures and packaging technologies. By teaming up with Empyrean, MiniMax has integrated more than over 10 EDA tools into its model training workflows. The M4 model has also been applied to automate critical design tasks such as coding, circuit verification, and optimization.",
+   "The push to enhance domestic chip development comes as China faces the threat of stricter U.S. semiconductor export restrictions. President Donald Trump recently stated he will sign the Export Controls Modernization Act, which will further limit China's access to advanced semiconductor technologies and equipment. MiniMax reported that M4 previously helped improve the energy efficiency of a CUDA implementation on an Nvidia GPU by 7.86 times for a specific workload.",
+   "MiniMax is not alone in exploring AI-assisted semiconductor development, as U.S. companies like OpenAI and Google have also trained frontier models to work with EDA tools. Alongside fellow Chinese lab DeepSeek, MiniMax is similarly attempting to use artificial intelligence to boost the performance of domestic chip platforms like Huawei's Ascend GPUs."
+  ],
+  "points": [
+   "MiniMax is using its M4 frontier model to enhance domestic EDA software.",
+   "The company is collaborating with four Chinese electronic design automation firms.",
+   "The effort aims to strengthen domestic semiconductor capabilities amid U.S. export restrictions."
+  ],
+  "why": "This development illustrates how advanced frontier models are being integrated directly into hardware engineering and automated workflows. For AI tool users, it highlights the expanding capabilities of large models beyond text and code generation into complex physical design domains.",
+  "tags": [
+   "AI Models",
+   "Chip Design",
+   "China",
+   "Hardware"
+  ],
+  "written": "2026-12-25T05:00:29.948564+00:00"
  },
  {
   "id": "997f25fa6d44",
@@ -33,7 +125,25 @@
   "image": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/cut-a-rock-codes.jpg",
   "excerpt": "If you're looking for Cut a Rock codes, you may have an issue finding them, as they don't exist outside of the game. You can, however, find tickets in-game that have numerical codes on them, and redeem them for extra cash and strength. Then, dig…",
   "slug": "2026-12-25-cut-a-rock-codes-december-2026",
-  "summary": null
+  "summary": "Players looking for Cut a Rock codes will not find them listed online, as the Roblox experience handles promo codes uniquely in-game. Instead of external redemption lists, players must collect special tickets directly from the ground to earn free cash and strength.",
+  "headline": "How to Find and Redeem Codes in Roblox Cut a Rock",
+  "body": [
+   "In the Roblox game Cut a Rock, traditional promo codes shared across social media or external websites simply do not exist. There is no official Discord server or external social media presence for the experience, meaning players must rely entirely on in-game mechanics to secure bonuses. To get these codes, participants need to explore the game world and pick up physical tickets scattered on the ground.",
+   "Each of these discovered tickets features a unique numerical code printed directly on it. Once a ticket is picked up, the code remains active for only five minutes. Furthermore, these codes are single-use, and every player on the same server can see the exact same tickets. This creates a race among players on the server to grab the items quickly before someone else claims them.",
+   "Fortunately, the tickets respawn quite quickly, ensuring a steady supply of opportunities for everyone playing. Redeeming these codes rewards players with extra cash and strength, which can be used to dig deeper into the mine, break more stones, and sell harvested ore for even more currency."
+  ],
+  "points": [
+   "Cut a Rock codes do not exist online and must be found in-game.",
+   "Server-wide tickets feature single-use codes that last for five minutes.",
+   "Redeeming these codes grants players free cash and strength."
+  ],
+  "why": "This system changes how Roblox players and creators typically approach promotional items, moving away from menu redemptions to active in-game hunting. Understanding this mechanic helps players maximize their cash and strength while navigating competitive server environments.",
+  "tags": [
+   "Roblox",
+   "Cut a Rock",
+   "Gaming News"
+  ],
+  "written": "2026-12-25T05:00:29.948564+00:00"
  },
  {
   "id": "0973efa1b181",
@@ -45,7 +155,26 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/4ee7625c-29a6-4ed4-98c2-55aa4c30ab0a.jpeg",
   "excerpt": "Chainsaw Man ’s ending may have been divisive, but there’s now no denying that pretty much every manga fan read it.",
   "slug": "2026-12-25-chainsaw-man-beats-jjk-and-one-piece-for-most-read-manga-chapter-of-20",
-  "summary": null
+  "summary": "Shueisha's Manga Plus has revealed its most-read chapters of 2026, with Chainsaw Man Chapter 232 taking the top spot. The milestone highlights a massive year for the industry that also featured major releases from Jujutsu Kaisen Modulo and One Piece.",
+  "headline": "Chainsaw Man Chapter 232 Named Manga Plus's Most-Read Chapter of 2026",
+  "body": [
+   "Shueisha's official digital platform, Manga Plus, has announced that Chainsaw Man Chapter 232, titled \"Thank You, Chainsaw Man,\" is the most-read manga chapter of 2026. The series beat out strong competition to claim the number one spot, with Jujutsu Kaisen Modulo and One Piece following closely behind in second and third place, respectively.",
+   "The year 2026 delivered several monumental shonen manga moments. Other notable highlights included the final chapter of Jujutsu Kaisen Modulo, a Dandadan chapter detailing Okarun's backstory, and the long-awaited return of Hunter x Hunter. Manga Plus also highlighted other top performers, such as Kohei Horikoshi's \"Quit Laughing, Shijima\" ranking first among one-shots, and Chainsaw Man maintaining its status as the top-read series on Wednesdays despite concluding nine months prior.",
+   "Chapter 232 made massive waves when it was released on March 24, sparking viral internet memes with a specific page featuring Asa and Denji. Looking ahead, the franchise has plenty in store for supporters following the conclusion of the manga. Jump Festa 2027 confirmed a 2027 release window for Season 2 of the anime, and the video game Chainsaw Man: Devil Crush is scheduled to launch next July."
+  ],
+  "points": [
+   "Chainsaw Man Chapter 232 ranked as the most-read manga chapter of 2026 on Manga Plus.",
+   "Jujutsu Kaisen Modulo and One Piece secured the second and third positions in the yearly rankings.",
+   "Season 2 of the anime adaptation was given a 2027 release window at Jump Festa 2027."
+  ],
+  "why": "This news highlights the massive ongoing popularity of Chainsaw Man and sets the stage for major franchise developments, including the upcoming second season of the anime. It also reflects the broader excitement surrounding the shonen manga landscape and upcoming projects from creator Tatsuki Fujimoto.",
+  "tags": [
+   "Chainsaw Man",
+   "Manga Plus",
+   "Anime",
+   "Shonen"
+  ],
+  "written": "2026-12-25T05:00:29.948564+00:00"
  },
  {
   "id": "d74f37fe6681",
@@ -370,7 +499,26 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously…",
   "slug": "2026-12-24-rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
-  "summary": null
+  "summary": "Rabbit has released its OS3 software update for the R1 device, bringing new agentic capabilities and hardware features. The update aims to give the poorly received AI gadget a fresh start through improved software architecture.",
+  "headline": "Rabbit R1 Gets Software Overhaul With OS3 Update",
+  "body": [
+   "Rabbit has rolled out its OS3 software update to the R1, transforming the dedicated AI hardware that previously received poor reviews at its 2024 launch. Founder and CEO Jesse Lyu describes the update as a rebirth for the device, utilizing newly advanced AI agents. Rather than acting as a standalone tool, the R1 now functions as a mobile voice interface for a network of up to 20 devices running OS3 per account.",
+   "The new operating system allows users to run local AI agents, referred to as Rabbits, across multiple computers with direct access to local files and applications. Lyu emphasizes that local agents running on personal devices offer more privacy and utility than virtual machine alternatives. Users can utilize Rabbit's hosted models starting at twenty dollars per month, or connect their own third-party API keys and local models.",
+   "Along with agent management, OS3 introduces vibe-coding capabilities that let users build native R1 apps and games using natural language prompts and sketches. The software update also addresses hardware complaints by extending the R1 standby battery life from six hours to between thirty and forty hours. Meanwhile, Rabbit has limited remaining inventory for the R1 hardware and is currently focusing its hardware team on future concepts like a miniature laptop-style cyberdeck."
+  ],
+  "points": [
+   "Rabbit released the OS3 agentic operating system for the R1 device.",
+   "OS3 allows users to connect up to 20 devices per account to manage local AI agents.",
+   "The update includes vibe-coding features for creating native apps and improves battery life."
+  ],
+  "why": "This update demonstrates how hardware-agnostic AI agents can link multiple personal devices together. It also provides AI tool users with new methods for local agent management and natural language app creation.",
+  "tags": [
+   "AI Agents",
+   "Rabbit R1",
+   "OS3",
+   "Hardware"
+  ],
+  "written": "2026-12-25T05:00:29.948564+00:00"
  },
  {
   "id": "3f0569d95af5",
