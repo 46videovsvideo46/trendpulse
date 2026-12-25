@@ -1,5 +1,35 @@
 [
  {
+  "id": "6d578a182cf6",
+  "cat": "ai",
+  "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+  "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+  "source": "The Decoder",
+  "published": "2026-12-25T08:00:10+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+  "excerpt": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for…",
+  "slug": "2026-12-25-even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-goo",
+  "summary": "Google DeepMind has introduced a new benchmark called MultiVerse to test how reliably AI agents perform across multiple services. The evaluation of 12 AI models revealed that even the top-performing model fails at nearly a third of everyday tasks.",
+  "headline": "Google DeepMind benchmark reveals top AI agents miss nearly a third of tasks",
+  "body": [
+   "Google DeepMind has launched a new evaluation method called the MultiVerse benchmark to test how dependably artificial intelligence agents can handle work across multiple services. The system places 12 different AI models into digital replicas of common digital platforms like Gmail and Slack to see how well they execute everyday operations.",
+   "To evaluate the models, the benchmark uses complex scenarios that require context and problem-solving. For instance, an AI agent might need to reschedule a dinner, but if the new time is missing from the inbox and calendar, the agent must ask the user for clarification rather than defaulting to a recurring event.",
+   "Despite testing some of the most advanced technology available, the results show significant limitations in current software capabilities. Even the highest-scoring model among the twelve tested failed on nearly thirty percent of the assigned everyday tasks, highlighting the gap between current AI performance and fully reliable digital assistance."
+  ],
+  "points": [
+   "Google DeepMind created the MultiVerse benchmark to test AI agents.",
+   "The evaluation tested 12 AI models in replicas of tools like Gmail and Slack.",
+   "Even the best-performing model failed at nearly a third of everyday tasks."
+  ],
+  "why": "This news highlights current reliability limits in autonomous software, which is crucial for developers and users building workflows with AI agents. Understanding these performance gaps helps users set realistic expectations when integrating agents into daily productivity tools.",
+  "tags": [
+   "Google DeepMind",
+   "AI Agents",
+   "Benchmarks"
+  ],
+  "written": "2026-12-25T08:55:58.789054+00:00"
+ },
+ {
   "id": "4a89e8ed8e39",
   "cat": "anime",
   "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
@@ -9,7 +39,27 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg",
   "excerpt": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
   "slug": "2026-12-25-booty-royale-never-go-down-without-a-fight-anime-s-video-previews-them",
-  "summary": null
+  "summary": "The upcoming television anime adaptation of Rui Takatō's Booty Royale manga has released a promotional video previewing its theme song. The project also revealed new character visuals ahead of its television and streaming premiere in January.",
+  "headline": "Booty Royale Anime Releases Promo Video and Theme Song Preview",
+  "body": [
+   "The official website for the television adaptation of Rui Takatō's manga Booty Royale: Never Go Down Without a Fight! streamed a new promotional video on Friday. The preview gives fans their first listen to the anime's theme song, titled \"Never Back Down\" and performed by Hitomi Sano. Alongside the video, the official site published two new character designs showcasing Misora Haebaru and Sarah Goujima.",
+   "The series is directed by Takashi Andō at the studio Raiose. Eeyo Kurosaki is handling script supervision and writing duties, while Ryōji Iwata designs the characters and Morimori serves as the chief animation director. Music composition is credited to ZincP, with sound direction managed by Akinori Shiba at Object. Additional production staff includes art director Yutaka Aota, color key artist Riku Saito, and director of photography and editor Tomohiro Hayashi.",
+   "The television broadcast is scheduled to kick off on BS11 on January 3, followed by a Tokyo MX debut on January 5. For viewers seeking an uncensored experience, AnimeFesta will stream the version starting January 3, with OceanVeil also launching the series on the same day.",
+   "The source manga originally debuted in Nihonbungeisha's Bessatsu Manga Goraku magazine in 2014 before shifting to Manga Goraku Special. Seven Seas Entertainment publishes the series in English under its Ghost Ship adult imprint. The property previously inspired a live-action Japanese film in September 2020."
+  ],
+  "points": [
+   "A promotional video previewing the theme song 'Never Back Down' by Hitomi Sano was released.",
+   "New character visuals for Misora Haebaru and Sarah Goujima were revealed.",
+   "The anime premieres on Japanese television starting January 3, with uncensored streaming on AnimeFesta."
+  ],
+  "why": "This brings a popular adult-imprint manga to the screen with a confirmed January premiere date. Fans can now preview the opening music and character designs ahead of the broadcast.",
+  "tags": [
+   "Anime",
+   "Booty Royale",
+   "Manga",
+   "Release Dates"
+  ],
+  "written": "2026-12-25T08:55:58.789054+00:00"
  },
  {
   "id": "dcff3e33a711",
@@ -21,7 +71,27 @@
   "image": "https://static.animecorner.me/2026/12/1798179279-012fe553bb50815dcdf4b43151eb532e-1024x576.png",
   "excerpt": "Japan’s planned support organization would fight piracy, coordinate funding and help anime, manga and games expand overseas.",
   "slug": "2026-12-25-japan-plans-new-organization-to-fight-piracy-and-take-anime-manga-and",
-  "summary": null
+  "summary": "Japan is developing a single government-backed organization to combat online piracy and support the overseas expansion of anime, manga, and other creative industries. The initiative could begin operating as early as fiscal 2027 following the completion of a government task force report.",
+  "headline": "Japan Plans New Organization to Fight Piracy and Boost Global Anime Reach",
+  "body": [
+   "The Japanese government is moving forward with plans to establish a unified organization dedicated to fighting digital piracy and helping domestic pop culture industries expand globally. According to a report by The Yomiuri Shimbun, the new entity could start operations as early as fiscal 2027, with the government aiming to submit a related bill during the 2027 ordinary Diet session. Content strategy minister Toshiharu Furukawa stated that the government will incorporate recommendations from a December 18 task force report into upcoming legislation and secure necessary funding.",
+   "To combat online piracy, the organization will assist rights holders with enforcement actions like takedown requests and conduct joint awareness campaigns. The report highlights that piracy often thrives because official versions are not always accessible in desired languages or release windows. Therefore, the entity will analyze piracy trends alongside legal availability to guide users toward official distribution platforms. This comes as online piracy continues to cause massive financial harm, with a Ministry of Economy, Trade and Industry survey from January estimating damages to Japanese content at ¥5.7 trillion.",
+   "Beyond anti-piracy measures, the organization will consolidate various government subsidies and aid international business growth. It will connect Japanese companies with overseas partners, secure exhibition space at international trade events, offer training, and guarantee loans for approved projects. Oversight will be shared jointly by the Cabinet Office, the Ministry of Economy, Trade and Industry, the Agency for Cultural Affairs, and the Ministry of Internal Affairs and Communications, alongside an audit committee of outside experts to prevent conflicts of interest.",
+   "The task force behind the initiative included major industry representatives from companies such as Nippon Animation, Kodansha, and Toho. This effort replaces the previous Cool Japan Fund approach, drawing lessons from past financial losses by utilizing field specialists to screen and support growing markets. Ultimately, Japan aims to increase its overseas content sales from ¥6.1 trillion in 2024 to ¥20 trillion by 2033."
+  ],
+  "points": [
+   "Japan plans to launch a unified organization as early as fiscal 2027 to fight piracy and expand content globally.",
+   "Online piracy damages for Japanese content reached an estimated ¥5.7 trillion in a 2025 METI survey.",
+   "The initiative aims to grow overseas content sales from ¥6.1 trillion in 2024 to ¥20 trillion by 2033."
+  ],
+  "why": "This new organization directly impacts how global fans access official anime by targeting piracy and improving legal overseas distribution. It also aims to make official content more readily available in the languages and timeframes international viewers want.",
+  "tags": [
+   "anime",
+   "industry",
+   "piracy",
+   "japan"
+  ],
+  "written": "2026-12-25T08:55:58.789054+00:00"
  },
  {
   "id": "7a34aa8443eb",
@@ -64,7 +134,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/gintama-christmas-banner-1.jpg",
   "excerpt": "Christmas is finally here, and while there are plenty of ways to celebrate, one of the best ways to ring in the holidays is to watch anime Christmas episodes. Many popular anime series, including Dr. Stone and Cardcaptor Sakura , have featured Christmas episodes, and…",
   "slug": "2026-12-25-10-best-anime-christmas-episodes-of-all-time",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "19f14026d25d",
@@ -76,7 +147,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/mushoku-tensei-s-young-rudeus-greyrat-holding-out-a-wand.jpg",
   "excerpt": "The adventures of young Rudeus Greyrat are about to be even more accessible to audiences in 2027. Mushoku Tensei 's third season dub is officially making its way to another streaming platform in the new year.",
   "slug": "2026-12-25-6-months-later-mushoku-tensei-fans-finally-get-the-perfect-streaming-u",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "695a39590ed0",
@@ -771,7 +843,8 @@
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
   "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
   "slug": "2026-12-24-popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "f64e156e8e32",
@@ -827,7 +900,7 @@
   "excerpt": "Microsoft Research has released Agensh 1.5 , an open-source multi-agent harness for long coding tasks. Its main claim is about cost, not only speed. Each setup got the same 96 agent-hours : 1 agent for 96 hours, or 16 agents for 6. On average, the…",
   "slug": "2026-12-24-microsoft-releases-agensh-1-5-16-coding-agents-beat-1-at-lower-cost",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "1d7987beb758",
@@ -863,7 +936,8 @@
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety…",
   "slug": "2026-12-24-meta-employees-knew-ai-answers-might-drive-traffic-away-from-publisher",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "4207823baddd",
