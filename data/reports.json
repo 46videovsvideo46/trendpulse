@@ -1,31 +1,21 @@
 {
  "2026-12-26": {
   "date": "2026-12-26",
-  "total": 10983967,
+  "total": 9222905,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 1143924,
+    "players": 1147351,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 93,
     "uid": "10774764208",
     "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Webp/noFilter",
-    "change": -14
-   },
-   {
-    "name": "Steal a Brainrot",
-    "players": 955230,
-    "place": 109983668079237,
-    "genre": "Simulation",
-    "rating": 85,
-    "uid": "7709344486",
-    "icon": "https://tr.rbxcdn.com/180DAY-06fe5bdbfda700a28e5f9b00983b2249/150/150/Image/Webp/noFilter",
-    "change": 0
+    "change": -16
    },
    {
     "name": "[FREE 🎁] Blox Fruits",
-    "players": 754480,
+    "players": 701230,
     "place": 2753915549,
     "genre": "RPG",
     "rating": 92,
@@ -34,48 +24,48 @@
     "change": 17
    },
    {
-    "name": "Brookhaven 🎁RP",
-    "players": 483894,
-    "place": 4924922222,
-    "genre": "Roleplay & Avatar Sim",
-    "rating": 86,
-    "uid": "1686885941",
-    "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
-    "change": 14
-   },
-   {
     "name": "Steal An Egg",
-    "players": 451020,
+    "players": 427993,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
     "uid": "10563114921",
     "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
-    "change": -1
+    "change": -9
    },
    {
-    "name": "Murder Mystery 2",
-    "players": 438407,
-    "place": 142823291,
-    "genre": "Survival",
-    "rating": 91,
-    "uid": "66654135",
-    "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/150/150/Image/Webp/noFilter",
-    "change": 59
+    "name": "Brookhaven 🎁RP",
+    "players": 403600,
+    "place": 4924922222,
+    "genre": "Roleplay & Avatar Sim",
+    "rating": 86,
+    "uid": "1686885941",
+    "icon": "https://tr.rbxcdn.com/180DAY-61ac95b76381b37ed75a908d30e42e5b/150/150/Image/Webp/noFilter",
+    "change": 13
    },
    {
     "name": "[🎄] Adopt Me!",
-    "players": 387137,
+    "players": 383001,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
     "uid": "383310974",
     "icon": "https://tr.rbxcdn.com/180DAY-6cf4d2fa5ff7932a80d7af7550e93258/150/150/Image/Webp/noFilter",
-    "change": 7
+    "change": 15
+   },
+   {
+    "name": "Murder Mystery 2",
+    "players": 347686,
+    "place": 142823291,
+    "genre": "Survival",
+    "rating": 91,
+    "uid": "66654135",
+    "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/150/150/Image/Webp/noFilter",
+    "change": 34
    },
    {
     "name": "Fisch🎄[✨MERRYLIGHT]",
-    "players": 278669,
+    "players": 260939,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
@@ -85,75 +75,85 @@
    },
    {
     "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 225031,
+    "players": 220684,
     "place": 86473586185495,
     "genre": "Simulation",
     "rating": 98,
     "uid": "10774649708",
     "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/150/150/Image/Webp/noFilter",
-    "change": 26
+    "change": 27
    },
    {
     "name": "Bee Swarm Simulator",
-    "players": 212333,
+    "players": 205237,
     "place": 1537690962,
     "genre": "Simulation",
     "rating": 96,
     "uid": "601130232",
     "icon": "https://tr.rbxcdn.com/180DAY-179d98906814942ca4c9ba6e09930d71/150/150/Image/Webp/noFilter",
-    "change": 3
+    "change": 6
+   },
+   {
+    "name": "[🎄] RIVALS",
+    "players": 173259,
+    "place": 17625359962,
+    "genre": "Shooter",
+    "rating": 94,
+    "uid": "6035872082",
+    "icon": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/150/150/Image/Webp/noFilter",
+    "change": -10
    }
   ],
   "rising": [
    {
-    "name": "Grave/Digger",
-    "players": 5810,
-    "place": 18259975825,
-    "genre": "Shooter",
-    "rating": 88,
-    "uid": "6190071862",
-    "icon": "https://tr.rbxcdn.com/180DAY-c35d5e6a13e1de9f84ca20e2919bda28/150/150/Image/Webp/noFilter",
-    "change": 422
-   },
-   {
-    "name": "Jujutsu Civilization [DOMAINS + XMAS] ",
-    "players": 5791,
-    "place": 140358251544069,
-    "genre": "RPG",
-    "rating": 97,
-    "uid": "10787169938",
-    "icon": "https://tr.rbxcdn.com/180DAY-913146d33ff6c3a3775198840b818d0b/150/150/Image/Webp/noFilter",
-    "change": 303
-   },
-   {
-    "name": "Space Civilization [BETA]",
-    "players": 6073,
-    "place": 140112916084750,
-    "genre": "RPG",
-    "rating": 86,
-    "uid": "10784089451",
-    "icon": "https://tr.rbxcdn.com/180DAY-468132fa482e67d13d2dfc96a4618eaa/150/150/Image/Webp/noFilter",
-    "change": 130
-   },
-   {
-    "name": "UNWANTED AFFECTION",
-    "players": 2571,
-    "place": 72898307519806,
-    "genre": "Survival",
-    "rating": 87,
-    "uid": "10780498887",
-    "icon": "https://tr.rbxcdn.com/180DAY-76cd6e4b5be1135850418f3f1a2c1ddf/150/150/Image/Webp/noFilter",
-    "change": 125
-   },
-   {
     "name": "911 operator simulator",
-    "players": 20286,
+    "players": 18575,
     "place": 115015965869678,
     "genre": "Simulation",
     "rating": 93,
     "uid": "10774761250",
     "icon": "https://tr.rbxcdn.com/180DAY-5538b37fa111df39e3353ce3dc321bea/150/150/Image/Webp/noFilter",
-    "change": 91
+    "change": 402
+   },
+   {
+    "name": "Jujutsu Civilization [DOMAINS + XMAS] ",
+    "players": 5773,
+    "place": 140358251544069,
+    "genre": "RPG",
+    "rating": 97,
+    "uid": "10787169938",
+    "icon": "https://tr.rbxcdn.com/180DAY-913146d33ff6c3a3775198840b818d0b/150/150/Image/Webp/noFilter",
+    "change": 333
+   },
+   {
+    "name": "Grave/Digger",
+    "players": 4273,
+    "place": 18259975825,
+    "genre": "Shooter",
+    "rating": 88,
+    "uid": "6190071862",
+    "icon": "https://tr.rbxcdn.com/180DAY-c35d5e6a13e1de9f84ca20e2919bda28/150/150/Image/Webp/noFilter",
+    "change": 239
+   },
+   {
+    "name": "UNWANTED AFFECTION",
+    "players": 2836,
+    "place": 72898307519806,
+    "genre": "Survival",
+    "rating": 87,
+    "uid": "10780498887",
+    "icon": "https://tr.rbxcdn.com/180DAY-76cd6e4b5be1135850418f3f1a2c1ddf/150/150/Image/Webp/noFilter",
+    "change": 139
+   },
+   {
+    "name": "Space Civilization [BETA]",
+    "players": 6198,
+    "place": 140112916084750,
+    "genre": "RPG",
+    "rating": 86,
+    "uid": "10784089451",
+    "icon": "https://tr.rbxcdn.com/180DAY-468132fa482e67d13d2dfc96a4618eaa/150/150/Image/Webp/noFilter",
+    "change": 138
    }
   ],
   "models": [
@@ -162,7 +162,7 @@
     "org": "meta-models",
     "name": "Muse-Glimmer-1.5-30B",
     "task": "image text to text",
-    "likes": 2006,
+    "likes": 2022,
     "downloads": 74938,
     "created": "2026-12-10",
     "license": "apache-2.0",
@@ -183,7 +183,7 @@
     "org": "mistralai",
     "name": "NemoChonk-Nano-95B-A7B-Preview",
     "task": "image text to text",
-    "likes": 2829,
+    "likes": 2841,
     "downloads": 49818,
     "created": "2026-12-16",
     "license": "other",
@@ -209,7 +209,7 @@
     "org": "zai-org",
     "name": "GLM-5.4",
     "task": "text generation",
-    "likes": 926,
+    "likes": 942,
     "downloads": 11852,
     "created": "2026-12-01",
     "license": "other",
@@ -232,7 +232,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 11803,
+    "likes": 11822,
     "downloads": 552260,
     "created": "2026-12-03",
     "license": "apache-2.0",
@@ -252,7 +252,7 @@
     "org": "deepseek-ai",
     "name": "DeepSeek-V4.1-Flash-1214",
     "task": "image text to text",
-    "likes": 5181,
+    "likes": 5194,
     "downloads": 222338,
     "created": "2026-12-12",
     "license": "mit",
@@ -276,7 +276,7 @@
     "org": "nvidia",
     "name": "Nemotron-Labs-Cascade-3-30B-A3B",
     "task": "text generation",
-    "likes": 1127,
+    "likes": 1138,
     "downloads": 20602,
     "created": "2026-12-18",
     "license": "other",
@@ -298,33 +298,11 @@
     "new": false
    },
    {
-    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-    "org": "unsloth",
-    "name": "Muse-Glimmer-1.5-30B-GGUF",
-    "task": "image text to text",
-    "likes": 1001,
-    "downloads": 3483991,
-    "created": "2026-12-18",
-    "license": "apache-2.0",
-    "library": "transformers",
-    "tags": [
-     "transformers",
-     "gguf",
-     "unsloth",
-     "meta",
-     "muse_glimmer",
-     "image-text-to-text",
-     "endpoints_compatible",
-     "conversational"
-    ],
-    "new": false
-   },
-   {
     "id": "FermionResearch/Neutrino-2",
     "org": "FermionResearch",
     "name": "Neutrino-2",
     "task": "text generation",
-    "likes": 511,
+    "likes": 523,
     "downloads": 8989,
     "created": "2026-12-23",
     "license": "other",
@@ -346,11 +324,33 @@
     "new": false
    },
    {
+    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "org": "unsloth",
+    "name": "Muse-Glimmer-1.5-30B-GGUF",
+    "task": "image text to text",
+    "likes": 1013,
+    "downloads": 3483991,
+    "created": "2026-12-18",
+    "license": "apache-2.0",
+    "library": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "unsloth",
+     "meta",
+     "muse_glimmer",
+     "image-text-to-text",
+     "endpoints_compatible",
+     "conversational"
+    ],
+    "new": false
+   },
+   {
     "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "org": "AtomicChat",
     "name": "Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "task": "image text to text",
-    "likes": 1154,
+    "likes": 1164,
     "downloads": 4087239,
     "created": "2026-12-18",
     "license": "apache-2.0",
@@ -376,7 +376,7 @@
     "org": "ISTA-DASLab",
     "name": "Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "task": "image text to text",
-    "likes": 505,
+    "likes": 515,
     "downloads": 944453,
     "created": "2026-12-21",
     "license": "apache-2.0",
@@ -404,7 +404,7 @@
     "org": "inclusionAI",
     "name": "Ling-3.3-flash",
     "task": "image text to text",
-    "likes": 331,
+    "likes": 346,
     "downloads": 1283,
     "created": "2026-12-24",
     "license": "mit",
@@ -426,7 +426,7 @@
     "org": "ISTA-DASLab",
     "name": "NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
     "task": "image text to text",
-    "likes": 228,
+    "likes": 235,
     "downloads": 325572,
     "created": "2026-12-24",
     "license": "other",
@@ -452,7 +452,7 @@
     "org": "TelegramMessenger",
     "name": "TinyASR",
     "task": "automatic speech recognition",
-    "likes": 252,
+    "likes": 269,
     "downloads": 0,
     "created": "2026-12-17",
     "license": "gpl-3.0",
@@ -478,7 +478,7 @@
     "org": "Sauers",
     "name": "daughter-eim1",
     "task": "text generation",
-    "likes": 208,
+    "likes": 216,
     "downloads": 2374,
     "created": "2026-12-24",
     "license": "",
@@ -499,7 +499,7 @@
     "org": "nvidia",
     "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
     "task": "text generation",
-    "likes": 248,
+    "likes": 252,
     "downloads": 5417,
     "created": "2026-12-20",
     "license": "other",
@@ -520,7 +520,7 @@
     "new": true
    }
   ],
-  "updated": "2026-12-26T20:42:54.384036+00:00"
+  "updated": "2026-12-26T22:40:37.743682+00:00"
  },
  "2026-12-25": {
   "date": "2026-12-25",
