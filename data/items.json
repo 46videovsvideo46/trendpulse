@@ -1,5 +1,117 @@
 [
  {
+  "id": "c2ac9fa1e6e7",
+  "cat": "ai",
+  "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+  "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+  "source": "Wired",
+  "published": "2026-12-26T10:30:00+00:00",
+  "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+  "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+  "slug": "2026-12-26-google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyon",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "f3b0f44b8aff",
+  "cat": "ai",
+  "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+  "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+  "source": "The Decoder",
+  "published": "2026-12-26T10:19:36+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+  "excerpt": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first…",
+  "slug": "2026-12-26-alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singer",
+  "summary": "Alibaba has introduced HappyShrimp 2.0, a new AI music generation model capable of cloning singing voices and producing songs up to ten minutes long. The system replicates vocal technique, tone, and regional accents from reference recordings.",
+  "headline": "Alibaba Launches HappyShrimp 2.0 AI Music Model for Voice Cloning",
+  "body": [
+   "Alibaba has launched HappyShrimp 2.0, an updated AI music model designed to replicate singing voices from provided audio samples. The model can create tracks that run for up to ten minutes while reproducing a singer's tone, pronunciation, vocal habits, and regional accents. Creators can also blend up to three different audio clips together, such as applying a melody from one recording to a voice from another, or generating duets.",
+   "Beyond initial generation, the model lets users edit specific melody segments or lyrics through text prompts while leaving the surrounding song unchanged. It supports several languages, including English, Chinese, and Korean. HappyShrimp 2.0 includes an audible AI disclosure at the end of each track by default, though developers using the API can disable it. The system's API rules require users to secure authorization before utilizing copyrighted songs, lyrics, or personal voices.",
+   "International users can test the platform at happyshrimp.ai with up to two reference clips, with monthly subscriptions starting at $5. API access costs around 3 cents per standard song, rising to 6 cents when using voice references. The release arrives amid wider industry moves around synthetic vocals. Competitor Suno added a voice-cloning feature for subscribers that requires verification phrases, while YouTube is deploying detection tools to help signed musicians spot unauthorized AI vocal copies and request takedowns."
+  ],
+  "points": [
+   "HappyShrimp 2.0 generates songs up to ten minutes long and replicates accents, vocal styles, and tones.",
+   "Users can combine up to three audio files to create duets or mix melodies with text-guided editing.",
+   "Paid tiers start at $5 per month, with API calls costing between 0.2 and 0.4 yuan per track."
+  ],
+  "why": "AI creators now have access to low-cost tools that produce long-form audio while precisely replicating distinct vocal styles and regional accents. However, expanding voice-cloning options also means users must navigate stricter copyright rules and emerging platform detection systems.",
+  "tags": [
+   "AI Music",
+   "Alibaba",
+   "Voice Cloning",
+   "Audio AI"
+  ],
+  "written": "2026-12-26T10:40:28.100330+00:00"
+ },
+ {
+  "id": "cca13ec83181",
+  "cat": "ai",
+  "title": "You’ll Need to Update Your Phone More Often Now",
+  "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+  "source": "Wired",
+  "published": "2026-12-26T10:00:00+00:00",
+  "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+  "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "slug": "2026-12-26-you-ll-need-to-update-your-phone-more-often-now",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "53f9a842be80",
+  "cat": "ai",
+  "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+  "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+  "source": "The Decoder",
+  "published": "2026-12-26T09:48:43+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+  "excerpt": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+  "slug": "2026-12-26-tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for",
+  "summary": "Tencent has launched Hy4.1 Flash, an open-weight model designed for automated office work and direct computer navigation. The new release offers lower operating expenses than rival systems while processing multimodal inputs across a one-million-token context window.",
+  "headline": "Tencent Launches Hy4.1 Flash, a Low-Cost AI Model for Office Tasks",
+  "body": [
+   "Tencent has rolled out Hy4.1 Flash, its newest open-weight artificial intelligence model tailored for workplace tasks and computer interactions. Built to process both text and images, the model can manage context windows of up to one million tokens. Although it contains 220 billion total parameters, it only triggers approximately 12 billion parameters per token, making it Tencent's most economical Hy model so far.",
+   "In workplace evaluations, Tencent reports substantial gains over the previous Hy4 Flash in handling spreadsheets, slides, and text documents. On the company's internal WorkIndex 2.0 benchmark, the model scored just below Deepseek V4.1-Flash-1214 and Tencent's flagship Hy4, while completing tasks for about 5 cents compared to roughly 40 cents with the Deepseek rival. In the Agent Arena benchmark based on real user activities, Hy4.1 Flash placed 39th among 82 models at 6 cents per task, while Deepseek reached 30th place at 16 cents per task.",
+   "The model also demonstrated stronger computer control capabilities, finishing 74.9 percent of tests on the OSWorld 2.1 benchmark, compared to 83.3 percent reported by Deepseek. Tencent acknowledged that further development is required for workflows that transition across multiple separate applications. Users can find Hy4.1 Flash on OpenRouter at $0.07 per million input tokens and $0.281 per million output tokens, or access weights on Hugging Face under a modified Apache 2.0 license requiring separate agreements for large API providers."
+  ],
+  "points": [
+   "Hy4.1 Flash activates 12 billion of its 220 billion parameters per token and supports a one-million-token context window.",
+   "On Tencent's office benchmark, the model cost 5 cents per task compared to roughly 40 cents for Deepseek V4.1-Flash-1214.",
+   "The model scored 74.9 percent on OSWorld 2.1 and is listed on OpenRouter alongside open weights on Hugging Face."
+  ],
+  "why": "This release provides tool users with a cheaper alternative for document processing and desktop automation without steep API fees. It also expands access to long-context multimodal capabilities through open weights that run at lower computational costs.",
+  "tags": [
+   "Tencent",
+   "Hy4.1 Flash",
+   "AI Models",
+   "Open Weights"
+  ],
+  "written": "2026-12-26T10:40:28.100330+00:00"
+ },
+ {
+  "id": "462e34af6ada",
+  "cat": "ai",
+  "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+  "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+  "source": "The Decoder",
+  "published": "2026-12-26T09:34:32+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+  "excerpt": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.…",
+  "slug": "2026-12-26-claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-rese",
+  "summary": null
+ },
+ {
+  "id": "a51ec884f9df",
+  "cat": "ai",
+  "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+  "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+  "source": "The Decoder",
+  "published": "2026-12-26T09:34:13+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+  "excerpt": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+  "slug": "2026-12-26-mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
+  "summary": null
+ },
+ {
   "id": "a64c2a777570",
   "cat": "anime",
   "title": "Blue Box Season 2 Finale Preview Teases Valentine's Day for Taiki and Chinatsu",
@@ -10,7 +122,7 @@
   "excerpt": "Blue Box Season 2 ends on December 27. The Episode 37 preview, images and synopsis tease Valentine's Day for Taiki and Chinatsu.",
   "slug": "2026-12-26-blue-box-season-2-finale-preview-teases-valentine-s-day-for-taiki-and",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "92c6fb9e355c",
@@ -36,7 +148,7 @@
   "excerpt": "AnimeJapan’s 10th Manga We Want to See Animated poll features 48 nominees, including Centuria and WITCHRIV. Voting runs through January 30.",
   "slug": "2026-12-26-animejapan-2027-vote-for-the-manga-you-want-animated-next-all-48-nomin",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "a602584d0a15",
@@ -122,7 +234,26 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/gundam-base-store-chicago.jpg",
   "excerpt": "Gundam fans in Southern California have an exciting addition to look forward to, as the franchise has now announced plans to open a GUNDAM BASE store in Irvine. The new permanent location will be coming to the Irvine Spectrum Center soon, and while no date…",
   "slug": "2026-12-26-gundam-officially-expands-its-u-s-presence-again-with-new-california-s",
-  "summary": null
+  "summary": "Bandai Namco has announced that a permanent GUNDAM BASE store is coming to the Irvine Spectrum Center in Southern California. This new location will offer builders and collectors a wide variety of merchandise, including popular Gunpla kits and exclusive products.",
+  "headline": "Gundam Expands West Coast Presence With New Irvine Superstore",
+  "body": [
+   "Southern California fans will soon have a dedicated destination for their favorite mecha franchise. A new permanent GUNDAM BASE store is opening at the Irvine Spectrum Center. While an official opening date has not yet been announced, the store is designed to cater to builders and collectors of all experience levels with in-person displays, collectibles, and exclusive merchandise.",
+   "This upcoming Southern California location is part of a broader effort to expand the franchise's footprint in the United States. Currently, the only two U.S. GUNDAM BASE stores are located in Chicago and Minneapolis in the Midwest. Alongside the new Irvine shop, another West Coast store is planned for Seattle, bringing the American total to four locations. Because Irvine is situated roughly an hour away from Los Angeles, the store will be easily accessible to enthusiasts throughout the greater L.A. area.",
+   "The franchise continues to grow on multiple fronts as it approaches its 50th anniversary, building on a history that began in 1979. In addition to the physical retail expansion, fans can anticipate a new trailer for Mobile Suit Gundam RG XARX-ZERO on December 26, followed by the release of the tie-in video game Gundam Rogue Orbit on March 5, 2027. Furthermore, a live-action Netflix film starring Sydney Sweeney is currently in development for the franchise."
+  ],
+  "points": [
+   "A permanent GUNDAM BASE store is opening at the Irvine Spectrum Center.",
+   "The shop will feature Gunpla kits, collectibles, and store-exclusive products.",
+   "It marks the franchise's first West Coast retail location alongside a new Seattle store."
+  ],
+  "why": "This retail expansion gives West Coast fans direct, in-person access to official merchandise and exclusive Gunpla kits without relying on online orders. It also highlights the growing mainstream footprint of the iconic mecha franchise in North America.",
+  "tags": [
+   "Gundam",
+   "Anime",
+   "Gunpla",
+   "Bandai Namco"
+  ],
+  "written": "2026-12-26T10:40:28.100330+00:00"
  },
  {
   "id": "b9a2d0a9bf59",
@@ -165,7 +296,26 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/0422af9bbcbc47b86c55ab161c301095-1.jpg",
   "excerpt": "Post-apocalyptic settings, as portrayed in anime , are one of the medium’s most intriguing and uniquely frightening. Post-apocalyptic fiction deals with worlds long destroyed or actively in the middle of complete collapse, making it perfect for weaving high-stakes survival stories and dark dystopian narratives that…",
   "slug": "2026-12-26-10-best-post-apocalyptic-anime-ever-made-ranked",
-  "summary": null
+  "summary": "Anime features a wide range of post-apocalyptic settings that explore everything from grim survival to dark satire. Several distinct series demonstrate how the medium handles worlds in the middle of complete collapse.",
+  "headline": "Exploring the Post-Apocalyptic Subgenre in Anime",
+  "body": [
+   "Post-apocalyptic anime settings offer diverse narrative approaches, ranging from dark dystopian struggles to sharp satires about civilization's decay. For instance, \"Girls' Last Tour\" blends a freezing winter wasteland with the comforting, everyday adventures of two girls holding onto small joys. In contrast, \"Casshern Sins\" reboots a classic 1973 sci-fi property into a somber journey where even robots suffer from rapid corrosion in a poisoned world.",
+   "\"Ergo Proxy\" presents a psychological thriller where humans hide in domed cities after an ecological disaster, only for a virus granting androids self-awareness to shatter their fragile utopia. Meanwhile, \"Now and Then, Here and There\" subverts standard isekai tropes by stranding a young boy named Shuu in a harsh, water-scarce future ruled by ruthless warlords who exploit children.",
+   "Other series take vastly different tonal routes through the end of the world. \"Humanity Has Declined\" uses soft-hued visuals and reckless fairies to deliver a nihilistic satire about humanity's self-inflicted decline. \"Wolf's Rain\" immerses viewers in a barren, frozen world where civilization decays while a pack of wolves searches for a legendary path to Paradise. Finally, \"Texhnolyze\" depicts a viscerally tragic underground city named Lux, where violent gangs prepare to tear apart an already collapsing dystopia."
+  ],
+  "points": [
+   "Post-apocalyptic anime explores varied themes from bleak survival to sharp satire.",
+   "Shows like \"Girls' Last Tour\" and \"Casshern Sins\" offer contrasting views of dying worlds.",
+   "Titles such as \"Ergo Proxy\" and \"Now and Then, Here and There\" incorporate dystopian and sci-fi survival elements."
+  ],
+  "why": "These varied titles show anime fans how the medium uses dying worlds to tackle complex philosophical questions, survival, and social satire. Understanding these specific series highlights the broad creative range within post-apocalyptic storytelling.",
+  "tags": [
+   "anime",
+   "post-apocalyptic",
+   "dystopia",
+   "reviews"
+  ],
+  "written": "2026-12-26T10:40:28.100330+00:00"
  },
  {
   "id": "16e874e354b3",
