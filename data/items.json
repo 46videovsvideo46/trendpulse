@@ -33,7 +33,26 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/vegeta-is-dragon-ball-super-s-real-main-character-it-s-not-even-close.jpg",
   "excerpt": "Dragon Ball fans can’t catch a break when it comes to power scaling the series’ two strongest protagonists. It seems like every feat of unbelievable strength Goku and Vegeta get, they inevitably get an anti-feat to counteract it, and never has that fact been more…",
   "slug": "2026-12-26-dragon-ball-super-beerus-significantly-weakens-goku-and-vegeta",
-  "summary": null
+  "summary": "The Dragon Ball Super: Beerus remake has significantly weakened both Goku and Vegeta through omitted scenes and new changes. These adjustments alter major power scaling metrics that fans have relied on for over a decade.",
+  "headline": "Dragon Ball Super: Beerus Nerfs Goku and Vegeta's Power Scaling",
+  "body": [
+   "Dragon Ball fans following the Dragon Ball Super: Beerus remake are noticing a substantial nerf to the franchise's two main protagonists. Across the adaptation of the God of Destruction Beerus Saga and the Golden Frieza Saga, Goku and Vegeta have experienced notable reductions in their demonstrated power levels compared to the original 2015 anime and movies.",
+   "The scaling issues begin with Goku during the God of Destruction Beerus Saga. In the original version, the clashes between Goku and Beerus in space generated shockwaves that threatened to destroy the entire universe, a moment used by fans for a decade as Goku's greatest raw powerscaling feat. However, Dragon Ball Super: Beerus completely erases this universe-destroying plot point, removing both Elder Kai's warnings and the impact on Earth citizens. Fans watching only the remake will miss this crucial scene, meaning Goku's strongest demonstrable feat technically no longer exists in this new continuity.",
+   "Vegeta also faces a severe nerf during the conclusion of the Golden Frieza Saga adaptation in Episode 11. While the original anime implied Vegeta died in the vacuum of space because Saiyans cannot breathe without oxygen, the remake shows him blown away by the planet's explosion. This change suggests a sneak attack by base Frieza killed the Super Saiyan Blue, creating a major inconsistency in powerscaling. Ultimately, these modifications highlight how Toei prioritizes visual flair over consistent power scaling, despite grandiose feats being a major draw for the audience.",
+   "New episodes of Dragon Ball Super: Beerus stream on Crunchyroll and Hulu every Sunday, followed by Netflix releases on Saturdays."
+  ],
+  "points": [
+   "Dragon Ball Super: Beerus removes Goku and Beerus's universe-destroying clashes.",
+   "Vegeta's death in the Golden Frieza Saga is changed to imply a fatal blow from base Frieza.",
+   "New episodes of the remake air weekly on Crunchyroll, Hulu, and Netflix."
+  ],
+  "why": "These narrative changes alter iconic power scaling milestones that the community has debated for over a decade. Understanding these adjustments is essential for fans tracking Goku and Vegeta's true power levels in the remake's continuity.",
+  "tags": [
+   "Dragon Ball",
+   "Anime",
+   "Power Scaling"
+  ],
+  "written": "2026-12-26T07:00:47.193363+00:00"
  },
  {
   "id": "d40c5c9c0bac",
@@ -438,8 +457,25 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
   "excerpt": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.…",
   "slug": "2026-12-25-nvidia-s-open-source-nano-code2video-agent-turns-code-into-editable-3d",
-  "summary": null,
-  "tries": 1
+  "summary": "Nvidia has launched an open-source nano-code2video agent that builds editable 3D scenes directly from written code. Developed by Yukang Chen's team using the GPT-6.3 Astra model, the tool aims to drastically lower computational overhead and costs for AI-generated video projects.",
+  "tries": 1,
+  "headline": "Nvidia Releases Open-Source Nano-Code2Video Agent for 3D Scenes",
+  "body": [
+   "Researchers at Nvidia have introduced a new open-source tool called nano-code2video, which transforms code into fully editable 3D scenes. Led by Yukang Chen, the team paired an agent harness with the publicly available GPT-6.3 Astra model to successfully create a detailed rally racing demo. This demonstration featured a complete car built from the chassis up in Blender, realistic tire physics simulations, and visual effects like muddy water wiping off a windshield.\n\nBuilding the initial rally scene required substantial resources, utilizing 515 agents running for 33 hours. The process consumed 6.28 billion tokens and cost $4,518.60 to complete. However, the resulting output matched the quality of a comparable rally scene demonstrated by OpenAI during the unveiling of its unreleased GPT-Ada model.\n\nTo address the high resource demands, the team introduced a new, always-on nano-skill designed to reduce overhead from the very beginning of the coding process. Originating from Nanolize—an Nvidia framework created to trim bloated code and save tokens—this new skill directs agents to write lean code from the start rather than editing it afterward.\n\nAccording to Chen, utilizing this nano-skill alongside GPT-6.3 Astra reduces token costs by 69 percent and cuts actual spending by 53 percent. It also decreases the total amount of code generated by 51 percent while maintaining overall video quality. Both the code and the new skill have been made publicly available on GitHub."
+  ],
+  "points": [
+   "Nvidia launched the open-source nano-code2video agent to generate editable 3D scenes from code.",
+   "The initial rally demo took 515 agents 33 hours, used 6.28 billion tokens, and cost $4,518.60.",
+   "A new nano-skill cuts token costs by 69 percent and spending by 53 percent without losing quality."
+  ],
+  "why": "This release provides AI users with a practical, open-source method to significantly reduce token consumption and spending when generating complex 3D scenes. Understanding these efficiency gains helps developers optimize their AI-driven workflows and lower operational overhead.",
+  "tags": [
+   "Nvidia",
+   "AI Agents",
+   "3D Scenes",
+   "Open Source"
+  ],
+  "written": "2026-12-26T07:00:47.193363+00:00"
  },
  {
   "id": "9fb84e54e29b",
@@ -487,7 +523,8 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/itachi-uchiha-with-a-determined-face-in-naruto-shippuden-1.jpg",
   "excerpt": "Many of the strongest shinobi in Naruto were born into extremely powerful clans. Clans like the Uchiha and Hyūga have a significant advantage over many of their peers thanks to their kekkei genkai, and even shinobi who've managed to get their hands on a Sharingan…",
   "slug": "2026-12-25-10-strongest-naruto-clans-ranked",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "b28176368a03",
@@ -609,7 +646,8 @@
   "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg",
   "excerpt": "The Vermilion Mask anime published a collaboration music video today featuring footage from the first cour of the series as well as MAN WITH A MISSION performing the opening theme song, “Firestarter.\" The Vermilion Mask is currently broadcasting in Japan with Episode 12 of the…",
   "slug": "2026-12-25-the-vermilion-mask-anime-shares-collaboration-music-video",
-  "summary": null
+  "summary": null,
+  "tries": 1
  },
  {
   "id": "a97aeaf9d62a",
@@ -657,7 +695,26 @@
   "image": "https://static.animecorner.me/2026/12/1798210547-4f7f035098a57e8033fbd504c03fb88c-1024x576.png",
   "excerpt": "Firefly Wedding Season 2 has been officially announced for 2027, with a teaser visual and video released right after the Season 1 finale.",
   "slug": "2026-12-25-firefly-wedding-season-2-officially-announced-for-2027",
-  "summary": null
+  "summary": "The hit anime adaptation Firefly Wedding has officially been greenlit for a second season slated to premiere in 2027. This announcement follows the conclusion of its 12-episode first season on December 25 in Japan.",
+  "headline": "Firefly Wedding Season 2 Confirmed for 2027 Release",
+  "body": [
+   "Following the broadcast of the first season finale, production studios confirmed that Firefly Wedding will return for a second season in 2027. The upcoming sequel is scheduled to air on Fuji TV's Noitamina programming block, though a precise premiere date has not yet been announced. To celebrate the renewal, creators released a teaser visual featuring main characters Satoko and Shinpei by a window, alongside an announcement video reflecting on the story so far and hinting at a mysterious mastermind.",
+   "The first season premiered on October 9 and ran for 12 episodes with international streaming handled by Crunchyroll. During its Fall 2026 run, the series proved immensely popular, topping Anime Corner's weekly rankings four times, which was more than any other show that season. The initial adaptation was directed by Takahiro Kamei at david production, featuring series composition by Yuko Kakihara, character designs by Yukiko Aikei, and music by NOGRID.",
+   "The anime is based on Oreco Tachibana's original manga, which ran on Shogakukan's MangaONE app from January 2023 to February 2026 and surpassed five million copies in circulation. The narrative centers on Satoko, a terminally ill noblewoman who avoids a grim fate by proposing marriage to an assassin named Shinpei. As Shinpei takes the proposal seriously and becomes devoted to her, Satoko navigates her family duties and complex feelings.",
+   "Alongside the ongoing anime adaptation, the source material concluded with its 13th and final volume in October, and a live-action television adaptation is also planned for release on Fuji TV in 2027. English readers can find the manga published through VIZ Media."
+  ],
+  "points": [
+   "Firefly Wedding Season 2 will premiere in 2027 on Fuji TV's Noitamina block.",
+   "Season 1 ran for 12 episodes on Crunchyroll and topped Fall 2026 weekly rankings four times.",
+   "The series adapts Oreco Tachibana's completed manga, which has over five million copies in circulation."
+  ],
+  "why": "The series became a massive hit with viewers during its Fall 2026 run, making the 2027 continuation a major event for fans of dark romance. Viewers can look forward to seeing how Satoko and Shinpei's intense story unfolds next on Noitamina.",
+  "tags": [
+   "Anime",
+   "Firefly Wedding",
+   "Crunchyroll"
+  ],
+  "written": "2026-12-26T07:00:47.193363+00:00"
  },
  {
   "id": "2d7607735bce",
@@ -669,7 +726,27 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/youtube/9VWwlGPIj2U.jpg",
   "excerpt": "Takahiro Kamei returns to direct 2nd season",
   "slug": "2026-12-25-firefly-wedding-anime-gets-2nd-season-in-2027",
-  "summary": null
+  "summary": "Fuji TV has announced that the television anime adaptation of Oreko Tachibana's Firefly Wedding manga will return for a second season in 2027. The news was revealed alongside a teaser visual following the conclusion of the first season's 12th episode.",
+  "headline": "Firefly Wedding Anime Confirms Second Season for 2027",
+  "body": [
+   "The television anime of Oreko Tachibana's Firefly Wedding manga is officially returning for a second season in 2027, as announced by Fuji TV in a video on Friday. Alongside the announcement, Fuji TV shared a teaser visual for the upcoming season. The confirmation arrived just as the anime's first season finished airing its 12th episode on Fuji TV's Noitamina block.",
+   "Key creative staff members are set to return for the second season. Takahiro Kamei will direct the series again, while Yukiko Aikei returns to handle character designs. Additionally, Yūko Kakihara is back to oversee and write the scripts for the show.",
+   "The original story follows Satoko, a terminally ill noblewoman who desperately proposes marriage to a mysterious assassin named Shinpei after becoming his target. The anime's voice cast features Lynn as Satoko Kirigaya and Kōki Uchiyama as Shinpei Gotō, alongside Kent Itō as Kōtarō Ogawa and Kenjirō Tsuda as Mitsueda. The first season premiered on October 9, with Crunchyroll streaming the series as it aired alongside an English dub.",
+   "Oreko Tachibana launched the original manga on Shogakukan's Manga ONE app in 2022, and the series concluded in February. Viz Media publishes the manga in English. Beyond the anime adaptation, the franchise is also inspiring a live-action television adaptation scheduled to premiere in 2027."
+  ],
+  "points": [
+   "Fuji TV announced a second season of the Firefly Wedding anime for 2027.",
+   "Director Takahiro Kamei, character designer Yukiko Aikei, and writer Yūko Kakihara are returning.",
+   "The first season recently concluded its 12-episode run on Fuji TV and Crunchyroll."
+  ],
+  "why": "This announcement gives fans confirmation that the dark romance story of Satoko and Shinpei will continue on screen. It also highlights the ongoing expansion of the franchise, which includes a live-action adaptation slated for the same year.",
+  "tags": [
+   "Firefly Wedding",
+   "Anime",
+   "Fuji TV",
+   "Crunchyroll"
+  ],
+  "written": "2026-12-26T07:00:47.193363+00:00"
  },
  {
   "id": "3a27f28c632a",
