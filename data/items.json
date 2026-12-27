@@ -1,5 +1,79 @@
 [
  {
+  "id": "aa71f5ce938d",
+  "cat": "ai",
+  "title": "Vibe Printing Is the Future of Manufacturing",
+  "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+  "source": "Wired",
+  "published": "2026-12-27T11:00:00+00:00",
+  "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+  "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+  "slug": "2026-12-27-vibe-printing-is-the-future-of-manufacturing",
+  "summary": "Tech enthusiasts and researchers are pairing generative AI models with 3D printers to turn simple text prompts into physical objects with minimal manual design work. This emerging workflow, dubbed vibe printing, allows users to automate complex 3D modeling and produce custom hardware at home.",
+  "headline": "Makers Use AI Agents and 3D Printers to Automate Custom Manufacturing",
+  "body": [
+   "Makers are combining artificial intelligence agents with desktop 3D printers to manufacture custom goods at home through a process called vibe printing. While home 3D printers traditionally struggled to go mainstream due to the steep learning curve of computer-aided design (CAD) software, recent advancements from AI developers like OpenAI and Anthropic are allowing users to turn plain text prompts into physical items with very little manual intervention.",
+   "Software engineer Andrew Imm demonstrated the workflow by using AI to design and fabricate household objects on his Bambu H2S printer. After initially using ChatGPT to refine designs in Autodesk Fusion, Imm used Anthropic's Claude Code to develop an automated tool named cli-cad. The utility converts AI-written Python scripts directly into printable 3D models, letting users trigger print-ready builds from basic phone prompts without touching traditional design software. Similarly, OpenAI employees have utilized a tool called Astra to design circuit boards and product enclosures.",
+   "The concept is quickly moving into commercial and scientific applications. Design studio Tenderworld launched an AI system allowing customers to configure custom 3D-printed modular lamps, aiming to provide an accessible alternative to mass-produced imported goods. Additionally, researchers at MIT's Computer Science and Artificial Intelligence Laboratory created an AI program capable of translating simple instructions, like \"operate a syringe,\" into fabrication-ready robotic hand designs in less than 30 minutes."
+  ],
+  "points": [
+   "AI models can now generate CAD designs and write automated fabrication scripts from text prompts.",
+   "Engineers are creating tools like cli-cad to print physical items with almost no human design work.",
+   "MIT CSAIL researchers built an AI that designs fabrication-ready robotic hands in under 30 minutes."
+  ],
+  "why": "This shift illustrates how AI agents are expanding beyond digital outputs to control real-world physical production. It enables everyday users to manufacture custom hardware without requiring specialized CAD training.",
+  "tags": [
+   "AI",
+   "3D Printing",
+   "Automation",
+   "Hardware"
+  ],
+  "written": "2026-12-27T12:55:42.259859+00:00"
+ },
+ {
+  "id": "b0857e0a92f9",
+  "cat": "ai",
+  "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+  "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+  "source": "MarkTechPost",
+  "published": "2026-12-27T10:47:20+00:00",
+  "image": "https://www.youtube.com/embed/b4HmgSu-SDM",
+  "excerpt": "CyberTofue (a developer on GitHub page) has released Superintelligence 1 , a 72.9M-parameter reasoning model with open weights. It was pretrained on 20B tokens and carries an Apache-2.0 license . The name is far bigger than the model. For developers, the value is a full…",
+  "slug": "2026-12-27-meet-superintelligence-1-a-72-9m-reasoning-model",
+  "summary": "Developer CyberTofue has launched Superintelligence 1, a text-only, 72.9M-parameter reasoning model featuring open weights and an Apache-2.0 license. The newly updated version 1.1.0 achieves self-reported scores of 18.95% on GSM8K.",
+  "headline": "CyberTofue Releases Superintelligence 1: A 72.9M Reasoning Model",
+  "body": [
+   "GitHub developer CyberTofue has introduced Superintelligence 1, a compact 72.9M-parameter reasoning model pretrained on 20 billion tokens. Available under an Apache-2.0 license with weights hosted on Hugging Face under the plasmova account, the text-only model generates explicit reasoning steps prior to providing a final answer. A system prompt allows users to configure the reasoning effort across four distinct levels: none, low, medium, or high.",
+   "The architecture relies on a deep, thin decoder configuration consisting of 20 layers and a model width of 512. Beyond pretraining, the model undergoes four post-training stages comprising supervised fine-tuning, a first reinforcement learning round, chat polish, and a second reinforcement learning round. Training data configurations feature specific weight allocations, such as a 15% weight for GSM8K and an 8% weight for SciQ during fine-tuning, while the initial reinforcement learning round draws 80% of its prompts directly from GSM8K.",
+   "Version 1.1.0 arrived shortly after the initial v1.0.0 release in late December 2026. Self-reported performance metrics indicate that version 1.1.0 reaches 18.95% on GSM8K, improving from 17.51% in the previous version, though updates to other benchmarks showed mixed results with SciQ dropping to 79.40% and MATH-500 falling to 4.00%. When compared against older legacy architectures, the model's single-answer test results surpass historical benchmarks like GPT-3 175B and LLaMA-1 13B on GSM8K.",
+   "Deploying the model requires specific considerations for developers. Using the vLLM route necessitates a custom plugin from the author along with the execution of the --trust-remote-code flag, which mandates reviewing repository code beforehand, while GGUF files require a specialized llama.cpp branch."
+  ],
+  "points": [
+   "Superintelligence 1 is a 72.9M-parameter reasoning model with open weights on Hugging Face.",
+   "Version 1.1.0 reports an 18.95% score on GSM8K after a four-stage post-training process.",
+   "The architecture features a deep, thin decoder layout with 20 layers and a model width of 512."
+  ],
+  "why": "This release provides AI tool builders and developers with a complete, inspectable small-model training recipe and open weights. Understanding its architecture and post-training data mix offers practical insights into optimizing compact reasoning models.",
+  "tags": [
+   "AI Models",
+   "Open Weights",
+   "Machine Learning"
+  ],
+  "written": "2026-12-27T12:55:42.259859+00:00"
+ },
+ {
+  "id": "4e0bc4804767",
+  "cat": "ai",
+  "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+  "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+  "source": "The Decoder",
+  "published": "2026-12-27T10:45:24+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+  "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.…",
+  "slug": "2026-12-27-openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium",
+  "summary": null
+ },
+ {
   "id": "a099ac1c82b7",
   "cat": "ai",
   "title": "It’s Official. I’m a Widget Guy Now",
@@ -102,8 +176,27 @@
   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/youtube/Q3SMtJcp0RA.jpg",
   "excerpt": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
   "slug": "2026-12-27-blue-box-anime-gets-3rd-season-confirms-2-new-cast-members",
-  "summary": null,
-  "tries": 1
+  "summary": "The official website for the Blue Box anime adaptation has announced that the series is officially greenlit for a third season. Alongside the renewal news, the staff confirmed two new cast members following the broadcast of the second season's final episode.",
+  "tries": 1,
+  "headline": "Blue Box Anime Officially Confirms Third Season and New Cast",
+  "body": [
+   "The television anime adaptation of Kōji Miura's Blue Box manga is continuing with a third season, as revealed by the official website on Sunday. Alongside the major renewal announcement, the production team introduced two new cast members who made their debut appearances during the second season's final episode on the same day.",
+   "The series returned for its second season on October 4, airing across TBS and 27 other channels while also streaming globally on Netflix. This latest run featured several key staff updates, including director Daisuke Sakō taking over the role from Yūichirō Yano, and animation studio Electric Circus replacing Telecom Animation Film. Additional production changes saw Anri Ishii step in as art director and Yumika Okazaki take over editing duties, while the remaining main staff members continued in their positions from the initial season. Musical accompaniment for the season featured aiko performing the opening theme 'Anata no Hana no Iro' alongside elsewhere kikou with the ending theme 'blue in.'",
+   "Originating from Kōji Miura's manga, which launched in Shueisha's Weekly Shonen Jump in April 2021 after an initial one-shot in 2020, the franchise follows badminton player Taiki Inomata and his relationship with basketball player Chinatsu Kano. The original manga concluded its serialization on July 13, finishing with its 28th and final compiled book volume published on December 4, while accumulating over 6.2 million copies in circulation worldwide."
+  ],
+  "points": [
+   "The Blue Box anime website announced a third season on Sunday.",
+   "Two new cast members joined the series during the second season's final episode.",
+   "The original manga series concluded in July with 28 compiled volumes."
+  ],
+  "why": "This continuation ensures that fans of romance and sports anime will get to see more of Taiki and Chinatsu's story adapted for the screen. It also keeps the momentum going for one of recent Shonen Jump's popular romantic drama titles.",
+  "tags": [
+   "Blue Box",
+   "Anime",
+   "Romance",
+   "Shonen Jump"
+  ],
+  "written": "2026-12-27T12:55:42.259859+00:00"
  },
  {
   "id": "aa466374485b",
@@ -242,8 +335,27 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/12/makima-chainsawman.jpg",
   "excerpt": "ADATA Japan has just released a pair of external storage devices perfect for PlayStation owners who want to combine their love of Chainsaw Man with the need for more space to play more games. First is the \"LEGEND 900 PRO CHAINSAW MAN EDITION -REZE-,\" which…",
   "slug": "2026-12-27-chainsaw-man-gives-the-ps5-a-1tb-upgrade-with-new-247-release",
-  "summary": null,
-  "tries": 1
+  "summary": "ADATA Japan has launched new branded storage devices in collaboration with Chainsaw Man the Movie: Reze Arc. The lineup includes a 1TB PS5-compatible SSD and a themed two-pack of 64GB USB flash drives.",
+  "tries": 1,
+  "headline": "ADATA Japan Releases Chainsaw Man SSD and USB Drives Featuring Reze and Makima",
+  "body": [
+   "Tech hardware manufacturer ADATA Japan has teamed up with Chainsaw Man the Movie: Reze Arc to launch a collection of anime-themed storage hardware. Leading the release is the Legend 900 Pro Chainsaw Man Edition, a 1TB PCIe 4.0 NVMe solid-state drive tested for PlayStation 5 expansion. Capable of reaching read speeds up to 7,400 MB/s, the drive is priced at roughly $247. Buyers should note that while the outer packaging features the Bomb Devil Reze, the physical drive retains ADATA's standard black-and-gold heat sink design.",
+   "Alongside the internal drive, the initial launch includes the UC310 two-pack of 64GB USB flash drives priced at around $32. This set offers distinct designs for two prominent characters from the series. Reze’s drive comes in an all-black shell with white text displaying her name, while Makima’s drive contrasts it with a white casing, black lettering, and artwork showcasing her recognizable smile. ADATA plans to expand the partnership further in an upcoming second wave, which will introduce branded PC cases, memory modules, and gift boxes.",
+   "Currently, these official collaboration items are exclusive to Japan, with no international launch confirmed. The tie-in arrives as the anime franchise prepares for Denji's upcoming challenges following the events of the film. The story continues the protagonist's turbulent life as a Public Safety Devil Hunter, leading directly into the recently announced Assassins Arc, where he must confront even more powerful adversaries alongside mysterious allies like Makima."
+  ],
+  "points": [
+   "ADATA Japan released a 1TB PS5-compatible SSD featuring Reze Arc packaging for roughly $247.",
+   "A $32 two-pack of 64GB USB drives features contrasting designs for Reze and Makima.",
+   "The collaboration is currently available exclusively in Japan, with more PC hardware planned."
+  ],
+  "why": "These accessories offer anime fans a functional way to upgrade their gaming setups with official artwork from popular characters Reze and Makima. They also highlight the growing crossover between major anime franchises and high-performance gaming hardware.",
+  "tags": [
+   "Chainsaw Man",
+   "Anime Merchandise",
+   "PlayStation 5",
+   "Gaming Tech"
+  ],
+  "written": "2026-12-27T12:55:42.259859+00:00"
  },
  {
   "id": "aa96d38a8783",
