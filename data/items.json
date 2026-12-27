@@ -1,5 +1,111 @@
 [
  {
+  "id": "a099ac1c82b7",
+  "cat": "ai",
+  "title": "It’s Official. I’m a Widget Guy Now",
+  "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+  "source": "Wired",
+  "published": "2026-12-27T10:30:00+00:00",
+  "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+  "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+  "slug": "2026-12-27-it-s-official-i-m-a-widget-guy-now",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "633cd20443bd",
+  "cat": "ai",
+  "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+  "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+  "source": "The Decoder",
+  "published": "2026-12-27T09:54:10+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+  "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell…",
+  "slug": "2026-12-27-tencent-s-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "32e86e0e1b4a",
+  "cat": "anime",
+  "title": "Millennium Family Anime Reveals First Trailer, April 2027 Premiere",
+  "link": "https://animecorner.me/millennium-family-first-trailer-april-2027-premiere/",
+  "source": "Anime Corner",
+  "published": "2026-12-27T09:54:10+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798365140-42a272c4c9b69cff26d4821810aec98f.png",
+  "excerpt": "The Millennium Family anime premieres in April 2027 on TBS and BS11. Watch the first trailer and see the cast playing the seven immortal Benfield siblings.",
+  "slug": "2026-12-27-millennium-family-anime-reveals-first-trailer-april-2027-premiere",
+  "summary": null
+ },
+ {
+  "id": "2b8a3daa8fee",
+  "cat": "ai",
+  "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+  "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+  "source": "The Decoder",
+  "published": "2026-12-27T09:50:42+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+  "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools,…",
+  "slug": "2026-12-27-pangram-s-ai-detector-isn-t-nearly-as-trustworthy-as-some-people-think",
+  "summary": "Recent testing by XDA Developers editor Adam Conway reveals that Pangram's AI text detector is far less reliable than commonly believed. The evaluation highlights significant flaws, including false positives on dictated speech and inconsistent results across software updates.",
+  "headline": "Testing Shows Pangram AI Text Detector Is Unreliable",
+  "body": [
+   "XDA Developers editor Adam Conway spent weeks testing Pangram's AI text detector and discovered numerous vulnerabilities in how the tool processes text. His evaluation showed that basic actions, such as using quotation marks or choosing between the tool's copy-and-paste button and clipboard pasting, could alter the results. Even the choice of program used to save a PDF file prior to importing affected the outcome.",
+   "Among the most troubling findings was that text dictated through Apple Voice Memos was flagged as entirely AI-generated, with the score remaining at 100 percent even after manual editing. Similarly, speech-to-text software used for a novel also resulted in false AI flags. Furthermore, when Conway tested AI-generated news stories based on historical styles from 2001, Pangram classified them as human-written, while identical prompts about current events were marked as 100 percent AI-generated. Pangram's CTO acknowledged these temporal shifts as a major focus area.",
+   "Software updates also introduced major inconsistencies, with version 4.1 flagging specific text as AI-generated while version 4.2 classified the exact same text as human-written. Although Conway still views the software as broadly accurate, he noted it does not match its marketing claims and that the company failed to answer his detailed follow-up questions. Experts suggest these findings mean users should never base serious judgments on specific percentages or individual sentence scores provided by the platform."
+  ],
+  "points": [
+   "Testing showed basic actions like quotation marks or clipboard usage can alter Pangram's detection results.",
+   "Dictated speech was falsely flagged as 100 percent AI-generated, even after manual editing.",
+   "Different software versions produced opposite verdicts on the exact same text."
+  ],
+  "why": "This matters to AI tool users because it demonstrates that relying on AI detectors for definitive proof of machine-generated text is risky and prone to error. Understanding these limitations prevents users from placing unwarranted trust in flawed percentage scores.",
+  "tags": [
+   "AI detectors",
+   "Pangram",
+   "testing",
+   "software updates"
+  ],
+  "written": "2026-12-27T10:42:54.610007+00:00"
+ },
+ {
+  "id": "6297507cae69",
+  "cat": "anime",
+  "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
+  "link": "https://crunchyroll.com/news/latest/2026/12/27/millennium-family-anime-april-2027-broadcast-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-27T09:23:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/64145ae9a9/millennium-family.jpg",
+  "excerpt": "The first full trailer was released today for the anime adaptation of Sho Kasugai's Millennium Family manga, highlighting the seven immortal siblings of the Benfield family and revealing an April 2027 broadcast date. Millennium Family Anime Main Trailer The cast of the Millennium Family anime…",
+  "slug": "2026-12-27-millennium-family-anime-reveals-april-2027-broadcast-in-new-trailer",
+  "summary": null
+ },
+ {
+  "id": "bcc0d1c72cad",
+  "cat": "anime",
+  "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+  "source": "Anime News Network",
+  "published": "2026-12-27T09:01:37+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/245250/mill.jpeg",
+  "excerpt": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime",
+  "slug": "2026-12-27-millennium-family-anime-s-1st-promo-video-unveils-more-staff-april-202",
+  "summary": null
+ },
+ {
+  "id": "3587adb360b8",
+  "cat": "anime",
+  "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+  "source": "Anime News Network",
+  "published": "2026-12-27T08:50:02+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/youtube/Q3SMtJcp0RA.jpg",
+  "excerpt": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
+  "slug": "2026-12-27-blue-box-anime-gets-3rd-season-confirms-2-new-cast-members",
+  "summary": null,
+  "tries": 1
+ },
+ {
   "id": "aa466374485b",
   "cat": "anime",
   "title": "Blue Box Season 3 Anime Announced",
@@ -10,7 +116,7 @@
   "excerpt": "Following the release of Blue Box Season 2 's final episode, the anime's official website announced that a third season is in production. Yusuke Kobayashi (Senku in Dr. STONE ) and Konomi Kohara (Sachi in A Couple of Cuckoos ) were also confirmed as the…",
   "slug": "2026-12-27-blue-box-season-3-anime-announced",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "ffda598db4b9",
@@ -23,7 +129,7 @@
   "excerpt": "Blue Box Season 3 was announced with a special trailer and visual following the Season 2 finale. Yusuke Kobayashi and Konomi Kohara join the cast.",
   "slug": "2026-12-27-blue-box-season-3-announced-with-trailer-visual-and-new-cast",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "cf5dea56fd34",
@@ -35,8 +141,26 @@
   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-99288-2-scaled.png",
   "excerpt": "Choosing an AI code review tool is hard because most vendors publish a benchmark that they win. So we set vendor scores aside and ranked 9 tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit. Below you will…",
   "slug": "2026-12-27-best-ai-code-review-tools-in-2026-cubic-copilot-coderabbit-qodo-and-mo",
-  "summary": null,
-  "tries": 1
+  "summary": "An article discussing the best AI code review tools for 2026 by MarkTechPost is currently unavailable due to a server connection issue. Visitors trying to access the content are encountering a standard Cloudflare error page instead of the intended webpage.",
+  "tries": 1,
+  "headline": "MarkTechPost Article on AI Code Review Tools Offline Due to Server Error",
+  "body": [
+   "Readers attempting to view the latest overview of artificial intelligence development utilities from MarkTechPost are facing unexpected access barriers. The specific article, titled \"Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more,\" cannot be displayed because of an active disruption between Cloudflare and the origin web server.",
+   "According to the automated error notification, the problem involves the connection or cache interaction linking Cloudflare's network to the host server. The security and performance platform monitors these incidents automatically, but visitors are also advised to provide error logs and Ray IDs to support the investigation if they contact site administration.",
+   "Until the underlying web hosting infrastructure issues are resolved by the site operators, the detailed guide highlighting prominent programming assistants will remain inaccessible. This unexpected downtime temporarily prevents users from researching upcoming software evaluation utilities."
+  ],
+  "points": [
+   "MarkTechPost's article on 2026 AI code review tools is currently offline.",
+   "A Cloudflare connection error is preventing the web page from loading.",
+   "Visitors can help troubleshoot by submitting error logs and Ray IDs."
+  ],
+  "why": "This disruption temporarily blocks access to valuable software research for developers who rely on artificial intelligence tools. Understanding current server outages helps users navigate sudden interruptions when researching technical guides.",
+  "tags": [
+   "AI Tools",
+   "Tech News",
+   "Cloudflare"
+  ],
+  "written": "2026-12-27T10:42:54.610007+00:00"
  },
  {
   "id": "2b1e9dcd60c5",
@@ -85,8 +209,28 @@
   "image": "https://static.animecorner.me/2026/12/1798339614-3c0fe33e1dc45beb32bd3520a1e36fa3-1024x576.png",
   "excerpt": "I picked up most of my hobbies from anime/manga. That makes me intimately aware…",
   "slug": "2026-12-27-witch-hat-atelier-kitchen-the-magic-of-cooking",
-  "summary": null,
-  "tries": 1
+  "summary": "Hiromi Sato's gourmet spin-off manga, Witch Hat Atelier Kitchen, acts as an illustrated slice-of-life cookbook that uses magic as a background tool for cooking. The series emphasizes the emotional value of home-cooked meals while offering easy-to-follow recipes for readers.",
+  "tries": 1,
+  "headline": "Exploring the Gourmet Slice-of-Life Manga Witch Hat Atelier Kitchen",
+  "body": [
+   "Created by Hiromi Sato, Witch Hat Atelier Kitchen has been teaching readers how to cook since November 2019. Published on platforms like BookWalker, the manga functions as a stand-alone title that does not require readers to know the original source material. In this gourmet spin-off, magic is treated as background filler and serves primarily as a cooking tool, though readers can easily substitute magical seals with everyday kitchen appliances.",
+   "The series targets foodies and fans of the original work, featuring a kawaii art style with a pervasive gentleness that closely resembles the original aesthetic by Kamome Shirahama. However, a notable critique of the manga is its lack of fully colored illustrations for the dishes. Because a meal's visual appeal is crucial for a gourmet manga intended to inspire readers to recreate its recipes, the absence of color leaves the food presentation feeling somewhat lacking.",
+   "Despite the lack of colored food illustrations, the manga successfully captures the emotional warmth and merriment that cooking brings to a home. Modern life, characterized by tight budgets, long commutes, and reliance on food delivery services, often reduces cooking to a frustrating chore. Witch Hat Atelier Kitchen counters this by reminding readers that the kitchen is a magical place where tables are meant for cherishing meals.",
+   "The slice-of-life cookbook provides readers with accessible recipes and helpful advice on real-world ingredient substitutes, encouraging culinary experimentation. Through elements like Qifrey's nurturing cooking style, the manga emphasizes the sentiment and care behind preparing food, reconnecting readers with the lost art of home cooking."
+  ],
+  "points": [
+   "Hiromi Sato launched Witch Hat Atelier Kitchen in November 2019.",
+   "The spin-off works as a stand-alone illustrated slice-of-life cookbook.",
+   "The manga uses magic as a background tool to emphasize home cooking."
+  ],
+  "why": "This matters because it highlights how slice-of-life manga can bridge the gap between fiction and practical hobbies like cooking. It also offers anime fans insight into a popular foodie spin-off that encourages readers to rediscover the joy of home-cooked meals.",
+  "tags": [
+   "Manga",
+   "Witch Hat Atelier Kitchen",
+   "Slice of Life",
+   "Foodie"
+  ],
+  "written": "2026-12-27T10:42:54.610007+00:00"
  },
  {
   "id": "7476dc1b4ea9",
