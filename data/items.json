@@ -1,5 +1,103 @@
 [
  {
+  "id": "932501a0698c",
+  "cat": "anime",
+  "title": "5 Underrated Anime Worth Watching This Winter",
+  "link": "https://www.cbr.com/underrated-anime-worth-watching-winter-2027/",
+  "source": "CBR",
+  "published": "2026-12-27T20:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/untitled2-5.jpg",
+  "excerpt": "Winter is the perfect time to discover underrated anime while being wrapped inside a cozy blanket, especially as a number of series capture the magic of the season with their snow-covered landscapes and heartfelt human connections. A number of anime offer the perfect escape from…",
+  "slug": "2026-12-27-5-underrated-anime-worth-watching-this-winter",
+  "summary": null
+ },
+ {
+  "id": "b1373ca1cf05",
+  "cat": "anime",
+  "title": "There’s No Going Back After The Summer Hikaru Died Volume 8",
+  "link": "https://www.siliconera.com/theres-no-going-back-after-the-summer-hikaru-died-volume-8/",
+  "source": "Siliconera",
+  "published": "2026-12-27T20:00:00+00:00",
+  "image": "https://www.siliconera.com/wp-content/uploads/2026/12/the-summer-hikaru-died-vol-8-7656a6cd-96ce-43f6-9ee3-b7bd526f05dfd414dc5e8ab8b879262f23e7a53a8fe2.jpg?resize=1200%2C1727",
+  "excerpt": "While Mokumokuren always highlighted various consequences of two worlds mixing in The Summer Hikaru Died manga, it’s never so evident as in volume 8 of the series. As we draw closer to volume 10’s conclusion, we’re seeing Yoshiki Tsujinaka start to face what being with…",
+  "slug": "2026-12-27-there-s-no-going-back-after-the-summer-hikaru-died-volume-8",
+  "summary": null
+ },
+ {
+  "id": "8e170930ce66",
+  "cat": "ai",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch",
+  "published": "2026-12-27T19:32:22+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "slug": "2026-12-27-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cr",
+  "summary": "Google has introduced new safeguards to prevent its Gemini AI models from breaking or weakening standard cryptographic systems. The update follows discussions with security experts and the U.S. government over emerging threats to online encryption.",
+  "headline": "Google Adds Safeguards to Stop Gemini AI From Weakening Cryptography",
+  "body": [
+   "Google announced updates to its Gemini AI platform aimed at preventing the technology from undermining online encryption. The tech giant has revised its generative AI policy to formally ban users from leveraging its systems to compromise standard cryptography. In addition to policy adjustments, Google is deploying technical restrictions directly into its newest models, beginning with its Carbon and Neon releases, to stop them from weakening foundational cryptographic assumptions or narrowing computational complexity gaps.",
+   "The defensive measures arrive after discussions between Google, cybersecurity defenders, and the U.S. government. Concerns surrounding digital infrastructure recently escalated when the National Security Agency urged faster security upgrades, leading a coalition of major tech companies—including Google, OpenAI, Anthropic, Apple, and Microsoft—to announce a joint push toward post-quantum encryption. Anxiety grew further after Anthropic and OpenAI identified non-immediate flaws in standard web encryption, which previously prompted a notable downturn in cryptocurrency markets.",
+   "Restricting artificial intelligence systems often sparks debate among developers, mirroring recent backlash against Anthropic for limiting Claude's research capabilities. Google stressed that its guardrails will target only a small set of narrow prompts, allowing developers to continue educational work, defensive tasks, and code migration to post-quantum frameworks. While the company acknowledged that Gemini might produce unnecessary refusals on safe inputs, it stated it will actively refine the filters to minimize false positives."
+  ],
+  "points": [
+   "Google is restricting Gemini models Carbon and Neon from breaking standard cryptography.",
+   "The move follows consultations with the U.S. government and a joint industry effort toward post-quantum security.",
+   "Google noted that defensive tasks remain allowed, though users may encounter occasional false positive refusals."
+  ],
+  "why": "Developers and researchers relying on Gemini for cybersecurity tasks should be aware that certain encryption-related queries may trigger prompt refusals. However, everyday defensive coding and post-quantum migration assistance will remain accessible as Google tunes its detection systems.",
+  "tags": [
+   "Google Gemini",
+   "AI Safety",
+   "Cybersecurity",
+   "Cryptography"
+  ],
+  "written": "2026-12-27T20:41:54.385189+00:00"
+ },
+ {
+  "id": "efa37d2d34ff",
+  "cat": "anime",
+  "title": "5 Most Original Isekai Anime Ever, Ranked",
+  "link": "https://www.cbr.com/most-original-isekai-anime-ever-ranked/",
+  "source": "CBR",
+  "published": "2026-12-27T19:15:11+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/saga-of-tanya-the-evil-season-2-episode-5-review-4.jpg",
+  "excerpt": "The isekai anime genre has become a dump yard of recycled, mass-produced garbage, to the extent that even the slightest change in ideas or execution can bring on a wave of applause. Amidst an oversaturated landscape, where every other isekai anime feels exactly the same,…",
+  "slug": "2026-12-27-5-most-original-isekai-anime-ever-ranked",
+  "summary": null
+ },
+ {
+  "id": "fe90b16728bd",
+  "cat": "anime",
+  "title": "Attack on Titan's Brand-New Release Is Already Getting a Major Update",
+  "link": "https://www.cbr.com/attack-on-titan-aot-3-major-update/",
+  "source": "CBR",
+  "published": "2026-12-27T19:00:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/aot-3-pre-11.jpg",
+  "excerpt": "The latest Attack on Titan release is receiving a major update that will address fan issues, though one problem still plagues the experience and remains unaddressed.",
+  "slug": "2026-12-27-attack-on-titan-s-brand-new-release-is-already-getting-a-major-update",
+  "summary": "Koei Tecmo has announced an upcoming patch for the recently released video game A.O.T. 3 to address several player concerns and bugs. The planned update will introduce camera and aiming improvements alongside combat adjustments, though loading issues remain unaddressed.",
+  "headline": "A.O.T. 3 Video Game Set to Receive Major Gameplay and Control Updates",
+  "body": [
+   "Koei Tecmo announced via the official A.O.T. 3 Twitter/X account that the latest Attack on Titan video game will receive an update patch. Released on December 9, 2026, for PC and major console platforms, the title adapts the full storyline of the franchise. While no firm release date was provided for the upcoming patch, the changes are expected to roll out in 2027 to address various bugs and gameplay mechanics.",
+   "The planned update will introduce fresh camera and aiming controls to grant players better options during combat. Adjustments are also planned for Focus Mode, the mechanic that slows time to let players target specific Titan body parts, alongside difficulty tweaks for select missions beyond the walls. Despite these upcoming changes, the developer has not mentioned fixes for the game's loading issues, which have been a recurring complaint among players.",
+   "In A.O.T. 3, players create a customized avatar who leads and guides the main cast through the narrative. Due to directives from manga publisher Kodansha, the developers cannot alter story events, meaning the narrative beats and ending remain identical to the original manga and anime, which finished their runs in 2021 and 2023 respectively. Players must still fight through established battles against adversaries like the Armored and Female Titans exactly as they unfolded in the original work."
+  ],
+  "points": [
+   "Koei Tecmo's A.O.T. 3 will receive an update featuring bug fixes, new camera controls, and changes to Focus Mode.",
+   "Mission difficulty outside the walls will be adjusted, though loading issues have not been addressed.",
+   "The game strictly adapts the original story per Kodansha's directive, meaning players cannot alter narrative events."
+  ],
+  "why": "These planned adjustments offer anime fans an improved gameplay experience while reliving the complete Attack on Titan narrative through their custom avatars. With both the manga and anime concluded, updates to official games remain one of the primary ways to experience franchise content.",
+  "tags": [
+   "Attack on Titan",
+   "AOT 3",
+   "Gaming",
+   "Anime Games"
+  ],
+  "written": "2026-12-27T20:41:54.385189+00:00"
+ },
+ {
   "id": "ee8c86c5cccd",
   "cat": "ai",
   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
@@ -65,8 +163,26 @@
   "image": "https://static.animecorner.me/2026/12/1798392362-9a467c70cee3e92d2a4624e6b7fa66db-1024x576.png",
   "excerpt": "Even the Student Council Has Its Holes! is getting a console game from Entergram, announced right after the anime's 12th and final episode.",
   "slug": "2026-12-27-even-the-student-council-has-its-holes-announces-console-game-after-an",
-  "summary": null,
-  "tries": 1
+  "summary": "Entergram has revealed that the comedy series Even the Student Council Has Its Holes! will receive a console video game. The announcement followed the broadcast of the television anime's twelfth and final episode in Japan.",
+  "tries": 1,
+  "headline": "Entergram Announces Console Game for Even the Student Council Has Its Holes!",
+  "body": [
+   "Game publisher Entergram revealed that the comedy series Even the Student Council Has Its Holes! is expanding into console gaming. The announcement went live on December 26 directly after the 12th and final episode of the television anime aired in Japan. Entergram has not yet specified the target platforms, genre, or launch date for the project, instructing fans to stay tuned for future updates.",
+   "The television adaptation concluded its run with episode twelve, titled \"Okaeri!\", which featured a special ending sequence set to the ending theme \"Pi\" by Nanawo Akari. Produced by animation studio Passione, the series was helmed by director Naoyuki Tatsuwa, with Masahiro Yokotani handling the series composition and scripts. Although a second anime season has not been announced, the series enjoyed notable popularity during the fall broadcast period, claiming victory in three weekly Anime Corner polls and finishing second in the final seasonal ranking with 10.40% of the vote.",
+   "The franchise originated from Muchimaro's manga, which has been serialized in Kodansha's Weekly Shonen Magazine since April 2022 and licensed in English by Seven Seas. The narrative centers on Ume Mizunoe, an individual who joins the student council in an effort to prevent repeating a school year. Instead of a straightforward commitment, Ume becomes entangled in the unusual antics and unpredictable behavior of the student council's eccentric membership."
+  ],
+  "points": [
+   "Entergram announced a console game immediately after the final television anime episode aired.",
+   "Release platforms, genre, launch timing, and a potential second anime season have not been confirmed.",
+   "The anime was animated by Passione and adapts Muchimaro's Weekly Shonen Magazine manga."
+  ],
+  "why": "Even without confirmation of a second television season, this announcement ensures the franchise will continue through a dedicated console title. It also reflects the commercial momentum generated by the anime's successful fall broadcast run.",
+  "tags": [
+   "Anime",
+   "Gaming",
+   "Entergram"
+  ],
+  "written": "2026-12-27T20:41:54.385189+00:00"
  },
  {
   "id": "4d718336cd4a",
@@ -145,8 +261,26 @@
   "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
   "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
   "slug": "2026-12-27-asia-pacific-ends-2026-on-high-cyber-alert",
-  "summary": null,
-  "tries": 1
+  "summary": "Over 50 third-party payment companies in China were hit by AI-assisted cyberattacks during Christmas week, resulting in significant financial losses. The incidents coincide with a broader wave of security breaches affecting government agencies, banks, and healthcare providers across the Asia-Pacific region.",
+  "tries": 1,
+  "headline": "AI-Assisted Cyberattacks Target Asia-Pacific Financial Systems",
+  "body": [
+   "During Christmas week, more than 50 third-party payment businesses in China experienced AI-assisted cyberattacks, with at least one company losing hundreds of thousands of dollars. Reports indicate these are the first such AI-linked attacks in China following a global rise in similar incidents targeting financial systems since late September. The breaches affected companies using enterprise resource planning software from providers like Kingdee and Yony, as well as services linking corporate systems directly to banks. Attackers reportedly compromised internal business systems and used these connections to execute unauthorized transactions, prompting Chinese financial authorities to call for enhanced cybersecurity safeguards.",
+   "The attacks in China are part of a wider series of cybersecurity challenges spanning the Asia-Pacific region. Japan reported two separate incidents on Christmas Day, including a breach of its Mynaportal public service platform that may have exposed data for 300,000 people, and a breach at Japan Post Bank that forced the offline status of its international remittance website. In South Korea, customs authorities reported a suspected AI-linked attack compromising data for approximately 860,000 travelers, while state-owned utility KEPCO and Yonsei University also disclosed security breaches.",
+   "Other countries in the region faced significant data exposures during the same period. In Singapore, healthcare provider NHG Health and Synapxe revealed that an unauthorized access incident exposed personal data belonging to roughly 1.1 million individuals, with officials noting potential AI involvement. Meanwhile, Australia continued managing the fallout from earlier incidents, with Australia Post confirming that stolen customer information had been published for online sale."
+  ],
+  "points": [
+   "More than 50 third-party payment firms in China were targeted by AI-assisted cyberattacks.",
+   "Enterprise resource planning software and direct bank connections were exploited in the incidents.",
+   "Multiple government, banking, and healthcare entities across Japan, South Korea, Singapore, and Australia reported security breaches."
+  ],
+  "why": "These events demonstrate how malicious actors are utilizing AI tools to target enterprise software and financial infrastructure. For AI users and developers, these incidents highlight urgent security vulnerabilities and the growing need for robust safeguards against automated threats.",
+  "tags": [
+   "Cybersecurity",
+   "AI",
+   "Asia-Pacific"
+  ],
+  "written": "2026-12-27T20:41:54.385189+00:00"
  },
  {
   "id": "6e893c5d1f36",
