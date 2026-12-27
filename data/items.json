@@ -1,5 +1,166 @@
 [
  {
+  "id": "ee8c86c5cccd",
+  "cat": "ai",
+  "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+  "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+  "source": "The Decoder",
+  "published": "2026-12-27T18:35:03+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+  "excerpt": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for…",
+  "slug": "2026-12-27-google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-b",
+  "summary": "Google DeepMind has started introducing new safety measures to block its Gemini models from assisting with breaking encryption. The update addresses the growing threat of attackers using artificial intelligence to target cryptographic systems.",
+  "headline": "Google DeepMind Adds Gemini Safeguards Against Cryptanalysis",
+  "body": [
+   "Google DeepMind is implementing new restrictions to stop its Gemini AI models from helping users break encryption. As part of this update, the company is rolling out safeguards for its Carbon and Neon models and plans to revise its usage policies accordingly.",
+   "According to Google DeepMind, traditional encryption methods are becoming increasingly vulnerable due to advancements in AI and quantum computing. The new protections aim to stop individuals from using Gemini to undermine widely used cryptographic schemes or their underlying mathematical foundations.",
+   "Despite these new restrictions, developers and researchers will still be permitted to use the AI for defensive security tasks, educational purposes, mathematical proofs, and developing quantum-resistant cryptography. The company anticipates that the updates will only impact a small number of specific requests, although it admits that Gemini might occasionally reject legitimate queries.",
+   "This safety push follows similar actions by other major AI firms. In December, Anthropic and OpenAI released a joint statement outlining stricter controls for cryptanalysis, aligning with warnings from U.S. agencies like the NSA and CISA regarding the urgent need for quantum-resistant security measures."
+  ],
+  "points": [
+   "Google DeepMind is restricting Gemini from helping users break encryption.",
+   "New safeguards are being deployed for the Carbon and Neon models.",
+   "Defensive security work, education, and quantum-resistant research remain permitted."
+  ],
+  "why": "This update highlights how AI developers are tightening usage policies to prevent dual-use models from assisting in cybersecurity attacks. AI practitioners must navigate these new restrictions while still utilizing tools for approved defensive and educational security tasks.",
+  "tags": [
+   "Google DeepMind",
+   "Gemini",
+   "AI Safety",
+   "Encryption"
+  ],
+  "written": "2026-12-27T18:50:24.562324+00:00"
+ },
+ {
+  "id": "204a20f9f069",
+  "cat": "anime",
+  "title": "Sakamoto Days Season 2 Reveals Episode 1 Preview, Christmas Visual and Audio Drama",
+  "link": "https://animecorner.me/sakamoto-days-season-2-episode-1-preview/",
+  "source": "Anime Corner",
+  "published": "2026-12-27T18:16:18+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798392802-1ad733fc38a2c607e04b5c49f5987bff.png",
+  "excerpt": "Sakamoto and Shin go undercover at the JCC in the first episode preview of Sakamoto Days Season 2, premiering January 18.",
+  "slug": "2026-12-27-sakamoto-days-season-2-reveals-episode-1-preview-christmas-visual-and",
+  "summary": null
+ },
+ {
+  "id": "414fc5267295",
+  "cat": "anime",
+  "title": "Voice Actress Akari Kito Drew Key Animation of Her Own Character in Bride of the Barrier Master",
+  "link": "https://animecorner.me/akari-kito-second-key-animation-bride-of-the-barrier-master/",
+  "source": "Anime Corner",
+  "published": "2026-12-27T17:58:02+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798390333-2f6342e74ea3314511706bc0a23245ea.png",
+  "excerpt": "Akari Kito voices Hana Ichise in Bride of the Barrier Master and also drew key animation of her for the anime, a first for the voice actress.",
+  "slug": "2026-12-27-voice-actress-akari-kito-drew-key-animation-of-her-own-character-in-br",
+  "summary": null
+ },
+ {
+  "id": "8ea846aad263",
+  "cat": "anime",
+  "title": "Even the Student Council Has Its Holes! Announces Console Game After Anime Finale",
+  "link": "https://animecorner.me/even-the-student-council-has-its-holes-console-game/",
+  "source": "Anime Corner",
+  "published": "2026-12-27T17:50:38+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798392362-9a467c70cee3e92d2a4624e6b7fa66db-1024x576.png",
+  "excerpt": "Even the Student Council Has Its Holes! is getting a console game from Entergram, announced right after the anime's 12th and final episode.",
+  "slug": "2026-12-27-even-the-student-council-has-its-holes-announces-console-game-after-an",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "4d718336cd4a",
+  "cat": "anime",
+  "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
+  "source": "Anime News Network",
+  "published": "2026-12-27T17:15:25+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg",
+  "excerpt": "Series ended with 12th episode on Saturday",
+  "slug": "2026-12-27-even-the-student-council-has-its-holes-anime-gets-console-game-by-ente",
+  "summary": "Publisher Entergram has announced that the television anime adaptation of Muchimaro's manga Even the Student Council Has Its Holes! is getting a console game. Further details about the upcoming title remain unannounced.",
+  "headline": "Even the Student Council Has Its Holes! Getting Console Game",
+  "body": [
+   "Entergram revealed the console game adaptation plans for the comedy anime series on Sunday. While the announcement confirms that the project is heading to home systems, the company has not yet shared release timing, platform specifics, or gameplay information.",
+   "The news arrives just as the 12th and final episode finished airing on Saturday. To celebrate, the production staff released a special version of the ending animation sequence featuring the song \"Pi\" by Akari Nanawo on streaming platforms.",
+   "The television anime series first premiered on October 3 across Japanese television networks like Tokyo MX and BS11. It featured direction by Naoyuki Tatsuwa at studio Passione, character designs by Ryo Imamura, and scripts overseen by Masahiro Yokotani.",
+   "Muchimaro originally launched the source four-panel manga in Kodansha's Weekly Shōnen Magazine in 2022. The print version is available in English through Seven Seas, while K MANGA provides digital English chapters for readers."
+  ],
+  "points": [
+   "Entergram is developing a console game for the anime.",
+   "The final 12th episode aired on Saturday.",
+   "The original manga is published in English by Seven Seas."
+  ],
+  "why": "This news gives fans of the comedy series a chance to experience the student council's antics in an interactive console format. It also celebrates the conclusion of the anime's recent television broadcast.",
+  "tags": [
+   "Anime",
+   "Gaming",
+   "Manga"
+  ],
+  "written": "2026-12-27T18:50:24.562324+00:00"
+ },
+ {
+  "id": "0e4e83e1e339",
+  "cat": "anime",
+  "title": "8 Best Crunchyroll Anime Returning in 2027, Ranked",
+  "link": "https://www.cbr.com/best-crunchyroll-anime-returning-2027-ranked/",
+  "source": "CBR",
+  "published": "2026-12-27T17:15:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ryomen-sukuna-in-the-jujutsu-kaisen-season-4-trailer.jpg",
+  "excerpt": "2027 is shaping up to be a ridiculously good year for anime, with beloved characters, unfinished rivalries and long-awaited storylines finally getting another chance. Some returning shows have enormous battles to deliver, while others only need a few awkward conversations. Either way, Crunchyroll 's upcoming…",
+  "slug": "2026-12-27-8-best-crunchyroll-anime-returning-in-2027-ranked",
+  "summary": null
+ },
+ {
+  "id": "ffa7fde25cab",
+  "cat": "anime",
+  "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
+  "source": "Anime News Network",
+  "published": "2026-12-27T17:04:18+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/lVKP0JqRi9E.jpg",
+  "excerpt": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
+  "slug": "2026-12-27-spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist",
+  "summary": null
+ },
+ {
+  "id": "b82b039f30f1",
+  "cat": "anime",
+  "title": "Delicious in Dungeon Meets Stardew Valley in New Nintendo Switch RPG",
+  "link": "https://www.cbr.com/delicious-in-dungeon-stardew-valley-aeruta-switch/",
+  "source": "CBR",
+  "published": "2026-12-27T17:00:12+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/monster-eater_-delicious-in-dungeon-the-board-game.jpg",
+  "excerpt": "The hit anime Delicious in Dungeon gives viewers a \"taste\" of what it's like to practice the culinary arts in a high-fantasy setting. A Taiwanese indie developer invokes the spirit of Studio Trigger's beloved series with a lively 2D adventure game about a group of…",
+  "slug": "2026-12-27-delicious-in-dungeon-meets-stardew-valley-in-new-nintendo-switch-rpg",
+  "summary": null
+ },
+ {
+  "id": "27efa4f483e1",
+  "cat": "ai",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "source": "TechCrunch",
+  "published": "2026-12-27T17:00:00+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+  "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "slug": "2026-12-27-asia-pacific-ends-2026-on-high-cyber-alert",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "6e893c5d1f36",
+  "cat": "anime",
+  "title": "Charisma TV Anime Streams Main Promotional Video",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+  "source": "Anime News Network",
+  "published": "2026-12-27T16:53:59+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/youtube/RXbEqZ3CzIQ.jpg",
+  "excerpt": "Series debuts on January 7",
+  "slug": "2026-12-27-charisma-tv-anime-streams-main-promotional-video",
+  "summary": null
+ },
+ {
   "id": "933d8770e169",
   "cat": "anime",
   "title": "5 Most Unwatchable Anime Adaptations of Beloved Manga, Ranked",
@@ -96,6 +257,37 @@
   "excerpt": "As 2026 draws to a close, the internet has begun naming the best in pop culture and entertainment. Crunchyroll has joined the conversation by naming its handpicked 10 best JRPGs of the year.",
   "slug": "2026-12-27-crunchyroll-reveals-the-10-best-jrpgs-of-2026-final-fantasy-isn-t-no-1",
   "summary": null
+ },
+ {
+  "id": "fbed0ef671b2",
+  "cat": "roblox",
+  "title": "Throw Powers for Superheroes codes (December 2026)",
+  "link": "https://www.dexerto.com/roblox/throw-powers-for-superheroes-codes-3439432/",
+  "source": "Dexerto",
+  "published": "2026-12-27T14:59:07+00:00",
+  "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/Roblox-Throw-Powers-for-Superheroes-Codes.jpg?width=1080&quality=75&format=auto",
+  "excerpt": "Here are the latest Throw Powers for Superheroes codes for December 2026, offering free Lucky Throws and Luck boosts to help recruit rarer superheroes.",
+  "slug": "2026-12-27-throw-powers-for-superheroes-codes-december-2026",
+  "summary": "Active codes for Roblox experience Throw Powers for Superheroes provide players with Lucky Throws and Luck boosts to attract rare characters. These bonuses help users build a stronger superhero collection to generate in-game income and unlock farther zones.",
+  "headline": "Throw Powers for Superheroes: December 2026 Codes Guide",
+  "body": [
+   "In Throw Powers for Superheroes, promo codes offer essential rewards like Lucky Throws, Luck boosts, and special items such as the Monarch Egg. Lucky Throws grant players additional boosted attempts, while the Luck mechanic increases the probability of attracting rare characters during power launches. Reaching farther zones also boosts the luck multiplier, making it easier to discover powerful recruits.",
+   "Collecting heroes is central to the gameplay loop because they serve as the main source of income. Users place their collected heroes onto their plots to earn money passively over time. This revenue can then be used to purchase stronger powers and upgrade training bars. Better powers enable throws to travel greater distances, while training increases Throw Power to help players access new districts.",
+   "Players can redeem active codes by accessing the Settings menu within the experience. Developers release new codes through the game's official Roblox description and the Munkori Roblox group, while major updates also signal times to check the main game page for fresh rewards. A verified official Discord server for the experience does not currently exist."
+  ],
+  "points": [
+   "Active codes provide Lucky Throws, Luck boosts, and special items like the Monarch Egg.",
+   "Players can redeem codes by using the Settings menu inside the experience.",
+   "Collected heroes earn passive income on plots to fund stronger powers and training upgrades."
+  ],
+  "why": "This guide helps Roblox players optimize their gameplay by utilizing active codes for rare character recruitment. Creators and players alike can better understand the progression loop connecting throw power, hero placement, and income generation.",
+  "tags": [
+   "Roblox",
+   "Throw Powers for Superheroes",
+   "Codes",
+   "Gaming"
+  ],
+  "written": "2026-12-27T18:50:24.562324+00:00"
  },
  {
   "id": "608a535f8322",
@@ -380,6 +572,38 @@
   "excerpt": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime",
   "slug": "2026-12-27-millennium-family-anime-s-1st-promo-video-unveils-more-staff-april-202",
   "summary": null
+ },
+ {
+  "id": "bb0bcf9df445",
+  "cat": "roblox",
+  "title": "Height RNG codes (December 2026)",
+  "link": "https://www.dexerto.com/roblox/height-rng-codes-3439425/",
+  "source": "Dexerto",
+  "published": "2026-12-27T08:57:04+00:00",
+  "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/Roblox-Height-RNG-Codes.jpg?width=1080&quality=75&format=auto",
+  "excerpt": "Here are the latest Height RNG codes for December 2026, offering free Coins and Luck boosts to help you roll rarer heights and climb the leaderboards.",
+  "slug": "2026-12-27-height-rng-codes-december-2026",
+  "summary": "Height RNG challenges Roblox players to roll for towering avatar heights and rare auras to climb the leaderboards. Active promo codes provide useful free rewards to help players accelerate their progress.",
+  "headline": "Height RNG Codes and Upgrades Guide for December 2026",
+  "body": [
+   "Roblox Height RNG turns avatar height into a competitive experience where every roll gives players a chance to secure taller results. Rare outcomes feature distinctive cutscenes and auras, while players can also utilize promo codes alongside various upgrades to assist their climb. Reaching the top of the leaderboard requires strategic coin management alongside fortunate rolls.",
+   "Players can redeem available codes directly through the in-game Store menu. These codes provide free Coins and temporary Luck boosts, both of which assist in chasing rarer heights. Coins are earned automatically with every roll and can be further accumulated by discovering new heights to add to the Index. Saved Coins are used to purchase several important upgrades.",
+   "Upgrades available for purchase include Luck to improve rolling odds, Roll Speed to decrease the wait time between attempts, Second Chance to offer another opportunity following a failed roll, and Tall Genes to add height to rolls. Temporary Luck boosts work especially well during extended rolling sessions when combined with permanent upgrades to help complete collections and climb the Tallest and Rarest leaderboards.",
+   "Players looking for future promo codes and developer updates can monitor the Lobster Production Discord server or check the official Roblox game page, which also hosts announcements like the Christmas update."
+  ],
+  "points": [
+   "Active Height RNG codes can be redeemed through the in-game Store.",
+   "Codes grant Coins and temporary Luck boosts to help secure rarer heights.",
+   "Coins are earned by rolling and discovering new heights for the Index."
+  ],
+  "why": "This guide helps Roblox players optimize their progression in Height RNG by explaining how to use codes and upgrades effectively. Creators can also observe how developers use rewards and leaderboards to drive engagement.",
+  "tags": [
+   "Roblox",
+   "Height RNG",
+   "Codes",
+   "Gaming"
+  ],
+  "written": "2026-12-27T18:50:24.562324+00:00"
  },
  {
   "id": "3587adb360b8",
