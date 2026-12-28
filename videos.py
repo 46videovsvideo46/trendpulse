@@ -10,6 +10,9 @@ CHANNELS = {
                text="Funny and scary animated Roblox stories, made by us.", want=r"roblox", skip=r"sprunki|poppy|livetopia"),
     "kids": dict(handle="WaddleAndBop", name="Waddle and Bop", title="Songs for little brothers and sisters",
                  text="Dance and learning songs with Bop the penguin, made by us.", want=r"", skip=r"^$"),
+    "mika": dict(handle="MikaWire", name="Mika Wire", title="Videos from Mika Wire",
+                 text="Mika is our AI host: anime news, songs and life with a grumpy cat.", want=r"", skip=r"this saturday",
+                 topic=r"anime|manga|jjk|jujutsu|clover|one piece|dragon ball|demon slayer|chainsaw|episode|finale|naruto|crunchyroll"),
 }
 _ID = re.compile(r"^[\w-]{11}$")
 
@@ -67,13 +70,21 @@ def fetch(store, session, log):
     log("videos: " + ", ".join(f"{k} {len(v)}" for k, v in store.items()))
 
 
-def blocks(store, seed="", n=3):
+def blocks(store, keys, seed="", n=3):
     """Newest video first, the others rotate from page to page, so that every video gets links."""
     out = []
-    for key, c in CHANNELS.items():
+    for key in keys:
+        c = CHANNELS[key]
         rows = store.get(key) or []
         if not rows:
             continue
+        if c.get("topic") and seed:       # on anime pages the anime videos go first
+            hit = [r for r in rows if re.search(c["topic"], r["title"], re.I)]
+            if len(hit) >= n:
+                rows = hit
+            else:
+                out.append(dict(c, key=key, rows=(hit + [r for r in rows if r not in hit])[:n]))
+                continue
         rest = rows[1:]
         k = sum(map(ord, seed)) % len(rest) if rest else 0
         out.append(dict(c, key=key, rows=rows[:1] + (rest[k:] + rest[:k])[:n - 1]))

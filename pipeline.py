@@ -463,9 +463,10 @@ def build(items, rv, models, reports, gstore, astore):
         """index=False: page is published for visitors but kept out of search (noindex, not in sitemap)."""
         out = SITE / path / "index.html" if not path.endswith(".html") else SITE / path
         out.parent.mkdir(parents=True, exist_ok=True)
-        # our own YouTube videos: homepage, Roblox pages and Roblox news
-        vb = (videos.blocks(vstore, path) if path == "" or path.startswith("roblox") or
-              (path.startswith("news/") and ctx.get("it", {}).get("cat") == "roblox") else [])
+        # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
+        topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
+        vb = videos.blocks(vstore, {"": ("vs", "kids", "mika"), "roblox": ("vs", "kids"),
+                                    "anime": ("mika",)}.get(topic, ()), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
                                                       vblocks=vb, **ctx)), "utf-8")
