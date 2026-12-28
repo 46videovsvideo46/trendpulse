@@ -41,6 +41,7 @@
 </header>
 <main class="wrap">
 {% block body %}{% endblock %}
+{% if vblocks %}{% include "_videos.html" %}{% endif %}
 </main>
 <footer class="foot">
   <div class="wrap">

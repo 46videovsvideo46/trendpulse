@@ -1,0 +1,9 @@
+{% for b in vblocks %}
+<section class="box vids">
+  <h2 class="sec">{{ b.title }} <a href="https://www.youtube.com/@{{ b.handle }}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe →</a></h2>
+  <p class="muted">{{ b.text }}</p>
+  <div class="vrow">{% for v in b.rows %}
+    <a href="{% if v.short %}https://www.youtube.com/shorts/{{ v.id }}{% else %}https://www.youtube.com/watch?v={{ v.id }}{% endif %}" target="_blank" rel="noopener"><span class="vimg"><img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><i>▶</i></span><b>{{ v.title }}</b></a>{% endfor %}
+  </div>
+</section>
+{% endfor %}

@@ -1,0 +1,80 @@
+"""Public videos of our own YouTube channels, shown on the Roblox pages and the homepage.
+
+Read from the public channel pages, so scheduled videos show up only after they are out.
+If YouTube does not answer, the last saved list stays."""
+import json
+import re
+
+CHANNELS = {
+    "vs": dict(handle="VSUniverseHQ", name="VS Universe", title="Roblox stories from our channel",
+               text="Funny and scary animated Roblox stories, made by us.", want=r"roblox", skip=r"sprunki|poppy|livetopia"),
+    "kids": dict(handle="WaddleAndBop", name="Waddle and Bop", title="Songs for little brothers and sisters",
+                 text="Dance and learning songs with Bop the penguin, made by us.", want=r"", skip=r"^$"),
+}
+_ID = re.compile(r"^[\w-]{11}$")
+
+
+def _walk(o, out):
+    if isinstance(o, dict):
+        for k in ("lockupViewModel", "shortsLockupViewModel"):
+            if k in o:
+                out.append((k, o[k]))
+        for v in o.values():
+            _walk(v, out)
+    elif isinstance(o, list):
+        for v in o:
+            _walk(v, out)
+
+
+def _tab(session, handle, tab):
+    h = session.get(f"https://www.youtube.com/@{handle}/{tab}?hl=en&gl=US", timeout=20,
+                    headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US"}).text
+    m = re.search(r"var ytInitialData = (\{.*?\});</script>", h)
+    if not m:
+        raise RuntimeError(f"no video list for {handle}/{tab}")
+    nodes, out = [], []
+    _walk(json.loads(m.group(1)), nodes)
+    for kind, v in nodes:
+        s = json.dumps(v, ensure_ascii=False)
+        if kind == "lockupViewModel":
+            vid = v.get("contentId") or ""
+            title = v.get("metadata", {}).get("lockupMetadataViewModel", {}).get("title", {}).get("content", "")
+            if '"Upcoming"' in s or "Premieres" in s:
+                continue
+        else:
+            m = re.search(r'"videoId": "([\w-]{11})"', s)
+            vid = m.group(1) if m else ""
+            title = re.sub(r", [\d.,]+ ?\w* views? - play Short$|, No views - play Short$", "", v.get("accessibilityText", ""))
+        title = re.sub(r"\s*#\w+", "", title).strip()
+        if _ID.match(vid) and title:
+            out.append(dict(id=vid, title=title, short=kind != "lockupViewModel"))
+    return out
+
+
+def fetch(store, session, log):
+    for key, c in CHANNELS.items():
+        got, ok = [], False
+        for tab in ("videos", "shorts"):
+            try:
+                rows = _tab(session, c["handle"], tab)
+                ok = True
+                got += [r for r in rows if re.search(c["want"], r["title"], re.I) and not re.search(c["skip"], r["title"], re.I)]
+            except Exception as ex:
+                log(f"videos {key}/{tab}: {ex}")
+                got += [r for r in store.get(key, []) if r["short"] == (tab == "shorts")]
+        if ok and got:
+            store[key] = list({r["id"]: r for r in got}.values())[:12]
+    log("videos: " + ", ".join(f"{k} {len(v)}" for k, v in store.items()))
+
+
+def blocks(store, seed="", n=3):
+    """Newest video first, the others rotate from page to page, so that every video gets links."""
+    out = []
+    for key, c in CHANNELS.items():
+        rows = store.get(key) or []
+        if not rows:
+            continue
+        rest = rows[1:]
+        k = sum(map(ord, seed)) % len(rest) if rest else 0
+        out.append(dict(c, key=key, rows=rows[:1] + (rest[k:] + rest[:k])[:n - 1]))
+    return out

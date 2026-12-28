@@ -24,6 +24,7 @@ import config as C
 import entities
 import ga
 import anime
+import videos
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -453,6 +454,7 @@ def build(items, rv, models, reports, gstore, astore):
     g = dict(site=C, now=NOW, cats=C.CATEGORIES, av=av, gslug={x["uid"]: x["slug"] for x in games},
              mslug={m["id"]: m["slug"] for m in mods}, chart=charts.line_chart)
     urls, hidden, seen_urls = [], [], set()
+    vstore = load("videos.json", {})
     code_games = [x for x in games if x["codes_on"]]
     alike = entities.games_like(games, C.LIKE_PAGES)
     g.update(codeslug={x["uid"]: x["slug"] for x in code_games}, likeslug={a["uid"]: a["slug"] for a, _ in alike})
@@ -461,8 +463,12 @@ def build(items, rv, models, reports, gstore, astore):
         """index=False: page is published for visitors but kept out of search (noindex, not in sitemap)."""
         out = SITE / path / "index.html" if not path.endswith(".html") else SITE / path
         out.parent.mkdir(parents=True, exist_ok=True)
+        # our own YouTube videos: homepage, Roblox pages and Roblox news
+        vb = (videos.blocks(vstore, path) if path == "" or path.startswith("roblox") or
+              (path.startswith("news/") and ctx.get("it", {}).get("cat") == "roblox") else [])
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
-        out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index, **ctx)), "utf-8")
+        out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
+                                                      vblocks=vb, **ctx)), "utf-8")
         if canon not in seen_urls:      # two feeds can produce the same address
             seen_urls.add(canon)
             (urls if index else hidden).append((canon, priority))
@@ -669,6 +675,12 @@ def main():
             anime.fetch_anime(astore, S, NOW, log)
         except Exception as ex:
             log(f"anime step failed: {ex}")
+        try:
+            vstore = load("videos.json", {})
+            videos.fetch(vstore, S, log)
+            save("videos.json", vstore)
+        except Exception as ex:
+            log(f"videos step failed: {ex}")
         summarize(items)
         items = prune(items)
         rv = roblox_view(hist)
