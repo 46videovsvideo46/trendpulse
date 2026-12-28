@@ -513,7 +513,8 @@ def build(items, rv, models, reports, gstore, astore):
                  it=it, related=related, links=links[:4])
     for gm in games:
         similar = [x for x in games if x["uid"] != gm["uid"] and x["genre"] == gm["genre"] and x["active"]][:6]
-        page(f"roblox/games/{gm['slug']}", "game.html", "0.8", index=len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS,
+        page(f"roblox/games/{gm['slug']}", "game.html", "0.8", 
+             index=len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS or (gm.get("visits") or 0) >= C.GAME_INDEX_MIN_VISITS,
              gm=gm, similar=similar)
     if games:
         page("roblox/games", "games_index.html", "0.8", games=games)

@@ -39,6 +39,8 @@ LIKE_PAGES = 25
 MAX_SUMMARY_AGE_HOURS = 24
 # A game page goes into the sitemap (and is indexable) only after this many days of tracking.
 GAME_INDEX_MIN_DAYS = 3
+# ...or at once, if the game is already big (people search for it by name).
+GAME_INDEX_MIN_VISITS = 50_000_000
 
 # Public repo of this site (the status app reads its robot runs).
 GITHUB_REPO = "46videovsvideo46/trendpulse"
