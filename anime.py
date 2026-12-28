@@ -12,6 +12,8 @@ MIN_POP_PAGE = 2000        # shows below this popularity get no page (thin conte
 KEEP_PAGE_DAYS = 45
 DROP_DAYS = 120
 
+Q_EPISODES = "query($i:[Int]){Page(perPage:50){media(id_in:$i){id airingSchedule(perPage:50){nodes{airingAt episode}}}}}"
+
 MEDIA = """id isAdult countryOfOrigin title{romaji english} coverImage{large color} bannerImage format status
 episodes duration season seasonYear averageScore popularity favourites trending genres siteUrl
 startDate{year month day} studios(isMain:true){nodes{name}} nextAiringEpisode{airingAt episode}"""
@@ -87,6 +89,18 @@ def fetch_anime(store, session, now, log):
     for m in _gql(session, Q_TRENDING)["Page"]["media"]:
         if _upsert(shows, m, now) is not None:
             trending.append(str(m["id"]))
+    # every episode date of the season for shows that have a page, refreshed about once a day
+    need = [k for k, e in shows.items() if has_page(e, now) and (e.get("episodes") or 99) <= 50 and
+            now - datetime.fromisoformat(e.get("eps_ts", "2000-01-01T00:00:00+00:00")) > timedelta(hours=20)]
+    for k in range(0, min(len(need), 250), 50):
+        try:
+            time.sleep(2.5)
+            for m in _gql(session, Q_EPISODES, {"i": [int(x) for x in need[k:k + 50]]})["Page"]["media"]:
+                e = shows[str(m["id"])]
+                e["eps"] = {str(n["episode"]): n["airingAt"] for n in m["airingSchedule"]["nodes"]}
+                e["eps_ts"] = now.isoformat()
+        except Exception as ex:
+            log(f"episode dates fail: {ex}")
     for sid in [k for k, e in shows.items()
                 if now - datetime.fromisoformat(e["last_seen"]) > timedelta(days=DROP_DAYS)]:
         del shows[sid]
@@ -123,9 +137,13 @@ def anime_view(store, now):
     trending = [row(sid) for sid in store.get("trending", []) if sid in shows]
     show_list = []
     for sid, e in pages.items():
-        aired = sorted(((int(k), v) for k, v in e["aired"].items()), reverse=True)
+        dates = {int(k): v for k, v in {**e.get("eps", {}), **e["aired"]}.items()}
+        aired = sorted(((k, v) for k, v in dates.items() if v <= ts), reverse=True)
+        later = sorted((k, v) for k, v in dates.items() if v > ts and k != e.get("next_ep"))
+        last = aired[0] if aired else None
         pop = [(datetime.fromisoformat(k + "T00:00:00+00:00"), v[0]) for k, v in sorted(e["daily"].items())]
-        show_list.append(dict(e, id=sid, has_page=True, aired_list=aired, pop_series=pop,
+        show_list.append(dict(e, id=sid, has_page=True, aired_list=aired, later=later, last=last,
+                              just_ended=bool(last and not (e.get("next_at") and e["next_at"] > ts) and ts - last[1] < 45 * 86400), pop_series=pop,
                               upcoming=bool(e.get("next_at") and e["next_at"] > ts)))
     show_list.sort(key=lambda e: e["popularity"], reverse=True)
     return {"days": days, "upcoming": upcoming, "popular_next": popular_next, "trending": trending,

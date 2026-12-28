@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}How Many People Are Playing Roblox Right Now? Live Count &amp; Chart{% endblock %}
+{% block desc %}{{ rv.total|num }} people are playing the {{ n_games }} charted Roblox games right now. Live chart, busiest hours in US time and top games, updated every 2 hours.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/roblox/trending/">Most played Roblox games</a></p>
+  <h1>How many people are playing Roblox right now?</h1>
+  <p class="answer">About <strong>{{ "{:,}".format(rv.total) }}</strong> people are playing the {{ n_games }} games on the official Roblox charts right now (checked {{ rv.updated|ago }}).</p>
+  <p>This is the sum of live players in every game on the official Roblox charts. Smaller games are not on the charts, so the real number for all of Roblox is higher.</p>
+  <div class="stats">
+    <div><span>Now</span><b>{{ rv.total|num }}</b></div>
+    <div><span>Highest in 7 days</span><b>{{ hi[1]|num }}</b><em class="muted">{{ hi[0].strftime('%b %d, %H:%M UTC') }}</em></div>
+    <div><span>Lowest in 7 days</span><b>{{ lo[1]|num }}</b><em class="muted">{{ lo[0].strftime('%b %d, %H:%M UTC') }}</em></div>
+    <div><span>Top 10 games hold</span><b>{{ share }}%</b><em class="muted">of these players</em></div>
+  </div>
+  {% set c = chart(series, "Players in charted Roblox games (every 2 hours, UTC)", hourly=True) %}{% if c %}<h2 class="sec">Roblox player count chart</h2>{{ c|safe }}{% endif %}
+  {% if hours|length >= 5 %}{% set busy = hours|sort(attribute=1, reverse=true)|first %}<h2 class="sec">When is Roblox busiest?</h2>
+  <p>Over the last days the busiest time was between <strong>{{ busy[0] % 12 or 12 }} {{ 'AM' if busy[0] < 12 else 'PM' }} and {{ (busy[0] + 3) % 12 or 12 }} {{ 'AM' if (busy[0] + 3) % 24 < 12 else 'PM' }} US Eastern time</strong>.</p>
+  <table class="tbl"><thead><tr><th>US Eastern time</th><th class="r">Average players</th></tr></thead><tbody>{% for h, v in hours %}<tr><td>{{ h % 12 or 12 }} {{ 'AM' if h < 12 else 'PM' }} – {{ (h + 3) % 12 or 12 }} {{ 'AM' if (h + 3) % 24 < 12 else 'PM' }}</td><td class="r num">{{ v|num }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+  <h2 class="sec">Where are they playing?</h2>
+  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Playing</th></tr></thead><tbody>{% for x in top %}<tr><td class="rank">{{ loop.index }}</td><td><a href="/roblox/games/{{ x.slug }}/">{{ x.clean }}</a></td><td class="r num">{{ x.players|num }}</td></tr>{% endfor %}</tbody></table>
+</article>
+{% endblock %}

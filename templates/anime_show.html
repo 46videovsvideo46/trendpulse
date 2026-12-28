@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import anime_rows with context %}
-{% block title %}{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} Release Date &amp; Time{% else %}{{ s.title }}: Episodes, Score &amp; Release Info{% endif %} — {{ site.SITE_NAME }}{% endblock %}
-{% block desc %}{% if s.upcoming %}{{ s.title }} episode {{ s.next_ep }} comes out on {{ s.next_at|utc('%B %d, %Y at %H:%M UTC') }}. Countdown, episode schedule, score and popularity.{% else %}{{ s.title }}{% if s.studio %} by {{ s.studio }}{% endif %}: episode list, score, popularity and release information.{% endif %}{% endblock %}
+{% block title %}{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} Release Date: {{ s.next_at|us("ET", "%b %d, %I:%M %p") }} ET{% elif s.just_ended %}{{ s.title }} Episode {{ s.last[0] }} Release Date{% if s.episodes == s.last[0] %} (Finale){% endif %} &amp; Episode List{% elif s.last %}{{ s.title }}: Episode List &amp; Release Dates{% else %}{{ s.title }}: Episodes, Score &amp; Release Info{% endif %}{% endblock %}
+{% block desc %}{% if s.upcoming %}{{ s.title }} episode {{ s.next_ep }} comes out on {{ s.next_at|us }} ET ({{ s.next_at|us('PT', '%I:%M %p') }} PT). Live countdown and every episode release date.{% elif s.just_ended %}{{ s.title }} episode {{ s.last[0] }} came out on {{ s.last[1]|us }} ET{% if s.episodes == s.last[0] %} and was the final episode of the season{% endif %}. Full list of episode release dates.{% else %}{{ s.title }}{% if s.studio %} by {{ s.studio }}{% endif %}: episode list, score, popularity and release information.{% endif %}{% endblock %}
 {% block og %}<meta property="og:type" content="article">{% if s.banner or s.cover %}<meta property="og:image" content="{{ s.banner or s.cover }}">{% endif %}{% endblock %}
 {% block head %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"TVSeries","name":s.title,"alternateName":s.romaji or none,"url":canonical,"image":s.cover or none,"genre":s.genres,"numberOfEpisodes":s.episodes or none,"startDate":s.start or none,"productionCompany":({"@type":"Organization","name":s.studio} if s.studio else none)}|tojson }}</script>
@@ -12,10 +12,14 @@
   <div class="ghead">
     {% if s.cover %}<img src="{{ s.cover }}" alt="{{ s.title }} cover" width="92" height="130" class="cover-big">{% endif %}
     <div>
-      <h1>{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} release date &amp; time{% else %}{{ s.title }}{% endif %}</h1>
+      <h1>{% if s.upcoming %}{{ s.title }} Episode {{ s.next_ep }} release date &amp; time{% elif s.just_ended %}{{ s.title }} Episode {{ s.last[0] }} release date &amp; episode list{% else %}{{ s.title }}{% if s.last %} episode list{% endif %}{% endif %}</h1>
       <p class="muted">{% if s.romaji and s.romaji != s.title %}{{ s.romaji }} · {% endif %}{{ s.format }}{% if s.studio %} · {{ s.studio }}{% endif %}{% if s.season %} · {{ s.season }} {{ s.year }}{% endif %}</p>
     </div>
   </div>
+
+  {% if s.upcoming or s.last or s.status != 'Finished' %}<p class="answer">{% if s.upcoming %}<strong>{{ s.title }} episode {{ s.next_ep }}</strong> comes out on <strong>{{ s.next_at|us }} ET</strong> ({{ s.next_at|us('PT', '%I:%M %p') }} PT).{% if s.episodes == s.next_ep %} This is the final episode of the season.{% elif s.episodes %} The season has {{ s.episodes }} episodes.{% endif %}
+  {%- elif s.last %}<strong>{{ s.title }} episode {{ s.last[0] }}</strong> came out on <strong>{{ s.last[1]|us }} ET</strong>.{% if s.episodes == s.last[0] %} It was the final episode: there is no episode {{ s.last[0] + 1 }} on the schedule.{% else %} The date of the next episode is not on the schedule yet.{% endif %}
+  {%- else %}No episode dates are on the schedule right now. This page updates as soon as a date appears.{% endif %}</p>{% endif %}
 
   {% if s.upcoming %}
   <div class="countdown">
@@ -45,10 +49,11 @@
   {% if s.aired_list or s.upcoming %}
   <h2 class="sec">Episode release dates</h2>
   <table class="tbl">
-    <thead><tr><th>Episode</th><th class="r">Release (your time)</th><th class="r hide-s">UTC</th></tr></thead>
+    <thead><tr><th>Episode</th><th class="r">Release (your time)</th><th class="r hide-s">US Eastern</th></tr></thead>
     <tbody>
-    {% if s.upcoming %}<tr><td><strong>Episode {{ s.next_ep }}</strong> <em class="new">NEXT</em></td><td class="r"><span data-ts="{{ s.next_at }}">{{ s.next_at|utc }}</span></td><td class="r hide-s">{{ s.next_at|utc('%b %d, %H:%M') }}</td></tr>{% endif %}
-    {% for ep, at in s.aired_list[:30] %}<tr><td>Episode {{ ep }}</td><td class="r"><span data-ts="{{ at }}">{{ at|utc }}</span></td><td class="r hide-s">{{ at|utc('%b %d, %H:%M') }}</td></tr>{% endfor %}
+    {% if s.upcoming %}<tr><td><strong>Episode {{ s.next_ep }}</strong> <em class="new">NEXT</em></td><td class="r"><span data-ts="{{ s.next_at }}">{{ s.next_at|utc }}</span></td><td class="r hide-s">{{ s.next_at|us('ET', '%b %d, %I:%M %p') }}</td></tr>{% endif %}
+    {% for ep, at in s.later[:15] %}<tr><td>Episode {{ ep }}</td><td class="r"><span data-ts="{{ at }}">{{ at|utc }}</span></td><td class="r hide-s">{{ at|us('ET', '%b %d, %I:%M %p') }}</td></tr>{% endfor %}
+    {% for ep, at in s.aired_list[:30] %}<tr><td>Episode {{ ep }}</td><td class="r"><span data-ts="{{ at }}">{{ at|utc }}</span></td><td class="r hide-s">{{ at|us('ET', '%b %d, %I:%M %p') }}</td></tr>{% endfor %}
     </tbody>
   </table>
   {% endif %}
@@ -57,7 +62,7 @@
   {% if c %}<h2 class="sec">Popularity over time</h2>{{ c|safe }}{% endif %}
 
   <p><a class="btn" href="{{ s.site_url }}" target="_blank" rel="noopener nofollow">View {{ s.title }} on AniList →</a></p>
-  <p class="muted">Schedule and stats from AniList, checked every 2 hours.</p>
+  <p class="muted">Schedule and stats from AniList, checked every 2 hours. Times are the Japanese broadcast; US streaming can start later.</p>
 </article>
 {% if similar %}
 <section class="box"><h2 class="sec">Similar anime</h2>{{ anime_rows(similar, "trend") }}</section>

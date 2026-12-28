@@ -13,6 +13,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -215,15 +216,24 @@ def pick_stories(items, n):
         t = i["title"].lower()
         hit = any(nm in t for nm in names)
         return (hit, i["published"])
-    pools = {c: sorted((i for i in items if i["summary"] is None and i.get("tries", 0) < 2 and i["cat"] == c
+    # "X codes" stories are skipped: our own codes pages list the real codes from the developers
+    pools = {c: sorted((i for i in items if i["summary"] is None and not is_codes_story(i) and i.get("tries", 0) < 2 and i["cat"] == c
                         and datetime.fromisoformat(i["published"]) > fresh), key=score, reverse=True)
              for c in C.CATEGORIES}
     out = []
+    day_ago = NOW - timedelta(hours=24)
+    wrote = {c: sum(1 for i in items if i["cat"] == c and i.get("written") and
+                    datetime.fromisoformat(i["written"]) > day_ago) for c in C.CATEGORIES}
+    order = sorted(C.CATEGORIES, key=lambda c: wrote[c])      # the category with the fewest new articles goes first
     while len(out) < n and any(pools.values()):
-        for c in C.CATEGORIES:
+        for c in order:
             if pools[c] and len(out) < n:
                 out.append(pools[c].pop(0))
     return out
+
+
+def is_codes_story(i):
+    return i["cat"] == "roblox" and bool(re.search(r"\bcodes?\b|song ids", i["title"], re.I))
 
 
 def _entity_names():
@@ -245,12 +255,12 @@ def summarize(items):
         return
     day_ago = NOW - timedelta(hours=24)
     recent = sum(1 for i in items if i.get("written") and datetime.fromisoformat(i["written"]) > day_ago)
-    budget = min(C.SUMMARIES_PER_RUN, C.DAILY_ARTICLES - recent)
+    budget = min(C.SUMMARIES_PER_RUN, 1, C.DAILY_ARTICLES - recent)
     if budget <= 0:
         log(f"summaries: daily limit reached ({recent}/{C.DAILY_ARTICLES} in 24h)")
         return
     done = 0
-    for it in pick_stories(items, budget * 2):
+    for it in pick_stories(items, budget * 3):
         if done >= budget:
             break
         text = article_text(it["link"]) or it["excerpt"]
@@ -304,7 +314,8 @@ def fetch_roblox(hist):
             up, down = g.get("totalUpVotes") or 0, g.get("totalDownVotes") or 0
             snap["games"][uid] = {"name": g.get("name", ""), "players": g.get("playerCount") or 0,
                                   "place": g.get("rootPlaceId"), "genre": g.get("genreL1") or "",
-                                  "rating": round(100 * up / (up + down)) if up + down else None}
+                                  "rating": round(100 * up / (up + down)) if up + down else None,
+                                  "up": up, "votes": up + down}
             ids.append(uid)
         snap["sorts"][s["sortId"]] = ids[:50]
     # icons
@@ -405,6 +416,14 @@ def fmt_num(n):
     return f"{n / 1e6:.1f}M" if n >= 1e6 else f"{n / 1e3:.1f}K" if n >= 1e4 else f"{n:,}"
 
 
+ET, PT = ZoneInfo("America/New_York"), ZoneInfo("America/Los_Angeles")
+
+
+def us_time(ts, zone="ET", f="%A, %B %d, %Y at %I:%M %p"):
+    s = datetime.fromtimestamp(ts, tz=ET if zone == "ET" else PT).strftime(f)
+    return re.sub(r"(?<![\d:])0(\d)", r"\1", s)      # "06:05 PM" -> "6:05 PM"
+
+
 def fmt_date(iso):
     return datetime.fromisoformat(iso).strftime("%b %d, %Y")
 
@@ -426,16 +445,17 @@ def build(items, rv, models, reports, gstore, astore):
     if SITE.exists():
         shutil.rmtree(SITE)
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
-    env.filters.update(num=fmt_num, date=fmt_date, ago=ago,
+    env.filters.update(us=us_time, num=fmt_num, date=fmt_date, ago=ago,
                        utc=lambda ts, f="%a, %b %d, %H:%M UTC": datetime.fromtimestamp(ts, tz=timezone.utc).strftime(f))
     games = entities.game_pages(gstore, load("roblox.json", {}), NOW)
     mods = entities.model_pages(models, NOW)
     av = anime.anime_view(astore, NOW)
     g = dict(site=C, now=NOW, cats=C.CATEGORIES, av=av, gslug={x["uid"]: x["slug"] for x in games},
              mslug={m["id"]: m["slug"] for m in mods}, chart=charts.line_chart)
-    urls = []
-
-    hidden = []
+    urls, hidden, seen_urls = [], [], set()
+    code_games = [x for x in games if x["codes_on"]]
+    alike = entities.games_like(games, C.LIKE_PAGES)
+    g.update(codeslug={x["uid"]: x["slug"] for x in code_games}, likeslug={a["uid"]: a["slug"] for a, _ in alike})
 
     def page(path, tpl, priority="0.6", index=True, **ctx):
         """index=False: page is published for visitors but kept out of search (noindex, not in sitemap)."""
@@ -443,20 +463,24 @@ def build(items, rv, models, reports, gstore, astore):
         out.parent.mkdir(parents=True, exist_ok=True)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index, **ctx)), "utf-8")
-        (urls if index else hidden).append((canon, priority))
+        if canon not in seen_urls:      # two feeds can produce the same address
+            seen_urls.add(canon)
+            (urls if index else hidden).append((canon, priority))
 
     for it in items:
         it["url"] = f"/news/{it['slug']}/" if it["summary"] else it["link"]
         it["external"] = not it["summary"]
-    by_cat = {c: [i for i in items if i["cat"] == c] for c in C.CATEGORIES}
+    # visitors see our own write-ups only; link-only cards and empty "codes" stories are not listed
+    own = [i for i in items if i["summary"] and i.get("body") and not is_codes_story(i)]
+    by_cat = {c: [i for i in own if i["cat"] == c] for c in C.CATEGORIES}
 
     latest_report = next(iter(reports.values()), None)
-    page("", "index.html", "1.0", items=items[:30], by_cat=by_cat, rv=rv, models=models,
+    page("", "index.html", "1.0", items=own[:30], code_games=code_games[:8], by_cat=by_cat, rv=rv, models=models,
          report=latest_report)
     for c, spec in C.CATEGORIES.items():
-        page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:80])
+        page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:40])
     if rv:
-        page("roblox/trending", "roblox_trending.html", "0.9", rv=rv)
+        page("roblox/trending", "roblox_trending.html", "1.0", rv=rv)
     if models.get("rows"):
         page("ai/trending-models", "ai_models.html", "0.9", models=models)
     ents = [(x["clean"].lower(), x["clean"], f"/roblox/games/{x['slug']}/", "🎮 Live player stats")
@@ -476,7 +500,9 @@ def build(items, rv, models, reports, gstore, astore):
                     links.append({"label": label, "url": url, "kind": kind})
                     seen.add(url)
             # short legacy write-ups stay readable but are kept out of search
-            page(f"news/{it['slug']}", "article.html", "0.7", index=bool(it.get("body")),
+            useful = bool(links) or it["source"] in C.OFFICIAL_SOURCES
+            page(f"news/{it['slug']}", "article.html", "0.5",
+                 index=bool(it.get("body")) and useful and not is_codes_story(it),
                  it=it, related=related, links=links[:4])
     for gm in games:
         similar = [x for x in games if x["uid"] != gm["uid"] and x["genre"] == gm["genre"] and x["active"]][:6]
@@ -484,9 +510,32 @@ def build(items, rv, models, reports, gstore, astore):
              gm=gm, similar=similar)
     if games:
         page("roblox/games", "games_index.html", "0.8", games=games)
+        goals = sorted((x for x in games if x.get("code_goal") and x.get("up") and x["up"] < x["code_goal"] and x["active"]),
+                       key=lambda x: x["up"] / x["code_goal"], reverse=True)
+        page("roblox/codes", "codes_index.html", "1.0", code_games=code_games, goals=goals[:15])
+        for gm in code_games:
+            page(f"roblox/codes/{gm['slug']}", "codes_game.html", "0.9", index=gm["peak"] >= 1000, gm=gm,
+                 others=[x for x in code_games if x["uid"] != gm["uid"]][:8])
+        for gm, rows in alike:
+            page(f"roblox/games-like/{gm['slug']}", "games_like.html", "0.8", gm=gm, rows=rows,
+                 others=[a for a, _ in alike if a["uid"] != gm["uid"]][:12])
+        if alike:
+            page("roblox/games-like", "games_like_index.html", "0.7", alike=alike)
+    snaps = load("roblox.json", {}).get("snaps", [])
+    if rv and len(snaps) > 3:
+        series = [(datetime.fromisoformat(s["ts"]), sum(s["p"].values())) for s in snaps]
+        hours = {}
+        for t, v in series:
+            hours.setdefault(t.astimezone(ET).hour // 3 * 3, []).append(v)
+        hours = [(h, round(sum(v) / len(v))) for h, v in sorted(hours.items())]
+        charted = load("roblox.json", {})["latest"]["games"]
+        top = sorted((x for x in games if x["uid"] in charted), key=lambda x: x["players"], reverse=True)
+        page("roblox/player-count", "player_count.html", "0.9", rv=rv, series=series, hours=hours, top=top[:20],
+             hi=max(series, key=lambda x: x[1]), lo=min(series, key=lambda x: x[1]),
+             share=round(100 * sum(x["players"] for x in top[:10]) / max(1, rv["total"])), n_games=len(top))
     for m in mods:
         similar = [x for x in mods if x["id"] != m["id"] and x["task"] == m["task"]][:6]
-        page(f"ai/models/{m['slug']}", "model.html", "0.7", m=m, similar=similar)
+        page(f"ai/models/{m['slug']}", "model.html", "0.5", index=(m.get("likes") or 0) >= C.MODEL_INDEX_MIN_LIKES, m=m, similar=similar)
     if mods:
         page("ai/models", "models_index.html", "0.7", mods=mods)
     if av:
@@ -507,14 +556,15 @@ def build(items, rv, models, reports, gstore, astore):
     if C.ADSENSE_CLIENT:
         pub = C.ADSENSE_CLIENT.replace("ca-", "")
         (SITE / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
-    sm = "".join(f"<url><loc>{u}</loc><priority>{p}</priority></url>" for u, p in urls)
+    sm = "".join(f"<url><loc>{u}</loc>" + ("" if "/news/" in u or "/reports/2" in u else f"<lastmod>{NOW:%Y-%m-%d}</lastmod>") +
+                 f"<priority>{p}</priority></url>" for u, p in urls)
     (SITE / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', "utf-8")
     rss = "".join(
         f"<item><title>{html.escape(i.get('headline') or i['title'])}</title><link>{C.SITE_URL}{i['url'].removeprefix(BASE)}</link>"
         f"<guid>{C.SITE_URL}{i['url']}</guid><pubDate>{datetime.fromisoformat(i['published']):%a, %d %b %Y %H:%M:%S +0000}</pubDate>"
         f"<description>{html.escape(i['summary'])}</description></item>"
-        for i in items if i["summary"])
+        for i in own)
     (SITE / "feed.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{html.escape(C.SITE_NAME)}</title>'
         f"<link>{C.SITE_URL}</link><description>{html.escape(C.SITE_TAGLINE)}</description>{rss}</channel></rss>", "utf-8")

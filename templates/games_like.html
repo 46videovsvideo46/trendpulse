@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ rows|length }} Roblox Games Like {{ gm.clean }} (With Live Player Counts){% endblock %}
+{% block desc %}Looking for Roblox games like {{ gm.clean }}? Try {{ rows[:3]|map(attribute='clean')|join(', ') }} and more, compared by players and rating.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/roblox/games-like/">Similar games</a> · <a href="/roblox/games/{{ gm.slug }}/">{{ gm.clean }} player count</a></p>
+  <h1>Roblox games like {{ gm.clean }}</h1>
+  <p class="answer">The closest match to {{ gm.clean }} right now is <strong><a href="/roblox/games/{{ rows[0].slug }}/">{{ rows[0].clean }}</a></strong>, with {{ "{:,}".format(rows[0].players) }} people playing{% if rows[0].rating %} and a {{ rows[0].rating }}% rating{% endif %}.</p>
+  <p>{{ gm.clean }}{% if gm.creator %} by {{ gm.creator }}{% endif %} belongs to the {{ gm.genre2 or gm.genre }} genre and has {{ "{:,}".format(gm.players) }} players now. We compared its genre and official description with every Roblox game we track. All games below have at least 500 players now and a rating of 60% or more.</p>
+  <table class="tbl">
+    <thead><tr><th>#</th><th>Game</th><th class="hide-s">Last updated</th><th class="r">Playing</th><th class="r">Rating</th></tr></thead>
+    <tbody>{% for x in rows %}<tr><td class="rank">{{ loop.index }}</td>
+      <td><a class="game" href="/roblox/games/{{ x.slug }}/">{% if x.icon %}<img src="{{ x.icon }}" alt="" loading="lazy">{% endif %}<span>{{ x.clean }}<small>{{ x.genre2 or x.genre }}</small></span></a></td>
+      <td class="hide-s">{% if x.updated %}{{ (x.updated ~ "T00:00:00+00:00")|date }}{% else %}—{% endif %}</td>
+      <td class="r num">{{ x.players|num }}</td><td class="r">{{ x.rating }}%</td></tr>{% endfor %}</tbody>
+  </table>
+  {% set best = rows|sort(attribute='rating', reverse=true)|first %}{% set big = rows|sort(attribute='players', reverse=true)|first %}{% set calm = rows|sort(attribute='players')|first %}
+  <h2 class="sec">Which one should you try?</h2>
+  <ul><li><strong>Best rated:</strong> {{ best.clean }} ({{ best.rating }}% likes).</li><li><strong>Most players:</strong> {{ big.clean }} ({{ big.players|num }} right now), so servers fill quickly.</li><li><strong>Quieter pick:</strong> {{ calm.clean }} ({{ calm.players|num }} players).</li></ul>
+  <p class="muted">Player counts come from the public Roblox charts and are updated every 2 hours, so the order can change.</p>
+</article>
+<section class="box"><h2 class="sec">More similar games lists</h2><p class="jump">{% for x in others %}<a href="/roblox/games-like/{{ x.slug }}/">Like {{ x.clean }}</a> {% endfor %}</p></section>
+{% endblock %}

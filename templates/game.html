@@ -4,7 +4,7 @@
 {% block desc %}{{ gm.clean }} has {{ "{:,}".format(gm.players) }} players{% if gm.active %} right now{% endif %}. Live player count, 7-day chart, peak players, rating and stats for this Roblox game.{% endblock %}
 {% block og %}<meta property="og:type" content="article">{% if gm.icon %}<meta property="og:image" content="{{ gm.icon }}">{% endif %}{% endblock %}
 {% block head %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"VideoGame","name":gm.clean,"url":canonical,"image":gm.icon or none,"genre":gm.genre or none,"gamePlatform":"Roblox","author":({"@type":"Organization" if gm.creator_type == "Group" else "Person","name":gm.creator} if gm.creator else none),"aggregateRating":({"@type":"AggregateRating","ratingValue":gm.rating,"bestRating":100,"worstRating":0,"ratingCount":1} if gm.rating else none)}|tojson }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"VideoGame","name":gm.clean,"url":canonical,"image":gm.icon or none,"genre":gm.genre or none,"gamePlatform":"Roblox","author":({"@type":"Organization" if gm.creator_type == "Group" else "Person","name":gm.creator} if gm.creator else none),"aggregateRating":({"@type":"AggregateRating","ratingValue":gm.rating,"bestRating":100,"worstRating":0,"ratingCount":gm.votes} if gm.rating and gm.votes else none)}|tojson }}</script>
 {% endblock %}
 {% block body %}
 <article class="post wide">
@@ -33,6 +33,8 @@
     {% if gm.visits %} It has been visited {{ gm.visits|num }} times{% if gm.created %} since it was created on {{ (gm.created ~ "T00:00:00+00:00")|date }}{% endif %}{% if gm.updated %}, and was last updated on {{ (gm.updated ~ "T00:00:00+00:00")|date }}{% endif %}.{% endif %}
     {% if gm.max_players %} Each server holds up to {{ gm.max_players }} players.{% endif %}
   </p>
+
+  {% if gm.uid in codeslug or gm.uid in likeslug %}<p class="jump">{% if gm.uid in codeslug %}<a href="/roblox/codes/{{ gm.slug }}/">🎁 {{ gm.clean }} codes</a>{% endif %} {% if gm.uid in likeslug %}<a href="/roblox/games-like/{{ gm.slug }}/">🎮 Games like {{ gm.clean }}</a>{% endif %}</p>{% endif %}
 
   {% set c1 = chart(gm.week, "Players over the last days (every 2 hours, UTC)", hourly=True) %}
   {% if c1 %}<h2 class="sec">Player count, recent days</h2>{{ c1|safe }}{% endif %}

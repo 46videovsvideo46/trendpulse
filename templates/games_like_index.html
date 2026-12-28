@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Roblox Games Like Your Favorite: Similar Games Lists{% endblock %}
+{% block desc %}Pick a popular Roblox game and see similar games with live player counts and ratings.{% endblock %}
+{% block body %}
+<section class="hero small"><h1>Find Roblox games like your favorite</h1><p>Choose a game to see the closest matches, based on genre and official descriptions, with live player counts.</p></section>
+<section class="box"><table class="tbl"><thead><tr><th>Game</th><th>Closest matches</th></tr></thead><tbody>
+{% for gm, rows in alike %}<tr><td><a class="game" href="/roblox/games-like/{{ gm.slug }}/">{% if gm.icon %}<img src="{{ gm.icon }}" alt="" loading="lazy">{% endif %}<span>Games like {{ gm.clean }}<small>{{ gm.genre2 or gm.genre }}</small></span></a></td><td>{{ rows[:3]|map(attribute='clean')|join(', ') }}</td></tr>{% endfor %}
+</tbody></table></section>
+{% endblock %}

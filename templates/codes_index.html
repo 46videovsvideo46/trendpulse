@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Roblox Codes ({{ now.strftime('%B %Y') }}): Active Codes From the Developers{% endblock %}
+{% block desc %}Active codes for {{ code_games|length }} Roblox games, taken from the developers' own game pages and rechecked every 2 hours. No copied lists.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>Active Roblox codes</h1>
+  <p>Codes for <strong>{{ code_games|length }} games</strong>, read directly from the text the developers publish on the official Roblox game page. Checked {{ now.strftime('%b %d, %Y at %H:%M UTC') }}. When a developer removes a code, we move it to the old list.</p>
+</section>
+<section class="box">
+  <table class="tbl">
+    <thead><tr><th>Game</th><th>Codes</th><th class="r hide-s">Playing now</th></tr></thead>
+    <tbody>{% for x in code_games %}<tr>
+      <td><a class="game" href="/roblox/codes/{{ x.slug }}/">{% if x.icon %}<img src="{{ x.icon }}" alt="" loading="lazy">{% endif %}<span>{{ x.clean }}<small>{{ x.genre }}</small></span></a></td>
+      <td>{% for c in x.codes_on[:4] %}<code>{{ c.code }}</code> {% endfor %}{% if x.codes_on|length > 4 %}<a href="/roblox/codes/{{ x.slug }}/">+{{ x.codes_on|length - 4 }}</a>{% endif %}</td>
+      <td class="r num hide-s">{{ x.players|num }}</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+{% if goals %}
+<section class="box">
+  <h2 class="sec">Next codes: how close is each game?</h2>
+  <p class="muted">These developers promised a new code at a like goal. Likes are live.</p>
+  <table class="tbl">
+    <thead><tr><th>Game</th><th class="r">Likes now</th><th class="r">Goal</th><th class="r">Progress</th></tr></thead>
+    <tbody>{% for x in goals %}<tr><td><a href="{% if x.uid in codeslug %}/roblox/codes/{% else %}/roblox/games/{% endif %}{{ x.slug }}/">{{ x.clean }}</a></td><td class="r num">{{ x.up|num }}</td><td class="r num">{{ x.code_goal|num }}</td><td class="r num">{{ (100 * x.up / x.code_goal)|int }}%</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+{% endif %}
+<section class="box"><h2 class="sec">Why some big games are missing</h2><p>Many developers share codes only inside Discord or on social media. If a code is not on the official Roblox page of the game, we do not list it, because we cannot confirm where it came from. No website can give you free Robux through a code: pages that promise it are scams.</p></section>
+{% endblock %}

@@ -2,7 +2,7 @@
 import os
 
 SITE_NAME = (os.getenv("SITE_NAME") or "NextLevelWire")
-SITE_TAGLINE = "Roblox, AI & anime news, live trends and daily data reports"
+SITE_TAGLINE = "Live Roblox player counts and codes, anime episode release times and daily data reports"
 # Full public URL, no trailing slash. Set to your domain once you have it.
 SITE_URL = (os.getenv("SITE_URL") or "https://nextlevelwire.com").rstrip("/")
 CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
@@ -28,7 +28,13 @@ LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googlea
 LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest,gemini-3-flash-preview")
 SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "4"))
 # Quality over volume: at most this many new articles per rolling 24 hours (all categories).
-DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "30"))
+DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "5"))
+# News is indexable only if it links to our own data pages or comes from a first-hand source.
+OFFICIAL_SOURCES = {"Roblox DevForum", "OpenAI", "Google AI", "Hugging Face"}
+# AI model pages below this many likes stay out of search (too little to say about them).
+MODEL_INDEX_MIN_LIKES = 500
+# "Games like X" pages exist only for this many of the biggest games.
+LIKE_PAGES = 25
 # Stories older than this are not worth writing up any more.
 MAX_SUMMARY_AGE_HOURS = 24
 # A game page goes into the sitemap (and is indexable) only after this many days of tracking.

@@ -5,7 +5,7 @@
 {% block body %}
 <section class="hero small">
   <h1>{{ spec.title }} news</h1>
-  <p>{{ spec.description }}{% if cat == 'roblox' %} See also <a href="/roblox/trending/">today's most played games</a>.{% elif cat == 'anime' %} See also the <a href="/anime/schedule/">weekly release schedule</a> and <a href="/anime/trending/">trending anime</a>.{% else %} See also <a href="/ai/trending-models/">trending AI models</a>.{% endif %}</p>
+  <p>{{ spec.description }}{% if cat == 'roblox' %} See also <a href="/roblox/trending/">today's most played games</a>, <a href="/roblox/codes/">active codes</a> and <a href="/roblox/games-like/">similar games</a>.{% elif cat == 'anime' %} See also the <a href="/anime/schedule/">weekly release schedule</a> and <a href="/anime/trending/">trending anime</a>.{% else %} See also <a href="/ai/trending-models/">trending AI models</a>.{% endif %}</p>
 </section>
 {% if cat == 'anime' and av and av.popular_next %}
 <section class="box">

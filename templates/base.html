@@ -30,10 +30,11 @@
     <nav>
       <a href="/roblox/"{% if path == 'roblox' %} class="on"{% endif %}>Roblox</a>
       <a href="/roblox/trending/"{% if path == 'roblox/trending' or path.startswith('roblox/games') %} class="on"{% endif %}>Top Games</a>
+      <a href="/roblox/codes/"{% if path.startswith('roblox/codes') %} class="on"{% endif %}>Codes</a>
+      <a href="/anime/schedule/"{% if path == 'anime/schedule' %} class="on"{% endif %}>Anime Schedule</a>
+      <a href="/anime/"{% if path == 'anime' or path.startswith('anime/shows') or path == 'anime/trending' %} class="on"{% endif %}>Anime</a>
       <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
       <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>
-      <a href="/anime/"{% if path.startswith('anime') %} class="on"{% endif %}>Anime</a>
-      <a href="/anime/schedule/"{% if path == 'anime/schedule' %} class="on"{% endif %}>Anime Schedule</a>
       <a href="/reports/"{% if path.startswith('reports') %} class="on"{% endif %}>Daily Reports</a>
     </nav>
   </div>

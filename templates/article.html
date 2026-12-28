@@ -19,7 +19,8 @@
   <p class="source">Original story: <a href="{{ it.link }}" target="_blank" rel="noopener">{{ it.title }}</a> — {{ it.source }}</p>
   {% if links %}<div class="box entlinks"><strong>On {{ site.SITE_NAME }}</strong>
     {% for l in links %}<a href="{{ l.url }}">{{ l.kind }}: {{ l.label }} →</a>{% endfor %}</div>{% endif %}
-  {% if it.cat == 'roblox' %}<a class="box report-link" href="/roblox/trending/">🎮 See which Roblox games are most played right now →</a>
+  {% if it.cat == 'roblox' %}<a class="box report-link" href="/roblox/codes/">🎁 Active Roblox codes, straight from the developers →</a>
+  <a class="box report-link" href="/roblox/trending/">🎮 See which Roblox games are most played right now →</a>
   {% elif it.cat == 'anime' %}<a class="box report-link" href="/anime/schedule/">📅 See this week's anime episode schedule →</a>
   {% else %}<a class="box report-link" href="/ai/trending-models/">🤖 See the AI models trending today →</a>{% endif %}
 </article>

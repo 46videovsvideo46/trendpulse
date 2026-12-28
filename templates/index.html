@@ -2,18 +2,12 @@
 {% from "macros.html" import card, game_rows, model_rows, anime_rows with context %}
 {% block body %}
 <section class="hero">
-  <h1>What's hot in Roblox, AI &amp; anime <span class="live">● live</span></h1>
+  <h1>Live Roblox player counts, codes &amp; anime release times <span class="live">● live</span></h1>
   <p>{{ site.SITE_TAGLINE }}.{% if rv %} Right now <strong>{{ rv.total|num }}</strong> people are playing the top Roblox games we track.{% endif %}</p>
 </section>
 
 <div class="grid2">
   <section>
-    <h2 class="sec">Latest news</h2>
-    <div class="cards">
-      {% for i in items[:12] %}{{ card(i, loop.first) }}{% endfor %}
-    </div>
-  </section>
-  <aside>
     {% if rv %}
     <div class="box">
       <h2 class="sec">Most played on Roblox <a href="/roblox/trending/">all →</a></h2>
@@ -32,6 +26,18 @@
       {{ anime_rows(av.popular_next[:6]) }}
     </div>
     {% endif %}
+  </section>
+  <aside>
+    {% if code_games %}
+    <div class="box">
+      <h2 class="sec">Active Roblox codes <a href="/roblox/codes/">all →</a></h2>
+      <table class="tbl"><tbody>{% for x in code_games %}<tr><td><a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a></td><td class="r"><code>{{ x.codes_on[0].code }}</code></td></tr>{% endfor %}</tbody></table>
+    </div>
+    {% endif %}
+    <h2 class="sec">Latest news</h2>
+    <div class="cards">
+      {% for i in items[:6] %}{{ card(i, loop.first) }}{% endfor %}
+    </div>
     {% if models.rows %}
     <div class="box">
       <h2 class="sec">Trending AI models <a href="/ai/trending-models/">all →</a></h2>
@@ -44,12 +50,4 @@
   </aside>
 </div>
 
-{% for c, spec in cats.items() %}
-<section>
-  <h2 class="sec">{{ spec.title }} <a href="/{{ c }}/">more →</a></h2>
-  <div class="cards row">
-    {% for i in by_cat[c][:6] %}{{ card(i) }}{% endfor %}
-  </div>
-</section>
-{% endfor %}
 {% endblock %}
