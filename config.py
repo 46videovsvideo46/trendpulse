@@ -94,3 +94,5 @@ CATEGORIES = {
 MAX_ITEM_AGE_DAYS = 3          # skip feed entries older than this on first sight
 KEEP_UNSUMMARIZED = 300        # link-only cards kept per category
 USER_AGENT = "Mozilla/5.0 (compatible; NextLevelWireBot/1.0)"
+# "New Roblox games" page: games created in the last N days that are already on the charts
+NEW_GAME_DAYS = 60

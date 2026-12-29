@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Robux Calculator: 30% Fee &amp; DevEx to USD ({{ now.year }}){% endblock %}
+{% block desc %}Work out what you get after the 30% Roblox fee, what price to set, and how many dollars your earned Robux are worth in DevEx.{% endblock %}
+{% block head %}<style>.calc label{display:block;margin:10px 0 4px;font-weight:700}.calc input{font-size:1.2rem;padding:10px 12px;width:100%;max-width:280px;border:1px solid var(--line);border-radius:10px;background:var(--bg,#fff);color:inherit}.calc output{display:block;margin:10px 0;font-size:1.15rem}</style>{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>Robux calculator</h1>
+  <p>For game passes and developer products: Roblox keeps 30% of the price and the seller gets 70%. Type a number to see your part, the price you need, and the DevEx value in dollars.</p>
+</section>
+<section class="box calc"><h2 class="sec">Price → what you get</h2>
+  <label for="p">Price of the item (Robux)</label><input id="p" type="number" min="1" inputmode="numeric" value="100">
+  <output id="po">You get 70 Robux. Roblox keeps 30.</output></section>
+<section class="box calc"><h2 class="sec">What you want → price to set</h2>
+  <label for="w">Robux you want to receive</label><input id="w" type="number" min="1" inputmode="numeric" value="100">
+  <output id="wo">Set the price to 143 Robux.</output></section>
+<section class="box calc"><h2 class="sec">Earned Robux → US dollars (DevEx)</h2>
+  <label for="e">Earned Robux</label><input id="e" type="number" min="1" inputmode="numeric" value="30000">
+  <output id="eo">$114.00 at the standard rate.</output>
+  <p class="muted">Standard rate: $0.0038 for 1 earned Robux. Robux earned before September 5, 2025 use the old rate of $0.0035. Some eligible games get $0.0054 for purchases by US players verified as 18 or older. You need at least 30,000 earned Robux and must be 13 or older. Robux that you bought or got as a gift do not count. Source: <a href="https://create.roblox.com/docs/production/monetization/developer-exchange" target="_blank" rel="noopener">Roblox Creator Docs</a>.</p></section>
+<section class="box"><h2 class="sec">Common prices after the 30% fee</h2>
+  <table class="tbl"><thead><tr><th>Price</th><th class="r">You get</th><th class="r">DevEx value</th></tr></thead><tbody>
+  {% for n in (5, 10, 25, 50, 100, 250, 400, 500, 1000, 1700, 4500, 10000) %}<tr><td>{{ "{:,}".format(n) }} Robux</td><td class="r num">{{ "{:,}".format(n * 7 // 10) }}</td><td class="r num">${{ "%.2f"|format((n * 7 // 10) * 0.0038) }}</td></tr>{% endfor %}
+  </tbody></table>
+  <p class="muted">Game passes and developer products sold in your own game: a pass sold inside somebody else's game pays its creator 60%, and clothing and avatar items have other rules. No website or code can give you free Robux: pages that promise it are scams.</p></section>
+<p class="box report-link"><a href="/roblox/codes/">🎁 Roblox codes from the developers →</a></p>
+<p class="box report-link"><a href="/roblox/new-games/">🆕 New Roblox games on the charts →</a></p>
+<script>
+(function(){function g(i){return document.getElementById(i)}function f(n){return n.toLocaleString("en-US")}
+function r(){var p=Math.max(0,Math.floor(+g("p").value||0)),w=Math.max(0,Math.floor(+g("w").value||0)),e=Math.max(0,Math.floor(+g("e").value||0)),y=Math.floor(p*7/10);
+g("po").textContent="You get "+f(y)+" Robux. Roblox keeps "+f(p-y)+".";
+g("wo").textContent="Set the price to "+f(Math.ceil(w*10/7))+" Robux.";
+g("eo").textContent="$"+(e*0.0038).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})+" at the standard rate."+(e<30000?" You need 30,000 earned Robux to cash out: "+f(30000-e)+" to go.":"")}
+["p","w","e"].forEach(function(i){g(i).addEventListener("input",r)});r()})();
+</script>
+{% endblock %}

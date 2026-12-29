@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}New Roblox Games ({{ now.strftime('%B %Y') }}): Live Player Counts{% endblock %}
+{% block desc %}{{ fresh|length }} new Roblox games made in the last {{ site.NEW_GAME_DAYS }} days that are already on the charts, sorted by players right now.{% endblock %}
+{% block body %}
+<section class="hero small">
+  <h1>New Roblox games on the charts</h1>
+  <p>{{ fresh|length }} games that were created in the last {{ site.NEW_GAME_DAYS }} days and already reached the Roblox charts. The biggest one is <a href="/roblox/games/{{ fresh[0].slug }}/">{{ fresh[0].clean }}</a> with <strong>{{ fresh[0].players|num }}</strong> players. The creation date comes from Roblox, so an old game with a big update is not on this list.</p>
+</section>
+<section class="box">
+  <table class="tbl">
+    <thead><tr><th>#</th><th>Game</th><th class="r">Playing</th><th class="r">Created</th><th class="r hide-s">Visits</th></tr></thead>
+    <tbody>{% for x in fresh %}<tr>
+      <td class="rank">{{ loop.index }}</td>
+      <td><a class="game" href="/roblox/games/{{ x.slug }}/">{% if x.icon %}<img src="{{ x.icon }}" alt="" loading="lazy">{% endif %}<span>{{ x.clean }}<small>{{ x.genre }}{% if x.uid in codeslug %} · has codes{% endif %}</small></span></a></td>
+      <td class="r num">{{ x.players|num }}</td><td class="r">{{ (x.created ~ "T00:00:00+00:00")|date }}</td><td class="r num hide-s">{{ (x.visits or 0)|num }}</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+<p class="box report-link"><a href="/roblox/trending/">🔥 Most played Roblox games right now →</a></p>
+<p class="box report-link"><a href="/roblox/codes/">🎁 Roblox codes from the developers →</a></p>
+{% endblock %}

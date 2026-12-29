@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ h.name }} Anime: Release Dates &amp; Times (US){% endblock %}
+{% block desc %}All release dates of the {{ h.name }} anime season in US time: {% for s in h.rows[:4] %}{{ s.title|truncate(34) }}{{ ", " if not loop.last }}{% endfor %} and more, with live countdowns.{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ItemList","name":h.name ~ " anime release dates","itemListElement":h.rows[:25]|map(attribute="slug")|list|season_items(site.SITE_URL)}|tojson }}</script>
+{% endblock %}
+{% macro rows(list) %}
+<table class="tbl">
+  <thead><tr><th>Anime</th><th class="r">First episode (US Eastern)</th><th class="r hide-s">Members</th></tr></thead>
+  <tbody>{% for s in list %}<tr>
+    <td><a class="game" href="/anime/shows/{{ s.slug }}/">{% if s.cover %}<img src="{{ s.cover }}" alt="" loading="lazy" class="cover">{% endif %}<span>{{ s.title }}<small>{{ s.format }}{% if s.studio %} · {{ s.studio }}{% endif %}{% if s.episodes %} · {{ s.episodes }} episodes{% endif %}</small></span></a></td>
+    <td class="r">{% if s.ep1 %}{{ s.ep1|us('ET', '%b %d, %I:%M %p') }}{% if s.clash %}<br><small class="muted">or {{ (s.start ~ "T00:00:00+00:00")|date }}</small>{% elif s.next_ep == 1 and s.upcoming %}<br><small class="muted" data-cd="{{ s.ep1 }}"></small>{% endif %}{% elif s.start %}{{ (s.start ~ "T00:00:00+00:00")|date }}{% else %}TBA{% endif %}</td>
+    <td class="r num hide-s">{{ s.popularity|num }}</td></tr>{% endfor %}</tbody>
+</table>
+{% endmacro %}
+{% block body %}
+<section class="hero small">
+  <h1>{{ h.name }} anime release dates</h1>
+  <p>{{ h.rows|length }} shows of the {{ h.name }} season with the date and US time of the first episode. The most followed one is <a href="/anime/shows/{{ h.rows[0].slug }}/">{{ h.rows[0].title }}</a>{% if h.rows|length > 2 %}, ahead of <a href="/anime/shows/{{ h.rows[1].slug }}/">{{ h.rows[1].title }}</a> and <a href="/anime/shows/{{ h.rows[2].slug }}/">{{ h.rows[2].title }}</a>{% endif %}. Times are the Japanese broadcast: US streaming can start later.</p>
+  <p class="jump"><a href="#top">Most followed</a> <a href="#dates">By date</a>{% if h.movies %} <a href="#movies">Movies</a>{% endif %} <a href="/anime/schedule/">This week</a>{% for x in av.seasons if x.slug != h.slug %} <a href="/anime/{{ x.slug }}/">{{ x.name }}</a>{% endfor %}</p>
+</section>
+<section class="box" id="top"><h2 class="sec">Most followed {{ h.name }} anime</h2>{{ rows(h.rows[:15]) }}</section>
+<section class="box" id="dates"><h2 class="sec">{{ h.name }} anime by release date</h2>{{ rows(h.by_date) }}</section>
+{% if h.movies %}<section class="box" id="movies"><h2 class="sec">{{ h.name }} anime movies</h2>{{ rows(h.movies) }}</section>{% endif %}
+<p class="muted">Dates and member counts from AniList, checked several times a day. A date can still change before the premiere.</p>
+{% endblock %}

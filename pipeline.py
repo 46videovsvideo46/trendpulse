@@ -446,7 +446,7 @@ def build(items, rv, models, reports, gstore, astore):
     if SITE.exists():
         shutil.rmtree(SITE)
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape())
-    env.filters.update(us=us_time, num=fmt_num, date=fmt_date, ago=ago,
+    env.filters.update(season_items=lambda L, u: [{"@type": "ListItem", "position": i, "url": f"{u}/anime/shows/{s}/"} for i, s in enumerate(L, 1)], us=us_time, num=fmt_num, date=fmt_date, ago=ago,
                        utc=lambda ts, f="%a, %b %d, %H:%M UTC": datetime.fromtimestamp(ts, tz=timezone.utc).strftime(f))
     games = entities.game_pages(gstore, load("roblox.json", {}), NOW)
     mods = entities.model_pages(models, NOW)
@@ -516,6 +516,11 @@ def build(items, rv, models, reports, gstore, astore):
         page(f"roblox/games/{gm['slug']}", "game.html", "0.8", 
              index=len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS or (gm.get("visits") or 0) >= C.GAME_INDEX_MIN_VISITS,
              gm=gm, similar=similar)
+    page("roblox/robux-calculator", "robux_calc.html", "0.9")
+    fresh = sorted((x for x in games if x["active"] and x.get("created") and x["created"] >= f"{NOW - timedelta(days=C.NEW_GAME_DAYS):%Y-%m-%d}"),
+                   key=lambda x: x["players"], reverse=True)[:60]
+    if len(fresh) >= 5:
+        page("roblox/new-games", "new_games.html", "1.0", fresh=fresh)
     if games:
         page("roblox/games", "games_index.html", "0.8", games=games)
         goals = sorted((x for x in games if x.get("code_goal") and x.get("up") and x["up"] < x["code_goal"] and x["active"]),
@@ -549,6 +554,8 @@ def build(items, rv, models, reports, gstore, astore):
     if av:
         page("anime/schedule", "anime_schedule.html", "0.9")
         page("anime/trending", "anime_trending.html", "0.9")
+        for h in av["seasons"]:
+            page(f"anime/{h['slug']}", "anime_season.html", "1.0" if h["current"] else "0.9", h=h)
         for s in av["shows"]:
             similar = [x for x in av["shows"] if x["id"] != s["id"] and set(x["genres"][:2]) & set(s["genres"][:2])][:6]
             page(f"anime/shows/{s['slug']}", "anime_show.html", "0.8", s=s, similar=similar)

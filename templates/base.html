@@ -30,8 +30,10 @@
     <nav>
       <a href="/roblox/"{% if path == 'roblox' %} class="on"{% endif %}>Roblox</a>
       <a href="/roblox/trending/"{% if path == 'roblox/trending' or path.startswith('roblox/games') %} class="on"{% endif %}>Top Games</a>
+      <a href="/roblox/new-games/"{% if path == 'roblox/new-games' %} class="on"{% endif %}>New Games</a>
       <a href="/roblox/codes/"{% if path.startswith('roblox/codes') %} class="on"{% endif %}>Codes</a>
       <a href="/anime/schedule/"{% if path == 'anime/schedule' %} class="on"{% endif %}>Anime Schedule</a>
+      {% for h in av.seasons if av and h.current %}<a href="/anime/{{ h.slug }}/"{% if path == 'anime/' ~ h.slug %} class="on"{% endif %}>{{ h.name }} Anime</a>{% endfor %}
       <a href="/anime/"{% if path == 'anime' or path.startswith('anime/shows') or path == 'anime/trending' %} class="on"{% endif %}>Anime</a>
       <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
       <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>

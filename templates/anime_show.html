@@ -8,7 +8,7 @@
 {% endblock %}
 {% block body %}
 <article class="post wide">
-  <p class="crumbs"><a href="/anime/schedule/">Anime schedule</a> · <a href="/anime/trending/">Trending anime</a></p>
+  <p class="crumbs"><a href="/anime/schedule/">Anime schedule</a> · <a href="/anime/trending/">Trending anime</a>{% set sn = s.season ~ ' ' ~ s.year %}{% if sn in av.season_slugs %} · <a href="/anime/{{ av.season_slugs[sn] }}/">{{ sn }} anime</a>{% endif %}</p>
   <div class="ghead">
     {% if s.cover %}<img src="{{ s.cover }}" alt="{{ s.title }} cover" width="92" height="130" class="cover-big">{% endif %}
     <div>
@@ -17,7 +17,7 @@
     </div>
   </div>
 
-  {% if s.upcoming or s.last or s.status != 'Finished' %}<p class="answer">{% if s.upcoming %}<strong>{{ s.title }} episode {{ s.next_ep }}</strong> comes out on <strong>{{ s.next_at|us }} ET</strong> ({{ s.next_at|us('PT', '%I:%M %p') }} PT).{% if s.episodes == s.next_ep %} This is the final episode of the season.{% elif s.episodes %} The season has {{ s.episodes }} episodes.{% endif %}
+  {% if s.upcoming or s.last or s.status != 'Finished' %}<p class="answer">{% if s.upcoming %}<strong>{{ s.title }} episode {{ s.next_ep }}</strong> comes out on <strong>{{ s.next_at|us }} ET</strong> ({{ s.next_at|us('PT', '%I:%M %p') }} PT).{% if s.episodes == s.next_ep %} This is the final episode of the season.{% elif s.episodes %} The season has {{ s.episodes }} episodes.{% endif %}{% if s.clash %} Another AniList entry gives <strong>{{ (s.start ~ "T00:00:00+00:00")|date }}</strong> as the premiere, so the date may still change.{% endif %}
   {%- elif s.last %}<strong>{{ s.title }} episode {{ s.last[0] }}</strong> came out on <strong>{{ s.last[1]|us }} ET</strong>.{% if s.episodes == s.last[0] %} It was the final episode: there is no episode {{ s.last[0] + 1 }} on the schedule.{% else %} The date of the next episode is not on the schedule yet.{% endif %}
   {%- else %}No episode dates are on the schedule right now. This page updates as soon as a date appears.{% endif %}</p>{% endif %}
 
@@ -40,7 +40,7 @@
 
   <p class="summary">
     {% set kind = {"TV": "TV anime series", "TV SHORT": "short-form TV anime", "MOVIE": "anime film", "ONA": "web anime (ONA)", "OVA": "OVA anime", "SPECIAL": "anime special", "MUSIC": "anime music video"}.get(s.format, "anime") %}
-    <strong>{{ s.title }}</strong> is {{ 'an' if kind[:1] in 'aeiouAEIOU' else 'a' }} {{ kind }}{% if s.studio %} produced by {{ s.studio }}{% endif %}{% if s.start %} that started on {{ (s.start ~ "T00:00:00+00:00")|date }}{% endif %}.
+    <strong>{{ s.title }}</strong> is {{ 'an' if kind[:1] in 'aeiouAEIOU' else 'a' }} {{ kind }}{% if s.studio %} produced by {{ s.studio }}{% endif %}{% if s.start %} that {{ 'starts' if s.status == 'Not Yet Released' else 'started' }} on {{ (s.start ~ "T00:00:00+00:00")|date }}{% endif %}.
     {% if s.genres %}Genres: {{ s.genres|join(', ') }}.{% endif %}
     {% if s.upcoming %} The next episode, <strong>episode {{ s.next_ep }}</strong>, is scheduled for <strong>{{ s.next_at|utc('%A, %B %d at %H:%M UTC') }}</strong>{% if s.episodes %}, leaving {{ s.episodes - s.next_ep }} more episode{{ 's' if s.episodes - s.next_ep != 1 }} after it{% endif %}.{% elif s.status == 'Finished' %} The series has finished airing{% if s.episodes %} with {{ s.episodes }} episodes{% endif %}.{% endif %}
     {% if s.score %} It holds an average score of {{ s.score }}% from {{ s.popularity|num }} members on AniList{% if s.score >= 85 %}, which puts it among the best-rated shows of its season{% endif %}.{% endif %}
@@ -56,6 +56,12 @@
     {% for ep, at in s.aired_list[:30] %}<tr><td>Episode {{ ep }}</td><td class="r"><span data-ts="{{ at }}">{{ at|utc }}</span></td><td class="r hide-s">{{ at|us('ET', '%b %d, %I:%M %p') }}</td></tr>{% endfor %}
     </tbody>
   </table>
+  {% endif %}
+
+  {% if s.last or s.status == 'Finished' or s.seq %}
+  <h2 class="sec">Is there a sequel to {{ s.title }}?</h2>
+  <p>{% if s.seq %}Yes. The follow-up on AniList is <strong>{% if s.seq.slug %}<a href="/anime/shows/{{ s.seq.slug }}/">{{ s.seq.title }}</a>{% else %}{{ s.seq.title }}{% endif %}</strong>{% if s.seq.format == 'MOVIE' %} (movie){% endif %}. {% if s.seq.status == 'Not Yet Released' %}{% if s.seq.when %}Its listed release date is <strong>{{ s.seq.when }}</strong>.{% else %}It is announced, but it has no release date yet.{% endif %}{% elif s.seq.status == 'Releasing' %}It is airing now{% if s.seq.when %}, since {{ s.seq.when }}{% endif %}.{% elif s.seq.when %}It came out in {{ s.seq.when }}.{% endif %}
+  {%- else %}No follow-up season or movie is listed on AniList as of {{ now.strftime('%B %d, %Y') }}. This page is rechecked every day.{% endif %}</p>
   {% endif %}
 
   {% set c = chart(s.pop_series, "AniList members, by day", unit="members") %}

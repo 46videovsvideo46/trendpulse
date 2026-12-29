@@ -24,6 +24,7 @@
     <div class="box">
       <h2 class="sec">Next anime episodes <a href="/anime/schedule/">schedule →</a></h2>
       {{ anime_rows(av.popular_next[:6]) }}
+      <p class="jump">{% for h in av.seasons if h.current %}<a href="/anime/{{ h.slug }}/">{{ h.name }} anime: all release dates</a>{% endfor %} <a href="/roblox/new-games/">New Roblox games</a> <a href="/roblox/robux-calculator/">Robux calculator</a></p>
     </div>
     {% endif %}
   </section>
