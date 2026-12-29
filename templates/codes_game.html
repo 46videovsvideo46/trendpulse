@@ -12,16 +12,18 @@
   <p class="answer">{{ gm.clean }} has <strong>{{ gm.codes_on|length }} active code{{ 's' if gm.codes_on|length != 1 }}</strong> on its official Roblox page right now.</p>
   <h2 class="sec">Active codes</h2>
   <table class="tbl">
-    <thead><tr><th>Code</th><th>Reward</th><th class="r">First seen</th></tr></thead>
-    <tbody>{% for c in gm.codes_on %}<tr><td><code class="big">{{ c.code }}</code></td><td>{{ c.reward or 'Not stated by the developer' }}</td><td class="r">{{ c.first|date }}</td></tr>{% endfor %}</tbody>
+    <thead><tr><th>Code</th><th>What it gives</th><th class="r">First seen</th></tr></thead>
+    <tbody>{% for c in gm.codes_on %}<tr><td><code class="big">{{ c.code }}</code></td><td>{% if c.reward %}<strong>{{ c.reward }}</strong>{% else %}<span class="muted">The developer does not say</span>{% endif %}</td><td class="r">{{ c.first|date }}</td></tr>{% endfor %}</tbody>
   </table>
   {% if gm.codes_off %}<h2 class="sec">No longer listed by the developer</h2>
   <table class="tbl"><thead><tr><th>Code</th><th class="r">Removed</th></tr></thead>
     <tbody>{% for c in gm.codes_off[:20] %}<tr><td><code>{{ c.code }}</code></td><td class="r">{{ c.gone|date }}</td></tr>{% endfor %}</tbody></table>{% endif %}
   {% if gm.code_goal %}<h2 class="sec">When is the next {{ gm.clean }} code?</h2>
   <p>The developer promised a new code at <strong>{{ "{:,}".format(gm.code_goal) }} likes</strong>.{% if gm.up %} The game has {{ "{:,}".format(gm.up) }} likes now{% if gm.up < gm.code_goal %}, so {{ "{:,}".format(gm.code_goal - gm.up) }} are missing{% else %}, so the goal is reached and a new code may already be out{% endif %}.{% endif %}</p>{% endif %}
-  <h2 class="sec">How to use a code</h2>
-  <ol><li>Open {{ gm.clean }} on Roblox.</li><li>Find the codes box. In most games it is a "Codes" button or a field in Settings or in the shop.</li><li>Type the code exactly as shown, with the same capital letters, and confirm.</li></ol>
+  <h2 class="sec" id="redeem">Where to enter {{ gm.clean }} codes</h2>
+  <ol><li>Open {{ gm.clean }} on Roblox.</li>{% if gm.code_where %}<li>{{ gm.code_where }}</li>{% else %}<li>Find the code box. The developer does not say where it is, so check these places: a button with the word Codes, a gift, ticket or bird icon at the side of the screen, the Settings window, and the bottom of the Shop.</li>{% endif %}<li>Type the code exactly as shown, with the same capital letters, and confirm.</li></ol>
+  <p><strong>Code does not work?</strong> Check capital letters and spaces, make sure you have not used it already (most codes work once per account), and join a new server, because old servers may not know a new code yet.</p>
+  <p class="muted">Codes for this game are entered inside the game, not on the Roblox website. The page roblox.com/redeem is only for gift cards and Roblox promo codes.</p>
   <p class="muted">"First seen" is the day we first saw the code on the game page, not always the day it was made. We read codes from the developer's text and do not redeem them ourselves, so a code can stop working before the developer removes it.</p>
   <p>{{ gm.clean }} has {{ "{:,}".format(gm.players) }} players{% if gm.active %} right now{% endif %}{% if gm.rating %} and a {{ gm.rating }}% rating{% endif %}. <a href="/roblox/games/{{ gm.slug }}/">See its player chart</a>{% if gm.uid in likeslug %} or <a href="/roblox/games-like/{{ gm.slug }}/">games like {{ gm.clean }}</a>{% endif %}.</p>
   <p><a class="btn" href="https://www.roblox.com/games/{{ gm.place }}" target="_blank" rel="noopener nofollow">▶ Play {{ gm.clean }} on Roblox</a></p>

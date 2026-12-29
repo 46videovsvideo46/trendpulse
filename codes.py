@@ -4,7 +4,7 @@ A code is shown as active while the developer lists it; once it disappears from 
 kept as "no longer listed". We also read the like goal of the next code ("next code at 350K likes")."""
 import re
 
-TOKEN = r"[A-Za-z0-9_!]{3,25}"
+TOKEN = r"[A-Za-z0-9_!]{3,40}"
 STOP = set("""new code codes at in for and the use our are is on all more free next old here below join like likes group
 community server discord soon this that your with from redeem reward rewards link social links active current updates
 update news every each when get you now shop store settings content releases previous first announcements game will
@@ -22,11 +22,46 @@ def _ok(tok, quoted=False):
     return quoted or bool(re.search(r"\d", t) and re.search(r"[A-Za-z]", t)) or t.isupper() or bool(re.search(r"[a-z][A-Z]", t))
 
 
+# Where the code box is. Only games where published guides agree; everything else comes from the developer's text
+# or is honestly marked as unknown. Key = Roblox universe id.
+WHERE = {
+    "1494262959": "Walk up to an ATM inside the game, open it (E on a keyboard) and choose the option for redeeming codes. There is no code button in the lobby.",
+    "6765805766": "Open the menu icon with small squares on the right side of the screen and press Codes. It is a referral code, so each account can redeem only one.",
+    "7089588429": "Press the shopping cart button at the bottom of the screen, then choose the Redeem tab in the store window.",
+    "1312971993": "Press the X (Twitter) icon on the right side of the screen. It opens the box for codes.",
+    "985731078": "Open the side menu on the right (Tab on a keyboard) and look for the rewards or promo code page. You may have to finish the tutorial first.",
+    "3825332406": "Press the Codes button on the first menu screen, before you press Play.",
+    "7178032757": "Finish the tutorial, press Shop on the left side of the screen and open the tab with the gift icon.",
+    "3359505957": "Press the blue tag icon at the top of the screen.",
+}
+PLACE = r"(?:the\s+)?(?:in-game\s+)?(shop|store|settings|menu|lobby)"
+
+
+def where(desc):
+    """The place of the code box if the developer names it next to the code."""
+    for l in (desc or "").split("\n"):
+        if not re.search(r"\bcodes?\b", l, re.I):
+            continue
+        m = re.search(r"\bpress\s+([A-Z])\b(?:\s+in[ -]game)?", l, re.I)
+        if m:
+            return f"Press {m.group(1).upper()} on your keyboard inside the game. The developer says so on the game page."
+        m = re.search(rf"\bin\s+{PLACE}\b|\((settings|shop|store|menu)\)", l, re.I)
+        if m:
+            return f"Open the {(m.group(1) or m.group(2)).lower()} inside the game and look for the code box there. The developer says so on the game page."
+    return ""
+
+
 def _reward(rest):
+    m = re.match(r"^[\"”’'!\s]*\((?!settings|shop|store|menu)([^()]{3,60})\)", rest, re.I)
+    if m:
+        return re.sub(r"[^\w\s$%+.,:'&/-]", "", m.group(1)).strip()
+    # "in the store for 500 XP": the reward comes after the place
+    rest = re.sub(rf"^([\"”’'!\s]*)in\s+{PLACE}\b", r"\1", rest, flags=re.I)
     m = re.match(r"""^["”’'!\s]*(?:for|to get|to claim|to|[-–—=:])\s+(.{3,90})""", rest, re.I)
     if not m:
         return ""
     r = re.split(r"[!.\n]|\s{2,}|\bif you\b", m.group(1))[0]
+    r = re.sub(r"\((?:settings|shop|store|menu)\)", "", r, flags=re.I)
     r = re.sub(r"[^\w\s$%+.,:'&()x/-]", "", r)
     return re.sub(r"\s+", " ", r).strip(" -–,:(")[:70]
 
@@ -61,7 +96,12 @@ def parse(desc):
         # Use code "X" for Y / code X
         for m in re.finditer(rf"""\bcode\s*[:\s]\s*(["“”'‘]?)({TOKEN})(["“”'’]?)""", l, re.I):
             if _ok(m.group(2), quoted=bool(m.group(1) and m.group(3))):
-                found.setdefault(m.group(2), _reward(l[m.end():]))
+                rest = l[m.end():]
+                more = re.match(rf"^\s*\+\s*({TOKEN})(?=\W|$)", rest)   # "code XMAS + NUKE for ..."
+                if more and _ok(more.group(1)):
+                    rest = rest[more.end():]
+                    found.setdefault(more.group(1), _reward(rest))
+                found.setdefault(m.group(2), _reward(rest))
         # Codes: A, B & C
         m = re.search(r"\bcodes?\b[^:]{0,12}:\s*(.+)$", l, re.I)
         if m:
@@ -97,9 +137,16 @@ def update(e, desc, now):
     for c, h in hist.items():
         if c not in cur and h.get("on"):
             h["on"], h["gone"] = False, ts
+    for c in [c for c in hist if any(c != x and len(c) >= 25 and x.startswith(c) for x in cur)]:
+        del hist[c]   # an old cut-off spelling of a long code
     e["code_goal"], e["codes_ts"] = goal, ts
+    e["code_where"] = where(desc)
     if not hist and not goal:
         e.pop("codes", None)
+
+
+def place(uid, e):
+    return e.get("code_where") or WHERE.get(str(uid), "")
 
 
 def view(e):

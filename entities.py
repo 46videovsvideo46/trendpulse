@@ -120,7 +120,7 @@ def game_pages(store, hist, now):
             change = round(100 * (e["players"] - base[0]) / base[0])
         active = now - datetime.fromisoformat(e["last_seen"]) < timedelta(hours=6)
         c_on, c_off = codes.view(e)
-        out.append(dict(e, uid=uid, codes_on=c_on, codes_off=c_off, week=week, days=daily, week_lo=lo, week_hi=hi,
+        out.append(dict(e, uid=uid, codes_on=c_on, codes_off=c_off, code_where=codes.place(uid, e), week=week, days=daily, week_lo=lo, week_hi=hi,
                         avg_today=avg_today, change=change, active=active))
     out.sort(key=lambda g: (g["active"], g["players"]), reverse=True)
     return out
