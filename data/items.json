@@ -1,5 +1,17 @@
 [
  {
+  "id": "b48675011945",
+  "cat": "anime",
+  "title": "Under Ninja Manga to Enter Final Arc in March After 3-Month Hiatus",
+  "link": "https://animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus/",
+  "source": "Anime Corner",
+  "published": "2026-12-29T06:28:21+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798525675-82ed1d57686194942c7eb1f4b6490bdd-1024x576.png",
+  "excerpt": "Kengo Hanazawa’s Under Ninja manga will take a break ahead of its final arc, which is scheduled to begin on March 29, 2027.",
+  "slug": "2026-12-29-under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus",
+  "summary": null
+ },
+ {
   "id": "dac143c6de32",
   "cat": "anime",
   "title": "The Apothecary Diaries Cover Prompts CanCam's First-Ever Reprint for an Anime or Manga Collaboration",
@@ -981,7 +993,27 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
   "excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call…",
   "slug": "2026-12-28-your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working",
-  "summary": null
+  "summary": "Google DeepMind researchers have developed a theoretical model explaining why artificial intelligence has not yet transformed the broader economy. The analysis reveals that while AI matches humans on isolated tasks, it still struggles with collective coordination.",
+  "headline": "DeepMind Study Shows AI Weakness in Coordination Limits Broader Economic Disruption",
+  "body": [
+   "Artificial intelligence models are increasingly able to match or surpass human performance across a growing number of individual assignments. Despite these continuous technical milestones, artificial intelligence has not yet fundamentally disrupted the broader economy. To answer why this widespread transformation has not occurred, researchers from Google DeepMind developed a theoretical model. Their analysis points directly to a crucial capability that artificial systems still struggle to display: the ability to handle coordination.",
+   "The researchers structure their findings around a specific definition of intelligence, describing it as the ability of an agent to achieve goals. However, the study identifies a significant gap in how artificial intelligence capabilities are currently measured across the tech sector. Most existing evaluations and benchmarks focus solely on testing how well an individual model can reach an objective while operating completely in isolation from other actors.",
+   "This isolated approach does not reflect how practical business operations function in the real world. In an actual economy, a single system working alone cannot produce complete commercial outcomes. Instead, an entire company must continuously compete inside an active market shaped by the forces of supply and demand. Succeeding in such an environment requires cooperative alignment and mutual adjustments across multiple participants.",
+   "Because current artificial intelligence models remain poor at coordination, they struggle to navigate the complex dynamics that define everyday market competition. As a result, the DeepMind model suggests that until artificial systems can effectively coordinate their actions within broader systems, their economic footprint will remain limited, despite their strong results on isolated benchmark tests."
+  ],
+  "points": [
+   "AI models match or exceed human abilities on isolated tasks but struggle with coordination.",
+   "DeepMind researchers define intelligence as the ability of a system to achieve goals.",
+   "Current benchmarks test single systems in isolation rather than company-wide competition in markets."
+  ],
+  "why": "For people who use AI tools, this research highlights why human management is still essential to connect separate automated tasks into working operations. It also clarifies that current models are best deployed for focused tasks rather than autonomous organizational workflows.",
+  "tags": [
+   "AI",
+   "Google DeepMind",
+   "Economy",
+   "Workplace"
+  ],
+  "written": "2026-12-29T06:59:40.640584+00:00"
  },
  {
   "id": "dc2af5aa0493",
@@ -9385,18 +9417,6 @@
   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/kamisama-kiss-manga-on-viz-media.jpg",
   "excerpt": "2026 was a breakout year for the shojo genre. From classic titles like Red River and Hana-Kimi getting their long-awaited anime adaptations to modern masterpieces like In the Clear Moonlit Dusk getting animated, it was a year every shojo fan enjoyed. And now it seems…",
   "slug": "2026-12-22-10-classic-shojo-beat-manga-to-read-in-2027",
-  "summary": null
- },
- {
-  "id": "686fc66e5e0c",
-  "cat": "anime",
-  "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
-  "link": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
-  "source": "Crunchyroll News",
-  "published": "2026-12-22T23:15:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/1948x1040/1683db1840/my-bias-is-obsessed-with-me.png",
-  "excerpt": "Updated on December 22, 2026 : Announcement trailer and staff information added to the article. The official X (formerly Twitter) account for the My Bias is Obsessed with Me ( Oshi no Ichizu Sugiru Shūchaku o, Watashi wa Mada Shiranai in Japanese) manga announced today…",
-  "slug": "2026-12-22-my-bias-is-obsessed-with-me-tv-anime-announced-for-april-2027",
   "summary": null
  },
  {
