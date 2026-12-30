@@ -32,7 +32,7 @@ DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "5"))
 # News is indexable only if it links to our own data pages or comes from a first-hand source.
 OFFICIAL_SOURCES = {"Roblox DevForum", "OpenAI", "Google AI", "Hugging Face"}
 # AI model pages below this many likes stay out of search (too little to say about them).
-MODEL_INDEX_MIN_LIKES = 500
+MODEL_INDEX_MIN_LIKES = 5000
 # "Games like X" pages exist only for this many of the biggest games.
 LIKE_PAGES = 25
 # Stories older than this are not worth writing up any more.
@@ -41,6 +41,9 @@ MAX_SUMMARY_AGE_HOURS = 24
 GAME_INDEX_MIN_DAYS = 3
 # ...or at once, if the game is already big (people search for it by name).
 GAME_INDEX_MIN_VISITS = 50_000_000
+# ...and only if it had at least this many players at once. 30 Dec 2026: Google dropped almost
+# every inner page of the young site, so only pages people really search for stay indexable.
+GAME_INDEX_MIN_PEAK = 20_000
 
 # Public repo of this site (the status app reads its robot runs).
 GITHUB_REPO = "46videovsvideo46/trendpulse"

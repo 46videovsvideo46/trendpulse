@@ -514,7 +514,8 @@ def build(items, rv, models, reports, gstore, astore):
     for gm in games:
         similar = [x for x in games if x["uid"] != gm["uid"] and x["genre"] == gm["genre"] and x["active"]][:6]
         page(f"roblox/games/{gm['slug']}", "game.html", "0.8", 
-             index=len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS or (gm.get("visits") or 0) >= C.GAME_INDEX_MIN_VISITS,
+             index=(gm.get("peak") or 0) >= C.GAME_INDEX_MIN_PEAK and
+                   (len(gm.get("daily", {})) >= C.GAME_INDEX_MIN_DAYS or (gm.get("visits") or 0) >= C.GAME_INDEX_MIN_VISITS),
              gm=gm, similar=similar)
     page("roblox/robux-calculator", "robux_calc.html", "0.9")
     fresh = sorted((x for x in games if x["active"] and x.get("created") and x["created"] >= f"{NOW - timedelta(days=C.NEW_GAME_DAYS):%Y-%m-%d}"),
