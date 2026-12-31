@@ -1,5 +1,421 @@
 [
  {
+  "id": "1f831e3c3739",
+  "cat": "ai",
+  "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+  "link": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-31T19:33:27+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/HPE-AnalystANGLE-Dave-Vellante-and-Amit-Eyat-Govrin-HPE-Sovereign-AI-series-2026.png",
+  "excerpt": "Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated control is already evident…",
+  "slug": "2026-12-31-sovereign-ai-faces-a-real-world-test-as-enterprises-confront-gaps-in-c",
+  "summary": "New research reveals that most enterprises pursuing sovereign AI have not verified their ability to manage vendor dependencies or handle exit scenarios. Findings from theCUBE Research show that while many organizations want regional data control, few have actively tested emergency measures or operational limits.",
+  "headline": "Enterprise Sovereign AI Strategies Show Major Control Gaps, Research Finds",
+  "body": [
+   "Analysts at theCUBE Research reported that enterprise plans for sovereign AI often overlook critical operational risks. In qualitative interviews with 11 enterprise buyers, seven admitted they had not tested disconnected infrastructure, key revocation, or exit strategies. While nine of the buyers stated they wanted AI inference handled within local boundaries, only four had actually piloted or deployed a dedicated sovereign setup.",
+   "To address these challenges, the research firm evaluated control across five areas: territorial, legal, technological, operational, and financial. Analysts pointed out that organizations face unavoidable dependencies on foreign hardware and software providers. For instance, British infrastructure provider Era4 Ltd. generates its own power and operates its own site, yet still depends on overseas Nvidia chips sourced through Hewlett Packard Enterprise. Analysts emphasized that sovereignty is not an all-or-nothing test, but a matter of understanding and budgeting for operational and financial trade-offs.",
+   "The analysis also highlighted rising challenges with autonomous AI agents and shadow AI, which complicate cross-vendor oversight. Organizations often lack proven systems to audit multi-vendor tool use or revoke permissions during an emergency. Analysts advised teams to test real-world enterprise workloads rather than relying solely on test clusters. Additionally, companies should look beyond base token prices to calculate the total cost of ownership, including the potential expense of switching vendors if terms change."
+  ],
+  "points": [
+   "Seven of 11 surveyed enterprise buyers had never tested key revocation, disconnected setups, or provider exit plans.",
+   "Nine of the 11 buyers wanted regional AI inference, but only four had actually piloted or deployed sovereign solutions.",
+   "Analysts urge organizations to measure fully loaded operational and switching expenses instead of focusing only on token prices."
+  ],
+  "why": "People relying on third-party AI models and automated agents face sudden operational risks if a provider changes pricing, revokes access, or stops releasing updates. Recognizing these control gaps helps users design independent workflows, secure their data, and prepare for unexpected vendor lock-in.",
+  "tags": [
+   "Sovereign AI",
+   "Enterprise AI",
+   "AI Governance",
+   "AI Infrastructure"
+  ],
+  "written": "2026-12-31T19:53:36.755628+00:00"
+ },
+ {
+  "id": "a1e8725328a2",
+  "cat": "ai",
+  "title": "AI is coming up with math that even experts find strange",
+  "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "source": "TechCrunch",
+  "published": "2026-12-31T19:27:58+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+  "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "slug": "2026-12-31-ai-is-coming-up-with-math-that-even-experts-find-strange",
+  "summary": null
+ },
+ {
+  "id": "601cd5fd2c3c",
+  "cat": "anime",
+  "title": "Say Hello to the Next 5 Big Shonen Anime",
+  "link": "https://www.cbr.com/the-next-5-big-shonen-anime/",
+  "source": "CBR",
+  "published": "2026-12-31T19:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/kagurabachi-manga-screenshot-s5zlqch4yh5f5epatv0lh54lsy-1.jpg",
+  "excerpt": "The shonen anime landscape seems to be heading towards an interesting period of change. A lot of the demographic's biggest franchises are coming close to the end of their story arcs. The established shows still have huge followings, but there has been a gradual build-up…",
+  "slug": "2026-12-31-say-hello-to-the-next-5-big-shonen-anime",
+  "summary": null
+ },
+ {
+  "id": "787488f77b6e",
+  "cat": "ai",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source": "TechCrunch",
+  "published": "2026-12-31T18:30:00+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+  "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+  "slug": "2026-12-31-the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-m",
+  "summary": null
+ },
+ {
+  "id": "09c2431d1854",
+  "cat": "anime",
+  "title": "Sailor Moon's Original 1992 Transformation Returns in Stunning 4K After 34 Years",
+  "link": "https://www.cbr.com/sailor-moon-first-anime-transformation-4k/",
+  "source": "CBR",
+  "published": "2026-12-31T18:20:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-08-at-02-04-14-51-sailor-moon-moon-cosmic-power-make-up-sailor-moon-s-the-movie-youtube-1.jpg",
+  "excerpt": "Sailor Moon 's original anime transformation sequence just got the 4K treatment more than three decades later, and it's everything classic anime fans could have wanted from the now-legendary magical-girl series.",
+  "slug": "2026-12-31-sailor-moon-s-original-1992-transformation-returns-in-stunning-4k-afte",
+  "summary": null
+ },
+ {
+  "id": "892b990eaf93",
+  "cat": "ai",
+  "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+  "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+  "source": "ZDNET",
+  "published": "2026-12-31T18:05:08+00:00",
+  "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+  "excerpt": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+  "slug": "2026-12-31-new-york-s-ai-safety-law-takes-effect-on-jan-1-with-3m-fines-for-repea",
+  "summary": null
+ },
+ {
+  "id": "12ae03b2b92a",
+  "cat": "ai",
+  "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+  "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+  "source": "MarkTechPost",
+  "published": "2026-12-31T17:58:14+00:00",
+  "image": "https://www.youtube.com/embed/Kzend4JQKIk",
+  "excerpt": "Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). The method edits generative models while they generate. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. On Physics-IQ Verified , the research team report that open-weight…",
+  "slug": "2026-12-31-cmu-s-latent-space-programming-lifts-minimax-h3-to-64-9-on-physics-iq",
+  "summary": null
+ },
+ {
+  "id": "6a3d4d5cad54",
+  "cat": "anime",
+  "title": "5 Best Anime to Watch Before They Get a New Season in 2027",
+  "link": "https://www.cbr.com/best-anime-to-watch-new-season-2027/",
+  "source": "CBR",
+  "published": "2026-12-31T17:15:19+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/frieren-with-a-flower-crown-1.jpg",
+  "excerpt": "Anime fans are going to have the time of their lives in 2027, with plenty of popular anime set to return with their highly anticipated new seasons. Some of the biggest names in the anime world will continue their stories in 2027, with new episodes…",
+  "slug": "2026-12-31-5-best-anime-to-watch-before-they-get-a-new-season-in-2027",
+  "summary": null
+ },
+ {
+  "id": "0a820c596632",
+  "cat": "anime",
+  "title": "New Junji Ito Pop-up Store Sells Uzumaki, Gyo Merchandise",
+  "link": "https://www.siliconera.com/new-junji-ito-pop-up-store-sells-uzumaki-gyo-merchandise/",
+  "source": "Siliconera",
+  "published": "2026-12-31T17:00:00+00:00",
+  "image": "https://www.siliconera.com/wp-content/uploads/2026/12/junji-ito-acrylic-keychains-12302026.png?resize=733%2C733",
+  "excerpt": "Crazy Bump announced a new Junji Ito pop-up store focusing on selling different kinds of Uzumaki and Gyo merchandise will appear in Fukui in Japan. The store will be available from January 16, 2027 to February 15, 2027. In addition to clothing, there will be…",
+  "slug": "2026-12-31-new-junji-ito-pop-up-store-sells-uzumaki-gyo-merchandise",
+  "summary": null
+ },
+ {
+  "id": "669edf3f3cda",
+  "cat": "anime",
+  "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
+  "source": "Anime News Network",
+  "published": "2026-12-31T16:56:36+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK6/cms/news.9/236845/unison-square-garden.jpg",
+  "excerpt": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
+  "slug": "2026-12-31-rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts",
+  "summary": null
+ },
+ {
+  "id": "63591b815076",
+  "cat": "anime",
+  "title": "The Top 10 Most-Watched Anime of 2026, Officially Ranked",
+  "link": "https://www.cbr.com/most-streamed-anime-2026-japan-ranking/",
+  "source": "CBR",
+  "published": "2026-12-31T16:36:19+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/one-piece-frieren-beyond-journey-s-end-and-jujutsu-kaisen.jpg",
+  "excerpt": "2026 is almost over, and Japan is looking back at which media properties, including anime , enjoyed the most engagement among audiences this year.",
+  "slug": "2026-12-31-the-top-10-most-watched-anime-of-2026-officially-ranked",
+  "summary": null
+ },
+ {
+  "id": "ea7faeeb78db",
+  "cat": "anime",
+  "title": "Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations",
+  "link": "https://animecorner.me/anime-manga-new-year-2027-illustrations/",
+  "source": "Anime Corner",
+  "published": "2026-12-31T16:24:01+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798732244-d5ca9c05b5543c57f0318b2f95b2687a-1024x536.png",
+  "excerpt": "Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.",
+  "slug": "2026-12-31-frieren-bokuyaba-my-hero-academia-demon-slayer-and-more-celebrate-new",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "d419273148c7",
+  "cat": "anime",
+  "title": "7 Masterpiece Anime With No Endings",
+  "link": "https://www.cbr.com/masterpiece-anime-no-endings/",
+  "source": "CBR",
+  "published": "2026-12-31T16:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/hisoka-uses-his-bungee-gum-ability-to-spin-multiple-coins-in-the-hunter-x-hunter-2011-anime-series-1.jpg",
+  "excerpt": "While it is often said that when it comes to storytelling, the journey is more important than the destination, it’s still frustrating when an immersive, magnificent plot ends abruptly without a proper conclusion, leaving fans high and dry. Unfortunately, such cases are not uncommon in…",
+  "slug": "2026-12-31-7-masterpiece-anime-with-no-endings",
+  "summary": null
+ },
+ {
+  "id": "5348097427a2",
+  "cat": "anime",
+  "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
+  "link": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T16:13:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1920x1080/28bb2ff53a/jack_of_all_trades_party_of_none_episode12_header.jpg",
+  "excerpt": "The Jack-of-All-Trades, Party of None TV anime revealed today that the previously announced second season of the series will premiere in Japan in July 2027. A new piece of teaser art was also revealed alongside the announcement. Itsuki Togami began serializing the original Jack-of-All-Trades, Party…",
+  "slug": "2026-12-31-jack-of-all-trades-party-of-none-season-2-anime-premieres-in-july-2027",
+  "summary": null
+ },
+ {
+  "id": "de3f6b309648",
+  "cat": "anime",
+  "title": "7 Most Unwatchable Modern Isekai Anime, Ranked",
+  "link": "https://www.cbr.com/most-unwatchable-modern-isekai-anime-ranked-list/",
+  "source": "CBR",
+  "published": "2026-12-31T16:00:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/taichi-nishimura-casts-a-spell-in-isekai-cheat-magician.png",
+  "excerpt": "With the sheer number of new isekai anime released each season, it's no surprise that many of them are basically indistinguishable from one another. Some of the best isekai anime, like Re:Zero , found ways to put a fresh spin on the genre's most familiar…",
+  "slug": "2026-12-31-7-most-unwatchable-modern-isekai-anime-ranked",
+  "summary": null
+ },
+ {
+  "id": "51dd58d6a3bc",
+  "cat": "anime",
+  "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
+  "link": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T16:00:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x540/f10dd45eb5/witch-hat-atelier-episode-4.jpg",
+  "excerpt": "Anime loves a good transformation. Sometimes it's a character unleashing a terrifying new power, sometimes it's a long-awaited miracle, and sometimes it's a person realizing everything they thought they knew has changed. But these transformations don't always come with a fight, a new fit, or…",
+  "slug": "2026-12-31-10-best-anime-moments-of-2026-to-ring-in-the-new-year",
+  "summary": null
+ },
+ {
+  "id": "59680cea2660",
+  "cat": "anime",
+  "title": "Fate/EXTRA Record Game Shares Opening Movie, Theme Song Details, Anime Short",
+  "link": "https://crunchyroll.com/news/latest/2026/12/31/fate-extra-record-game-opening-movie-theme-song",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T16:00:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1280x720/8e219c1855/fate-extra-record-opening-movie.png",
+  "excerpt": "New Year's Eve is always a big day for TYPE-MOON, in particular the Fate/ franchise. Fans today can check out the opening movie for the upcoming Fate/EXTRA Record game, as well as the first in a new three-part short anime. First, check out the game's…",
+  "slug": "2026-12-31-fate-extra-record-game-shares-opening-movie-theme-song-details-anime-s",
+  "summary": null
+ },
+ {
+  "id": "b4af38285b77",
+  "cat": "ai",
+  "title": "Is anthropomorphism skewing our understanding of AI risks?",
+  "link": "https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-31T15:51:06+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/frankenstein.jpg",
+  "excerpt": "As large language models push the frontier of technical sophistication, they drive concerns about inherent dangers in the technology. Discussions of such risks from artificial intelligence have overwhelmed the blogosphere. AI hallucinates! AI deceives! AI wants to destroy humanity! From the most technical journals to…",
+  "slug": "2026-12-31-is-anthropomorphism-skewing-our-understanding-of-ai-risks",
+  "summary": null
+ },
+ {
+  "id": "cafbb3517cf7",
+  "cat": "anime",
+  "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Available to Stream on Crunchyroll",
+  "link": "https://crunchyroll.com/news/announcements/2026/12/31/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-stream-crunchyroll",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T15:24:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1920x1080/8266008b2a/monogatari-series-off-monster-season-wazamonogatari-karen-ogre.jpg",
+  "excerpt": "The latest Monogatari series anime, MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre, is now available to stream on Crunchyroll following its premiere in Japan today, December 31. Midori Yoshizawa ( Magia Record: Puella Magi Madoka Magica Side Story ) continues to direct MONOGATARI…",
+  "slug": "2026-12-31-monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-a",
+  "summary": null
+ },
+ {
+  "id": "d00bf0ce1026",
+  "cat": "anime",
+  "title": "5 Anime Villains Stronger Than Goku",
+  "link": "https://www.cbr.com/anime-villains-more-powerful-than-goku-list/",
+  "source": "CBR",
+  "published": "2026-12-31T15:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/ultra-instinct-1-1-1.jpg",
+  "excerpt": "Dragon Ball 's Goku has long been considered one of the strongest anime characters of all time, and fans regularly debate who could beat him in a fight. There aren't many anime villains who could potentially go toe-to-toe with Goku, but a few characters are…",
+  "slug": "2026-12-31-5-anime-villains-stronger-than-goku",
+  "summary": null
+ },
+ {
+  "id": "494236ed2ced",
+  "cat": "anime",
+  "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+  "source": "Anime News Network",
+  "published": "2026-12-31T15:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPJ/cms/news.10/245357/jack-s2-teaser.jpg",
+  "excerpt": "Teaser visual, returning staff revealed",
+  "slug": "2026-12-31-jack-of-all-trades-party-of-none-anime-s-2nd-season-debuts-in-july-202",
+  "summary": null
+ },
+ {
+  "id": "a6d6fb1ec8e8",
+  "cat": "anime",
+  "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Highlights Lugh and Maha in New Character Trailer",
+  "link": "https://crunchyroll.com/news/latest/2026/12/31/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-lugh-maha-character-trailer",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T14:57:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/1278x718/7ce0f0c336/the_worlds_finest_assassin_maha_header.jpg",
+  "excerpt": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 published a new character trailer today that focuses on Lugh (voiced by Kenji Akabane) and Maha (voiced by Shino Shimoji), the protagonist and his adopted sister, respectively, both of whom are…",
+  "slug": "2026-12-31-the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-a",
+  "summary": null
+ },
+ {
+  "id": "437cb0357096",
+  "cat": "anime",
+  "title": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+  "source": "Anime News Network",
+  "published": "2026-12-31T14:45:36+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/youtube/dgvKeSUqOSQ.jpg",
+  "excerpt": "1st of 3 Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai anime shorts also streamed",
+  "slug": "2026-12-31-fate-extra-record-game-unveils-opening-sequence-theme-song",
+  "summary": null
+ },
+ {
+  "id": "ed3db6698db1",
+  "cat": "anime",
+  "title": "Review: Ave Mujica Prima Aurora Movie Was More Than Just \"Could've Been an Email\"",
+  "link": "https://animecorner.me/review-ave-mujica-prima-aurora-movie-was-more-than-just-couldve-been-an-email/",
+  "source": "Anime Corner",
+  "published": "2026-12-31T14:26:36+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798726949-b74087175c18d7e20afdaeb9d1ee3216.png",
+  "excerpt": "Ave Mujica prima aurora anime movie was more than just something that could've been…",
+  "slug": "2026-12-31-review-ave-mujica-prima-aurora-movie-was-more-than-just-could-ve-been",
+  "summary": null
+ },
+ {
+  "id": "a418664523e4",
+  "cat": "anime",
+  "title": "5 Underrated Crunchyroll Anime With 10/10 Fight Scenes",
+  "link": "https://www.cbr.com/underrated-crunchyroll-anime-perfect-fight-scenes-list/",
+  "source": "CBR",
+  "published": "2026-12-31T14:16:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/aaaabejsbtx3-8qkhbwqjapycoxc00zbxu4dxmkhc1snip22ajus9rmav_fpca4hbxvkkfmpy1jzuer4cxcrv5pvwlzxd3zk8vmy5off-1.jpg",
+  "excerpt": "Crunchyroll is home to some of the greatest action anime of all time. Popular series like Jujutsu Kaisen , Demon Slayer and Solo Leveling have earned impressive reputations for their spectacular fight scenes, regularly dominating conversations within the anime community whenever a particularly exciting episode…",
+  "slug": "2026-12-31-5-underrated-crunchyroll-anime-with-10-10-fight-scenes",
+  "summary": null
+ },
+ {
+  "id": "b48775e7142e",
+  "cat": "ai",
+  "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+  "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+  "source": "The Decoder",
+  "published": "2026-12-31T13:59:56+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+  "excerpt": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a…",
+  "slug": "2026-12-31-frontier-radar-6-thinking-in-the-age-of-its-technological-reproducibil",
+  "summary": null
+ },
+ {
+  "id": "0a0f45cb7279",
+  "cat": "ai",
+  "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+  "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+  "source": "The Decoder",
+  "published": "2026-12-31T13:31:12+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+  "excerpt": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the…",
+  "slug": "2026-12-31-claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-cr",
+  "summary": null
+ },
+ {
+  "id": "d95d396053c9",
+  "cat": "anime",
+  "title": "MONOGATARI Series OFF & MONSTER Season Anime Announces Yoimonogatari: Mayoi Snail Special Episode",
+  "link": "https://crunchyroll.com/news/latest/2026/12/31/monogatari-series-off-monster-season-anime-special-episode-yoimonogatari",
+  "source": "Crunchyroll News",
+  "published": "2026-12-31T13:30:00+00:00",
+  "image": "https://a.storyblok.com/f/178900/960x539/389456bdac/yoimonogarari-mayoi-snail.jpg",
+  "excerpt": "The MONOGATARI Series OFF & MONSTER Season anime closed out the year with the Wazamonogatari: Karen Ogre episode, and now another special is in the works. Aniplex announced plans for a special titled Yoimonogatari: Mayoi Snail , with more information to come. For now, you…",
+  "slug": "2026-12-31-monogatari-series-off-monster-season-anime-announces-yoimonogatari-may",
+  "summary": null
+ },
+ {
+  "id": "59c3e0060849",
+  "cat": "anime",
+  "title": "Monogatari Series Announces New Yoimonogatari: Mayoi Snail Episode With Teaser Trailer",
+  "link": "https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/",
+  "source": "Anime Corner",
+  "published": "2026-12-31T13:21:18+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798723162-b0db6cd793163f599f1722bd9f73a69f.png",
+  "excerpt": "Aniplex revealed the first teaser for Yoimonogatari: Mayoi Snail following the New Year’s Eve broadcast of Karen Ogre.",
+  "slug": "2026-12-31-monogatari-series-announces-new-yoimonogatari-mayoi-snail-episode-with",
+  "summary": null
+ },
+ {
+  "id": "6ab2c6928473",
+  "cat": "anime",
+  "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+  "source": "Anime News Network",
+  "published": "2026-12-31T13:00:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/news.10/244241/monogatari-kv.png.jpg",
+  "excerpt": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
+  "slug": "2026-12-31-monogatari-off-monster-season-anime-gets-new-yoimonogatari-episode",
+  "summary": null
+ },
+ {
+  "id": "4fba01f0c3c5",
+  "cat": "anime",
+  "title": "The Fragrant Flower Blooms With Dignity Manga to End in 2027",
+  "link": "https://animecorner.me/the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027/",
+  "source": "Anime Corner",
+  "published": "2026-12-31T12:49:59+00:00",
+  "image": "https://static.animecorner.me/2026/12/1798721159-42dceb6784d7c2da6c10e475c674d098.png",
+  "excerpt": "Saka Mikami confirmed that The Fragrant Flower Blooms with Dignity manga will end in 2027 in a year-end message to readers.",
+  "slug": "2026-12-31-the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027",
+  "summary": null
+ },
+ {
+  "id": "9a29288387ce",
+  "cat": "ai",
+  "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+  "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+  "source": "The Decoder",
+  "published": "2026-12-31T12:33:29+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+  "excerpt": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word…",
+  "slug": "2026-12-31-changing-one-word-flips-ai-detector-pangram-s-verdict-from-100-percent",
+  "summary": null
+ },
+ {
+  "id": "c6effd7a310e",
+  "cat": "ai",
+  "title": "2026’s biggest power play",
+  "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "source": "The Verge",
+  "published": "2026-12-31T12:00:00+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy…",
+  "slug": "2026-12-31-2026-s-biggest-power-play",
+  "summary": null
+ },
+ {
   "id": "0d6ac1172817",
   "cat": "roblox",
   "title": "Anime Pixel Legends Tier List – Hero, Item & More [🎄D26]",
@@ -10,7 +426,7 @@
   "excerpt": "Updated on December 31, 2026 : Added new heroes, gear and pets up to the latest update on December 26. Grinding Anime Pixel Legends is more of an AFK experience but there are a fair number of choices you can actively make to make your…",
   "slug": "2026-12-31-anime-pixel-legends-tier-list-hero-item-more-d26",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "c3abe531a5a6",
@@ -1135,6 +1551,18 @@
   "slug": "2026-12-30-meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief",
   "summary": null,
   "tries": 1
+ },
+ {
+  "id": "5ad9c8e16bd3",
+  "cat": "ai",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "Hugging Face",
+  "published": "2026-12-30T00:00:00+00:00",
+  "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+  "excerpt": "",
+  "slug": "2026-12-30-agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-wor",
+  "summary": null
  },
  {
   "id": "b139b7859598",
@@ -7670,30 +8098,6 @@
   "summary": null
  },
  {
-  "id": "05f97271f320",
-  "cat": "anime",
-  "title": "10 Long-Running Anime Series With Virtually No Filler",
-  "link": "https://www.cbr.com/long-running-anime-no-filler/",
-  "source": "CBR",
-  "published": "2026-12-24T19:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/jojo-s-bizarre-adventure-steel-ball-run-teaser-release-window-and-latest-news.jpg",
-  "excerpt": "Despite the massive time commitment they require, long-running series with dozens, if not hundreds, of episodes make up some of the most popular titles in anime history. The high episode count allows these series to tell uniquely elaborate, multifaceted stories that effortlessly immerse audiences in…",
-  "slug": "2026-12-24-10-long-running-anime-series-with-virtually-no-filler",
-  "summary": null
- },
- {
-  "id": "ab87f838040f",
-  "cat": "anime",
-  "title": "Initial D's Iconic Toyota AE86 LEGO Set Achieves Major Milestone",
-  "link": "https://www.cbr.com/initial-d-takumi-ae86-trueno-lego-ideas-1k-milestone/",
-  "source": "CBR",
-  "published": "2026-12-24T18:20:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/05/Initial-D-Cropped.jpg",
-  "excerpt": "When it comes to racing manga and anime, few can claim the kind of impact that Initial D has had. The series not only spawned multiple manga sequels , an anime series, and a live-action film, but has also inspired fans through the LEGO Ideas…",
-  "slug": "2026-12-24-initial-d-s-iconic-toyota-ae86-lego-set-achieves-major-milestone",
-  "summary": null
- },
- {
   "id": "dd87d41dc2fa",
   "cat": "ai",
   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -7757,18 +8161,6 @@
   "written": "2026-12-25T07:13:13.487755+00:00"
  },
  {
-  "id": "ecb6d7e01ba2",
-  "cat": "anime",
-  "title": "5 Masterpiece Anime Movies Better Than Every Pixar Film",
-  "link": "https://www.cbr.com/masterpiece-anime-movies-better-than-every-pixar-film/",
-  "source": "CBR",
-  "published": "2026-12-24T17:15:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/pop-idol-mima-kirigoe-stands-in-a-red-dress-in-perfect-blue.jpg",
-  "excerpt": "Pixar is widely hailed as the greatest Western animation studio of all time. Since 1995, the company hasn't maintained a spotless record, but it has released a treasure trove of masterpiece movies, including the first three Toy Story films, The Incredibles, Up, Wall-E, Inside Out,…",
-  "slug": "2026-12-24-5-masterpiece-anime-movies-better-than-every-pixar-film",
-  "summary": null
- },
- {
   "id": "b114756d0c7d",
   "cat": "anime",
   "title": "You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration",
@@ -7797,30 +8189,6 @@
    "Romance"
   ],
   "written": "2026-12-24T22:49:40.980002+00:00"
- },
- {
-  "id": "df09da85acdc",
-  "cat": "anime",
-  "title": "It's the End of an Era for Pokémon as Long-Running Magazine Shuts Down After 22 Years",
-  "link": "https://www.cbr.com/pokemon-corocoro-ichiban-publication-end/",
-  "source": "CBR",
-  "published": "2026-12-24T16:35:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/new-japanese-law-is-bad-news-for-pok-mon-fans.png",
-  "excerpt": "A Japanese manga magazine that has long served as a home for several Pokémon manga series -- including one of the franchise's oldest and most internationally successful -- is set to shut down, bringing an end to its decades-long publication history.",
-  "slug": "2026-12-24-it-s-the-end-of-an-era-for-pok-mon-as-long-running-magazine-shuts-down",
-  "summary": null
- },
- {
-  "id": "4627be468612",
-  "cat": "anime",
-  "title": "Anime for Adults Who've Outgrown Power-Scaling, Ranked",
-  "link": "https://www.cbr.com/anime-for-adults-without-power-scaling-ranked/",
-  "source": "CBR",
-  "published": "2026-12-24T16:15:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/thorfinn-determined-to-be-find-peace-in-vinland-saga-1.jpg",
-  "excerpt": "At some point, people lose interest in seeing anime characters get more powerful. It’s fun to argue about who could blow up a planet or move at the speed of light, but there is a lot more to anime than just who is the strongest.…",
-  "slug": "2026-12-24-anime-for-adults-who-ve-outgrown-power-scaling-ranked",
-  "summary": null
  },
  {
   "id": "221d5fba85d4",
@@ -7853,18 +8221,6 @@
    "Nvidia"
   ],
   "written": "2026-12-25T07:13:13.487755+00:00"
- },
- {
-  "id": "914280f07a8f",
-  "cat": "anime",
-  "title": "29 Years Later, Asuka's Best Evangelion Line Still Hits Harder Than Ever",
-  "link": "https://www.cbr.com/asukas-best-evangelion-line-relevance-today/",
-  "source": "CBR",
-  "published": "2026-12-24T16:00:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/asuka-langley-soryu-looks-smug-after-putting-on-her-plugsuit-in-neon-genesis-evangelion-1.jpg",
-  "excerpt": "“Look at me, dammit, look at me!” is one of Asuka Langley Soryu's most revealing lines in Neon Genesis Evangelion , capturing the intensity with which she approaches almost everything in her life. From her arrival at Tokyo-3, Asuka makes no effort to hide her…",
-  "slug": "2026-12-24-29-years-later-asuka-s-best-evangelion-line-still-hits-harder-than-eve",
-  "summary": null
  },
  {
   "id": "b6e4e87ebeff",
@@ -7924,18 +8280,6 @@
   "tries": 2
  },
  {
-  "id": "f64e156e8e32",
-  "cat": "anime",
-  "title": "Every Bungo Stray Dogs Main Character's Age, Birthday, Height, & Zodiac Sign",
-  "link": "https://www.cbr.com/bungo-stray-dogs-characters-explained/",
-  "source": "CBR",
-  "published": "2026-12-24T14:15:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/bungo-stray-dogs-anime-series-cast.jpg",
-  "excerpt": "The Bungo Stray Dogs franchise is built around a colorful cast of characters, with many of them named after well-known Japanese authors. Even their abilities are reflective of the author's works, with characters like Dazai, for example, using his ability No Longer Human, which is…",
-  "slug": "2026-12-24-every-bungo-stray-dogs-main-character-s-age-birthday-height-zodiac-sig",
-  "summary": null
- },
- {
   "id": "b5ffbbb2991f",
   "cat": "anime",
   "title": "Jujutsu Kaisen Gets New JUMP MV Featuring jo0ji's \"Yoake no Uta\"",
@@ -7980,30 +8324,6 @@
   "tries": 2
  },
  {
-  "id": "1d7987beb758",
-  "cat": "anime",
-  "title": "Frieren, Re:ZERO, Oshi no Ko and More Celebrate Christmas 2026 With New Anime and Manga Illustrations",
-  "link": "https://animecorner.me/anime-christmas-2026-illustrations/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T13:41:46+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798115613-526242803dc5a582a9c7dafec2bd3e7f-1024x536.png",
-  "excerpt": "Frieren, Re:ZERO, Oshi no Ko, and Roshidere are among the series celebrating Christmas 2026 with new visuals and illustrations.",
-  "slug": "2026-12-24-frieren-re-zero-oshi-no-ko-and-more-celebrate-christmas-2026-with-new",
-  "summary": null
- },
- {
-  "id": "98b75d82e272",
-  "cat": "anime",
-  "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! Anime Adds 2 New Cast Members",
-  "link": "https://crunchyroll.com/news/latest/2026/12/24/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp-anime-new-cast-members",
-  "source": "Crunchyroll News",
-  "published": "2026-12-24T13:13:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/1460x821/d17b65acb7/otherworldly_munchkin_serena_sherwood_header.jpg",
-  "excerpt": "The Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP! anime revealed two additional cast members today. The series is scheduled to broadcast in Japan beginning on January 7, and Crunchyroll will also stream it as part of the winter 2027 anime simulcast lineup…",
-  "slug": "2026-12-24-otherworldly-munchkin-let-s-speedrun-the-dungeon-with-only-1-hp-anime",
-  "summary": null
- },
- {
   "id": "ef080b5efb91",
   "cat": "ai",
   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -8034,18 +8354,6 @@
    "Llama"
   ],
   "written": "2026-12-25T10:51:24.742943+00:00"
- },
- {
-  "id": "4207823baddd",
-  "cat": "anime",
-  "title": "ARCANADEA Anime Unveils Main Trailer",
-  "link": "https://crunchyroll.com/news/latest/2026/12/24/arcanadea-anime-unveils-main-trailer",
-  "source": "Crunchyroll News",
-  "published": "2026-12-24T12:27:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg",
-  "excerpt": "The ARCANADEA anime published a new trailer today. The trailer (below) samples Sou performing the opening theme song, which is entitled “Dear You”, as well as SILENT SIREN performing the ending theme song, which is entitled “Aimuchi”. ARCANADEA is scheduled to broadcast in Japan on…",
-  "slug": "2026-12-24-arcanadea-anime-unveils-main-trailer",
-  "summary": null
  },
  {
   "id": "ec3aab4dd015",
@@ -8171,18 +8479,6 @@
   "written": "2026-12-24T10:57:21.282660+00:00"
  },
  {
-  "id": "99b17888943f",
-  "cat": "anime",
-  "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-  "source": "Anime News Network",
-  "published": "2026-12-24T10:40:14+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/youtube/x5BeCkbyLWs.jpg",
-  "excerpt": "Sou performs \"Dear You\" opening song, SILENT SIREN perform \"Aimuchi\" ending song",
-  "slug": "2026-12-24-arcanadea-tv-anime-s-main-promotional-video-previews-theme-songs",
-  "summary": null
- },
- {
   "id": "28332c26199e",
   "cat": "ai",
   "title": "AI is giving people an extreme case of future shock",
@@ -8207,30 +8503,6 @@
   "summary": null
  },
  {
-  "id": "5e00157b32a5",
-  "cat": "anime",
-  "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-  "source": "Anime News Network",
-  "published": "2026-12-24T09:53:12+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDE/cms/news.10/245201/demons.jpg",
-  "excerpt": "Hiroyuki Yoshino, Shūichirō Umeda, Hikaru Tōno join anime's cast",
-  "slug": "2026-12-24-the-demons-are-planning-something-good-anime-s-teaser-unveils-more-cas",
-  "summary": null
- },
- {
-  "id": "14fdbb30097c",
-  "cat": "anime",
-  "title": "Kadokawa Tests AI English Translations on Over 60,000 Manga Pages",
-  "link": "https://animecorner.me/kadokawa-mantra-english-manga-translations-kadocomi/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T09:48:25+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798105625-8b746dd8379c50f41fae9a291930dd7a.png",
-  "excerpt": "KADOKAWA and Mantra are testing free AI-assisted English translations on KadoComi across more than 60,000 manga pages.",
-  "slug": "2026-12-24-kadokawa-tests-ai-english-translations-on-over-60-000-manga-pages",
-  "summary": null
- },
- {
   "id": "bc93a35380d4",
   "cat": "ai",
   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
@@ -8240,30 +8512,6 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
   "excerpt": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann…",
   "slug": "2026-12-24-mathematicians-call-for-boycott-of-anthropic-researcher-over-millions",
-  "summary": null
- },
- {
-  "id": "a56606c1658c",
-  "cat": "anime",
-  "title": "The Demons Are Planning Something Good Anime Reveals April 2027 Broadcast in Teaser Trailer",
-  "link": "https://crunchyroll.com/news/latest/2026/12/24/the-demons-are-planning-something-good-anime-april-2027-broadcast-teaser-trailer",
-  "source": "Crunchyroll News",
-  "published": "2026-12-24T09:23:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg",
-  "excerpt": "The official website and accounts for The Demons Are Planning Something Good unveiled the upcoming fantasy comedy anime's first teaser trailer today, along with an April 2027 broadcast date and three cast additions. The Demons Are Planning Something Good Anime Teaser Trailer The cast of…",
-  "slug": "2026-12-24-the-demons-are-planning-something-good-anime-reveals-april-2027-broadc",
-  "summary": null
- },
- {
-  "id": "2d6c223fb1ac",
-  "cat": "anime",
-  "title": "Ghibli Park to Expand With Nausicaä of the Valley of the Wind Area",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200",
-  "source": "Anime News Network",
-  "published": "2026-12-24T09:15:38+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/news.10/245200/ghibli1.jpg",
-  "excerpt": "New area to inaugurate park's Phase 3 of expansion in 2030 or later",
-  "slug": "2026-12-24-ghibli-park-to-expand-with-nausica-of-the-valley-of-the-wind-area",
   "summary": null
  },
  {
@@ -8295,18 +8543,6 @@
    "Anime News"
   ],
   "written": "2026-12-24T10:57:21.282660+00:00"
- },
- {
-  "id": "1bc373899020",
-  "cat": "anime",
-  "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-  "source": "Anime News Network",
-  "published": "2026-12-24T09:11:14+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.10/245186/selena.jpg",
-  "excerpt": "Aoki, Furukawa play elf ranger, human cleric",
-  "slug": "2026-12-24-otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa",
-  "summary": null
  },
  {
   "id": "9243e68d4590",
@@ -8349,30 +8585,6 @@
   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
   "excerpt": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article…",
   "slug": "2026-12-24-chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-trac",
-  "summary": null
- },
- {
-  "id": "2a246725d1dc",
-  "cat": "anime",
-  "title": "Lord of Mysteries Season 2 New Trailer, Visual and January 16 Premiere With Simultaneous English Dub Revealed",
-  "link": "https://animecorner.me/lord-of-mysteries-season-2-new-trailer-key-visual-january-16-premiere/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T08:07:59+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798098819-ba958ebf93019b4598954e515c22593a-1024x576.png",
-  "excerpt": "Lord of Mysteries Season 2 premieres worldwide on January 16, 2027, with an English dub launching the same day overseas.",
-  "slug": "2026-12-24-lord-of-mysteries-season-2-new-trailer-visual-and-january-16-premiere",
-  "summary": null
- },
- {
-  "id": "fc7213170cf4",
-  "cat": "anime",
-  "title": "SEKIRO: NO DEFEAT Movie vs. TV Anime: What's Different and Which Should You Watch?",
-  "link": "https://animecorner.me/sekiro-no-defeat-movie-vs-tv-anime/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T07:11:27+00:00",
-  "image": "https://static.animecorner.me/2025/12/1765913793-9b81920d8c9572d77df51f2d272a839d.png",
-  "excerpt": "The SEKIRO: NO DEFEAT movie was an edited version of the TV anime. Here's what's different and which version to watch in 2027.",
-  "slug": "2026-12-24-sekiro-no-defeat-movie-vs-tv-anime-what-s-different-and-which-should-y",
   "summary": null
  },
  {
@@ -8436,66 +8648,6 @@
    "AI Models"
   ],
   "written": "2026-12-24T07:11:10.183348+00:00"
- },
- {
-  "id": "d72bf7150886",
-  "cat": "anime",
-  "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
-  "source": "Anime News Network",
-  "published": "2026-12-24T06:00:00+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245113/hazukashiibyouki.png.jpg",
-  "excerpt": "Manga launches on December 27",
-  "slug": "2026-12-24-ry-koshino-launches-new-hazukashii-by-ki-de-wa-arimasen-manga",
-  "summary": null
- },
- {
-  "id": "0234f05cadc9",
-  "cat": "anime",
-  "title": "MAPPA's Fall in Love, You False Angels Anime Confirms April 2027 Netflix Release, Reveals Christmas Visual",
-  "link": "https://animecorner.me/mappas-fall-in-love-you-false-angels-anime-confirms-april-2027-netflix-release-reveals-christmas-visual/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T05:58:15+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798091102-6f58f75419635411c8a106737d850dac-1024x576.png",
-  "excerpt": "Fall in Love, You False Angels anime revealed a new Christmas Illustration and confirmed an April 2027 premiere, streaming exclusively on Netflix worldwide.",
-  "slug": "2026-12-24-mappa-s-fall-in-love-you-false-angels-anime-confirms-april-2027-netfli",
-  "summary": null
- },
- {
-  "id": "f39d56b44c6e",
-  "cat": "anime",
-  "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-  "source": "Anime News Network",
-  "published": "2026-12-24T05:20:40+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/youtube/r1gQWb8MxTY.jpg",
-  "excerpt": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-  "slug": "2026-12-24-shiritsu-para-no-maru-k-k-web-anime-shorts-get-tv-anime-run",
-  "summary": null
- },
- {
-  "id": "06dffbb6b888",
-  "cat": "anime",
-  "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-  "source": "Anime News Network",
-  "published": "2026-12-24T05:00:00+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSA/cms/news.10/245158/kawaiidoumei.jpg",
-  "excerpt": "Manga about 2 girls finding shared love of cute things launched in June 2025",
-  "slug": "2026-12-24-fumika-minami-s-kawaii-d-mei-manga-ends-in-2-chapters",
-  "summary": null
- },
- {
-  "id": "9ce3c9512104",
-  "cat": "anime",
-  "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-  "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-  "source": "Anime News Network",
-  "published": "2026-12-24T04:26:25+00:00",
-  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245192/koiseyo-christmasvisual.jpg",
-  "excerpt": "New Christmas visual for anime also unveiled",
-  "slug": "2026-12-24-fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut",
-  "summary": null
  },
  {
   "id": "af388fec5d7b",
