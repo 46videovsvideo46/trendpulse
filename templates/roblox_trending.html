@@ -7,8 +7,37 @@
   <h1>Most played Roblox games right now</h1>
   <p>Live player counts from the Roblox charts, refreshed every few hours. Last update: {{ rv.updated|ago }}.
   {% if rv.base_hours %}Change is compared with {{ rv.base_hours }} hours ago.{% else %}24h change appears after the first day of tracking.{% endif %}</p>
-  <p class="jump">{% if rv.rising %}<a href="#rising">Rising fastest</a>{% endif %}{% for sid, t in rv.titles.items() if rv.lists.get(sid) %} <a href="#{{ sid }}">{{ t }}</a>{% endfor %}</p>
+  <p class="jump">{% if st and st.gain %}<a href="#week">Winners of the week</a> <a href="#genres">Genres</a> {% endif %}{% if rv.rising %}<a href="#rising">Rising fastest</a>{% endif %}{% for sid, t in rv.titles.items() if rv.lists.get(sid) %} <a href="#{{ sid }}">{{ t }}</a>{% endfor %}</p>
 </section>
+{% macro gl(g) %}<a {% if g.uid in gslug %}href="/roblox/games/{{ gslug[g.uid] }}/"{% else %}href="https://www.roblox.com/games/{{ g.place }}" target="_blank" rel="noopener nofollow"{% endif %}>{{ g.name }}</a>{% endmacro %}
+{% if st %}
+<section class="box" id="today">
+  <h2 class="sec">What is the most played Roblox game right now?</h2>
+  <p><b>{{ gl(st.first) }}</b> is number one with {{ st.first.players|num }} players, ahead of {{ gl(st.second) }} with {{ st.second.players|num }}.
+  We track {{ st.n }} games from the Roblox charts. Together they have {{ st.total|num }} players at the moment, and the ten biggest games hold {{ st.top10 }}% of them.</p>
+</section>
+{% if st.gain %}
+<section class="box" id="week">
+  <h2 class="sec">Winners and losers of the week</h2>
+  <p class="muted">Players now compared with our count {{ st.week_days }} days ago. Player numbers also depend on the hour of the day, and a big drop can simply mean that an update event has ended.</p>
+  <table class="tbl"><thead><tr><th>Gained the most</th><th class="r">{{ st.week_days }} days ago</th><th class="r">Now</th><th class="r">Change</th></tr></thead><tbody>
+  {% for g in st.gain %}<tr><td>{{ gl(g) }}</td><td class="r num">{{ g.before|num }}</td><td class="r num">{{ g.players|num }}</td><td class="r"><span class="chg up">+{{ g.diff|num }}</span></td></tr>{% endfor %}
+  </tbody></table>
+  {% if st.loss %}<table class="tbl"><thead><tr><th>Lost the most</th><th class="r">{{ st.week_days }} days ago</th><th class="r">Now</th><th class="r">Change</th></tr></thead><tbody>
+  {% for g in st.loss %}<tr><td>{{ gl(g) }}</td><td class="r num">{{ g.before|num }}</td><td class="r num">{{ g.players|num }}</td><td class="r"><span class="chg down">-{{ g.diff|num }}</span></td></tr>{% endfor %}
+  </tbody></table>{% endif %}
+  {% if st.fresh %}<p><b>On the charts now, but not {{ st.week_days }} days ago:</b> {% for g in st.fresh %}{{ gl(g) }} ({{ g.players|num }}){{ ", " if not loop.last }}{% endfor %}.</p>{% endif %}
+</section>
+{% endif %}
+{% if st.genres %}
+<section class="box" id="genres">
+  <h2 class="sec">Which kinds of Roblox games are the most popular?</h2>
+  <table class="tbl"><thead><tr><th>Genre</th><th class="r">Players</th><th class="r">Share</th><th>Biggest game</th></tr></thead><tbody>
+  {% for x in st.genres %}<tr><td>{{ x.name }}<small class="muted"> · {{ x.n }} games</small></td><td class="r num">{{ x.players|num }}</td><td class="r">{{ x.share }}%</td><td>{{ gl(x.best) }}</td></tr>{% endfor %}
+  </tbody></table>
+</section>
+{% endif %}
+{% endif %}
 {% if rv.rising %}
 <section class="box" id="rising">
   <h2 class="sec">🚀 Rising fastest (24h)</h2>
@@ -22,6 +51,10 @@
   {{ game_rows(rv.lists[sid][:30]) }}
 </section>
 {% endfor %}
+<section class="box" id="method">
+  <h2 class="sec">How we count</h2>
+  <p>The numbers come from the public charts on roblox.com. We save every count, so we can show how a game moved in a day and in a week. Sponsored places are left out. Games that are on none of the Roblox charts are not in our total, so the whole platform has more players than the sum on this page.</p>
+</section>
 <p class="box report-link"><a href="/roblox/new-games/">🆕 New Roblox games on the charts →</a></p>
 <p class="box report-link"><a href="/roblox/robux-calculator/">💰 Robux calculator: 30% fee and DevEx in dollars →</a></p>
 <p class="box report-link"><a href="/roblox/codes/">🎁 Roblox codes from the developers →</a></p>

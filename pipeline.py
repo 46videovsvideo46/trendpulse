@@ -370,6 +370,41 @@ def roblox_view(hist):
             "updated": snap["ts"], "base_hours": base_hours}
 
 
+def chart_story(hist, rv):
+    """Facts for the top of the most played page, counted from our own snapshots: leader, week winners, losers, genres."""
+    snap = (hist or {}).get("latest")
+    if not snap or not rv:
+        return None
+    games, snaps = snap["games"], hist["snaps"]
+    link = lambda u, **k: dict(uid=u, name=entities.clean_name(games[u]["name"]), players=games[u]["players"],
+                               place=games[u]["place"], genre=games[u]["genre"], **k)
+    order = sorted(games, key=lambda u: games[u]["players"], reverse=True)
+    if len(order) < 20:
+        return None
+    age = lambda x: NOW - datetime.fromisoformat(x["ts"])
+    old = [x for x in snaps if timedelta(days=6) <= age(x) <= timedelta(days=8)]
+    week = min(old, key=lambda x: abs(age(x) - timedelta(days=7))) if old else None
+    out = {"first": link(order[0]), "second": link(order[1]), "n": len(order), "total": rv["total"],
+           "top10": round(100 * sum(games[u]["players"] for u in order[:10]) / max(1, rv["total"])),
+           "gain": [], "loss": [], "fresh": [], "genres": [], "week_days": None}
+    if week:
+        both = [u for u in order if week["p"].get(u, 0) >= 5000 or (u in week["p"] and games[u]["players"] >= 5000)]
+        diff = lambda u: games[u]["players"] - week["p"][u]
+        row = lambda u: link(u, before=week["p"][u], diff=abs(diff(u)))
+        out["gain"] = [row(u) for u in sorted(both, key=diff, reverse=True)[:8] if diff(u) > 0]
+        out["loss"] = [row(u) for u in sorted(both, key=diff)[:8] if diff(u) < 0]
+        out["fresh"] = [link(u) for u in order if u not in week["p"]][:8]
+        out["week_days"] = round(age(week).total_seconds() / 86400)
+    gen = {}
+    for u in order:
+        k = games[u]["genre"] or "Other"
+        n, t, best = gen.get(k, (0, 0, u))
+        gen[k] = (n + 1, t + games[u]["players"], best)
+    out["genres"] = [{"name": k, "n": n, "players": t, "share": round(100 * t / max(1, rv["total"])), "best": link(b)}
+                     for k, (n, t, b) in sorted(gen.items(), key=lambda x: -x[1][1]) if n >= 3][:8]
+    return out
+
+
 # ---------------------------------------------------------------- ai models
 
 def fetch_models(store):
@@ -487,7 +522,7 @@ def build(items, rv, models, reports, gstore, astore):
     for c, spec in C.CATEGORIES.items():
         page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:40])
     if rv:
-        page("roblox/trending", "roblox_trending.html", "1.0", rv=rv)
+        page("roblox/trending", "roblox_trending.html", "1.0", rv=rv, st=chart_story(load("roblox.json", {}), rv))
     if models.get("rows"):
         page("ai/trending-models", "ai_models.html", "0.9", models=models)
     ents = [(x["clean"].lower(), x["clean"], f"/roblox/games/{x['slug']}/", "🎮 Live player stats")
