@@ -1,5 +1,85 @@
 [
  {
+  "id": "c425ac571b67",
+  "cat": "ai",
+  "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+  "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "source": "The Decoder",
+  "published": "2027-01-01T09:01:47+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+  "excerpt": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled…",
+  "slug": "2027-01-01-openai-s-desktop-app-kept-sending-local-code-to-its-servers-despite-pr",
+  "summary": "OpenAI has turned off a desktop app feature after researchers discovered it sent local code files to analytics servers even when telemetry was disabled. The issue affected ChatGPT and Codex desktop users operating inside Git repositories.",
+  "headline": "OpenAI Fixes Desktop App Bug That Transmitted Local Code Despite Opt-Outs",
+  "body": [
+   "Independent researchers recently revealed that OpenAI's desktop application for ChatGPT and Codex transmitted local files and code changes directly to an analytics server in plain text. This behavior persisted even when users explicitly turned off model training and disabled analytics settings. The automatic uploads were triggered whenever developers ran the program inside an active Git repository, while everyday interactions outside of coding projects were not affected.",
+   "Tests conducted by researchers Clark Holton and JimmyKane showed that the program bundled uncommitted code changes and newly added local files into an analytics event with each chat turn. The data packets were sent without filtering file names or redacting credentials, exposing local configuration files that contained sensitive API keys, access tokens, and database passwords. These transfers happened even during simple greetings or after direct instructions telling the assistant not to inspect other project files. The only files that stayed strictly local were those filtered out by an existing .gitignore file.",
+   "OpenAI product manager Tibo Sottiaux confirmed the bug, noting that code introduced in June took a separate pathway that missed standard analytics checks. Sottiaux assured users that the uploaded diffs were left unused on company servers and that opt-out settings for model training were still enforced server-side. In response, OpenAI shut down the data-collection feature, configured its servers to discard incoming events, and started refactoring internal settings so individual tools cannot bypass user privacy choices."
+  ],
+  "points": [
+   "The desktop app transmitted uncommitted Git diffs and new files in plain text to OpenAI servers.",
+   "Transfers bypassed user privacy settings, including disabled model training and turned-off analytics.",
+   "OpenAI confirmed the June bug, shut down the feature, and deployed server-side fixes to drop the data."
+  ],
+  "why": "This incident shows that software-level bugs can accidentally expose sensitive project secrets and local files despite active privacy opt-outs. AI developers should routinely verify that local configuration files and confidential tokens are protected with exclusion rules like .gitignore.",
+  "tags": [
+   "OpenAI",
+   "ChatGPT",
+   "Codex",
+   "Cybersecurity"
+  ],
+  "written": "2027-01-01T09:42:39.470614+00:00"
+ },
+ {
+  "id": "3d8313d7c854",
+  "cat": "anime",
+  "title": "Japan's Video Game Rankings, December 14-20",
+  "link": "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+  "source": "Anime News Network",
+  "published": "2027-01-01T08:30:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ4/cms/news.10/245343/rhythmheavengroove.jpg",
+  "excerpt": "Rhythm Heaven Groove returns to #1",
+  "slug": "2027-01-01-japan-s-video-game-rankings-december-14-20",
+  "summary": null
+ },
+ {
+  "id": "dc3b2e8f675e",
+  "cat": "ai",
+  "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+  "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "source": "The Decoder",
+  "published": "2027-01-01T08:01:11+00:00",
+  "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+  "excerpt": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic…",
+  "slug": "2027-01-01-anthropic-discloses-a-second-claude-data-leak-involving-fraud-detectio",
+  "summary": null
+ },
+ {
+  "id": "569e41617f40",
+  "cat": "anime",
+  "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+  "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+  "source": "Anime News Network",
+  "published": "2027-01-01T07:30:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
+  "excerpt": "Chiikawa the Movie drops to #10",
+  "slug": "2027-01-01-the-apothecary-diaries-anime-film-stays-at-3-godzilla-minus-zero-drops",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "19a9b3bf73c6",
+  "cat": "anime",
+  "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+  "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+  "source": "Anime News Network",
+  "published": "2027-01-01T06:35:39+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLP/cms/news.6/198677/comiket.jpg",
+  "excerpt": "Event ran for 3 days from Tuesday to Thursday",
+  "slug": "2027-01-01-comiket-109-draws-410-000-attendees-across-3-days",
+  "summary": null
+ },
+ {
   "id": "5730c3f1cf04",
   "cat": "anime",
   "title": "Jack-of-All-Trades, Party of None Season 2 Reveals July 2027 Premiere and Teaser Visual",
@@ -7599,43 +7679,6 @@
   "excerpt": "A brand-new key visual was released today for I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season before a January 12, 2027 premiere, depicting Yuya alongside new characters as they face down antagonists Avis and Quaro.…",
   "slug": "2026-12-25-i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real",
   "summary": null
- },
- {
-  "id": "4959e0a2ed5e",
-  "cat": "anime",
-  "title": "No Crunchyroll Required: One-Punch Man Season 3 Officially Sets January 2027 Return",
-  "link": "https://www.cbr.com/one-punch-man-season-3-part-2-streaming-release-date/",
-  "source": "CBR",
-  "published": "2026-12-25T11:15:10+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/33468283.jpg",
-  "excerpt": "One-Punch Man is celebrating the holidays with an ambitious streaming rollout for its highly anticipated Season 3 return in 2027.",
-  "slug": "2026-12-25-no-crunchyroll-required-one-punch-man-season-3-officially-sets-january",
-  "summary": null
- },
- {
-  "id": "f11cb1bead62",
-  "cat": "anime",
-  "title": "I Got a Cheat Skill in Another World (Iseleve) Season 2 Reveals Second Key Visual",
-  "link": "https://animecorner.me/i-got-a-cheat-skill-in-another-world-iseleve-season-2-reveals-second-key-visual/",
-  "source": "Anime Corner",
-  "published": "2026-12-25T11:12:55+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798197102-60f291a64c3b11d112c41af5fe2cd524.png",
-  "excerpt": "Yuya Tenjo teams up with Iris Knowblade and Mai Kagurazaka in the second key visual for Iseleve Season 2 ahead of its January premiere.",
-  "slug": "2026-12-25-i-got-a-cheat-skill-in-another-world-iseleve-season-2-reveals-second-k",
-  "summary": null
- },
- {
-  "id": "4571557e3969",
-  "cat": "anime",
-  "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
-  "link": "https://crunchyroll.com/news/latest/2026/12/25/promise-me-the-spotlight-anime-trailer",
-  "source": "Crunchyroll News",
-  "published": "2026-12-25T10:50:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg",
-  "excerpt": "The official website for the upcoming Promise Me the Spotlight anime released a brand-new trailer today, showcasing Koichi Okuta's devotion to Mizuki Natsuno and her idol group, Melty Strawberry. A release date is yet to be confirmed. A Christmas illustration drawn by character designer Kazuaki…",
-  "slug": "2026-12-25-promise-me-the-spotlight-anime-takes-center-stage-in-new-trailer",
-  "summary": null,
-  "tries": 1
  },
  {
   "id": "23b3088b2063",
