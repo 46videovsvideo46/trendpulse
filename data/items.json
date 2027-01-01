@@ -1,5 +1,127 @@
 [
  {
+  "id": "d1cb6ee113ee",
+  "cat": "anime",
+  "title": "5 Fast-Paced Anime That Never Slow Down, Ranked",
+  "link": "https://www.cbr.com/fast-paced-anime-never-slow-down-ranked/",
+  "source": "CBR",
+  "published": "2027-01-01T01:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/okarun-making-hand-signs-in-dandadan-s-opening.jpg",
+  "excerpt": "Slow-burn anime might have their charms, but a breathless watch always hits differently. Among the innumerable anime that captured the hearts of fans, only a few are fast-paced enough to make one forget the episode count. A few masterpiece anime have never slowed down for…",
+  "slug": "2027-01-01-5-fast-paced-anime-that-never-slow-down-ranked",
+  "summary": null
+ },
+ {
+  "id": "fdb2c9eae9e0",
+  "cat": "ai",
+  "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+  "link": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+  "source": "SiliconANGLE",
+  "published": "2027-01-01T00:25:14+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Unsplash-1-1.png",
+  "excerpt": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD…",
+  "slug": "2027-01-01-river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "323557e07972",
+  "cat": "anime",
+  "title": "5 Anime Series Returning for a Second Season in Winter 2027",
+  "link": "https://www.cbr.com/anime-series-returning-for-second-season-winter-2027/",
+  "source": "CBR",
+  "published": "2027-01-01T00:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/sakamoto-days-watching-tv.jpg",
+  "excerpt": "2027 has an incredible lineup of new anime series, with Shonen, fantasy, and isekai dominating the scene. Several iconic anime will return next year with new seasons and arcs, such as Jujutsu Kaisen, The Apothecary Diaries, and One-Punch Man. Apart from television series, a few…",
+  "slug": "2027-01-01-5-anime-series-returning-for-a-second-season-in-winter-2027",
+  "summary": null
+ },
+ {
+  "id": "2c327e8a70ca",
+  "cat": "anime",
+  "title": "Studio Ghibli Casts a Spell With Stunning New Kiki's Delivery Service Jewelry Collection",
+  "link": "https://www.cbr.com/studio-ghibli-kikis-delivery-service-kokiris-bell-jewelry-collection/",
+  "source": "CBR",
+  "published": "2026-12-31T23:35:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/studio-ghibli-casts-a-spell-with-stunning-new-kiki-s-delivery-service-jewelry-collection-ecd7aca24ee4fd6a4cacc6d0d8942351.png",
+  "excerpt": "Studio Ghibli has released a new jewelry series that invokes the whimsical spirit of its beloved fantasy film Kiki's Delivery Service (1989) .",
+  "slug": "2026-12-31-studio-ghibli-casts-a-spell-with-stunning-new-kiki-s-delivery-service",
+  "summary": null
+ },
+ {
+  "id": "d282cc9a21fd",
+  "cat": "anime",
+  "title": "10 Unwatchable Anime That Are All Hype and No Substance",
+  "link": "https://www.cbr.com/unwatchable-anime-all-hype-no-substance/",
+  "source": "CBR",
+  "published": "2026-12-31T23:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/sword-art-online-s-kirito-and-asuna-standing-back-to-back.jpg",
+  "excerpt": "Hype can carry a series a long way by filling social feeds and pushing view counts to record highs. Without real substance underneath, however, the craze nosedives and audiences drift away from the franchise soon after. A handful of anime have already played out that…",
+  "slug": "2026-12-31-10-unwatchable-anime-that-are-all-hype-and-no-substance",
+  "summary": null
+ },
+ {
+  "id": "19da335c7739",
+  "cat": "anime",
+  "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
+  "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+  "source": "Anime News Network",
+  "published": "2026-12-31T23:08:29+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI8/cms/news.10/245365/20270101-img01-819x1024.jpg",
+  "excerpt": "3 main leads return with Keiichirō Shiraki directing sequel",
+  "slug": "2026-12-31-live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10",
+  "summary": null
+ },
+ {
+  "id": "1b5509ba1a47",
+  "cat": "ai",
+  "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+  "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+  "source": "SiliconANGLE",
+  "published": "2026-12-31T22:35:14+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/grok5.png",
+  "excerpt": "Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly available model…",
+  "slug": "2026-12-31-spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-en",
+  "summary": null
+ },
+ {
+  "id": "22e22b37164d",
+  "cat": "anime",
+  "title": "Solo Leveling Webtoon Officially Ends After 12 Episodes",
+  "link": "https://www.cbr.com/solo-leveling-karma-moments-in-between-end/",
+  "source": "CBR",
+  "published": "2026-12-31T21:41:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/404ed34b-0d1b-48d5-90da-137e7a5cbb56-1.jpg",
+  "excerpt": "Solo Leveling ’s sequel side-story webcomic, Solo Leveling: Karma Moments in Between , has come to its dramatic conclusion.",
+  "slug": "2026-12-31-solo-leveling-webtoon-officially-ends-after-12-episodes",
+  "summary": null,
+  "tries": 1
+ },
+ {
+  "id": "ebd1c5820cd7",
+  "cat": "anime",
+  "title": "5 Strongest Gundams That Never Appeared in an Anime, Ranked",
+  "link": "https://www.cbr.com/strongest-gundams-never-in-anime-ranked/",
+  "source": "CBR",
+  "published": "2026-12-31T21:15:19+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/gundam-snow-white-5e9fc6e13812a1f8ce61488ad1264391.jpg",
+  "excerpt": "Generally, people associate Gundam with anime. After all, the franchise began as an anime, and it was only later it began to receive some manga adaptations. However, through the years, different Gundam series have received sequels and spin-offs through novels and manga.",
+  "slug": "2026-12-31-5-strongest-gundams-that-never-appeared-in-an-anime-ranked",
+  "summary": null
+ },
+ {
+  "id": "45bd5f361e5c",
+  "cat": "anime",
+  "title": "Sanrio's No. 1 Character Gets Exclusive KFC Release for Winter 2027 (& It's Not Hello Kitty)",
+  "link": "https://www.cbr.com/sanrio-pompompurin-kfc-menu-winter-2027/",
+  "source": "CBR",
+  "published": "2026-12-31T20:20:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/sanrio-makes-hello-kitty-the-secret-design-in-new-official-kfc-collection.jpg",
+  "excerpt": "Sanrio 's most popular character is officially about to take over KFC, and fans will love every single bit(e) of it.",
+  "slug": "2026-12-31-sanrio-s-no-1-character-gets-exclusive-kfc-release-for-winter-2027-it",
+  "summary": null
+ },
+ {
   "id": "1f831e3c3739",
   "cat": "ai",
   "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
@@ -161,7 +283,7 @@
   "excerpt": "Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.",
   "slug": "2026-12-31-frieren-bokuyaba-my-hero-academia-demon-slayer-and-more-celebrate-new",
   "summary": null,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "d419273148c7",
@@ -7845,55 +7967,6 @@
   "summary": null
  },
  {
-  "id": "56200ba61e86",
-  "cat": "anime",
-  "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose as Hina Alucard",
-  "link": "https://crunchyroll.com/news/latest/2026/12/25/otaku-vampires-love-bite-anime-kana-ichinose-hina-alucard-cast",
-  "source": "Crunchyroll News",
-  "published": "2026-12-25T00:55:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/960x540/305bd38a7b/otaku-vampire-love-bite-header.jpg",
-  "excerpt": "The official website for the upcoming Otaku Vampire's Love Bite TV anime announced today that Kana Ichinose will voice the main character, Hina Alcard. The broadcast date and further cast and staff for the anime has not been confirmed at the time of reporting. Ichinose…",
-  "slug": "2026-12-25-otaku-vampire-s-love-bite-anime-casts-kana-ichinose-as-hina-alucard",
-  "summary": null
- },
- {
-  "id": "6c69bddc8a04",
-  "cat": "anime",
-  "title": "5 Cartoon Network Anime Series That Are 10/10 Masterpieces",
-  "link": "https://www.cbr.com/cartoon-network-anime-series-flawless-masterpieces-list/",
-  "source": "CBR",
-  "published": "2026-12-25T00:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/the-cast-of-yu-yu-hakusho.jpg",
-  "excerpt": "It's hard to overstate the role Cartoon Network played in popularizing anime in the United States. Between its Toonami and Adult Swim programming blocks, the network introduced an entire generation of viewers to Japanese animation, and for many kids growing up in the late '90s…",
-  "slug": "2026-12-25-5-cartoon-network-anime-series-that-are-10-10-masterpieces",
-  "summary": null
- },
- {
-  "id": "f646742e5201",
-  "cat": "anime",
-  "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose as Main Protagonist Hina Alucard",
-  "link": "https://animecorner.me/otaku-vampires-love-bite-anime-casts-kana-ichinose-as-main-protagonist-hina-alucard/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T23:58:50+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798156351-2d6858e91f56248222201f98bc1edb72.jpg",
-  "excerpt": "The previously announced Otaku Vampire's Love Bite anime has cast Kana Ichinose as the…",
-  "slug": "2026-12-24-otaku-vampire-s-love-bite-anime-casts-kana-ichinose-as-main-protagonis",
-  "summary": null
- },
- {
-  "id": "4dced6c475a3",
-  "cat": "anime",
-  "title": "Solo Leveling Issues Official Apology to Fans & Promises Major Changes for 2027",
-  "link": "https://www.cbr.com/solo-leveling-arise-update-developer-apology/",
-  "source": "CBR",
-  "published": "2026-12-24T23:35:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/e64da5b4-6e85-4c17-963a-c5bef70ab965-2-1.jpg",
-  "excerpt": "Following the release of a new update for the hit Solo Leveling video game, Solo Leveling: Arise , the game’s development team at Netmarble have issued a formal apology.",
-  "slug": "2026-12-24-solo-leveling-issues-official-apology-to-fans-promises-major-changes-f",
-  "summary": null,
-  "tries": 2
- },
- {
   "id": "0f6c4b144e8d",
   "cat": "ai",
   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
@@ -7923,18 +7996,6 @@
    "Tech Policy"
   ],
   "written": "2026-12-25T01:08:15.470186+00:00"
- },
- {
-  "id": "e437cabf764d",
-  "cat": "anime",
-  "title": "Classic Anime Movies That Aren't as Good as You Remember",
-  "link": "https://www.cbr.com/classic-anime-movies-not-good-nostalgia/",
-  "source": "CBR",
-  "published": "2026-12-24T23:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/ninja-scroll-main-character.jpg",
-  "excerpt": "Classic anime movies are a big part of many anime fans’ childhoods. Watching one’s favorite characters face tough adversaries on a large scale was always a treat, and movies geared towards adults exposed fans to the more sinister side of Japanese animation. Many films had…",
-  "slug": "2026-12-24-classic-anime-movies-that-aren-t-as-good-as-you-remember",
-  "summary": null
  },
  {
   "id": "c556a47a1de8",
@@ -7999,18 +8060,6 @@
   "written": "2026-12-25T01:08:15.470186+00:00"
  },
  {
-  "id": "8549e53b0b17",
-  "cat": "anime",
-  "title": "5 Masterpiece Manga Where Every Volume Is Perfect",
-  "link": "https://www.cbr.com/masterpiece-manga-every-volume-perfect/",
-  "source": "CBR",
-  "published": "2026-12-24T21:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/the-fullmetal-alchemist-manga-with-ed-and-al.jpg",
-  "excerpt": "A great manga can make a brilliant first impression, but maintaining that quality across an entire run is a much harder achievement. Even acclaimed series can lose momentum as their stories expand, characters develop, and expectations rise with every new volume. Subplots can become distractions,…",
-  "slug": "2026-12-24-5-masterpiece-manga-where-every-volume-is-perfect",
-  "summary": null
- },
- {
   "id": "356abe27fd49",
   "cat": "ai",
   "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
@@ -8072,30 +8121,6 @@
    "Regulation"
   ],
   "written": "2026-12-25T01:08:15.470186+00:00"
- },
- {
-  "id": "df90af5c06f6",
-  "cat": "anime",
-  "title": "Tamagotchi Meets Animal Crossing in New Cozy Steam Game Coming This Winter",
-  "link": "https://www.cbr.com/pocket-bits-trailer-steam-q1-2027-release/",
-  "source": "CBR",
-  "published": "2026-12-24T20:20:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/animal-crossing-s-next-game-needs-to-change-this-1-unfair-feature-from-new-horizons.jpg",
-  "excerpt": "In the mid-1990's, Japan took the world by storm with the Tamagotchi -- a portable virtual pet which could be fed, played with and even get sick if not looked after properly. An indie developer from Spain is now fusing the general concept of Tamagotchi…",
-  "slug": "2026-12-24-tamagotchi-meets-animal-crossing-in-new-cozy-steam-game-coming-this-wi",
-  "summary": null
- },
- {
-  "id": "6e058541ab61",
-  "cat": "anime",
-  "title": "Baki Publisher Officially Allows Fans to Post Manga Panels and Monetize Videos",
-  "link": "https://animecorner.me/baki-manga-panel-sharing-social-media-fan-video-monetization-guidelines/",
-  "source": "Anime Corner",
-  "published": "2026-12-24T19:41:55+00:00",
-  "image": "https://static.animecorner.me/2026/12/1798141286-5e81ad1fdd191fb49dabeafa4ebb06b8-1024x576.png",
-  "excerpt": "Baki fans can now share manga panels on social media and monetize eligible videos under new official guidelines. Anime footage is excluded.",
-  "slug": "2026-12-24-baki-publisher-officially-allows-fans-to-post-manga-panels-and-monetiz",
-  "summary": null
  },
  {
   "id": "dd87d41dc2fa",
