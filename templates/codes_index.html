@@ -12,10 +12,11 @@
 </section>
 <section class="box">
   <table class="tbl">
-    <thead><tr><th>Game</th><th>Codes and what they give</th><th class="r hide-s">Playing now</th></tr></thead>
+    <thead><tr><th>Game</th><th>Codes and what they give</th><th class="hide-s">Where to enter</th><th class="r hide-s">Playing now</th></tr></thead>
     <tbody>{% for x in code_games %}<tr>
       <td><a class="game" href="/roblox/codes/{{ x.slug }}/">{% if x.icon %}<img src="{{ x.icon }}" alt="" loading="lazy">{% endif %}<span>{{ x.clean }}<small>{{ x.genre }}</small></span></a></td>
       <td>{% for c in x.codes_on[:4] %}<code>{{ c.code }}</code>{% if c.reward %} <small>{{ c.reward }}</small>{% endif %} {% endfor %}{% if x.codes_on|length > 4 %}<a href="/roblox/codes/{{ x.slug }}/">+{{ x.codes_on|length - 4 }}</a>{% endif %}</td>
+      <td class="hide-s"><small>{% if x.code_where %}{{ x.code_where }}{% else %}<span class="muted">–</span>{% endif %}</small></td>
       <td class="r num hide-s">{{ x.players|num }}</td></tr>{% endfor %}</tbody>
   </table>
 </section>

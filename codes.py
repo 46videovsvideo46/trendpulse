@@ -33,6 +33,19 @@ WHERE = {
     "3825332406": "Press the Codes button on the first menu screen, before you press Play.",
     "7178032757": "Finish the tutorial, press Shop on the left side of the screen and open the tab with the gift icon.",
     "3359505957": "Press the blue tag icon at the top of the screen.",
+    "10791474046": "Press the orange Code button on the left side of the main screen, under the gift icon.",
+    "245662005": "Walk up to an ATM inside the game and use it (E on a keyboard). You find ATMs in the banks, the police stations, the gas stations and the train station. There is no code button in the menu.",
+    "10777341527": "Open the Shop and scroll down to the code box. Some guides name the Settings window instead, so look there if your version of the Shop has no box.",
+    "10780711325": "Press the Codes button in the bottom right corner of the main menu.",
+    "10778517716": "Choose a plot first, then open Settings (the blue gear). The code box is at the bottom of that window.",
+    "10770618194": "Press Shop on the left side of the screen and scroll to the very bottom. The code box is the last thing in the Shop.",
+    "9926275858": "Join the Roblox group of the developer first, with the account you play on. Then open the Shop inside the game and choose the Rewards tab.",
+    "10779094138": "Press M to open the Store and choose the Codes tab. If the mouse is locked to the camera, press Alt first.",
+    "10774945867": "Open the Store inside the game and choose the Codes tab.",
+    "10502841145": "Press the Codes button in the top right corner of the screen. Its icon looks like a flower with a check mark.",
+    "7738524573": "Open the Inventory and press the blue gift box icon.",
+    "807930589": "Press Menu on the left side of the screen and choose the Codes tab.",
+    "3164075108": "Press M to open the menu, then press Codes.",
 }
 PLACE = r"(?:the\s+)?(?:in-game\s+)?(shop|store|settings|menu|lobby)"
 
