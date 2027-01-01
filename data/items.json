@@ -1,5 +1,133 @@
 [
  {
+  "id": "89344921634c",
+  "cat": "anime",
+  "title": "40 Greatest Seinen Anime of All Time, Ranked",
+  "link": "https://www.cbr.com/greatest-seinen-anime/",
+  "source": "CBR",
+  "published": "2027-01-01T22:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2027/01/tokyo-ghoul-zom-100-and-witch-hat-atelier-collage-b904f4e6f2c09891b9cec16465240aa5.jpg",
+  "excerpt": "Seinen anime is specifically designed to appeal to a more mature demographic, touching on deep themes that are designed to be thought-provoking. Due to their depth, and despite their popularity among viewers, seinen series don't always hit the mainstream with the same impact as shoujo…",
+  "slug": "2027-01-01-40-greatest-seinen-anime-of-all-time-ranked",
+  "summary": null
+ },
+ {
+  "id": "b21575157e13",
+  "cat": "anime",
+  "title": "Sailor Moon Hits the Road With an Adorable New $15 U.S. Release",
+  "link": "https://www.cbr.com/sailor-moon-luna-artemis-license-plate-frame-2026-release/",
+  "source": "CBR",
+  "published": "2027-01-01T21:40:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/sailor-moon-luna-1.jpg",
+  "excerpt": "Sailor Moon fans can now bring Usagi's lovable advisor Luna and her partner Artemis along with them on their journeys. A new Box Lunch exclusive release features the franchise's adorable cats on a license plate frame.",
+  "slug": "2027-01-01-sailor-moon-hits-the-road-with-an-adorable-new-15-u-s-release",
+  "summary": null
+ },
+ {
+  "id": "51d23a277cd2",
+  "cat": "ai",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source": "The Verge",
+  "published": "2027-01-01T21:08:31+00:00",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the…",
+  "slug": "2027-01-01-plaud-says-a-hacker-may-have-accessed-your-private-recordings-and-conv",
+  "summary": "AI voice recorder manufacturer Plaud has announced a security breach that allowed an unauthorized actor to access customer data. The compromised information includes private recordings, transcriptions, and AI summaries belonging to a subset of users.",
+  "headline": "Plaud Reports Data Breach Involving AI Voice Recordings",
+  "body": [
+   "AI voice recording brand Plaud recently suffered a cybersecurity incident involving unauthorized access to its cloud storage. On December 15th, the company discovered that an outside party had gained access to specific customer files, which included audio recordings, written transcriptions, and AI-generated summaries.",
+   "While Plaud has not disclosed the exact number of impacted users or specific files, the company stated that affected customers will be contacted directly. Plaud plans to provide details within its application regarding which individual files were exposed and is offering impacted users 90 days of free services as compensation.",
+   "Following the detection of the breach, Plaud reported that it stopped the unauthorized access, engaged independent cybersecurity experts, and contacted law enforcement. The company confirmed that its AWS cloud storage has been secured and that normal global operations and device functionalities are continuing without interruption.",
+   "Plaud remains a major player in the standalone AI hardware market, having recently approached half a billion dollars in total sales and serving more than three million users worldwide with its pins, credit-card-shaped recorders, and earbuds. However, key details regarding the breach—such as the duration of the unauthorized access and the total number of victims—have not been released."
+  ],
+  "points": [
+   "Plaud reported a cybersecurity incident involving an unauthorized actor on December 15th.",
+   "The breach exposed certain customer recordings, transcriptions, and AI summaries stored on AWS.",
+   "Plaud is notifying affected users directly and has secured its systems with outside experts."
+  ],
+  "why": "This incident highlights the security risks associated with cloud-stored AI data and hardware. It serves as a reminder for users of AI tools to monitor platform security practices and consider privacy implications when recording conversations.",
+  "tags": [
+   "AI hardware",
+   "Data breach",
+   "Plaud",
+   "Cybersecurity"
+  ],
+  "written": "2027-01-01T23:32:54.756465+00:00"
+ },
+ {
+  "id": "4b09cc6ba748",
+  "cat": "anime",
+  "title": "7 Fantasy Anime Movies That Have Aged Like Milk",
+  "link": "https://www.cbr.com/fantasy-anime-movies-aged-like-milk/",
+  "source": "CBR",
+  "published": "2027-01-01T20:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/pmkfhsla2tu3bn2zogrv9ur7dp-1200-1200-675-675-crop-000000-1.jpg",
+  "excerpt": "Sometimes, watching a fantasy movie for the first time casts a powerful spell on viewers. Everyone wants to see flying machines, giant demons and magical kingdoms to escape from reality. Even though the thrills can satisfy in the moment, a second look can reveal messy…",
+  "slug": "2027-01-01-7-fantasy-anime-movies-that-have-aged-like-milk",
+  "summary": null
+ },
+ {
+  "id": "6aaf733ab18e",
+  "cat": "anime",
+  "title": "Black Clover Star Talks Season 2 and Noelle Silva's Future",
+  "link": "https://www.cbr.com/black-clover-english-dub-noelle-jill-harris-interview/",
+  "source": "CBR",
+  "published": "2027-01-01T19:30:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2027/01/6b4c92c6-8cfb-476a-a591-0e0fde7345bd-5deb85b02b5b2ec90e3c5a66070846fa.jpg",
+  "excerpt": "Black Clover Season 2 was a massive comeback for the anime. The series objectively looks better than ever, bringing with it a huge influx of popularity and critical acclaim. The series even went on to claim Crunchyroll's \"No. 1 in viewership for October 2026\" as…",
+  "slug": "2027-01-01-black-clover-star-talks-season-2-and-noelle-silva-s-future",
+  "summary": null
+ },
+ {
+  "id": "413ad12f1ab7",
+  "cat": "anime",
+  "title": "7 Dragon Ball Characters That Most Need Super Saiyan 4",
+  "link": "https://www.cbr.com/dragon-ball-characters-need-ss4/",
+  "source": "CBR",
+  "published": "2027-01-01T19:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/3cad3c71-d35b-4426-a39a-86af48e4095f.jpeg",
+  "excerpt": "It's hard to argue with the impact Dragon Ball 's Super Saiyan transformations have had on its storytelling. This bold breakthrough has continually evolved to reach greater heights to showcase impressive power. Super Saiyan and its first follow-up, Super Saiyan 2, have been achieved by…",
+  "slug": "2027-01-01-7-dragon-ball-characters-that-most-need-super-saiyan-4",
+  "summary": null
+ },
+ {
+  "id": "ab5f5348f308",
+  "cat": "anime",
+  "title": "Mushoku Tensei Season 3 Officially Confirms July 2027 Return With First Look",
+  "link": "https://www.cbr.com/mushoku-tensei-season-3-cour-2-first-look/",
+  "source": "CBR",
+  "published": "2027-01-01T18:45:05+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2027/01/8ad1cd08-bf76-4650-937b-c35fde6cd512-0dbe2cb5790f3de1e060ff1f9209bf3f.jpg",
+  "excerpt": "Mushoku Tensei: Jobless Reincarnation fans have a lot to celebrate about this New Year.",
+  "slug": "2027-01-01-mushoku-tensei-season-3-officially-confirms-july-2027-return-with-firs",
+  "summary": null
+ },
+ {
+  "id": "7c61a5a0bd37",
+  "cat": "anime",
+  "title": "7 Classic Toonami Anime With Endings That Have Aged Like Milk",
+  "link": "https://www.cbr.com/classic-toonami-anime-endings-aged-like-milk/",
+  "source": "CBR",
+  "published": "2027-01-01T18:15:18+00:00",
+  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/11/Ken-Kaneki-Snaps-His-Fingers-In-Tokyo-Ghoul-Root-A.jpg",
+  "excerpt": "Toonami is a groundbreaking anime programming block that helped popularize the growing medium with mainstream audiences during the late '90s and early 2000s. An eclectic roster of anime was given the space to find new fans, and many of these titles are still regarded as…",
+  "slug": "2027-01-01-7-classic-toonami-anime-with-endings-that-have-aged-like-milk",
+  "summary": null
+ },
+ {
+  "id": "141e9de57286",
+  "cat": "ai",
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "source": "TechCrunch",
+  "published": "2027-01-01T18:00:00+00:00",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+  "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+  "slug": "2027-01-01-how-to-regain-control-of-your-feed-if-you-re-sticking-with-social-medi",
+  "summary": null
+ },
+ {
   "id": "028912447652",
   "cat": "anime",
   "title": "10 Greatest Magic Battle Anime of All Time, Ranked",
@@ -143,6 +271,18 @@
   "image": "https://a.storyblok.com/f/178900/960x540/b4747103ad/everyones-darling-has-a-secret-hero.png",
   "excerpt": "The anime adaptation of Kashiko Amane's manga Everyone's Darling Has a Secret is ringing in the new year by showcasing its idols. A new video puts a 90-second version of the second ending theme song on display, and a new key visual shows the trio…",
   "slug": "2027-01-01-everyone-s-darling-has-a-secret-anime-shares-idol-filled-key-visual-se",
+  "summary": null
+ },
+ {
+  "id": "4c8ba6344928",
+  "cat": "ai",
+  "title": "2027 will be the year of the AI backlash",
+  "link": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+  "source": "SiliconANGLE",
+  "published": "2027-01-01T15:30:56+00:00",
+  "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Workers-Protest-AI-Job-Takeover.png",
+  "excerpt": "A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to meet. Wherever you…",
+  "slug": "2027-01-01-2027-will-be-the-year-of-the-ai-backlash",
   "summary": null
  },
  {
@@ -7130,78 +7270,6 @@
   "written": "2026-12-26T10:40:28.100330+00:00"
  },
  {
-  "id": "16e874e354b3",
-  "cat": "anime",
-  "title": "Spira Spica Shares My Dress-Up Darling Season 2 Anime Opening Song Collab Music Video",
-  "link": "https://crunchyroll.com/news/latest/2026/12/26/my-dress-up-darling-season-2-anime-opening-song-collab-music-video-spira-spica",
-  "source": "Crunchyroll News",
-  "published": "2026-12-26T02:04:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/960x540/0fb7756df1/spira-spica-my-dress-up-darling-collab-mv.jpg",
-  "excerpt": "As a Christmas present for the fans, the official YouTube channel for spira spica , a Japanese pop-rock project fronted by singer Mikiha, released a special collaboration music video featuring \"Ao to Kirameki\" ( Blue and Sparkle ), the opening theme for the TV anime…",
-  "slug": "2026-12-26-spira-spica-shares-my-dress-up-darling-season-2-anime-opening-song-col",
-  "summary": null
- },
- {
-  "id": "25f5b1dccfb9",
-  "cat": "anime",
-  "title": "Yu Yu Hakusho Officially Returns With a Brand-New Story for Its Original '90s Anime Cast",
-  "link": "https://www.cbr.com/yu-yu-hakusho-burning-spirit-release/",
-  "source": "CBR",
-  "published": "2026-12-26T01:25:12+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/the-main-cast-of-yu-yu-hakusho-smile-and-pose-for-a-photo.png",
-  "excerpt": "Yu Yu Hakusho is reuniting Yusuke with other main characters from the original television anime, as they are set to feature in a brand-new story in the franchise's latest release.",
-  "slug": "2026-12-26-yu-yu-hakusho-officially-returns-with-a-brand-new-story-for-its-origin",
-  "summary": null
- },
- {
-  "id": "5530cb95374e",
-  "cat": "anime",
-  "title": "Voice Actor Hina Aoki Drops New Music Video \"Arena A5\"",
-  "link": "https://crunchyroll.com/news/latest/2026/12/26/voice-actor-hina-aoki-new-music-video-arena-a5",
-  "source": "Crunchyroll News",
-  "published": "2026-12-26T01:16:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/960x540/1e9824f1a4/hina-aoki-arena-a5-mv.jpg",
-  "excerpt": "The official YouTube channel for voice actor Hina Aoki, best known for voicing Rana Kaname in BanG Dream! It's MyGO!!!!! , has released the music video for \"Arena A5,\" another new song from her third CD single \"STILL HUNGRY!!\" Hina Aoki \"Arena A5\" Music Video…",
-  "slug": "2026-12-26-voice-actor-hina-aoki-drops-new-music-video-arena-a5",
-  "summary": null
- },
- {
-  "id": "d9ea6672ee71",
-  "cat": "anime",
-  "title": "5 Anime Series Where the Hero's Mentor Becomes the Villain",
-  "link": "https://www.cbr.com/anime-mentor-villain-turn-list/",
-  "source": "CBR",
-  "published": "2026-12-26T01:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/makima-chainsaw-man-1.jpg",
-  "excerpt": "Many of anime 's greatest villains have an important connection to the hero, and in some cases, the villains are actually mentors who helped the main character on their journey. Anime like Chainsaw Man put a devastating twist on the traditional mentor/student relationship by having…",
-  "slug": "2026-12-26-5-anime-series-where-the-hero-s-mentor-becomes-the-villain",
-  "summary": null
- },
- {
-  "id": "bb0e5c0188b3",
-  "cat": "anime",
-  "title": "Anime Series With Over 100 Episodes That Are 10/10, No Notes",
-  "link": "https://www.cbr.com/anime-series-over-100-episodes-perfect-no-notes/",
-  "source": "CBR",
-  "published": "2026-12-26T00:45:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/gintama-s-sadaharu-kagura-gintoki-and-shinpachi-walking-down-the-street.jpg",
-  "excerpt": "For many people, deciding to watch a long-running anime can be daunting, considering that there are many such series that suffer from poor pacing and unnecessary filler. Successfully sustaining high-quality content for such extended periods is no easy feat. Nevertheless, having so many episodes can…",
-  "slug": "2026-12-26-anime-series-with-over-100-episodes-that-are-10-10-no-notes",
-  "summary": null
- },
- {
-  "id": "b43f386a587d",
-  "cat": "anime",
-  "title": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
-  "link": "https://crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
-  "source": "Crunchyroll News",
-  "published": "2026-12-26T00:34:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg",
-  "excerpt": "The official X (formerly Twitter) account for the upcoming TV anime Are You a Jirai Girl, Chihara-san? announced the digital release of \"Sayonara Princess\" on December 25. The track is the sixth entry from the music project featuring the main character Mai Chihara (voiced by…",
-  "slug": "2026-12-26-are-you-a-jirai-girl-chihara-san-anime-music-project-releases-6th-musi",
-  "summary": null
- },
- {
   "id": "2ab629d4e647",
   "cat": "anime",
   "title": "Ghost Meets Gal! Season 2 Anime Announced for 2027",
@@ -7230,18 +7298,6 @@
    "Crunchyroll"
   ],
   "written": "2026-12-26T01:05:53.438507+00:00"
- },
- {
-  "id": "cc4dabf9f449",
-  "cat": "anime",
-  "title": "10 Anime Series Nickelodeon Actually Aired",
-  "link": "https://www.cbr.com/anime-actually-aired-on-nickelodeon-list/",
-  "source": "CBR",
-  "published": "2026-12-26T00:15:11+00:00",
-  "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/yugi-muto-yu-gi-oh-art-works.jpg",
-  "excerpt": "Nickelodeon is best known for classic cartoons like Rugrats and SpongeBob SquarePants , but anime has played a surprisingly big role in the network's history. Long before anime-inspired series like Avatar: The Last Airbender made their debut, Nickelodeon was introducing Western audiences to Japanese animation,…",
-  "slug": "2026-12-26-10-anime-series-nickelodeon-actually-aired",
-  "summary": null
  },
  {
   "id": "a8120882957d",
