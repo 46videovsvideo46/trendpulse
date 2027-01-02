@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Roblox Codes, Minecraft Mods &amp; Game Release Calendar | {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Find working Roblox codes, Minecraft mods and the next anime episode in seconds, and see which games come out this week. Updated every 2 hours.{% endblock %}
+{% block head %}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap"><link rel="stylesheet" href="/static/v3.css?v={{ now.timestamp()|int }}">{% endblock %}
+{% block look %}v3{% endblock %}
+{% block header %}
+<header class="sky"><div class="wrap">
+  <div class="line"><a class="logo" href="/v3/">{{ site.SITE_NAME }}</a>
+    <nav><a href="/roblox/">Roblox</a><a href="#minecraft">Minecraft</a><a href="#calendar">Releases</a><a href="/anime/">Anime</a><a href="/ai/">AI</a></nav></div>
+  <h1>Roblox codes, Minecraft mods and new games. Find yours.</h1>
+  <div class="find"><input id="find" type="search" placeholder="Type a game or an anime, like Blox Fruits" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div>
+  <div class="blocks">
+    <a class="b1" href="/roblox/codes/"><b>Get codes</b><span>for {{ codeslug|length }} Roblox games</span></a>
+    <a class="b2" href="#minecraft"><b>Find a mod</b><span>for Minecraft</span></a>
+    <a class="b3" href="#calendar"><b>What's out</b><span>games and episodes by day</span></a>
+    <a class="b4" href="/roblox/robux-calculator/"><b>Count Robux</b><span>price, fee, dollars</span></a>
+  </div>
+</div></header>
+{% endblock %}
+{% block body %}
+<div class="lay">
+<section id="calendar" class="cal">
+  <h2>What comes out and when</h2>
+  {% for d, L in cal %}<div class="day"><div class="date"><b>{{ d.day }}</b><span>{{ d.strftime('%b') }}</span><small>{{ 'Today' if loop.first and d == now.date() else d.strftime('%a') }}</small></div>
+    <div class="evs">{% for x in L %}<a href="{{ x.url }}"{% if x.out %} target="_blank" rel="noopener nofollow"{% endif %}><img class="{{ x.kind }}" src="{{ x.image }}" alt="" width="92" height="43" loading="lazy" referrerpolicy="no-referrer"><span><b>{{ x.name }}</b><small>{{ x.note }}</small></span></a>{% endfor %}</div></div>{% endfor %}
+</section>
+<section class="cds">
+  <h2>Roblox codes</h2>
+  {% for x in code_games[:7] %}<div class="cd"><a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a><button type="button" data-copy="{{ x.codes_on[0].code }}"><span>{{ x.codes_on[0].code }}</span><i>Copy</i></button></div>{% endfor %}
+  <p><a class="go" href="/roblox/codes/">All Roblox codes</a></p>
+  {% if rv %}<h2>Most played now</h2>
+  <ol class="top5">{% for g in rv.lists.get('top-playing-now', [])[:5] %}<li><a href="{% if g.uid in gslug %}/roblox/games/{{ gslug[g.uid] }}/{% else %}/roblox/trending/{% endif %}"><img src="{{ g.icon }}" alt="" width="44" height="44" loading="lazy"><b>{{ g.name }}</b><small>{{ g.players|num }}</small></a></li>{% endfor %}</ol>{% endif %}
+</section>
+</div>
+
+<section id="minecraft" class="mods">
+  <h2>Minecraft mods</h2>
+  <div class="tabs" role="group" aria-label="Kind of mods"><button type="button" class="on" data-t="funny">Scary and strange</button><button type="button" data-t="adventure">Adventure</button><button type="button" data-t="fresh">Just added</button></div>
+  {% for k in ('funny', 'adventure', 'fresh') %}<div class="mg" data-k="{{ k }}"{% if not loop.first %} hidden{% endif %}>{% for x in ex[k][:8] %}<a href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="{{ x.name }}" width="460" height="215" loading="lazy" referrerpolicy="no-referrer"><b>{{ x.name }}</b><span>{{ x.text|truncate(80) }}</span><small>Minecraft {{ x.version }}, by {{ x.author }}</small></a>{% endfor %}</div>{% endfor %}
+</section>
+
+<section class="nws"><h2>News</h2><div class="ng">{% for i in (cover + rest)[:9] %}<a href="{{ i.url }}"><img src="{{ i.image }}" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer"><b>{{ i.headline or i.title }}</b><small>{{ cats[i.cat].title }}, {{ i.published|ago }}</small></a>{% endfor %}</div></section>
+
+<section class="faq"><h2>Quick answers</h2>
+  <details open><summary>Where do I enter a Roblox code?</summary><p>Inside the game itself, not on the Roblox website. Look for a Codes button, a gift or ticket icon, the Settings window or the Shop. Our <a href="/roblox/codes/">code pages</a> name the exact place when we know it.</p></details>
+  <details><summary>Are the Minecraft mods free?</summary><p>Yes. The mods in this list are free to download from Modrinth, where their authors publish them. Check that your Minecraft version matches the one on the card.</p></details>
+  <details><summary>How much is Robux in dollars?</summary><p>It depends on whether you buy or cash out. The <a href="/roblox/robux-calculator/">Robux calculator</a> shows both, with the 30% fee.</p></details>
+</section>
+<script>
+(function(){
+document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){var i=b.querySelector("i");navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){i.textContent="Copied";setTimeout(function(){i.textContent="Copy";},1500);},function(){i.textContent="Select it";});});});
+var t=document.querySelectorAll(".tabs button");t.forEach(function(b){b.addEventListener("click",function(){t.forEach(function(x){x.classList.toggle("on",x===b);});document.querySelectorAll(".mg").forEach(function(m){m.hidden=m.getAttribute("data-k")!==b.getAttribute("data-t");});});});
+})();
+</script>
+{% endblock %}

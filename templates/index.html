@@ -1,55 +1,62 @@
 {% extends "base.html" %}
-{% from "macros.html" import card, game_rows, model_rows, anime_rows with context %}
+{% block title %}Roblox Codes, Minecraft Mods, New Steam Games &amp; Anime Dates | {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Working Roblox codes, new Minecraft mods, games coming to Steam, anime episode dates and new AI models. Updated every 2 hours.{% endblock %}
+{% macro story(i, n) %}
+<a class="st s{{ n }}" href="{{ i.url }}"><img src="{{ i.image }}" alt="" {% if n > 1 %}loading="lazy" {% endif %}referrerpolicy="no-referrer">
+  <span class="sttext"><i class="tag {{ i.cat }}">{{ cats[i.cat].title }}</i><b>{{ i.headline or i.title }}</b><small>{{ i.published|ago }}</small></span></a>
+{% endmacro %}
+{% macro tile(x, line) %}
+<a class="tile" href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{{ x.name }}</b><small>{{ line }}</small><em>{{ x.text|truncate(95) }}</em></span></a>
+{% endmacro %}
 {% block body %}
-<section class="hero">
-  <h1>Live Roblox player counts, codes &amp; anime release times <span class="live">● live</span></h1>
-  <p>{{ site.SITE_TAGLINE }}.{% if rv %} Right now <strong>{{ rv.total|num }}</strong> people are playing the top Roblox games we track.{% endif %}</p>
-</section>
+<h1 class="h1s">Roblox codes, new games, Minecraft mods, anime dates and AI tools</h1>
+{% if cover %}<section class="cover">{% for i in cover %}{{ story(i, loop.index) }}{% endfor %}</section>{% endif %}
 
-<div class="grid2">
-  <section>
-    {% if rv %}
-    <div class="box">
-      <h2 class="sec">Most played on Roblox <a href="/roblox/trending/">all →</a></h2>
-      {{ game_rows(rv.lists.get('top-playing-now', [])[:8], false) }}
+{% if rv %}
+<section class="band rbx">
+  <h2 class="sec">Roblox: what everyone plays now <a href="/roblox/trending/">See all</a></h2>
+  <div class="apps">{% for g in rv.lists.get('top-playing-now', [])[:8] %}
+    <a {% if g.uid in gslug %}href="/roblox/games/{{ gslug[g.uid] }}/"{% else %}href="/roblox/trending/"{% endif %}>{% if g.icon %}<img src="{{ g.icon }}" alt="" loading="lazy">{% endif %}<b>{{ g.name|replace('[FREE 🎁] ', '') }}</b><small>{{ g.players|num }} playing</small></a>{% endfor %}
+  </div>
+  {% if code_games %}<div class="codes"><b>Codes that work</b>{% for x in code_games[:5] %}<a href="/roblox/codes/{{ x.slug }}/"><span>{{ x.clean }}</span><code>{{ x.codes_on[0].code }}</code></a>{% endfor %}<a class="all" href="/roblox/codes/">All codes</a></div>{% endif %}
+</section>
+{% endif %}
+
+{% if ex.soon %}
+<section id="steam">
+  <h2 class="sec">Coming soon on Steam</h2>
+  <div class="tiles">{% for x in ex.soon[:8] %}{{ tile(x, x.date ~ (' · Free' if x.free else '')) }}{% endfor %}</div>
+  {% if ex.out %}<h2 class="sec">New on Steam</h2>
+  <div class="tiles">{% for x in ex.out[:4] %}{{ tile(x, x.date ~ ' · ' ~ ('Free' if x.free else x.price)) }}{% endfor %}</div>{% endif %}
+</section>
+{% endif %}
+
+{% if ex.funny %}
+<section class="band mc" id="minecraft">
+  <h2 class="sec">Minecraft mods: scary and strange</h2>
+  <div class="tiles">{% for x in ex.funny[:4] %}{{ tile(x, 'Minecraft ' ~ x.version ~ ' · ' ~ x.downloads|num ~ ' downloads') }}{% endfor %}</div>
+  {% if ex.fresh %}<h2 class="sec">New Minecraft mods</h2>
+  <div class="tiles">{% for x in ex.fresh[:4] %}{{ tile(x, 'Minecraft ' ~ x.version ~ ' · added ' ~ x.created|date) }}{% endfor %}</div>{% endif %}
+</section>
+{% endif %}
+
+<div class="two">
+  {% if av and av.popular_next %}<section>
+    <h2 class="sec">Next anime episodes <a href="/anime/schedule/">Full schedule</a></h2>
+    <div class="posters">{% for a in av.popular_next[:8] %}
+      <a {% if a.has_page %}href="/anime/shows/{{ a.slug }}/"{% else %}href="/anime/schedule/"{% endif %}><img src="{{ a.cover|replace('/medium/', '/large/') }}" alt="" loading="lazy"><b>{{ a.title }}</b><small>Ep {{ a.ep }} · <span data-cd="{{ a.at }}"></span></small></a>{% endfor %}
     </div>
-    {% if rv.rising %}
-    <div class="box">
-      <h2 class="sec">Rising fastest <a href="/roblox/trending/#rising">all →</a></h2>
-      {{ game_rows(rv.rising[:5]) }}
+  </section>{% endif %}
+  {% if models.rows %}<section>
+    <h2 class="sec">New AI on Hugging Face <a href="/ai/trending-models/">See all</a></h2>
+    <div class="ais">{% for m in models.rows[:6] %}
+      <a {% if m.id in mslug %}href="/ai/models/{{ mslug[m.id] }}/"{% else %}href="/ai/trending-models/"{% endif %}><b>{{ m.name }}</b><span>{{ m.task or 'AI model' }}</span><small>{{ m.org }} · {{ m.likes|num }} likes</small></a>{% endfor %}
     </div>
-    {% endif %}
-    {% endif %}
-    {% if av and av.popular_next %}
-    <div class="box">
-      <h2 class="sec">Next anime episodes <a href="/anime/schedule/">schedule →</a></h2>
-      {{ anime_rows(av.popular_next[:6]) }}
-      <p class="jump">{% for h in av.seasons if h.current %}<a href="/anime/{{ h.slug }}/">{{ h.name }} anime: all release dates</a>{% endfor %} <a href="/roblox/new-games/">New Roblox games</a> <a href="/roblox/robux-calculator/">Robux calculator</a></p>
-    </div>
-    {% endif %}
-  </section>
-  <aside>
-    {% if code_games %}
-    <div class="box">
-      <h2 class="sec">Active Roblox codes <a href="/roblox/codes/">all →</a></h2>
-      <table class="tbl"><tbody>{% for x in code_games %}<tr><td><a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a></td><td class="r"><code>{{ x.codes_on[0].code }}</code></td></tr>{% endfor %}</tbody></table>
-      <p><a class="btn" href="/roblox/robux-calculator/">💰 Robux calculator</a></p>
-    </div>
-    {% endif %}
-    <h2 class="sec">Latest news</h2>
-    <div class="cards">
-      {% for i in items[:6] %}{{ card(i, loop.first) }}{% endfor %}
-    </div>
-    {% if models.rows %}
-    <div class="box">
-      <h2 class="sec">Trending AI models <a href="/ai/trending-models/">all →</a></h2>
-      {{ model_rows(models.rows[:8], true) }}
-    </div>
-    {% endif %}
-    {% if report %}
-    <a class="box report-link" href="/reports/{{ report.date }}/">📊 Daily report: {{ report.date|date }} →</a>
-    {% endif %}
-  </aside>
+  </section>{% endif %}
 </div>
 
+{% if rest %}
+<h2 class="sec">Latest news</h2>
+<div class="tiles news">{% for i in rest %}<a class="tile" href="{{ i.url }}"><img src="{{ i.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><i class="tag {{ i.cat }}">{{ cats[i.cat].title }}</i><b>{{ i.headline or i.title }}</b><small>{{ i.published|ago }}</small></span></a>{% endfor %}</div>
+{% endif %}
 {% endblock %}

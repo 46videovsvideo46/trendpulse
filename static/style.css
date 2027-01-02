@@ -113,3 +113,56 @@ code.big{font-size:1.05rem}
 .vimg img{width:100%;height:100%;object-fit:cover}
 .vimg i{position:absolute;inset:0;margin:auto;width:46px;height:34px;border-radius:9px;background:rgba(220,0,0,.9);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:15px}
 @media (max-width:620px){.vrow{grid-template-columns:1fr 1fr}.vrow a:nth-child(3){display:none}}
+
+/* 2027 look: dark header, picture cover, game tiles */
+.top{background:#15122b;border-bottom:0}
+.top .logo{color:#fff;font-size:22px;letter-spacing:-.02em}
+.top nav a{color:#c9c5e6;font-size:16px}.top nav a.on,.top nav a:hover{color:#fff;background:#2b2650}
+.find{position:relative;margin-left:auto;flex:0 1 290px}
+.find input{width:100%;border:1px solid #3d3768;background:#221d42;color:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-size:15px}
+.find input::placeholder{color:#a9a3d0}.find input:focus{outline:2px solid #ffd84d;outline-offset:1px}
+#found{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 12px 32px rgba(0,0,0,.25);font-size:15px}
+#found[hidden]{display:none}
+#found a{display:flex;justify-content:space-between;gap:10px;padding:8px;border-radius:6px;color:var(--ink);font-weight:600}
+#found a:hover{background:var(--bg);text-decoration:none}#found small{color:var(--muted);font-weight:400;white-space:nowrap}
+.hot{background:#ffd84d}.hot .wrap{display:flex;gap:6px 18px;align-items:center;overflow-x:auto;scrollbar-width:none;padding-top:9px;padding-bottom:9px;white-space:nowrap;font-size:15px}
+.hot b{color:#15122b}.hot a{color:#15122b;font-weight:600}
+.h1s{font-size:clamp(20px,2.6vw,28px);line-height:1.2;margin:22px 0 14px;letter-spacing:-.01em}
+.cover{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(190px,auto));gap:10px}
+.st{position:relative;border-radius:10px;overflow:hidden;background:#15122b;display:block;min-height:190px}
+.st.s1{grid-row:1/3}
+.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.st:hover img{transform:scale(1.04)}.st:hover{text-decoration:none}
+.sttext{position:absolute;left:0;right:0;bottom:0;padding:52px 14px 12px;color:#fff;background:linear-gradient(transparent,rgba(10,8,24,.92) 62%)}
+.sttext b{display:block;font-size:17px;line-height:1.25;margin:7px 0 3px}.s1 .sttext{padding:90px 22px 20px}.s1 .sttext b{font-size:clamp(22px,2.7vw,32px);line-height:1.15}
+.sttext small{color:#d6d3ea;font-size:13px}.tag{font-style:normal}
+.band{margin:30px -16px 0;padding:4px 16px 20px;border-radius:14px}
+.band .sec{margin-top:16px}
+.rbx{background:#2a1216;color:#fff}.rbx .sec a,.rbx a{color:#fff}
+.mc{background:#16301c;color:#fff}.mc .tile{background:#20442a;border-color:#2f5c3b;color:#fff}.mc .tile small,.mc .tile em{color:#c4dcc9}
+.sec{font-size:22px;letter-spacing:-.01em}
+.apps{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}
+.apps a{display:block;min-width:0}.apps img{width:100%;aspect-ratio:1;border-radius:18px;display:block;background:#47252b}
+.apps b{display:block;font-size:14px;line-height:1.25;margin-top:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.apps small{color:#e5c3c7;font-size:13px}
+.codes{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:18px}
+.codes>b{margin-right:4px}.codes a{display:flex;gap:8px;align-items:center;background:#47252b;border-radius:8px;padding:6px 8px 6px 12px;font-size:14px}
+.codes code{background:#ffd84d;color:#15122b}.codes .all{background:none;text-decoration:underline}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--ink);display:flex;flex-direction:column}
+.tile:hover{text-decoration:none;border-color:var(--acc)}
+.tile img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block;background:var(--line)}.news .tile img{aspect-ratio:16/9}
+.tile>span{padding:10px 12px 12px;display:block}.tile b{display:block;line-height:1.3;font-size:16px}
+.tile small{display:block;color:var(--muted);font-size:13px;margin:3px 0}.tile em{font-style:normal;display:block;font-size:14px;line-height:1.4;color:var(--muted)}
+.news .tile b{margin-top:7px}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:30px;margin-top:10px}.two>*{min-width:0}
+.posters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.posters a{color:var(--ink);min-width:0}.posters img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;background:var(--line);display:block}
+.posters b{font-size:14px;line-height:1.3;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.posters small{color:var(--muted);font-size:13px}
+.ais{display:grid;gap:10px}
+.ais a{background:#0f2b33;color:#fff;border-radius:10px;padding:12px 14px;display:block}.ais a:hover{background:#15404b;text-decoration:none}
+.ais b{display:block;font-size:17px;overflow-wrap:anywhere}.ais span{color:#7fe0d2;font-size:14px}.ais small{display:block;color:#b5cdd2;font-size:13px}
+@media (max-width:960px){.cover{grid-template-columns:1fr 1fr;grid-template-rows:none}.st.s1{grid-column:1/-1;grid-row:auto;min-height:320px}.apps{grid-template-columns:repeat(4,1fr)}.tiles{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media (max-width:620px){.bar{gap:6px 14px;padding-top:10px;padding-bottom:8px}.find{flex:1 1 100%;order:2}.top nav{order:3}.top{position:static}.sttext b{font-size:15px}.tiles{gap:10px}.tile em{display:none}.posters{grid-template-columns:repeat(3,1fr)}.posters a:nth-child(n+7){display:none}}
+@media (prefers-reduced-motion:reduce){.st img,.card,.live{transition:none;animation:none}}
+.pick{position:fixed;right:14px;bottom:14px;z-index:99;background:#111;color:#fff;border-radius:12px;padding:8px 10px;display:flex;gap:6px;align-items:center;font-size:15px;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.pick a{color:#fff;background:#3a3a3a;border-radius:8px;padding:6px 14px;font-weight:700}.pick a.on{background:#ffd84d;color:#111}

@@ -1,0 +1,856 @@
+{
+ "soon": [
+  {
+   "id": "5604610",
+   "name": "ALL PASSENGERS BUCKLE UP",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604610/14b7375fa834789ce4dd65fcffc27264b78c251c/header.jpg?t=1798559274",
+   "text": "Run a budget airline in 1-6 player co-op. Check passports, fly the route and keep the cabin alive while the jet burns. Dress up your crew, paint the plane, fight off a kraken and sky pirates, then bet your wages at the airport casino. Miss the quota and you're all fired.",
+   "date": "Jan 12, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Casual"
+   ],
+   "url": "https://store.steampowered.com/app/5604610/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604610/648f736729e2e6c2c5bae2f6b4507a45aa45bc8e/ss_648f736729e2e6c2c5bae2f6b4507a45aa45bc8e.1920x1080.jpg?t=1798559274"
+  },
+  {
+   "id": "4814120",
+   "name": "ANANTA",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg?t=1798443062",
+   "text": "Welcome to ANANTA, an Urban Open World RPG. Play as a variety of characters and explore everything from bustling business districts and hidden alleyways, to quiet tea towns and buzzing old streets. Rub shoulders with a wide-ranging cast of intriguing characters as you assemble a team all your own.",
+   "date": "Jan 14, 2027",
+   "free": true,
+   "price": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+   ],
+   "url": "https://store.steampowered.com/app/4814120/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/372a7277b44fbcd1697d048b9630f57e6fa1a22b/ss_372a7277b44fbcd1697d048b9630f57e6fa1a22b.1920x1080.jpg?t=1798443062"
+  },
+  {
+   "id": "5577160",
+   "name": "Untangle The Internet",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577160/b19e2c9249d5a8d1128f0ebe8ed2453cdb7bb6ce/header.jpg?t=1798750851",
+   "text": "Every cable in the world has ended up in one giant heap on a data center floor. Pull them free, plug them in and watch the mess turn into neat rows of light. Bring the internet back alone or with up to 5 friends.",
+   "date": "Jan 13, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/5577160/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577160/4ac59b20930c2ed6b8bef009e0040845a0a3eba2/ss_4ac59b20930c2ed6b8bef009e0040845a0a3eba2.1920x1080.jpg?t=1798750851"
+  },
+  {
+   "id": "5072600",
+   "name": "Family Time",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072600/4584069ef5af5221d75a0e82de25155ea32a61d7/header.jpg?t=1798746345",
+   "text": "Build a family of thousands of wolf children with your own wolf partner!",
+   "date": "Jan 20, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/5072600/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5072600/245d7c524a29952285cc3624f98fd0654059d07d/ss_245d7c524a29952285cc3624f98fd0654059d07d.1920x1080.jpg?t=1798746345"
+  },
+  {
+   "id": "5791010",
+   "name": "Hackusation - Ban Your Friends",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791010/bf6659cf5c34682ccc9f058aa7acfd9857de723e/header.jpg?t=1798668522",
+   "text": "Expect Aimbotting, Triggerbotting, and Wallhacking. Hackusation is a casual-competitive 5v5 shooter from before the days of Anti-Cheat.  Instead, it is up to the players to vote for who they suspect is not playing fair, drag them in front of a server admin and get them BANNED!",
+   "date": "Jan 5, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/5791010/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791010/0150ca08198cd8767f30d448bbe3a1ab6a625e46/ss_0150ca08198cd8767f30d448bbe3a1ab6a625e46.1920x1080.jpg?t=1798668522"
+  },
+  {
+   "id": "5818620",
+   "name": "Peel the Earth",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818620/3067122379bfd7f1248227bc9f1c859c27a20aa5/header.jpg?t=1798861517",
+   "text": "Take on the absurd task of peeling the entire Earth, alone or with your friends. Start by peeling a patch of grass with your bare hands, buy bigger and bigger tools, and end up peeling off pieces the size of whole countries until the entire planet is peeled. A co-op incremental game.",
+   "date": "Jan 25, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/5818620/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818620/1eff7c9dd6e0ff1a363a057d5d45cedd7d1d941e/ss_1eff7c9dd6e0ff1a363a057d5d45cedd7d1d941e.1920x1080.jpg?t=1798861517"
+  },
+  {
+   "id": "1637460",
+   "name": "TankRat",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637460/2c6d522ef6026113b561b60000c813d7e2df6a93/header.jpg?t=1796950354",
+   "text": "A dying world, flesh given way to steel. Swarms of corrupted mech-monsters roam a desolated land. Search and destroy, scavenge and dismantle, rebuild yourself from the wreckage. What you take becomes what you are. Survive the wasteland. Make it to Highpoint.",
+   "date": "Jan 15, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "url": "https://store.steampowered.com/app/1637460/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637460/fedeca3385bfedd2a8b5900bad882fcaf47ef15b/ss_fedeca3385bfedd2a8b5900bad882fcaf47ef15b.1920x1080.jpg?t=1796950354"
+  },
+  {
+   "id": "1846700",
+   "name": "Witchbrook",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/957b7e61bf8cb5e91f5dce21403a4288d78fb7b7/header.jpg?t=1795105957",
+   "text": "Discover magic and mystery in Witchbrook, a spellbinding witch life-sim for up to 4-players! Start your life as the newest resident witch in the bustling seaside town of Mossport. Make friends, find love, and discover a world filled with wonder and charm on the road to graduation and beyond...",
+   "date": "Jan 28, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Indie",
+    "RPG",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/1846700/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/ca1a6bde9054ef78cd5c557dcf011d77cfbf6411/ss_ca1a6bde9054ef78cd5c557dcf011d77cfbf6411.1920x1080.jpg?t=1795105957"
+  },
+  {
+   "id": "4534960",
+   "name": "Dear Passengers",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/7ddef53346afe3e3d4d479dbed740cdb38cfe09a/header.jpg?t=1797357465",
+   "text": "Play in co-op as the crew of the world’s worst airline. Your plane is falling apart, your cargo is illegal, and passenger safety barely makes the list.",
+   "date": "Q1 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/4534960/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/b28210ec5549d2cda898099e6d4a5c29153b2f35/ss_b28210ec5549d2cda898099e6d4a5c29153b2f35.1920x1080.jpg?t=1797357465"
+  },
+  {
+   "id": "5586390",
+   "name": "Can We Cook?",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/b82ee59b40c76418eb1a3f2f1569acd87976daff/header.jpg?t=1798659941",
+   "text": "The waiter can't speak. The chef can't hear. The cook can't see. Draw the orders, shout instructions, and try to serve the right meal before the kitchen goes up in flames! Can We Cook? is a chaotic online co-op game for 2–3 players where every recipe is a communication disaster.",
+   "date": "Jan 7, 2027",
+   "free": false,
+   "price": "",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/5586390/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/437f6b1109023a28bf4d6bed5be0e8bd62c9075c/ss_437f6b1109023a28bf4d6bed5be0e8bd62c9075c.1920x1080.jpg?t=1798659941"
+  },
+  {
+   "id": "2155070",
+   "name": "Fate/EXTRA Record",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155070/be0b6645d5593ad4b38feaa57ebb6a324c7d04cf/header.jpg?t=1796803525",
+   "text": "Fate/EXTRA Record is the chronicle of a war fought by modern magi who stake their existence on the bonds they form and the wishes they hold. This emotional story unfolds with a sleek, reimagined art style and a new strategic battle system. The first true RPG in the Fate series is reborn!",
+   "date": "Jan 28, 2027",
+   "free": false,
+   "price": "$59.99",
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "url": "https://store.steampowered.com/app/2155070/",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2155070/acf51529af68cc35a0f37d6131d146021f500460/ss_acf51529af68cc35a0f37d6131d146021f500460.1920x1080.jpg?t=1796803525"
+  }
+ ],
+ "out": [
+  {
+   "id": "5402540",
+   "name": "UNFIT",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402540/7df4f0805aa6a207703549068af649ea09481e1e/header.jpg?t=1798793962",
+   "text": "A party game for 2–8 friends where your friends are your worst enemies. 40+ short, deadly trials: shove, set up, trick and survive. Only one wins.",
+   "date": "Jan 1, 2027",
+   "free": false,
+   "price": "$7.99",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/5402540/"
+  },
+  {
+   "id": "4935330",
+   "name": "The Backrooms : Threshold",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4935330/210182c756a0ba4e3dd66540b5bd385accfe7734/header.jpg?t=1798008010",
+   "text": "A 1–4 player co-op investigation horror game where you enter the Backrooms through an experimental gateway. Explore procedurally generated environments, document anomalies, recover valuable artifacts, and survive the unknown.",
+   "date": "Dec 18, 2026",
+   "free": false,
+   "price": "$14.99",
+   "genres": [
+    "Indie",
+    "Early Access"
+   ],
+   "url": "https://store.steampowered.com/app/4935330/"
+  },
+  {
+   "id": "5246700",
+   "name": "Defilade",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+   "text": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains.",
+   "date": "Dec 15, 2026",
+   "free": false,
+   "price": "$19.00",
+   "genres": [
+    "Strategy",
+    "Early Access"
+   ],
+   "url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "id": "3585490",
+   "name": "Standard Procedures",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+   "text": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
+   "date": "Dec 14, 2026",
+   "free": false,
+   "price": "$9.99",
+   "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/3585490/"
+  },
+  {
+   "id": "2828020",
+   "name": "Citystate Metropolis",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828020/202d4765edcc3372f2a406cee58d38cc63139d5a/header.jpg?t=1798640241",
+   "text": "The creative, pragmatic, limitless city builder. Engineer a masterpiece of urban design, a small sustainable town or a futuristic metropolis. With procedurally generated buildings, grid-less zoning and powerful editor tools, everything is customizable: the city is yours.",
+   "date": "Dec 10, 2026",
+   "free": false,
+   "price": "$24.99",
+   "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/2828020/"
+  },
+  {
+   "id": "4824220",
+   "name": "Meltdown Crew",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797943324",
+   "text": "Run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. Fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong.",
+   "date": "Dec 10, 2026",
+   "free": false,
+   "price": "$7.99",
+   "genres": [
+    "Action",
+    "Simulation",
+    "Strategy"
+   ],
+   "url": "https://store.steampowered.com/app/4824220/"
+  },
+  {
+   "id": "3797790",
+   "name": "Abyssal Lapidary",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
+   "text": "A gothic management sim set in a Victorian-inspired underground metropolis. Appraise raw ores, cut exquisite gems, and craft unique jewellery for strange clients. Some stones are worth a fortune. Others stare back.",
+   "date": "Dec 9, 2026",
+   "free": false,
+   "price": "$17.99",
+   "genres": [
+    "Indie",
+    "RPG",
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/3797790/"
+  },
+  {
+   "id": "5575420",
+   "name": "Put Out The Sun",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796827157",
+   "text": "Put Out The Sun is a co-op incremental game about one ridiculous job: extinguishing a star. Land on the Sun as a crew of four-armed aliens, spit and spray it dark, mine ice, build conveyor lines and turrets, and automate everything until the last flicker. For 1-6 players.",
+   "date": "Dec 9, 2026",
+   "free": false,
+   "price": "$8.99",
+   "genres": [
+    "Simulation"
+   ],
+   "url": "https://store.steampowered.com/app/5575420/"
+  },
+  {
+   "id": "5610820",
+   "name": "Street League Football",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610820/7bfd3c0665549123a1769c7204904c0db4deeb61/header.jpg?t=1798068768",
+   "text": "Street football where every catch, hit and tackle is real physics. Run routes, hurdle tacklers, scale the walls, and lay people out. 1 ON 1 up to 5 ON 5, online or offline against insane CPU.",
+   "date": "Dec 8, 2026",
+   "free": false,
+   "price": "$7.99",
+   "genres": [
+    "Indie",
+    "Sports",
+    "Early Access"
+   ],
+   "url": "https://store.steampowered.com/app/5610820/"
+  },
+  {
+   "id": "4139890",
+   "name": "TROLLHEIM: GNOMES",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/1a3cb05936972ba2b742397dc9c3b4fa07eee51d/header.jpg?t=1797852169",
+   "text": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the Väsen, mythical beings both friendly and dangerous. Play solo or up to 8 players",
+   "date": "Dec 7, 2026",
+   "free": false,
+   "price": "$24.99",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ],
+   "url": "https://store.steampowered.com/app/4139890/"
+  },
+  {
+   "id": "3788110",
+   "name": "DungeonBox",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1797882307",
+   "text": "A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!",
+   "date": "Dec 4, 2026",
+   "free": false,
+   "price": "$24.99",
+   "genres": [
+    "Casual",
+    "Indie",
+    "RPG"
+   ],
+   "url": "https://store.steampowered.com/app/3788110/"
+  }
+ ],
+ "funny": [
+  {
+   "name": "The Broken Script",
+   "text": "Here I am",
+   "image": "https://cdn.modrinth.com/data/TocuaDpt/images/8ca5173785136489ecd85e7b277118ed5aef026f_350.webp",
+   "icon": "https://cdn.modrinth.com/data/TocuaDpt/a68fb1132980715b718eaa454b7d524ffcdf38f8_96.webp",
+   "author": "RedstoneWizard08",
+   "downloads": 3537857,
+   "created": "2025-03-11",
+   "version": "1.21.1",
+   "loaders": [
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/the-broken-script"
+  },
+  {
+   "name": "From The Fog",
+   "text": "Enter a world of fear and mystery with From The Fog, a Minecraft mod that brings the legendary Herobrine to life in a spooky and immersive way true to the legend.",
+   "image": "https://cdn.modrinth.com/data/p1WH6sHr/images/18dcbb957d7063e4ee8a437f1e51609ba9aa3661_350.webp",
+   "icon": "https://cdn.modrinth.com/data/p1WH6sHr/bb4b839b9cd0f1dc51ee5ac08081fb76df42ebe1_96.webp",
+   "author": "Bret06",
+   "downloads": 6316978,
+   "created": "2023-02-12",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/from-the-fog"
+  },
+  {
+   "name": "Minecraft Backrooms Found Footage",
+   "text": "A mod that aims to turn Minecraft into a Found Footage Game.",
+   "image": "https://cdn.modrinth.com/data/H6pjI7Ol/images/118d370a1d99c8d5a36f2bbccb8c9291cab22240_350.webp",
+   "icon": "https://cdn.modrinth.com/data/H6pjI7Ol/831ad01659612e42dc2adfe6bcf00b3a4a5515f4_96.webp",
+   "author": "SpacePotato",
+   "downloads": 2665363,
+   "created": "2025-03-14",
+   "version": "1.20.1",
+   "loaders": [
+    "fabric"
+   ],
+   "url": "https://modrinth.com/mod/minecraft-found-footage"
+  },
+  {
+   "name": "wonderland.jar",
+   "text": "They trapped us in this hell, and called it their wonderland.",
+   "image": "https://cdn.modrinth.com/data/IXZPFrP2/images/c0d3e4c3a2be0ab50bd7b1ea52ff39c40a78f328_350.webp",
+   "icon": "https://cdn.modrinth.com/data/IXZPFrP2/1aeb72d5a867b58306045f0f0eba09f5f2922761_96.webp",
+   "author": "brguii",
+   "downloads": 1352203,
+   "created": "2025-12-29",
+   "version": "1.20.1",
+   "loaders": [
+    "forge"
+   ],
+   "url": "https://modrinth.com/mod/wonderland-jar"
+  },
+  {
+   "name": "Cracker's Wither Storm Mod",
+   "text": "Adds a mutant, ginourmous, evolved variant of the Wither programmed to hunt you down while destroying everything it can.",
+   "image": "https://cdn.modrinth.com/data/kWjNGDUH/images/18955fc8973fce70aa4063aba11424dae48de0a4_350.webp",
+   "icon": "https://cdn.modrinth.com/data/kWjNGDUH/191824abe129da4c7b97d6a43af9d22228596cb1_96.webp",
+   "author": "nonamecrackers2",
+   "downloads": 2033828,
+   "created": "2023-02-23",
+   "version": "1.20.1",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/crackers-wither-storm-mod"
+  },
+  {
+   "name": "Hopo Better Ruined Portals",
+   "text": "Improve how the portals look in your world",
+   "image": "https://cdn.modrinth.com/data/hIpLSyga/images/6011d33d762bdfe5ecd41e4b4ea69cf77eba80f4_350.webp",
+   "icon": "https://cdn.modrinth.com/data/hIpLSyga/c18b32bbd7b01814740838e39b00abfa0227dadd_96.webp",
+   "author": "Hoponopono",
+   "downloads": 2030891,
+   "created": "2023-04-03",
+   "version": "26.4",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/hopo-better-ruined-portals"
+  },
+  {
+   "name": "The Man From The Fog",
+   "text": "A horror mod that adds a creature stalking you",
+   "image": "https://cdn.modrinth.com/data/hIZHlLOF/images/5d50bef9abef94f5e46c10b21e8d0170e5cdc961_350.webp",
+   "icon": "https://cdn.modrinth.com/data/hIZHlLOF/794dadc14713834f951409d25c926dfbda07f9d4.png",
+   "author": "Ma_Do",
+   "downloads": 5294792,
+   "created": "2023-12-07",
+   "version": "1.20.1",
+   "loaders": [
+    "forge"
+   ],
+   "url": "https://modrinth.com/mod/the-man-from-the-fog"
+  },
+  {
+   "name": "The Obsessed - Advanced Psychological Horror, Arachnid Stalker",
+   "text": "It stalks you with deranged fascination, each encounter driving its nightmarish obsession further…",
+   "image": "https://cdn.modrinth.com/data/e2UrUTKG/images/61ea7cf814148e1347a4ceb0e9d124cdfc9c55b1_350.webp",
+   "icon": "https://cdn.modrinth.com/data/e2UrUTKG/75ae75b799cff98398f96674c6fa8cb81b5ccd7b.gif",
+   "author": "vllax",
+   "downloads": 1382218,
+   "created": "2025-10-29",
+   "version": "26.3",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/obsessed"
+  },
+  {
+   "name": "Orbital Railgun",
+   "text": "Destroy your enemies with an orbital strike!",
+   "image": "https://cdn.modrinth.com/data/biNmuvyg/images/1fac4d6165b3745e2c19e62f57266eb715220df5_350.webp",
+   "icon": "https://cdn.modrinth.com/data/biNmuvyg/077fd8c86723a21761078198a435b99d5ae70243.png",
+   "author": "Mishkis",
+   "downloads": 410628,
+   "created": "2025-09-09",
+   "version": "1.20.1",
+   "loaders": [
+    "fabric"
+   ],
+   "url": "https://modrinth.com/mod/orbital-railgun"
+  }
+ ],
+ "fresh": [
+  {
+   "name": "Incendium: Reignited",
+   "text": "A fantasy Nether overhaul, with challenging structures to conquer, unique weapons to obtain, and tricky mobs to defeat. Now Rewritten!",
+   "image": "https://cdn.modrinth.com/data/q9hZRo4d/images/386a414d4d7ad68323dcc3c48bd184d2f7a3f574_350.webp",
+   "icon": "https://cdn.modrinth.com/data/q9hZRo4d/88a614416f423d1c55f06b214dbd7eb2e170c4d6_96.webp",
+   "author": "Starmute",
+   "downloads": 5987,
+   "created": "2026-12-25",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/incendium"
+  },
+  {
+   "name": "Parasitic Rex",
+   "text": "The Parasitic Rex isn't just a Tyrannosaurus it's a T. rex that has been completely overtaken by a parasitic organism. Instead of behaving like an ordinary predator, it feels more like a living infection wearing a dinosaur's body.",
+   "image": "https://cdn.modrinth.com/data/QNaDOdLx/images/f980a8a95247bc3e395670cf954c8ecb843d256e_350.webp",
+   "icon": "https://cdn.modrinth.com/data/QNaDOdLx/5a51b033bdb1bcc983b4ff42354ec0504733e1be_96.webp",
+   "author": "Swayle",
+   "downloads": 3553,
+   "created": "2026-12-21",
+   "version": "1.20.1",
+   "loaders": [
+    "forge"
+   ],
+   "url": "https://modrinth.com/mod/parasitic-rex"
+  },
+  {
+   "name": "Eating Animation (Updated)",
+   "text": "an updated fork of the eating animation mod",
+   "image": "https://cdn.modrinth.com/data/wFzwA1E2/images/fb39b3dc4430a1b1c0fa3e406a2c057710a544a1_350.webp",
+   "icon": "https://cdn.modrinth.com/data/wFzwA1E2/37f65f84f71bec1ead4eae7393d77632fa6695dc.gif",
+   "author": "Jom3a",
+   "downloads": 10595,
+   "created": "2026-12-18",
+   "version": "26.4",
+   "loaders": [
+    "fabric"
+   ],
+   "url": "https://modrinth.com/mod/eating-animation-updated"
+  },
+  {
+   "name": "Create: Horns n' Whistles",
+   "text": "Honks from bike bells to ship foghorn for Create trains and Aeronautics vehicles",
+   "image": "https://cdn.modrinth.com/data/awsrsQfj/images/f5e67bee5de1272ed6c29c6e92c19971b9a1bed0_350.webp",
+   "icon": "https://cdn.modrinth.com/data/awsrsQfj/4176beecef5490353de482f8d35420f32362ef0c_96.webp",
+   "author": "radaeli",
+   "downloads": 4594,
+   "created": "2026-12-18",
+   "version": "1.21.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/create-horns-n-whistles"
+  },
+  {
+   "name": "Super Simple Racing Rings",
+   "text": "Bring racing to minecraft! Make tracks out of rings, define time limit, reward loot and more!",
+   "image": "https://cdn.modrinth.com/data/GJ5ILbX4/images/27b81efd5dd15763b752e21dd4e12058132149e1_350.webp",
+   "icon": "https://cdn.modrinth.com/data/GJ5ILbX4/a78bfac8735f53e8ac5833cf31043f471f38ffad.png",
+   "author": "alicethekitsune",
+   "downloads": 3062,
+   "created": "2026-12-18",
+   "version": "1.21.1",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/super-simple-racing-rings"
+  },
+  {
+   "name": "Clones From the Past",
+   "text": "Minecraft, but every minute, your past actions play out again!",
+   "image": "https://cdn.modrinth.com/data/J0RfrSNu/images/a7a4a578ecf81c581a0cd1f19ee3f58241a0a19d_350.webp",
+   "icon": "https://cdn.modrinth.com/data/J0RfrSNu/1f97696f16d613cff5eb923541f67aa75d359c3f_96.webp",
+   "author": "Paulem79",
+   "downloads": 6764,
+   "created": "2026-12-17",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/clones-from-the-past"
+  },
+  {
+   "name": "Parkour Reborn",
+   "text": "Parkour Reborn But In Minecraft.",
+   "image": "https://cdn.modrinth.com/data/elAq6SBA/images/98a1cc8519ea4ec976cc74ba0e2b0f0492255906_350.webp",
+   "icon": "https://cdn.modrinth.com/data/elAq6SBA/2dfd54ddc0d7ef7a7dbaa1eafb20e713d84a344a_96.webp",
+   "author": "ElkkuT",
+   "downloads": 3357,
+   "created": "2026-12-12",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric"
+   ],
+   "url": "https://modrinth.com/mod/parkour-reborn"
+  },
+  {
+   "name": "Decocraft Complete Collection",
+   "text": "This project is an add-on pack for Decocraft that adds ALL existing decorations.",
+   "image": "https://cdn.modrinth.com/data/RfbvJUGd/images/6dd49b824aa923a44604ba60723f7b417560b723_350.webp",
+   "icon": "https://cdn.modrinth.com/data/RfbvJUGd/3ce345e7caad096e92a1291ff3487392a122d6bf_96.webp",
+   "author": "RazzleberryFox",
+   "downloads": 4620,
+   "created": "2026-12-11",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/decocraft-complete-collection"
+  },
+  {
+   "name": "Villages Unbound",
+   "text": "Adds various villages to more biomes",
+   "image": "https://cdn.modrinth.com/data/f4fhmnfk/images/fd527ae611b321497ad8d555d23dea861cbb46a0_350.webp",
+   "icon": "https://cdn.modrinth.com/data/f4fhmnfk/46d0b08afe192091674e074874e7f02c2257beb8_96.webp",
+   "author": "HardWater",
+   "downloads": 4619,
+   "created": "2026-12-08",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/villages-unbound"
+  },
+  {
+   "name": "Skybox Overhaul",
+   "text": "Colourful, realistic skies that stay vanilla: richer day and night gradients, wide layered sunrises and sunsets, twinkling coloured stars and rare comets.",
+   "image": "https://cdn.modrinth.com/data/obLAAbLy/images/73e4c54090b0aa6da1c856da43e9ec3d4d85c94d_350.webp",
+   "icon": "https://cdn.modrinth.com/data/obLAAbLy/4ca0311e95fc6d3f1a1e0f75b22498cd61e78f8c_96.webp",
+   "author": "Talek",
+   "downloads": 3331,
+   "created": "2026-12-01",
+   "version": "26.3",
+   "loaders": [
+    "fabric"
+   ],
+   "url": "https://modrinth.com/mod/skybox-overhaul"
+  },
+  {
+   "name": "Ghost Villager",
+   "text": "At night, a ghost villager may appear with exclusive trades...",
+   "image": "https://cdn.modrinth.com/data/uIo0TEcf/images/076484f5c613c7f3bb061fc9ae8a79555fd14bbb_350.webp",
+   "icon": "https://cdn.modrinth.com/data/uIo0TEcf/039106960d8046bfa3d6af2abaef3dd0e1a7583f_96.webp",
+   "author": "XiaoCraft",
+   "downloads": 6200,
+   "created": "2026-11-28",
+   "version": "1.21.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/ghost-villager"
+  },
+  {
+   "name": "lanserver.jar",
+   "text": "You are currently connected to a Lan Server.",
+   "image": "https://cdn.modrinth.com/data/HhCi1xnz/images/7587979faca1ec5ab9b1b547c161bdee216533eb_350.webp",
+   "icon": "https://cdn.modrinth.com/data/HhCi1xnz/db5f203758e51239578f68cac159e1aeef8f91bf.png",
+   "author": "lockexiled",
+   "downloads": 4926,
+   "created": "2026-11-28",
+   "version": "1.21.1",
+   "loaders": [
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/lanserver.jar"
+  }
+ ],
+ "adventure": [
+  {
+   "name": "3D Skin Layers",
+   "text": "Render the player skin layer in 3d!",
+   "image": "https://cdn.modrinth.com/data/zV5r3pPn/images/5fedc9267a2e550c4e8f2e6a53b31b4286e728cb_350.webp",
+   "icon": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+   "author": "tr7zw",
+   "downloads": 90614362,
+   "created": "2022-05-04",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/3dskinlayers"
+  },
+  {
+   "name": "Cobblemon",
+   "text": "A Pokémon mod for Fabric and NeoForge",
+   "image": "https://cdn.modrinth.com/data/MdwFAVRL/images/43765359395bb8216a238d18c02a045106d7bad4_350.webp",
+   "icon": "https://cdn.modrinth.com/data/MdwFAVRL/abfca1654a2d09bab85cbffcc9869938c951ee0e_96.webp",
+   "author": "CobbledStudios",
+   "downloads": 38314883,
+   "created": "2022-11-06",
+   "version": "1.21.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/cobblemon"
+  },
+  {
+   "name": "Not Enough Animations",
+   "text": "Bringing first-person animations to the third-person",
+   "image": "https://cdn.modrinth.com/data/MPCX6s5C/images/3b9ca72d7e6099ef67496a4b210d887d85254d80.gif",
+   "icon": "https://cdn.modrinth.com/data/MPCX6s5C/b97fd5f7a893165052408b747286d6eb38d57abb_96.webp",
+   "author": "tr7zw",
+   "downloads": 100531318,
+   "created": "2022-05-25",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/not-enough-animations"
+  },
+  {
+   "name": "Dungeons and Taverns",
+   "text": "A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world.",
+   "image": "https://cdn.modrinth.com/data/tpehi7ww/images/93dc2790ee15a172f5e7a9100790dedde9ea6b35_350.webp",
+   "icon": "https://cdn.modrinth.com/data/tpehi7ww/429ba22d212868940cdd82465df949ac51c9791e_96.webp",
+   "author": "NovaWostra",
+   "downloads": 23048326,
+   "created": "2023-01-19",
+   "version": "26.4",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/dungeons-and-taverns"
+  },
+  {
+   "name": "Tectonic",
+   "text": "Terrain shaping brought to new heights, grander and more varied than ever before!",
+   "image": "https://cdn.modrinth.com/data/lWDHr9jE/images/f58d0d6af34191ac2fc45e13d080f64696ea11ba_350.webp",
+   "icon": "https://cdn.modrinth.com/data/lWDHr9jE/12eab70bbd3edf9854820a5b796e021aba293f3c_96.webp",
+   "author": "Apollo",
+   "downloads": 18839617,
+   "created": "2022-10-08",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/tectonic"
+  },
+  {
+   "name": "Traveler's Backpack",
+   "text": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+   "image": "https://cdn.modrinth.com/data/rlloIFEV/images/c291bd542dbe6a6f50da3b1addf6182122249099_350.webp",
+   "icon": "https://cdn.modrinth.com/data/rlloIFEV/271b2133a315ee3d864ea5a429472f0e71591fe3_96.webp",
+   "author": "Tiviacz1337",
+   "downloads": 23103350,
+   "created": "2021-10-16",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/travelersbackpack"
+  },
+  {
+   "name": "Waystones",
+   "text": "Teleport from waystone to waystone or craft magical scrolls to warp.",
+   "image": "https://cdn.modrinth.com/data/LOpKHB2A/images/6f91f54ef37b6b19c06685231d81f03d28601e6d_350.webp",
+   "icon": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+   "author": "BlayTheNinth",
+   "downloads": 30237784,
+   "created": "2022-06-15",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/waystones"
+  },
+  {
+   "name": "Biomes O' Plenty",
+   "text": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+   "image": "https://cdn.modrinth.com/data/HXF82T3G/images/0e0646c3b6c103b40e9028b132970f42751a5c57_350.webp",
+   "icon": "https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png",
+   "author": "Forstride",
+   "downloads": 40538747,
+   "created": "2023-11-19",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/biomes-o-plenty"
+  },
+  {
+   "name": "Towns and Towers",
+   "text": "Spice up your world with new villages, pillager outposts, and even new ships!",
+   "image": "https://cdn.modrinth.com/data/DjLobEOy/images/455256e4b0e4dfc12f77e1d9321ce384ae033d4c_350.webp",
+   "icon": "https://cdn.modrinth.com/data/DjLobEOy/f7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp",
+   "author": "Biban_Auriu",
+   "downloads": 19818011,
+   "created": "2022-05-22",
+   "version": "26.4",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/towns-and-towers"
+  },
+  {
+   "name": "Naturalist",
+   "text": "Adds 59 animals (and over 100 variants) to your world with immersive behaviors and drops",
+   "image": "https://cdn.modrinth.com/data/F8BQNPWX/images/c0c6829652377fe73a3104d0cad60dae9b70b62f_350.webp",
+   "icon": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp",
+   "author": "crispytwig",
+   "downloads": 12323142,
+   "created": "2023-02-18",
+   "version": "26.3",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/naturalist"
+  },
+  {
+   "name": "Geophilic",
+   "text": "A subtle-ish overhaul of vanilla Overworld biomes! Reworked!",
+   "image": "https://cdn.modrinth.com/data/hl5OLM95/images/db71b9690f91fa307c92ca986cdee17c3015d6b3_350.webp",
+   "icon": "https://cdn.modrinth.com/data/hl5OLM95/6846fa80f84d2baa0dd07f8ee65b6f10bf223a84_96.webp",
+   "author": "bebebea_loste",
+   "downloads": 11918207,
+   "created": "2022-12-03",
+   "version": "26.4.1",
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "url": "https://modrinth.com/mod/geophilic"
+  },
+  {
+   "name": "[TaCZ] Timeless and Classics Zero",
+   "text": "The most Immersive and Customizable modern FPS experience in Minecraft - A complete Remaster of the TaC gun mod by the original team.",
+   "image": "https://cdn.modrinth.com/data/SzzJttH8/images/8bc446ff5ef3e8df299aae384b0f45eb2f13138f_350.webp",
+   "icon": "https://cdn.modrinth.com/data/SzzJttH8/fd27766d2bb8390d284696b1dbd358f87e081439_96.webp",
+   "author": "craneblock6666",
+   "downloads": 34288288,
+   "created": "2024-05-31",
+   "version": "1.21.1",
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "url": "https://modrinth.com/mod/timeless-and-classics-zero"
+  }
+ ]
+}

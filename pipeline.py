@@ -517,8 +517,38 @@ def build(items, rv, models, reports, gstore, astore):
     by_cat = {c: [i for i in own if i["cat"] == c] for c in C.CATEGORIES}
 
     latest_report = next(iter(reports.values()), None)
-    page("", "index.html", "1.0", items=own[:30], code_games=code_games[:8], by_cat=by_cat, rv=rv, models=models,
+    # homepage cover: fresh stories with a picture, sections take turns so one topic does not fill it
+    pics = {c: [i for i in by_cat[c] if i.get("image")] for c in C.CATEGORIES}
+    cover = [L[n] for n in range(3) for L in pics.values() if len(L) > n]
+    cover = sorted(cover[:3], key=lambda i: i["published"], reverse=True) + cover[3:]
+    rest = [i for i in own if i.get("image") and i not in cover[:5]]
+    find = [[x["clean"], f"/roblox/games/{x['slug']}/", "Roblox game"] for x in sorted(games, key=lambda x: -(x["players"] or 0))]
+    find += [[x["clean"] + " codes", f"/roblox/codes/{x['slug']}/", "Codes"] for x in code_games]
+    find += [[s["title"], f"/anime/shows/{s['slug']}/", "Anime"] for s in (av["shows"] if av else [])]
+    find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
+    SITE.mkdir(parents=True, exist_ok=True)
+    (SITE / "find.json").write_text(json.dumps([[n, BASE + u, k] for n, u, k in find], ensure_ascii=False), "utf-8")
+    page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=load("extras.json", {}), items=own[:30], code_games=code_games[:8], by_cat=by_cat, rv=rv, models=models,
          report=latest_report)
+    # drafts of the homepage to choose from
+    ex = load("extras.json", {})
+    cal = {}
+    today = NOW.astimezone(ET).date()
+    for x in ex.get("out", []) + ex.get("soon", []):
+        try:
+            d = datetime.strptime(x["date"], "%b %d, %Y").date()
+        except ValueError:
+            continue
+        cal.setdefault(d, []).append({"kind": "steam", "name": x["name"], "image": x["image"], "url": x["url"], "note": "Steam" + (", free" if x["free"] else ""), "out": True})
+    for a_ in (av or {}).get("popular_next", [])[:14]:
+        d = datetime.fromtimestamp(a_["at"], tz=ET).date()
+        cal.setdefault(d, []).append({"kind": "anime", "name": a_["title"], "image": a_["cover"], "url": f"/anime/shows/{a_['slug']}/" if a_.get("has_page") else "/anime/schedule/",
+                                      "note": f"Episode {a_['ep']}", "out": False})
+    cal = [(d, L[:4]) for d, L in sorted(cal.items()) if today <= d][:8]
+    for v in ("v2", "v3", "v4"):
+        page(v, v + ".html", "0.1", index=False, cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, draft=True,
+             ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), items=own[:30], code_games=code_games[:8],
+             by_cat=by_cat, rv=rv, models=models, report=latest_report)
     for c, spec in C.CATEGORIES.items():
         page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:40])
     if rv:
@@ -681,7 +711,7 @@ def verify(n_pages, games, mods, av=None):
     if n_pages < 20:
         problems.append(f"only {n_pages} pages")
     home = (SITE / "index.html").read_text("utf-8") if (SITE / "index.html").exists() else ""
-    if "</html>" not in home or 'class="card' not in home:
+    if "</html>" not in home or 'class="tile' not in home:
         problems.append("home page incomplete")
     if C.ADSENSE_CLIENT and C.ADSENSE_CLIENT not in home:
         problems.append("AdSense tag missing")

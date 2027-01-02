@@ -10,6 +10,8 @@ CHANNELS = {
                text="Funny and scary animated Roblox stories, made by us.", want=r"roblox", skip=r"sprunki|poppy|livetopia"),
     "kids": dict(handle="WaddleAndBop", name="Waddle and Bop", title="Songs for little brothers and sisters",
                  text="Dance and learning songs with Bop the penguin, made by us.", want=r"", skip=r"^$"),
+    "raccoon": dict(handle="DontBetheRaccoon", name="Don't Be the Raccoon", title="How to survive, with a raccoon",
+                    text="What to do in an emergency, and what Rocky the raccoon does instead. Made by us.", want=r"", skip=r"^$"),
     "mika": dict(handle="MikaWire", name="Mika Wire", title="Videos from Mika Wire",
                  text="Mika is our AI host: anime news, songs and life with a grumpy cat.", want=r"", skip=r"this saturday",
                  topic=r"anime|manga|jjk|jujutsu|clover|one piece|dragon ball|demon slayer|chainsaw|episode|finale|naruto|crunchyroll"),
@@ -68,6 +70,13 @@ def fetch(store, session, log):
         if ok and got:
             store[key] = list({r["id"]: r for r in got}.values())[:12]
     log("videos: " + ", ".join(f"{k} {len(v)}" for k, v in store.items()))
+
+
+def mix(store, keys, n=10):
+    """Newest videos of several channels, the channels take turns; long videos go before Shorts."""
+    L = [sorted(store.get(k) or [], key=lambda r: r["short"]) for k in keys]
+    out = [dict(L[i][j], channel=CHANNELS[keys[i]]["name"]) for j in range(n) for i in range(len(keys)) if j < len(L[i])]
+    return out[:n]
 
 
 def blocks(store, keys, seed="", n=3):

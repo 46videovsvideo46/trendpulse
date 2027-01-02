@@ -8,7 +8,7 @@
 <link rel="canonical" href="{{ canonical }}">
 <meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.SITE_NAME }}" href="/feed.xml">
-<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/style.css?v={{ now.timestamp()|int }}">
 <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="{{ site.SITE_NAME }}">
 <meta property="og:title" content="{{ self.title() }}">
@@ -23,28 +23,36 @@
 {% if site.ADSENSE_CLIENT %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ADSENSE_CLIENT }}" crossorigin="anonymous"></script>{% endif %}
 {% block head %}{% endblock %}
 </head>
-<body>
+<body class="{% block look %}v1{% endblock %}">
+<div class="pick"><span>Вариант</span><a href="/"{% if path == "" %} class="on"{% endif %}>1</a><a href="/v2/"{% if path == "v2" %} class="on"{% endif %}>2</a><a href="/v3/"{% if path == "v3" %} class="on"{% endif %}>3</a><a href="/v4/"{% if path == "v4" %} class="on"{% endif %}>2+3</a></div>
+{% block header %}
 <header class="top">
   <div class="wrap bar">
     <a class="logo" href="/"><span class="dot"></span>{{ site.SITE_NAME }}</a>
     <nav>
-      <a href="/roblox/"{% if path == 'roblox' %} class="on"{% endif %}>Roblox</a>
-      <a href="/roblox/trending/"{% if path == 'roblox/trending' or path.startswith('roblox/games') %} class="on"{% endif %}>Top Games</a>
-      <a href="/roblox/new-games/"{% if path == 'roblox/new-games' %} class="on"{% endif %}>New Games</a>
-      <a href="/roblox/codes/"{% if path.startswith('roblox/codes') %} class="on"{% endif %}>Codes</a>
-      <a href="/roblox/robux-calculator/"{% if path == 'roblox/robux-calculator' %} class="on"{% endif %}>Robux Calculator</a>
-      <a href="/anime/schedule/"{% if path == 'anime/schedule' %} class="on"{% endif %}>Anime Schedule</a>
-      {% for h in av.seasons if av and h.current %}<a href="/anime/{{ h.slug }}/"{% if path == 'anime/' ~ h.slug %} class="on"{% endif %}>{{ h.name }} Anime</a>{% endfor %}
-      <a href="/anime/"{% if path == 'anime' or path.startswith('anime/shows') or path == 'anime/trending' %} class="on"{% endif %}>Anime</a>
-      <a href="/ai/"{% if path == 'ai' %} class="on"{% endif %}>AI</a>
-      <a href="/ai/trending-models/"{% if 'models' in path %} class="on"{% endif %}>AI Models</a>
-      <a href="/reports/"{% if path.startswith('reports') %} class="on"{% endif %}>Daily Reports</a>
+      <a href="/roblox/"{% if path.startswith('roblox') %} class="on"{% endif %}>Roblox</a>
+      <a href="/#minecraft">Minecraft</a>
+      <a href="/#steam">Steam</a>
+      <a href="/anime/"{% if path.startswith('anime') %} class="on"{% endif %}>Anime</a>
+      <a href="/ai/"{% if path.startswith('ai') %} class="on"{% endif %}>AI</a>
     </nav>
+    <div class="find"><input id="find" type="search" placeholder="Search games, codes, anime" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div>
   </div>
 </header>
+<div class="hot"><div class="wrap">
+  <b>Popular</b>
+  <a href="/roblox/codes/">Roblox codes</a>
+  <a href="/roblox/robux-calculator/">Robux calculator</a>
+  <a href="/roblox/trending/">Most played</a>
+  <a href="/roblox/new-games/">New Roblox games</a>
+  <a href="/anime/schedule/">Anime schedule</a>
+  {% for h in av.seasons if av and h.current %}<a href="/anime/{{ h.slug }}/">{{ h.name }} anime</a>{% endfor %}
+  <a href="/ai/trending-models/">AI models</a>
+</div></div>
+{% endblock %}
 <main class="wrap">
 {% block body %}{% endblock %}
-{% if vblocks %}{% include "_videos.html" %}{% endif %}
+{% if vblocks and path != "v4" %}{% include "_videos.html" %}{% endif %}
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -55,5 +63,6 @@
 </footer>
 <script src="/static/chart.js" defer></script>
 <script src="/static/time.js" defer></script>
+<script src="/static/find.js" defer data-src="/find.json"></script>
 </body>
 </html>
