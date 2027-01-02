@@ -1,5 +1,17 @@
 [
  {
+  "id": "f7d2c85db8a3",
+  "cat": "anime",
+  "title": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
+  "link": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+  "source": "Anime News Network",
+  "published": "2027-01-02T10:15:00+00:00",
+  "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gP7/cms/news.10/245353/banner-the-white-witch-runs-beneath.png.jpg",
+  "excerpt": "1st chapter launched in English, Japanese on December 25",
+  "slug": "2027-01-02-finnish-creator-enewald-s-the-white-witch-runs-beneath-a-starless-sky",
+  "summary": null
+ },
+ {
   "id": "7b0182bc125b",
   "cat": "ai",
   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
@@ -443,8 +455,26 @@
   "image": "https://blizzardwatch.com/wp-content/uploads/2027/01/bw-wow-jan27-trading-post-header.jpg",
   "excerpt": "January isn’t quite the dawn of a new age but in World of Warcraft, it does usher in some new items at the Trading Post, and this month it’s a fossilized dinosaur delight. You can pick up a couple of dinosaur mounts as well as",
   "slug": "2027-01-01-wow-s-january-trading-post-brings-a-primal-start-to-the-new-year",
-  "summary": null,
-  "score": 6
+  "summary": "World of Warcraft has launched its January Trading Post rotation, bringing a prehistoric theme to the game with new dinosaur mounts, pets, and primitive weapons. Players can browse the latest offerings at vendors in major faction hubs, though some may choose to save their currency for next month's anniversary.",
+  "score": 6,
+  "headline": "World of Warcraft January Trading Post features dinosaur theme",
+  "body": [
+   "The first month of the year brings a fossilized dinosaur theme to World of Warcraft's Trading Post. Players visiting vendors in Stormwind, Orgrimmar, Dornogal, or Silvermoon can inspect the new prehistoric items alongside returning favorites from last January, while also collecting free Trader's Tender from the local chest.",
+   "This month features four different dinosaur mounts, with three available for direct purchase: the Rumbling Jungle Stegodon costs 525 Trader's Tender, the Reanimated Skeletal Raptor is priced at 500 Trader's Tender, and the returning Savage Crimson Battle Turtle is also available for 500 Trader's Tender. A fourth mount, the Thundering Primal Stegodon, can be unlocked by completing Traveler's Log objectives. Additionally, players can adopt an affordable pet named Grump for 350 Trader's Tender and purchase a collection of savage, primitive weaponry.",
+   "While the weapon designs stand out as a highlight of the January lineup, the overall selection is considered less impressive than previous months. Players are advised to look closely at the offerings before spending, as armor and ensemble re-treads may not be worth the cost. With the Trading Post anniversary arriving next month, hoarding currency might be the wisest strategy."
+  ],
+  "points": [
+   "January's Trading Post introduces dinosaur mounts, a pet, and primitive weapons.",
+   "Three mounts are available to purchase, while a fourth is earned via the Traveler's Log.",
+   "Players may want to save their Trader's Tender ahead of next month's anniversary."
+  ],
+  "why": "Knowing what items arrive in the monthly rotation helps you budget your Trader's Tender currency efficiently. Deciding whether to spend now or save for upcoming anniversary items impacts how you approach January's in-game activities.",
+  "tags": [
+   "World of Warcraft",
+   "MMORPG",
+   "Blizzard"
+  ],
+  "written": "2027-01-02T10:20:02.088172+00:00"
  },
  {
   "id": "6aaf733ab18e",
@@ -8111,18 +8141,6 @@
   "image": "https://static.animecorner.me/2026/12/1798296511-7d31f7d7f91911ed3a1131baac5fc5de.jpeg",
   "excerpt": "Black Clover Season 3 will be its Final Season. See Asta's teaser visual and a first look at Lucius Zogratis, voiced by Toshiyuki Morikawa.",
   "slug": "2026-12-26-black-clover-final-season-announced-with-teaser-visual-lucius-zogratis",
-  "summary": null
- },
- {
-  "id": "0714052e70ac",
-  "cat": "anime",
-  "title": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More",
-  "link": "https://crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more",
-  "source": "Crunchyroll News",
-  "published": "2026-12-26T14:46:00+00:00",
-  "image": "https://a.storyblok.com/f/178900/1920x1080/c88f80074c/chou-kaguya-meshi-anime.png",
-  "excerpt": "Tsukuyomi Kansha-sai: Mecha-Ume Pancake Party , today's virtual Cosmic Princess Kaguya! fan event, brought with it both performances from fan-favorite characters and multiple announcements for the coming year. At the top of the list of five big reveals is an anime adaptation of manga spinoff…",
-  "slug": "2026-12-26-cosmic-princess-kaguya-anime-film-announces-spinoff-anime-adaptation-l",
   "summary": null
  },
  {
