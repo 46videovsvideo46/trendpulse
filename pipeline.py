@@ -485,6 +485,10 @@ def rebase(text):
     return re.sub(r'((?:href|src)=")/(?!/)', rf"\1{BASE}/", text) if BASE else text
 
 
+# every other section gets a block with our own videos, a new section too
+NO_VIDEOS = ("", "about", "contact", "privacy", "status", "404.html")
+
+
 def build(items, rv, models, reports, gstore, astore):
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -509,7 +513,7 @@ def build(items, rv, models, reports, gstore, astore):
         # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
         topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
         vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "minecraft": ("vs",), "games": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
-                                    "anime": ("mika",)}.get(topic, ()), path)
+                                    "anime": ("mika",), "gta-6": ("vs", "raccoon"), "reports": ("vs", "mika")}.get(topic, () if topic in NO_VIDEOS else ("vs", "raccoon")), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
                                                       vblocks=vb, **ctx)), "utf-8")
@@ -786,6 +790,8 @@ def verify(n_pages, games, mods, av=None):
         for x in av["shows"][:3]:
             if not (SITE / "anime/shows" / x["slug"] / "index.html").exists():
                 problems.append(f"anime page missing: {x['slug']}")
+    bare = [u for u in SITE.glob("*/**/index.html") if u.relative_to(SITE).parts[0] not in NO_VIDEOS and "i.ytimg.com" not in u.read_text("utf-8")]
+    log(f"pages without our videos: {len(bare)} {[str(u.parent.relative_to(SITE)) for u in bare[:5]]}")
     for p in SITE.rglob("*.html"):
         if "{{" in p.read_text("utf-8")[:200000]:
             problems.append(f"unrendered template in {p.relative_to(SITE)}")
