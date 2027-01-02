@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Most Watched Esports Games of 2026 and Live Player Counts{% endblock %}
+{% block desc %}The five esports games with the most viewers in 2026, and how many people play Counter-Strike 2, Dota 2, PUBG and other tournament games on Steam right now.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <h1>Most watched esports games</h1>
+  <p class="answer"><strong>Mobile Legends: Bang Bang had the biggest esports audience of 2026</strong>, with 5,680,304 people watching at the same moment. League of Legends came second.</p>
+  <h2 class="sec">Top 5 by viewers in 2026</h2>
+  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Most viewers at once</th></tr></thead><tbody>{% for n, v in [('Mobile Legends: Bang Bang', 5680304), ('League of Legends', 4021557), ('Counter-Strike 2', 2753128), ('Dota 2', 1796267), ('PUBG Mobile', 1791774)] %}<tr><td>{{ loop.index }}</td><td>{% if n == 'PUBG Mobile' %}<a href="/pubg-mobile/codes/">{{ n }}</a>{% else %}{{ n }}{% endif %}</td><td class="r">{{ "{:,}".format(v) }}</td></tr>{% endfor %}</tbody></table>
+  <p class="muted">Numbers by Esports Charts, as published by <a href="https://esports.gg/guides/esports/esports-viewership-2026/" target="_blank" rel="noopener">esports.gg</a> in December 2026. Viewers on Chinese platforms are hard to count, so the real order can differ.</p>
+  <h2 class="sec">Tournament games on Steam right now</h2>
+  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Playing now</th></tr></thead><tbody>{% for g in online %}<tr><td>{{ loop.index }}</td><td><a href="https://store.steampowered.com/app/{{ g.id }}/" target="_blank" rel="noopener nofollow">{{ g.name }}</a></td><td class="r">{{ "{:,}".format(g.now) }}</td></tr>{% endfor %}</tbody></table>
+  <p class="muted">Read from Steam's own player counter, updated {{ now.strftime('%b %d at %H:%M UTC') }}. Players on consoles and in other launchers are not included. League of Legends, Valorant and Warcraft are not in this table because they are not played through Steam.</p>
+</article>
+{% endblock %}

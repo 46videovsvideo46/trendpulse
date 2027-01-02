@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Brookhaven Codes ({{ now.strftime('%B %Y') }}): Free Outfit IDs, Hair and Music IDs{% endblock %}
+{% block desc %}Brookhaven RP codes that still exist on Roblox: free clothes, hair and hat IDs with pictures, and music IDs by mood. Each list is read from Roblox again twice a day.{% endblock %}
+{% block og %}<meta property="og:type" content="article">{% if gm and gm.icon %}<meta property="og:image" content="{{ gm.icon }}">{% endif %}{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/roblox/codes/">All Roblox codes</a>{% if gm %} · <a href="/roblox/games/{{ gm.slug }}/">Brookhaven player count</a>{% endif %}</p>
+  <div class="ghead">{% if gm and gm.icon %}<img src="{{ gm.icon }}" alt="Brookhaven RP icon" width="96" height="96">{% endif %}<div><h1>Brookhaven codes: outfit and music IDs</h1><p class="muted">Checked {{ now.strftime('%b %d, %Y') }}</p></div></div>
+  <p class="answer"><strong>The developer lists no gift codes for Brookhaven.</strong> What players call "Brookhaven codes" are Roblox ID numbers: you type a number in the game and wear the item or play the song.</p>
+  <h2 class="sec">How to use an outfit ID</h2>
+  <ol><li>Join Brookhaven and open the <strong>Avatar Editor</strong> (the face icon with a pencil).</li><li>Find the field <strong>Roblox Catalog ID#</strong>.</li><li>Paste the number and press Enter.</li></ol>
+  <p class="muted">The steps come from published guides; the buttons can move after an update. All items below are free and made by Roblox, so you can also add them to your avatar for good on the Roblox website.</p>
+  {% for kind, rows in wear.items() %}<h2 class="sec">{{ kind }}</h2>
+  <div class="wear">{% for r in rows %}<div>{% if r.img %}<img src="{{ r.img }}" alt="{{ r.name }}" loading="lazy" width="110" height="110">{% endif %}<b>{{ r.name }}</b><code>{{ r.id }}</code><br><button type="button" class="copyb" data-copy="{{ r.id }}">Copy</button></div>{% endfor %}</div>{% endfor %}
+  {{ ad("wide") }}
+  <h2 class="sec">Brookhaven music IDs</h2>
+  <p>Music plays in your car or your house. Guides say you need the paid music pass of the game first, and some report that music IDs stopped working after an update. If you already have the pass, try one number before you plan a party. We have not tested the songs inside Brookhaven.</p>
+  {% for mood, rows in music.items() %}<h3>{{ mood }}</h3>
+  <table class="tbl"><thead><tr><th>Song</th><th>ID</th><th class="r">Length</th></tr></thead><tbody>{% for r in rows %}<tr><td>{{ r.name }}{% if r.artist %}<br><span class="muted">{{ r.artist }}</span>{% endif %}</td><td><code>{{ r.id }}</code> <button type="button" class="copyb" data-copy="{{ r.id }}">Copy</button></td><td class="r">{{ r.sec // 60 }}:{{ '%02d' % (r.sec % 60) }}</td></tr>{% endfor %}</tbody></table>{% endfor %}
+  <h2 class="sec">Why does an ID not work?</h2>
+  <ul><li><strong>Roblox removed it.</strong> Old lists are full of deleted songs. Our lists are read from Roblox again twice a day, so removed items drop out.</li><li><strong>Wrong field.</strong> A song number does not work in the Avatar Editor, and a shirt number does not work in the music player.</li><li><strong>It is a bundle.</strong> Whole characters have a different kind of number.</li></ul>
+  <h2 class="sec">Is there a code for Headless or Korblox?</h2>
+  <p>There is no free code that gives you Headless or Korblox for your account. They are paid Roblox characters. A site that promises them for your password wants to steal the account.</p>
+</article>
+<script src="/static/codes.js?v={{ now.strftime("%Y%m%d%H") }}" defer></script>
+{% endblock %}

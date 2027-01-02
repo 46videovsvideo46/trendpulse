@@ -502,7 +502,7 @@ def build(items, rv, models, reports, gstore, astore):
         out.parent.mkdir(parents=True, exist_ok=True)
         # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
         topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
-        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
+        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
                                     "anime": ("mika",)}.get(topic, ()), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
@@ -528,6 +528,7 @@ def build(items, rv, models, reports, gstore, astore):
     find += [[x["clean"] + " codes", f"/roblox/codes/{x['slug']}/", "Codes"] for x in code_games]
     find += [[s["title"], f"/anime/shows/{s['slug']}/", "Anime"] for s in (av["shows"] if av else [])]
     find += [[a["short"] + " codes", f"/{k}/codes/", "Codes"] for k, a in load("extras.json", {}).get("apps", {}).items()]
+    find += [["Brookhaven codes: outfit and music IDs", "/roblox/codes/brookhaven/", "Codes"], ["Most watched esports games", "/esports/", "Esports"]]
     find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "find.json").write_text(json.dumps([[n, BASE + u, k] for n, u, k in find], ensure_ascii=False), "utf-8")
@@ -548,6 +549,10 @@ def build(items, rv, models, reports, gstore, astore):
     cal = [(d, L[:4]) for d, L in sorted(cal.items()) if today <= d][:8]
     page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, apps=apps, items=own[:30], code_games=code_games[:8],
          ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), rv=rv, models=models, report=latest_report)
+    if ex.get("wear") and ex.get("music"):
+        page("roblox/codes/brookhaven", "brookhaven.html", "1.0", wear=ex["wear"], music=ex["music"], gm=next((g for g in games if g["uid"] == "1686885941"), None))
+    if ex.get("online"):
+        page("esports", "esports.html", "0.8", online=ex["online"])
     for k, a in apps.items():
         page(f"{k}/codes", "app_codes.html", "1.0", k=k, a=a, other=[(x, y) for x, y in apps.items() if x != k])
     for c, spec in C.CATEGORIES.items():

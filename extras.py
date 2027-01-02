@@ -3,6 +3,7 @@ import json, re, sys, time, html
 from datetime import date, datetime
 from pathlib import Path
 import requests
+import robloxids
 
 UA = {"User-Agent": "game-and-mod-list-reader/1.0"}
 S = "https://store.steampowered.com"
@@ -74,7 +75,19 @@ def mods(index, cats=(), want=12, min_dl=0):
     return out
 
 
-APPS = {"avatar-world": (1635318586, "Avatar World"), "toca-boca-world": (1208138685, "Toca Boca World")}
+APPS = {"avatar-world": (1635318586, "Avatar World"), "toca-boca-world": (1208138685, "Toca Boca World"), "pubg-mobile": (1330123889, "PUBG Mobile")}
+# tournament games that are on Steam: app id -> name
+ESPORTS = {730: "Counter-Strike 2", 570: "Dota 2", 578080: "PUBG: Battlegrounds", 1172470: "Apex Legends", 359550: "Rainbow Six Siege", 252950: "Rocket League"}
+
+
+def online():
+    """Players in the game right now, from Steam's open player counter."""
+    rows = []
+    for i, n in ESPORTS.items():
+        r = get("https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/", appid=i)["response"]
+        if r.get("player_count"):
+            rows.append({"id": i, "name": n, "now": r["player_count"]})
+    return sorted(rows, key=lambda x: -x["now"])
 
 
 def apps(old):
@@ -99,9 +112,10 @@ def refresh(folder, only=None, log=print):
     p = Path(folder) / "extras.json"
     old = json.loads(p.read_text("utf-8")) if p.exists() else {}
     late = time.time() - old.get("steam_ts", 0) > 11 * 3600
-    jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
+    jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "online": online, "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
             "adventure": lambda: mods("follows", ["adventure"])}
     if late or only:
+        jobs.update(wear=robloxids.clothes, music=robloxids.music)
         jobs.update(soon=lambda: steam_list("popularcomingsoon"), out=lambda: steam_list("popularnew", newest=True))
     for key, fn in jobs.items():
         if only and key not in only:

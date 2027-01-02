@@ -29,5 +29,5 @@
   <p><a class="btn" href="https://www.roblox.com/games/{{ gm.place }}" target="_blank" rel="noopener nofollow">▶ Play {{ gm.clean }} on Roblox</a></p>
 </article>
 <section class="box"><h2 class="sec">Codes for other games</h2><p class="jump">{% for x in others %}<a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a> {% endfor %}</p></section>
-<script src="/static/codes.js" defer></script>
+<script src="/static/codes.js?v={{ now.strftime("%Y%m%d%H") }}" defer></script>
 {% endblock %}

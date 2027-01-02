@@ -188,3 +188,4 @@ a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media (max-width:700px){.mob{grid-template-columns:1fr}.app img{width:76px;height:76px;border-radius:18px}}
 :root{--up:#34d399;--down:#f87171}.new{color:#0d1a04}
 @media (max-width:620px){#cftab thead{display:none}#cftab tr:not([hidden]){display:block;padding:12px 0;border-bottom:1px solid var(--line)}#cftab td:not(.hide-s){display:block;border:0;padding:3px 0}#cftab .game{font-weight:700;font-size:16px}#cftab code{display:inline-block;margin:4px 0}}
+.wear{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}.wear div{background:#1f2830;border-radius:10px;padding:10px;text-align:center}.wear img{width:110px;height:110px;object-fit:contain}.wear b{display:block;font-size:14px;line-height:1.3;min-height:37px}.wear code{display:inline-block;margin:6px 0}

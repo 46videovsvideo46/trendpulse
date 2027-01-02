@@ -1,12 +1,24 @@
 {% extends "base.html" %}
-{% set aw = k == 'avatar-world' %}
-{% block title %}{{ a.short }} Codes ({{ now.strftime('%B %Y') }}): What Works and How to Get Free Gifts{% endblock %}
-{% block desc %}{% if aw %}Are there Avatar World codes in {{ now.strftime('%B %Y') }}? What the developer says, which old codes are gone, and where to claim free gifts in the game.{% else %}Does Toca Boca World have codes in {{ now.strftime('%B %Y') }}? What redeem codes are really for, and how to get free gifts at the Post Office every Friday.{% endif %}{% endblock %}
+{% set aw = k == 'avatar-world' %}{% set pm = k == 'pubg-mobile' %}
+{% block title %}{% if pm %}PUBG Mobile Redeem Codes ({{ now.strftime('%B %Y') }}): How to Use Them Safely{% else %}{{ a.short }} Codes ({{ now.strftime('%B %Y') }}): What Works and How to Get Free Gifts{% endif %}{% endblock %}
+{% block desc %}{% if pm %}How to redeem PUBG Mobile codes on the official page, where new codes appear, why a code fails, and what sensitivity and control codes are.{% elif aw %}Are there Avatar World codes in {{ now.strftime('%B %Y') }}? What the developer says, which old codes are gone, and where to claim free gifts in the game.{% else %}Does Toca Boca World have codes in {{ now.strftime('%B %Y') }}? What redeem codes are really for, and how to get free gifts at the Post Office every Friday.{% endif %}{% endblock %}
 {% block og %}<meta property="og:type" content="article"><meta property="og:image" content="{{ a.icon }}">{% endblock %}
 {% block body %}
 <article class="post wide">
-  <div class="app"><img src="{{ a.icon }}" alt="{{ a.short }} icon" width="110" height="110"><div><h1>{{ a.short }} codes and free gifts</h1><p class="muted">By {{ a.maker }}. Version {{ a.version }}, updated {{ a.updated|date }}.</p></div></div>
-  {% if aw %}
+  <div class="app"><img src="{{ a.icon }}" alt="{{ a.short }} icon" width="110" height="110"><div><h1>{{ a.short }} {{ "redeem codes" if pm else "codes and free gifts" }}</h1><p class="muted">By {{ a.maker }}. Version {{ a.version }}, updated {{ a.updated|date }}.</p></div></div>
+  {% if pm %}
+  <p class="answer"><strong>PUBG Mobile codes are redeemed on one official page: <a href="https://www.pubgmobile.com/redeem/" target="_blank" rel="noopener">pubgmobile.com/redeem</a>.</strong> You need your Character ID, not your password. We have no code today that we could confirm, so we do not list one.</p>
+  <h2 class="sec">How to redeem a PUBG Mobile code</h2>
+  <ol><li>Open PUBG Mobile, tap your profile picture and copy your <strong>Character ID</strong>.</li><li>Open the official redemption page in a browser.</li><li>Enter the Character ID and the code. Capital letters matter.</li><li>The reward normally arrives in the in-game mail.</li></ol>
+  <h2 class="sec">Why does a code not work?</h2>
+  <ul><li><strong>It is old or used up.</strong> Guides report that many codes live only a few days or stop after a number of uses.</li><li><strong>Your region is different.</strong> Guides say these codes do not work on the servers of China, Japan, South Korea, Taiwan and Vietnam.</li><li><strong>A typing mistake.</strong> Copy the code instead of typing it.</li></ul>
+  <h2 class="sec">Where do new codes appear?</h2>
+  <p>Look at the official PUBG Mobile accounts and at broadcasts of its big tournaments, like the PMGC. A site with a "code generator" or "free UC" is not official: do not type your password there.</p>
+  <h2 class="sec">Sensitivity codes and control codes</h2>
+  <p>These are not gifts. Players share them to copy settings: how fast the camera turns, or where the buttons are on the screen. They change nothing else, and a setting that suits one phone can feel wrong on another.</p>
+  <h2 class="sec">What about mods and hacks?</h2>
+  <p>We do not link to changed versions of PUBG Mobile. They can get an account banned and can carry viruses.</p>
+  {% elif aw %}
   <p class="answer"><strong>We know of no Avatar World code that is confirmed to work.</strong> Free items are now in the game itself: open the Shop, scroll to Gifts and tap Claim.</p>
   <h2 class="sec">How to get free gifts in Avatar World</h2>
   <ol><li>Open Avatar World and tap the Shop button next to Play.</li><li>Scroll down to <strong>Gifts</strong>.</li><li>Tap the green Claim button under each item.</li><li>Look again after every update. The last one was version {{ a.version }} on {{ a.updated|date }}.</li></ol>
@@ -32,7 +44,9 @@
   {{ ad("wide") }}
   <h2 class="sec">{{ a.short }} at a glance</h2>
   <div class="stats"><div><span>App Store rating</span><b>{{ a.rating }}</b><em class="muted">{{ a.votes|num }} ratings in the US</em></div><div><span>Price</span><b>{{ a.price }}</b><em class="muted">extra packs cost money</em></div><div><span>Age</span><b>{{ a.age }}</b></div><div><span>Size on iPhone</span><b>{{ a.size }}</b><em class="muted">iOS {{ a.ios }} or newer</em></div></div>
-  {% if aw %}<p>Avatar World is a pretend-play game. You make characters, build and decorate houses and act out stories in towns, schools and shops. There are no points and no way to lose.</p>
+  {% if pm %}<p>PUBG Mobile is a battle royale shooter: up to 100 players land on one map, and the last player or team wins.</p>
+  <p><strong>Good for:</strong> teens and adults who like team shooters. <strong>Think twice if:</strong> the player is younger than {{ a.age }}, because the game is about shooting. It is also one of the <a href="/esports/">most watched esports games</a>.</p>
+  {% elif aw %}<p>Avatar World is a pretend-play game. You make characters, build and decorate houses and act out stories in towns, schools and shops. There are no points and no way to lose.</p>
   <p><strong>Good for:</strong> children who like dressing up characters and making up stories. <strong>Think twice if:</strong> the phone is almost full, because the game takes {{ a.size }}, or if you do not want your child to ask for paid packs.</p>
   {% else %}<p>Toca Boca World is a pretend-play game without rules. You create characters, design homes and move everybody between shops, schools and apartments in Bop City.</p>
   <p><strong>Good for:</strong> children who like to decorate rooms and tell stories, and who can wait for a new gift on Friday. <strong>Think twice if:</strong> your child prefers levels and goals, because there are none, or if you want to avoid paid packs.</p>{% endif %}
