@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}How to Install Minecraft Mods on PC and Mac (Fabric, Java Edition){% endblock %}
+{% block desc %}Install Minecraft Java mods in 6 steps: pick a version, install Fabric, put the mod file in the mods folder. Plus what to do if the game crashes.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/minecraft/">Minecraft</a></p>
+  <h1>How to install Minecraft mods</h1>
+  <p class="answer"><strong>Install a mod loader, for example Fabric, then put the mod's .jar file into the folder <code>.minecraft/mods</code> and start the game with the Fabric profile.</strong> The game version, the loader and the mod must match.</p>
+  <h2 class="sec">Step by step</h2>
+  <ol><li><strong>Choose the version.</strong> Look which Minecraft version your mods support. Our <a href="/minecraft/best-mods/#table">mod table</a> shows it.</li>
+  <li><strong>Start that version once</strong> in the normal Minecraft Launcher, then close the game.</li>
+  <li><strong>Install the loader.</strong> Get the installer from <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">fabricmc.net</a>, pick the same version and press Install.</li>
+  <li><strong>Download the mods.</strong> Take the file made for your version and for Fabric. Most Fabric mods also need the mod <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Fabric API</a>.</li>
+  <li><strong>Put the .jar files into the mods folder.</strong> Do not unpack them. If there is no folder called mods, make one.</li>
+  <li><strong>Choose the Fabric profile</strong> in the launcher and press Play.</li></ol>
+  <h2 class="sec">Where is the mods folder?</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>System</th><th>Folder</th></tr></thead><tbody><tr><td>Windows</td><td>Press Win + R and type <code>%appdata%\.minecraft\mods</code></td></tr><tr><td>Mac</td><td><code>~/Library/Application Support/minecraft/mods</code></td></tr><tr><td>Linux</td><td><code>~/.minecraft/mods</code></td></tr></tbody></table></div>
+  {{ ad("wide") }}
+  <h2 class="sec">The game crashes. What now?</h2>
+  <ul><li><strong>Read the first lines of the error window.</strong> Fabric often names the mod that is missing or does not fit.</li><li><strong>Check the version.</strong> A mod for 1.21.1 does not run on {{ mc.latest }}.</li><li><strong>Check the loader.</strong> A Forge or NeoForge file does not work in Fabric.</li><li><strong>Take half of the mods out</strong> and start again. Repeat until you find the bad one.</li></ul>
+  <h2 class="sec">How to stay safe</h2>
+  <ul><li>Make a copy of your world before you add or remove mods. It is in the folder <code>saves</code>.</li><li>Download only from the author's page, Modrinth or CurseForge. Sites that copy mods sometimes add viruses.</li><li>A mod is a .jar file. If you get an .exe, do not open it.</li><li>No mod ever needs your Minecraft password.</li></ul>
+  <h2 class="sec">Xbox, PS5, Switch and phones</h2>
+  <p>Java mods do not work there, because these devices run Bedrock Edition. Use add-ons from the Marketplace in the game.</p>
+  <p class="jump"><a href="/minecraft/best-mods/">{{ mods|length }} best mods</a><a href="/minecraft/">Latest version</a></p>
+</article>
+{% endblock %}

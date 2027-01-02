@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ mods|length }} Best Minecraft Mods for {{ mc.latest }} and Older Versions (Free, Java){% endblock %}
+{% block desc %}{{ mods|length }} free Minecraft Java mods: more FPS, shaders, recipes, a minimap, machines and voice chat. With a table of which mod works on which version.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/minecraft/">Minecraft</a></p>
+  <h1>{{ mods|length }} best Minecraft mods for Java Edition</h1>
+  <p class="answer"><strong>Start with Sodium for more FPS, Just Enough Items for recipes and Xaero's Minimap so you do not get lost.</strong> All mods here are free. {{ mc.ready[mc.latest] }} of {{ mods|length }} already have a build for Minecraft {{ mc.latest }}.</p>
+  <p class="jump"><a href="#table">Version table</a>{% for g, L in groups.items() %}<a href="#{{ g|lower|replace(' ', '-') }}">{{ g }}</a>{% endfor %}<a href="/minecraft/how-to-install-mods/">How to install</a></p>
+  <h2 class="sec" id="table">Which mod works on which version</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>Mod</th><th>Newest version</th><th>Loader</th><th>Who needs it</th><th class="r">Downloads</th></tr></thead><tbody>{% for m in mods %}<tr><td><a href="#{{ m.slug }}">{{ m.name }}</a></td><td>{{ m.versions[-1] }}</td><td>{{ m.loaders|join(', ') }}</td><td>{{ m.side }}</td><td class="r">{{ m.downloads|num }}</td></tr>{% endfor %}</tbody></table></div>
+  {% for g, L in groups.items() %}<h2 class="sec" id="{{ g|lower|replace(' ', '-') }}">{{ g }}</h2>
+  {% for m in L %}<h3 id="{{ m.slug }}">{{ m.name }}</h3>
+  <p>{{ m.what }}</p><p><strong>Good for:</strong> {{ m.who }}<br><strong>Good to know:</strong> {{ m.note }}</p>
+  <p><a class="btn" href="{{ m.url }}" target="_blank" rel="noopener">Download from the author's page</a> <span class="muted">Updated {{ m.updated|date }}. License: {{ m.license }}.</span></p>{% endfor %}
+  {% if loop.index == 2 %}{{ ad("wide") }}{% endif %}{% endfor %}
+  <h2 class="sec">Do these mods work on Bedrock, Xbox, PS5 or a phone?</h2>
+  <p>No. These are Java Edition mods for a computer. Bedrock Edition uses add-ons instead: you find them in the Marketplace inside the game.</p>
+  <p class="muted">How this list was made: we read the page of every mod and wrote down in short what its author says it does. We did not measure the speed ourselves. Versions, loaders and downloads come from <a href="https://modrinth.com/mods" target="_blank" rel="noopener">Modrinth</a> and are renewed every day. The mods belong to their authors.</p>
+</article>
+{% endblock %}

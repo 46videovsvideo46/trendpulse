@@ -11,7 +11,7 @@
 </div>
   <div class="blocks">
     <a class="b1" href="/roblox/codes/"><b>Get codes</b><span>for {{ codeslug|length }} Roblox games</span></a>
-    <a class="b2" href="#minecraft"><b>Find a mod</b><span>for Minecraft</span></a>
+    <a class="b2" href="/minecraft/best-mods/"><b>Find a mod</b><span>for Minecraft</span></a>
     <a class="b3" href="#calendar"><b>What's out</b><span>games and episodes by day</span></a>
     <a class="b4" href="/roblox/robux-calculator/"><b>Count Robux</b><span>price, fee, dollars</span></a>
   </div>
@@ -43,7 +43,7 @@
   <div class="rowx ranks">{% for g in rv.lists.get('top-playing-now', [])[:12] %}<a href="{% if g.uid in gslug %}/roblox/games/{{ gslug[g.uid] }}/{% else %}/roblox/trending/{% endif %}"><span class="n">{{ loop.index }}</span><img src="{{ g.icon }}" alt="{{ g.name }}" width="150" height="150" loading="lazy"><small>{{ g.players|num }} playing</small></a>{% endfor %}</div></section>{% endif %}
 
 <section id="minecraft" class="mods">
-  <h2>Minecraft mods</h2>
+  <h2>Minecraft mods <a href="/minecraft/">Best mods and install guide</a></h2>
   <div class="tabs" role="group" aria-label="Kind of mods"><button type="button" class="on" data-t="funny">Scary and strange</button><button type="button" data-t="adventure">Adventure</button><button type="button" data-t="fresh">Just added</button></div>
   {% for k in ('funny', 'adventure', 'fresh') %}<div class="mg" data-k="{{ k }}"{% if not loop.first %} hidden{% endif %}>{% for x in ex[k][:8] %}<a href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="{{ x.name }}" width="460" height="215" loading="lazy" referrerpolicy="no-referrer"><b>{{ x.name }}</b><span>{{ x.text|truncate(80) }}</span><small>Minecraft {{ x.version }}, by {{ x.author }}</small></a>{% endfor %}</div>{% endfor %}
 </section>

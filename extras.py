@@ -108,6 +108,24 @@ def apps(old):
     return old
 
 
+LICENSE = {"MIT": "MIT", "LGPL-3.0-only": "LGPL 3.0", "GPL-3.0-only": "GPL 3.0", "BSD-3-Clause": "BSD", "Unlicense": "free for any use", "CC-BY-NC-SA-4.0": "CC BY-NC-SA 4.0"}
+
+
+def minecraft(folder):
+    """Newest game versions from Mojang's list and live facts about the mods we describe in data/mc_mods.json."""
+    rel = [(v["id"], v["releaseTime"][:10]) for v in get("https://launchermeta.mojang.com/mc/game/version_manifest.json")["versions"] if v["type"] == "release"]
+    want = [m["slug"] for m in json.loads((Path(folder) / "mc_mods.json").read_text("utf-8"))]
+    facts = {}
+    for p in get("https://api.modrinth.com/v2/projects", ids=json.dumps(want)):
+        ver = [v for v in p["game_versions"] if re.fullmatch(r"[\d.]+", v)]
+        c, s = p["client_side"], p["server_side"]
+        facts[p["slug"]] = {"name": re.sub(r"[^\w\s'()-]", "", p["title"]).strip(), "downloads": p["downloads"], "updated": p["updated"][:10], "versions": sorted(ver, key=lambda v: [int(n) for n in v.split(".")]),
+                            "loaders": [n for k, n in (("fabric", "Fabric"), ("neoforge", "NeoForge"), ("forge", "Forge"), ("quilt", "Quilt")) if k in p["loaders"]],
+                            "license": LICENSE.get(p["license"]["id"], "the author's own rules"), "side": "only you" if s == "unsupported" else "you and the server" if "required" in s else "you, better on the server too",
+                            "url": f"https://modrinth.com/mod/{p['slug']}"}
+    return {"latest": rel[0][0], "releases": rel[:12], "mods": facts}
+
+
 def refresh(folder, only=None, log=print):
     """A list that could not be read keeps its old version. Steam is slow to read, so its lists are renewed twice a day."""
     p = Path(folder) / "extras.json"
@@ -117,7 +135,8 @@ def refresh(folder, only=None, log=print):
     look_ids += [l[k] for l in json.loads((Path(folder) / "looks_web.json").read_text("utf-8")) for k in ("shirt", "pants", "hair")]
     late = time.time() - old.get("steam_ts", 0) > 11 * 3600 or not old.get("steamtop")
     jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "online": online, "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
-            "adventure": lambda: mods("follows", ["adventure"])}
+            "adventure": lambda: mods("follows", ["adventure"]),
+            "minecraft": lambda: minecraft(folder)}
     if late or only:
         jobs.update(wear=robloxids.clothes, music=robloxids.music, gone=lambda: {"ids": robloxids.gone(look_ids)})
         jobs.update(creators=games.creators, steamtop=lambda: games.most_played(old.get("steamtop") or {}))

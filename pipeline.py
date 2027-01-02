@@ -508,7 +508,7 @@ def build(items, rv, models, reports, gstore, astore):
         out.parent.mkdir(parents=True, exist_ok=True)
         # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
         topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
-        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "games": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
+        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "minecraft": ("vs",), "games": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
                                     "anime": ("mika",)}.get(topic, ()), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
@@ -537,7 +537,7 @@ def build(items, rv, models, reports, gstore, astore):
     find += [["Brookhaven outfit codes with pictures", "/roblox/codes/brookhaven-outfits/", "Codes"], ["Brookhaven codes: hair, clothes and music IDs", "/roblox/codes/brookhaven/", "Codes"]]
     GH = load("gamehubs.json", {"hubs": [], "events": []})
     hubs = {h["slug"]: h for h in GH["hubs"]}
-    find = [["GTA 6: guides, cheats and news", "/gta-6/", "Guide"], ["GTA 6 cheats and money cheat", "/gta-6/cheats/", "Guide"], ["GTA 6 money, bank vaults and key cloner guide", "/gta-6/guide/", "Guide"], ["GTA 6 secrets, Easter eggs and endings", "/gta-6/secrets/", "Guide"],
+    find = [["Minecraft: latest version and mods", "/minecraft/", "Guide"], ["Best Minecraft mods", "/minecraft/best-mods/", "Guide"], ["How to install Minecraft mods", "/minecraft/how-to-install-mods/", "Guide"], ["GTA 6: guides, cheats and news", "/gta-6/", "Guide"], ["GTA 6 cheats and money cheat", "/gta-6/cheats/", "Guide"], ["GTA 6 money, bank vaults and key cloner guide", "/gta-6/guide/", "Guide"], ["GTA 6 secrets, Easter eggs and endings", "/gta-6/secrets/", "Guide"],
             ["Roblox YouTubers outfits and codes", "/roblox/youtuber-outfits/", "Codes"]] + [[h["name"] + " news", f"/games/{s}/", "Game"] for s, h in hubs.items() if s != "gta-6"] + find
     find += [[c["show"] + " outfit codes", "/roblox/youtuber-outfits/#" + c["user"].lower(), "Codes"] for c in load("extras.json", {}).get("creators") or load("creators.json", [])]
     find += [["New games and release dates", "/games/", "Games"], ["Esports calendar 2027", "/esports/", "Esports"]]
@@ -592,6 +592,16 @@ def build(items, rv, models, reports, gstore, astore):
     page("gta-6/cheats", "gta6_cheats.html", "1.0", cheats=cheats, n=len(cheats))
     page("gta-6/guide", "gta6_guide.html", "1.0")
     page("gta-6/secrets", "gta6_secrets.html", "1.0")
+    mc = ex.get("minecraft")
+    if mc and mc["mods"]:
+        ml = [{**mc["mods"][m["slug"]], **m} for m in load("mc_mods.json", []) if mc["mods"].get(m["slug"], {}).get("versions")]
+        mc = {**mc, "ready": {v: sum(v in m["versions"] for m in ml) for v, _ in mc["releases"]}}
+        groups = {}
+        for m in ml:
+            groups.setdefault(m["group"], []).append(m)
+        page("minecraft", "minecraft.html", "1.0", mc=mc, mods=ml, ex=ex)
+        page("minecraft/best-mods", "minecraft_mods.html", "1.0", mc=mc, mods=ml, groups=groups)
+        page("minecraft/how-to-install-mods", "minecraft_install.html", "1.0", mc=mc, mods=ml)
     for k, a in apps.items():
         page(f"{k}/codes", "app_codes.html", "1.0", k=k, a=a, other=[(x, y) for x, y in apps.items() if x != k])
     for c, spec in C.CATEGORIES.items():

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Minecraft {{ mc.latest }}: Latest Version, Best Mods and How to Install Them{% endblock %}
+{% block desc %}The newest Minecraft Java version is {{ mc.latest }}, released {{ mc.releases[0][1]|date }}. Plus {{ mods|length }} good mods with a version check and a simple install guide.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <h1>Minecraft: latest version and mods</h1>
+  <p class="answer"><strong>The latest version of Minecraft Java Edition is {{ mc.latest }}. It came out on {{ mc.releases[0][1]|date }}.</strong> The number comes from Mojang's own version list and is checked every day.</p>
+  <p class="jump"><a href="/minecraft/best-mods/">{{ mods|length }} best mods</a><a href="/minecraft/how-to-install-mods/">How to install mods</a><a href="#versions">All recent versions</a><a href="#new">New mods</a></p>
+  <h2 class="sec" id="versions">Recent Minecraft versions</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>Version</th><th>Released</th><th class="r">Of our {{ mods|length }} mods, ready</th></tr></thead><tbody>{% for v, d in mc.releases[:8] %}<tr><td><strong>{{ v }}</strong></td><td>{{ d|date }}</td><td class="r">{{ mc.ready[v] }}</td></tr>{% endfor %}</tbody></table></div>
+  <p>Want to play with mods? Pick the version your favorite mod supports, not the newest one. Many big mods stay on an older version for a long time.</p>
+  <h2 class="sec">Good mods to start with</h2>
+  <div class="mg">{% for m in mods[:4] + mods[6:7] + mods[9:10] + mods[11:13] %}<a href="/minecraft/best-mods/#{{ m.slug }}"><b>{{ m.name }}</b><span>{{ m.what }}</span><small>Up to Minecraft {{ m.versions[-1] }}</small></a>{% endfor %}</div>
+  {{ ad("wide") }}
+  {% for k, t in (('fresh', 'New mods'), ('adventure', 'Adventure mods'), ('funny', 'Scary and strange mods')) %}<h2 class="sec"{% if k == 'fresh' %} id="new"{% endif %}>{{ t }}</h2>
+  <div class="mg">{% for x in ex[k][:8] %}<a href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="{{ x.name }}" width="460" height="215" loading="lazy" referrerpolicy="no-referrer"><b>{{ x.name }}</b><span>{{ x.text|truncate(90) }}</span><small>Minecraft {{ x.version }}, by {{ x.author }}</small></a>{% endfor %}</div>{% endfor %}
+  <p class="muted">Lists of new mods come from <a href="https://modrinth.com/mods" target="_blank" rel="noopener">Modrinth</a>. NextLevelWire is a fan site and not part of Mojang or Microsoft.</p>
+</article>
+{% endblock %}
