@@ -38,7 +38,7 @@
   "slug": "2027-01-02-pubg-mobile-4-8-update-top-features-revealed",
   "summary": null,
   "score": 6,
-  "tries": 1
+  "tries": 2
  },
  {
   "id": "dc61aad24eef",
@@ -64,8 +64,27 @@
   "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_china_wireframe.jpg",
   "excerpt": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered. The article China's proposed AI…",
   "slug": "2027-01-02-china-s-proposed-ai-law-would-protect-open-source-developers-from-liab",
-  "summary": null,
-  "tries": 1
+  "summary": "China has released a draft artificial intelligence law that proposes protecting open-source developers from paying damages when third parties misuse their models. Published for public feedback through late January 2027, the 81-article bill pairs legal exemptions with strict safety rules and countermeasures against foreign trade restrictions.",
+  "tries": 1,
+  "headline": "China Proposes Draft AI Law Shielding Open-Source Developers From Liability",
+  "body": [
+   "China's legislature published a comprehensive draft AI statute on December 31, 2026, accepting public input through January 29, 2027. Originating from State Council directives, the bill features Article 74, which would exempt open-source creators from paying damages when external actors misuse their shared software or components. To secure this legal shield, developers must distribute their work freely under a license while publishing clear explanations of system functions and recognized safety risks. The protection does not cover gross negligence or intentional harm.",
+   "Even with liability shields, providers must observe stringent safety standards. Article 52 lists autonomous digital attacks as extreme hazards that companies must prevent, with major regulatory violations triggering fines reaching 10 million yuan. Regarding data collection, the draft allows systems to train on lawfully obtained public records while still obligating developers to honor copyright rules. However, the proposal does not clarify when developers can train on copyrighted material without securing prior licensing or paying royalties.",
+   "The measure also introduces clear rules for daily applications. Article 26 generally awards ownership of AI outputs to end users unless contracts or existing laws state otherwise. Additionally, commercial agreements or purchases made by autonomous AI agents will be viewed as direct expressions of the user's intent. Alongside domestic safety checks and government shutdown powers over critical systems, the legislation authorizes officials to issue countermeasures against foreign trade restrictions that target China's technology sector."
+  ],
+  "points": [
+   "Open-source creators who publish safety risks and use public licenses could avoid damages from model misuse.",
+   "The law generally assigns the rights to AI-generated content directly to end users.",
+   "Decisions made by AI agents to purchase items or sign contracts will count as the user's legal intent."
+  ],
+  "why": "The proposed rules give users clearer legal ownership over the content they produce while confirming they remain responsible for transactions executed by autonomous agents. Furthermore, shielding creators from liability could sustain the steady supply of publicly accessible open-source AI models.",
+  "tags": [
+   "AI Law",
+   "Open Source",
+   "China",
+   "Tech Policy"
+  ],
+  "written": "2027-01-02T12:40:18.920358+00:00"
  },
  {
   "id": "f7d2c85db8a3",
