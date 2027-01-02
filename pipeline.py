@@ -633,7 +633,7 @@ def build(items, rv, models, reports, gstore, astore):
                     links.append({"label": label, "url": url, "kind": kind})
                     seen.add(url)
             # short legacy write-ups stay readable but are kept out of search
-            useful = bool(links) or it["source"] in C.OFFICIAL_SOURCES | gamenews.OFFICIAL
+            useful = it["source"] in C.OFFICIAL_SOURCES | gamenews.OFFICIAL
             page(f"news/{it['slug']}", "article.html", "0.5",
                  index=bool(it.get("body")) and useful and not is_codes_story(it),
                  it=it, related=related, links=links[:4])
@@ -694,7 +694,8 @@ def build(items, rv, models, reports, gstore, astore):
             page(f"anime/{h['slug']}", "anime_season.html", "1.0" if h["current"] else "0.9", h=h)
         for s in av["shows"]:
             similar = [x for x in av["shows"] if x["id"] != s["id"] and set(x["genres"][:2]) & set(s["genres"][:2])][:6]
-            page(f"anime/shows/{s['slug']}", "anime_show.html", "0.8", s=s, similar=similar)
+            page(f"anime/shows/{s['slug']}", "anime_show.html", "0.8", s=s, similar=similar,
+                 index=(s.get("popularity") or 0) >= C.ANIME_INDEX_MIN_POPULARITY and s.get("status") != "Finished")
     for day, rep in reports.items():
         page(f"reports/{day}", "report.html", "0.8", rep=rep)
     page("reports", "reports.html", "0.7", reports=list(reports.values()))

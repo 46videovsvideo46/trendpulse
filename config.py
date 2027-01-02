@@ -43,7 +43,9 @@ GAME_INDEX_MIN_DAYS = 3
 GAME_INDEX_MIN_VISITS = 50_000_000
 # ...and only if it had at least this many players at once. 30 Dec 2026: Google dropped almost
 # every inner page of the young site, so only pages people really search for stay indexable.
-GAME_INDEX_MIN_PEAK = 20_000
+GAME_INDEX_MIN_PEAK = 50_000
+# Anime pages in search: only shows that are airing or coming and that many people follow (2 Jan 2027).
+ANIME_INDEX_MIN_POPULARITY = 40_000
 
 # Public repo of this site (the status app reads its robot runs).
 GITHUB_REPO = "46videovsvideo46/trendpulse"
