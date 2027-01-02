@@ -26,6 +26,7 @@ import ga
 import anime
 import videos
 import social
+import extras
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -450,7 +451,7 @@ def make_report(reports, rv, models):
 
 def fmt_num(n):
     n = n or 0
-    return f"{n / 1e6:.1f}M" if n >= 1e6 else f"{n / 1e3:.1f}K" if n >= 1e4 else f"{n:,}"
+    return f"{n / 1e9:.1f}B" if n >= 1e9 else f"{n / 1e6:.1f}M" if n >= 1e6 else f"{n / 1e3:.1f}K" if n >= 1e4 else f"{n:,}"
 
 
 ET, PT = ZoneInfo("America/New_York"), ZoneInfo("America/Los_Angeles")
@@ -501,7 +502,7 @@ def build(items, rv, models, reports, gstore, astore):
         out.parent.mkdir(parents=True, exist_ok=True)
         # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
         topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
-        vb = videos.blocks(vstore, {"": ("vs", "kids", "mika"), "roblox": ("vs", "kids"),
+        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
                                     "anime": ("mika",)}.get(topic, ()), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
@@ -526,13 +527,12 @@ def build(items, rv, models, reports, gstore, astore):
     find = [[x["clean"], f"/roblox/games/{x['slug']}/", "Roblox game"] for x in sorted(games, key=lambda x: -(x["players"] or 0))]
     find += [[x["clean"] + " codes", f"/roblox/codes/{x['slug']}/", "Codes"] for x in code_games]
     find += [[s["title"], f"/anime/shows/{s['slug']}/", "Anime"] for s in (av["shows"] if av else [])]
+    find += [[a["short"] + " codes", f"/{k}/codes/", "Codes"] for k, a in load("extras.json", {}).get("apps", {}).items()]
     find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "find.json").write_text(json.dumps([[n, BASE + u, k] for n, u, k in find], ensure_ascii=False), "utf-8")
-    page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=load("extras.json", {}), items=own[:30], code_games=code_games[:8], by_cat=by_cat, rv=rv, models=models,
-         report=latest_report)
-    # drafts of the homepage to choose from
     ex = load("extras.json", {})
+    apps = ex.get("apps", {})
     cal = {}
     today = NOW.astimezone(ET).date()
     for x in ex.get("out", []) + ex.get("soon", []):
@@ -546,10 +546,10 @@ def build(items, rv, models, reports, gstore, astore):
         cal.setdefault(d, []).append({"kind": "anime", "name": a_["title"], "image": a_["cover"], "url": f"/anime/shows/{a_['slug']}/" if a_.get("has_page") else "/anime/schedule/",
                                       "note": f"Episode {a_['ep']}", "out": False})
     cal = [(d, L[:4]) for d, L in sorted(cal.items()) if today <= d][:8]
-    for v in ("v2", "v3", "v4"):
-        page(v, v + ".html", "0.1", index=False, cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, draft=True,
-             ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), items=own[:30], code_games=code_games[:8],
-             by_cat=by_cat, rv=rv, models=models, report=latest_report)
+    page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, apps=apps, items=own[:30], code_games=code_games[:8],
+         ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), rv=rv, models=models, report=latest_report)
+    for k, a in apps.items():
+        page(f"{k}/codes", "app_codes.html", "1.0", k=k, a=a, other=[(x, y) for x, y in apps.items() if x != k])
     for c, spec in C.CATEGORIES.items():
         page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:40])
     if rv:
@@ -713,7 +713,7 @@ def verify(n_pages, games, mods, av=None):
     if n_pages < 20:
         problems.append(f"only {n_pages} pages")
     home = (SITE / "index.html").read_text("utf-8") if (SITE / "index.html").exists() else ""
-    if "</html>" not in home or 'class="tile' not in home:
+    if "</html>" not in home or 'class="blocks' not in home:
         problems.append("home page incomplete")
     if C.ADSENSE_CLIENT and C.ADSENSE_CLIENT not in home:
         problems.append("AdSense tag missing")
@@ -770,6 +770,10 @@ def main():
             save("social.json", sstore)
         except Exception as ex:
             log(f"videos step failed: {ex}")
+        try:
+            extras.refresh(DATA, log=log)
+        except Exception as ex:
+            log(f"extras step failed: {ex}")
         summarize(items)
         items = prune(items)
         rv = roblox_view(hist)

@@ -108,3 +108,6 @@ ROBLOX_DAU = [
     ("Q1 2026", 132, 31, 90, "https://www.sec.gov/Archives/edgar/data/0001315098/000162828026028882/ex991-q12026earningsshar.htm"),
     ("Q4 2025", 144, None, 92, "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000009/ex991-q42025shareholder.htm"),
 ]
+
+# AdSense block numbers by place: "wide" under sections, "box" beside the codes. Fill in after AdSense approves the site.
+AD_SLOTS = {"wide": "", "box": ""}

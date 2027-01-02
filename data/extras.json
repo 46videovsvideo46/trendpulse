@@ -852,5 +852,67 @@
    ],
    "url": "https://modrinth.com/mod/timeless-and-classics-zero"
   }
- ]
+ ],
+ "apps": {
+  "avatar-world": {
+   "short": "Avatar World",
+   "name": "Avatar World ®",
+   "maker": "Pazu Games Ltd",
+   "version": "2.175",
+   "updated": "2026-12-31T11:47:16Z",
+   "rating": 4.7,
+   "votes": 1318886,
+   "price": "Free",
+   "age": "4+",
+   "size": "1.8 GB",
+   "ios": "15.6",
+   "released": "2022-12-09T08:00:00Z",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/5e/5e/855e5e01-bb01-16d1-c878-0559ee52f5b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "shots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/9f/97/b39f97f1-583c-4fd4-a938-96f93dbf7c1f/2_1242x2208.png/406x228bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/30/dc/d330dc42-5e86-6132-77d3-6b6488251918/3_1242x2208.png/406x228bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/98/e1/e798e1e9-0b8c-5500-e25a-b34cbfea59e8/4_1242x2208.png/406x228bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/74/6e/9d746e87-e900-1f4a-453b-581dc449d3b7/5_1242x2208.png/406x228bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/a0/14/1fa01496-78fe-97d3-ba84-8e0f604c0e73/6_1242x2208.png/406x228bb.png"
+   ],
+   "url": "https://apps.apple.com/us/app/avatar-world/id1635318586",
+   "log": [
+    {
+     "version": "2.175",
+     "date": "2026-12-31T11:47:16Z",
+     "text": "Lessons at the Countryside Classroom \nStep into a warm, sunlit classroom built for hands-on learning. Browse bookshelves and student artwork on the walls, gather around the chunky desks, tend the plants by the window, and explore learning tools by the chalkboard. Country school days are full of discovery."
+    }
+   ]
+  },
+  "toca-boca-world": {
+   "short": "Toca Boca World",
+   "name": "Toca Boca World: Game & Play",
+   "maker": "Toca Boca AB",
+   "version": "1.144.1",
+   "updated": "2026-12-11T04:12:24Z",
+   "rating": 4.3,
+   "votes": 934521,
+   "price": "Free",
+   "age": "4+",
+   "size": "1.1 GB",
+   "ios": "15.0",
+   "released": "2018-11-21T18:39:24Z",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b6/e6/54b6e631-fad3-b15a-414c-12fcb088fdff/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+   "shots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/fa/b4/63fab4c7-1478-d8d3-8474-9013c3ceeba3/iPhone_TBW_MAR-2294_Additional_DEC_CPP_Winter_Winter_Screenshot-1_en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/d6/a8/86d6a847-8ae6-8ed8-d784-4941a3262a49/iPhone_TBW_MAR-2294_Additional_DEC_CPP_Winter_Winter_Screenshot-2_en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/7d/65/857d6599-9b58-9601-c424-86cb8bcf7b58/iPhone_TBW_MAR-2294_Additional_DEC_CPP_Winter_Winter_Screenshot-3_en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/e5/a2/1fe5a272-6fa6-9923-f3e9-7c8ab8f0f546/iPhone_TBW_MAR-2294_Additional_DEC_CPP_Winter_Winter_Screenshot-4_en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/e6/19/83e6190b-8d42-bf42-ec37-04aa8f362326/iPhone_TBW_MAR-2294_Additional_DEC_CPP_Winter_Winter_Screenshot-5_en.png/320x480bb.jpg"
+   ],
+   "url": "https://apps.apple.com/us/app/toca-boca-world-game-play/id1208138685",
+   "log": [
+    {
+     "version": "1.144.1",
+     "date": "2026-12-11T04:12:24Z",
+     "text": "Get ready to move into Bento Apartments! Decorate your space with the cutest items, plushies and collectibles, then get cooking at the ramen restaurant! Or stock up at the mini mart, and watch the neon lights from the roof terrace!\n\nListen to 4 Laufey holiday songs in-game through December 30th, and collect 3 gifts at the Post Office.\n\nIt's still cozy season in-game, so get ready for new outfits & items unlocked for all, & even more gifts!"
+    }
+   ]
+  }
+ }
 }

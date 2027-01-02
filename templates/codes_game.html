@@ -13,7 +13,7 @@
   <h2 class="sec">Active codes</h2>
   <table class="tbl">
     <thead><tr><th>Code</th><th>What it gives</th><th class="r">First seen</th></tr></thead>
-    <tbody>{% for c in gm.codes_on %}<tr><td><code class="big">{{ c.code }}</code></td><td>{% if c.reward %}<strong>{{ c.reward }}</strong>{% else %}<span class="muted">The developer does not say</span>{% endif %}</td><td class="r">{{ c.first|date }}</td></tr>{% endfor %}</tbody>
+    <tbody>{% for c in gm.codes_on %}<tr><td><code class="big">{{ c.code }}</code> <button type="button" class="copyb" data-copy="{{ c.code }}">Copy</button></td><td>{% if c.reward %}<strong>{{ c.reward }}</strong>{% else %}<span class="muted">The developer does not say</span>{% endif %}</td><td class="r">{{ c.first|date }}</td></tr>{% endfor %}</tbody>
   </table>
   {% if gm.codes_off %}<h2 class="sec">No longer listed by the developer</h2>
   <table class="tbl"><thead><tr><th>Code</th><th class="r">Removed</th></tr></thead>
@@ -29,4 +29,5 @@
   <p><a class="btn" href="https://www.roblox.com/games/{{ gm.place }}" target="_blank" rel="noopener nofollow">▶ Play {{ gm.clean }} on Roblox</a></p>
 </article>
 <section class="box"><h2 class="sec">Codes for other games</h2><p class="jump">{% for x in others %}<a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a> {% endfor %}</p></section>
+<script src="/static/codes.js" defer></script>
 {% endblock %}

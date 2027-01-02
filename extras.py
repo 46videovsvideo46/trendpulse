@@ -74,25 +74,47 @@ def mods(index, cats=(), want=12, min_dl=0):
     return out
 
 
-def refresh(folder, only=None):
-    """A list that could not be read keeps its old version."""
+APPS = {"avatar-world": (1635318586, "Avatar World"), "toca-boca-world": (1208138685, "Toca Boca World")}
+
+
+def apps(old):
+    """App Store data of popular kids' games; every version we see stays in the list of updates."""
+    rows = {x["trackId"]: x for x in get("https://itunes.apple.com/lookup", id=",".join(str(i) for i, _ in APPS.values()), country="us")["results"]}
+    for key, (aid, short) in APPS.items():
+        x = rows.get(aid)
+        if not x:
+            continue
+        log = old.get(key, {}).get("log", [])
+        if not log or log[0]["version"] != x["version"]:
+            log = [{"version": x["version"], "date": x["currentVersionReleaseDate"], "text": x.get("releaseNotes", "").replace("\u2028", "\n").strip()}] + log
+        old[key] = {"short": short, "name": x["trackName"], "maker": x["sellerName"], "version": x["version"], "updated": x["currentVersionReleaseDate"],
+                    "rating": round(x["averageUserRating"], 1), "votes": x["userRatingCount"], "price": x["formattedPrice"], "age": x["contentAdvisoryRating"],
+                    "size": f"{int(x['fileSizeBytes']) / 1e9:.1f} GB", "ios": x["minimumOsVersion"], "released": x["releaseDate"], "icon": x["artworkUrl512"],
+                    "shots": x["screenshotUrls"][:5], "url": x["trackViewUrl"].split("?")[0], "log": log[:30]}
+    return old
+
+
+def refresh(folder, only=None, log=print):
+    """A list that could not be read keeps its old version. Steam is slow to read, so its lists are renewed twice a day."""
     p = Path(folder) / "extras.json"
     old = json.loads(p.read_text("utf-8")) if p.exists() else {}
-    for key, fn in {"soon": lambda: steam_list("popularcomingsoon"), "out": lambda: steam_list("popularnew", newest=True),
-                    "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
-                    "adventure": lambda: mods("follows", ["adventure"])}.items():
+    late = time.time() - old.get("steam_ts", 0) > 11 * 3600
+    jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
+            "adventure": lambda: mods("follows", ["adventure"])}
+    if late or only:
+        jobs.update(soon=lambda: steam_list("popularcomingsoon"), out=lambda: steam_list("popularnew", newest=True))
+    for key, fn in jobs.items():
         if only and key not in only:
             continue
         try:
             old[key] = fn() or old.get(key, [])
-        except (requests.RequestException, ValueError, KeyError) as e:
-            print("extras:", key, "kept old:", type(e).__name__, e)
+            if key == "out":
+                old["steam_ts"] = int(time.time())
+        except (requests.RequestException, ValueError, KeyError) as ex:
+            log(f"extras {key}: kept the old list ({type(ex).__name__})")
     p.write_text(json.dumps(old, ensure_ascii=False, indent=1), "utf-8")
     return old
 
 
 if __name__ == "__main__":
-    for k, v in refresh(Path(__file__).parent / "data", sys.argv[1:]).items():
-        print("\n#", k, len(v))
-        for x in v:
-            print("-", x["name"], "|", x.get("date") or x.get("created"), "|", x.get("downloads") or x.get("price") or x.get("free"), "|", x["text"][:80])
+    refresh(Path(__file__).parent / "data", sys.argv[1:])

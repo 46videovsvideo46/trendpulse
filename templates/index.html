@@ -1,62 +1,72 @@
 {% extends "base.html" %}
 {% block title %}Roblox Codes, Minecraft Mods, New Steam Games &amp; Anime Dates | {{ site.SITE_NAME }}{% endblock %}
 {% block desc %}Working Roblox codes, new Minecraft mods, games coming to Steam, anime episode dates and new AI models. Updated every 2 hours.{% endblock %}
-{% macro story(i, n) %}
-<a class="st s{{ n }}" href="{{ i.url }}"><img src="{{ i.image }}" alt="" {% if n > 1 %}loading="lazy" {% endif %}referrerpolicy="no-referrer">
-  <span class="sttext"><i class="tag {{ i.cat }}">{{ cats[i.cat].title }}</i><b>{{ i.headline or i.title }}</b><small>{{ i.published|ago }}</small></span></a>
-{% endmacro %}
-{% macro tile(x, line) %}
-<a class="tile" href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>{{ x.name }}</b><small>{{ line }}</small><em>{{ x.text|truncate(95) }}</em></span></a>
-{% endmacro %}
+{% block search %}{% endblock %}
+{% from "_ads.html" import ad with context %}
+{% macro vids(title, rows, handle) %}{% if rows %}<section class="shelf our"><h2>{{ title }}{% if handle %} <a href="https://www.youtube.com/@{{ handle }}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>{% endif %}</h2>
+  <div class="rowx">{% for v in rows %}<a class="vd" href="https://www.youtube.com/{{ 'shorts/' if v.short else 'watch?v=' }}{{ v.id }}" target="_blank" rel="noopener"><span class="vimg"><img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" width="480" height="270" loading="lazy"><i>▶</i></span><b>{{ v.title }}</b><small>{{ v.channel }}</small></a>{% endfor %}</div></section>{% endif %}{% endmacro %}
 {% block body %}
-<h1 class="h1s">Roblox codes, new games, Minecraft mods, anime dates and AI tools</h1>
-{% if cover %}<section class="cover">{% for i in cover %}{{ story(i, loop.index) }}{% endfor %}</section>{% endif %}
-
-{% if rv %}
-<section class="band rbx">
-  <h2 class="sec">Roblox: what everyone plays now <a href="/roblox/trending/">See all</a></h2>
-  <div class="apps">{% for g in rv.lists.get('top-playing-now', [])[:8] %}
-    <a {% if g.uid in gslug %}href="/roblox/games/{{ gslug[g.uid] }}/"{% else %}href="/roblox/trending/"{% endif %}>{% if g.icon %}<img src="{{ g.icon }}" alt="" loading="lazy">{% endif %}<b>{{ g.name|replace('[FREE 🎁] ', '') }}</b><small>{{ g.players|num }} playing</small></a>{% endfor %}
-  </div>
-  {% if code_games %}<div class="codes"><b>Codes that work</b>{% for x in code_games[:5] %}<a href="/roblox/codes/{{ x.slug }}/"><span>{{ x.clean }}</span><code>{{ x.codes_on[0].code }}</code></a>{% endfor %}<a class="all" href="/roblox/codes/">All codes</a></div>{% endif %}
-</section>
-{% endif %}
-
-{% if ex.soon %}
-<section id="steam">
-  <h2 class="sec">Coming soon on Steam</h2>
-  <div class="tiles">{% for x in ex.soon[:8] %}{{ tile(x, x.date ~ (' · Free' if x.free else '')) }}{% endfor %}</div>
-  {% if ex.out %}<h2 class="sec">New on Steam</h2>
-  <div class="tiles">{% for x in ex.out[:4] %}{{ tile(x, x.date ~ ' · ' ~ ('Free' if x.free else x.price)) }}{% endfor %}</div>{% endif %}
-</section>
-{% endif %}
-
-{% if ex.funny %}
-<section class="band mc" id="minecraft">
-  <h2 class="sec">Minecraft mods: scary and strange</h2>
-  <div class="tiles">{% for x in ex.funny[:4] %}{{ tile(x, 'Minecraft ' ~ x.version ~ ' · ' ~ x.downloads|num ~ ' downloads') }}{% endfor %}</div>
-  {% if ex.fresh %}<h2 class="sec">New Minecraft mods</h2>
-  <div class="tiles">{% for x in ex.fresh[:4] %}{{ tile(x, 'Minecraft ' ~ x.version ~ ' · added ' ~ x.created|date) }}{% endfor %}</div>{% endif %}
-</section>
-{% endif %}
-
-<div class="two">
-  {% if av and av.popular_next %}<section>
-    <h2 class="sec">Next anime episodes <a href="/anime/schedule/">Full schedule</a></h2>
-    <div class="posters">{% for a in av.popular_next[:8] %}
-      <a {% if a.has_page %}href="/anime/shows/{{ a.slug }}/"{% else %}href="/anime/schedule/"{% endif %}><img src="{{ a.cover|replace('/medium/', '/large/') }}" alt="" loading="lazy"><b>{{ a.title }}</b><small>Ep {{ a.ep }} · <span data-cd="{{ a.at }}"></span></small></a>{% endfor %}
-    </div>
-  </section>{% endif %}
-  {% if models.rows %}<section>
-    <h2 class="sec">New AI on Hugging Face <a href="/ai/trending-models/">See all</a></h2>
-    <div class="ais">{% for m in models.rows[:6] %}
-      <a {% if m.id in mslug %}href="/ai/models/{{ mslug[m.id] }}/"{% else %}href="/ai/trending-models/"{% endif %}><b>{{ m.name }}</b><span>{{ m.task or 'AI model' }}</span><small>{{ m.org }} · {{ m.likes|num }} likes</small></a>{% endfor %}
-    </div>
-  </section>{% endif %}
+<div class="ask"><h1>Roblox codes, Minecraft mods and new games. Find yours.</h1>
+<div class="find"><input id="find" type="search" placeholder="Search games, codes, anime" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div>
 </div>
+  <div class="blocks">
+    <a class="b1" href="/roblox/codes/"><b>Get codes</b><span>for {{ codeslug|length }} Roblox games</span></a>
+    <a class="b2" href="#minecraft"><b>Find a mod</b><span>for Minecraft</span></a>
+    <a class="b3" href="#calendar"><b>What's out</b><span>games and episodes by day</span></a>
+    <a class="b4" href="/roblox/robux-calculator/"><b>Count Robux</b><span>price, fee, dollars</span></a>
+  </div>
 
-{% if rest %}
-<h2 class="sec">Latest news</h2>
-<div class="tiles news">{% for i in rest %}<a class="tile" href="{{ i.url }}"><img src="{{ i.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"><span><i class="tag {{ i.cat }}">{{ cats[i.cat].title }}</i><b>{{ i.headline or i.title }}</b><small>{{ i.published|ago }}</small></span></a>{% endfor %}</div>
-{% endif %}
+{% set big = ex.soon|selectattr('shot')|list %}
+{% if big %}<section class="stage" id="stage">
+  {% for x in big[:5] %}<a class="slide{% if loop.first %} on{% endif %}" href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.shot }}" alt="{{ x.name }}" width="1920" height="1080" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} referrerpolicy="no-referrer">
+    <span class="info"><b>{{ x.name }}</b><em>{{ x.text|truncate(130) }}</em><i>Out {{ x.date }}{% if x.free %}, free to play{% endif %}</i></span></a>{% endfor %}
+  <div class="picks" role="group" aria-label="Choose a game">{% for x in big[:5] %}<button type="button"{% if loop.first %} class="on"{% endif %}><img src="{{ x.image }}" alt="Show {{ x.name }}" width="230" height="107" referrerpolicy="no-referrer"></button>{% endfor %}</div>
+</section>{% endif %}
+
+
+{{ ad("wide") }}
+<div class="lay"><section id="calendar" class="cal">
+  <h2>What comes out and when</h2>
+  {% for d, L in cal %}<div class="day"><div class="date"><b>{{ d.day }}</b><span>{{ d.strftime('%b') }}</span><small>{{ 'Today' if loop.first and d == now.date() else d.strftime('%a') }}</small></div>
+    <div class="evs">{% for x in L %}<a href="{{ x.url }}"{% if x.out %} target="_blank" rel="noopener nofollow"{% endif %}><img class="{{ x.kind }}" src="{{ x.image }}" alt="" width="92" height="43" loading="lazy" referrerpolicy="no-referrer"><span><b>{{ x.name }}</b><small>{{ x.note }}</small></span></a>{% endfor %}</div></div>{% endfor %}
+</section>
+<div><section class="cds">
+  <h2>Roblox codes</h2>
+  {% for x in code_games[:7] %}<div class="cd"><a href="/roblox/codes/{{ x.slug }}/">{{ x.clean }}</a><button type="button" data-copy="{{ x.codes_on[0].code }}"><span>{{ x.codes_on[0].code }}</span><i>Copy</i></button></div>{% endfor %}
+  <p><a class="go" href="/roblox/codes/">All Roblox codes</a></p>
+</section>
+{{ ad("box") }}</div></div>
+{{ vids("Watch our new videos", ours, "") }}
+{% if rv %}<section class="shelf"><h2>Most played on Roblox <a href="/roblox/trending/">See all</a></h2>
+  <div class="rowx ranks">{% for g in rv.lists.get('top-playing-now', [])[:12] %}<a href="{% if g.uid in gslug %}/roblox/games/{{ gslug[g.uid] }}/{% else %}/roblox/trending/{% endif %}"><span class="n">{{ loop.index }}</span><img src="{{ g.icon }}" alt="{{ g.name }}" width="150" height="150" loading="lazy"><small>{{ g.players|num }} playing</small></a>{% endfor %}</div></section>{% endif %}
+
+<section id="minecraft" class="mods">
+  <h2>Minecraft mods</h2>
+  <div class="tabs" role="group" aria-label="Kind of mods"><button type="button" class="on" data-t="funny">Scary and strange</button><button type="button" data-t="adventure">Adventure</button><button type="button" data-t="fresh">Just added</button></div>
+  {% for k in ('funny', 'adventure', 'fresh') %}<div class="mg" data-k="{{ k }}"{% if not loop.first %} hidden{% endif %}>{% for x in ex[k][:8] %}<a href="{{ x.url }}" target="_blank" rel="noopener nofollow"><img src="{{ x.image }}" alt="{{ x.name }}" width="460" height="215" loading="lazy" referrerpolicy="no-referrer"><b>{{ x.name }}</b><span>{{ x.text|truncate(80) }}</span><small>Minecraft {{ x.version }}, by {{ x.author }}</small></a>{% endfor %}</div>{% endfor %}
+</section>
+
+{% if apps %}<section class="shelf"><h2>Avatar World and Toca Boca</h2><div class="mob">{% for k, a in apps.items() %}<a href="/{{ k }}/codes/"><img src="{{ a.icon }}" alt="" width="84" height="84" loading="lazy"><span><b>{{ a.short }}: codes and free gifts</b><span>Version {{ a.version }}, updated {{ a.updated|date }}</span></span></a>{% endfor %}</div></section>{% endif %}
+{{ ad("wide") }}
+{% if av and av.popular_next %}<section class="shelf"><h2>Next anime episodes <a href="/anime/schedule/">See all</a></h2>
+  <div class="rowx">{% for a in av.popular_next[:12] %}<a class="ps" href="{% if a.has_page %}/anime/shows/{{ a.slug }}/{% else %}/anime/schedule/{% endif %}"><img src="{{ a.cover|replace('/medium/', '/large/') }}" alt="{{ a.title }}" width="230" height="345" loading="lazy"><b>{{ a.title }}</b><small>Episode {{ a.ep }} <span data-cd="{{ a.at }}"></span></small></a>{% endfor %}</div></section>{% endif %}
+
+<section class="shelf"><h2>News</h2><div class="nw">{% for i in (cover + rest)[:6] %}<a href="{{ i.url }}"><img src="{{ i.image }}" alt="" width="160" height="90" loading="lazy" referrerpolicy="no-referrer"><span><b>{{ i.headline or i.title }}</b><small>{{ cats[i.cat].title }}, {{ i.published|ago }}</small></span></a>{% endfor %}</div></section>
+{{ vids("Songs for little brothers and sisters", kids, "WaddleAndBop") }}
+{{ ad("wide") }}
+<section class="faq"><h2>Quick answers</h2>
+  <details open><summary>Where do I enter a Roblox code?</summary><p>Inside the game itself, not on the Roblox website. Look for a Codes button, a gift or ticket icon, the Settings window or the Shop. Our <a href="/roblox/codes/">code pages</a> name the exact place when we know it.</p></details>
+  <details><summary>Are the Minecraft mods free?</summary><p>Yes. The mods in this list are free to download from Modrinth, where their authors publish them. Check that your Minecraft version matches the one on the card.</p></details>
+  <details><summary>How much is Robux in dollars?</summary><p>It depends on whether you buy or cash out. The <a href="/roblox/robux-calculator/">Robux calculator</a> shows both, with the 30% fee.</p></details>
+</section>
+<script>
+(function(){var s=document.getElementById("stage");if(!s)return;var b=s.querySelectorAll("button"),a=s.querySelectorAll(".slide");
+b.forEach(function(x,i){function go(){b.forEach(function(y,j){y.classList.toggle("on",i===j);a[j].classList.toggle("on",i===j);});}x.addEventListener("click",go);x.addEventListener("mouseenter",go);});})();
+</script>
+<script>
+(function(){
+document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){var i=b.querySelector("i");navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){i.textContent="Copied";setTimeout(function(){i.textContent="Copy";},1500);},function(){i.textContent="Select it";});});});
+var t=document.querySelectorAll(".tabs button");t.forEach(function(b){b.addEventListener("click",function(){t.forEach(function(x){x.classList.toggle("on",x===b);});document.querySelectorAll(".mg").forEach(function(m){m.hidden=m.getAttribute("data-k")!==b.getAttribute("data-t");});});});
+})();
+</script>
 {% endblock %}

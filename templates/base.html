@@ -1,3 +1,5 @@
+{% from "_ads.html" import ad with context %}
+{% macro ic(d) %}<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="{{ d }}"/></svg>{% endmacro %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,42 +25,34 @@
 {% if site.ADSENSE_CLIENT %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.ADSENSE_CLIENT }}" crossorigin="anonymous"></script>{% endif %}
 {% block head %}{% endblock %}
 </head>
-<body class="{% block look %}v1{% endblock %}">
-<div class="pick"><span>Вариант</span><a href="/"{% if path == "" %} class="on"{% endif %}>1</a><a href="/v2/"{% if path == "v2" %} class="on"{% endif %}>2</a><a href="/v3/"{% if path == "v3" %} class="on"{% endif %}>3</a><a href="/v4/"{% if path == "v4" %} class="on"{% endif %}>2+3</a></div>
-{% block header %}
-<header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="/"><span class="dot"></span>{{ site.SITE_NAME }}</a>
-    <nav>
-      <a href="/roblox/"{% if path.startswith('roblox') %} class="on"{% endif %}>Roblox</a>
-      <a href="/#minecraft">Minecraft</a>
-      <a href="/#steam">Steam</a>
-      <a href="/anime/"{% if path.startswith('anime') %} class="on"{% endif %}>Anime</a>
-      <a href="/ai/"{% if path.startswith('ai') %} class="on"{% endif %}>AI</a>
-    </nav>
-    <div class="find"><input id="find" type="search" placeholder="Search games, codes, anime" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div>
-  </div>
+<body>
+
+<header class="side">
+  <a class="logo" href="/"><span class="dot"></span>{{ site.SITE_NAME }}</a>
+  <nav aria-label="Sections">
+    <a href="/roblox/">{{ ic("M7 3l14 4-4 14L3 17z M10.5 10l3.5 1-1 3.5-3.5-1z") }}<span>Roblox</span></a>
+    <a href="/roblox/codes/">{{ ic("M4 8h16v4a2 2 0 000 4v4H4v-4a2 2 0 000-4z M14 8v12") }}<span>Codes</span></a>
+    <a href="/#minecraft">{{ ic("M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5 M12 12v9") }}<span>Minecraft</span></a>
+    <a href="/#calendar">{{ ic("M7 8h10a5 5 0 015 5v2a3 3 0 01-5 2l-2-2H9l-2 2a3 3 0 01-5-2v-2a5 5 0 015-5z M8 11v3 M6.5 12.5h3 M16 12.5h.01") }}<span>Releases</span></a>
+    <a href="/anime/">{{ ic("M3 5h18v12H3z M8 21h8 M10 8.5l5 2.5-5 2.5z") }}<span>Anime</span></a>
+    <a class="more" href="/avatar-world/codes/">{{ ic("M12 12a4 4 0 100-8 4 4 0 000 8z M4 21c0-4 3.5-6 8-6s8 2 8 6") }}<span>Avatar World</span></a>
+    <a class="more" href="/toca-boca-world/codes/">{{ ic("M3 11l9-7 9 7 M5 10v10h14V10 M10 20v-6h4v6") }}<span>Toca Boca</span></a>
+    <a class="more" href="/ai/">{{ ic("M7 7h10v10H7z M10 3v4 M14 3v4 M10 17v4 M14 17v4 M3 10h4 M3 14h4 M17 10h4 M17 14h4") }}<span>AI</span></a>
+    <a class="more" href="/roblox/robux-calculator/">{{ ic("M5 3h14v18H5z M8 7h8 M8 12h.01 M12 12h.01 M16 12h.01 M8 16h.01 M12 16h.01 M16 16h.01") }}<span>Robux calculator</span></a>
+  </nav>
 </header>
-<div class="hot"><div class="wrap">
-  <b>Popular</b>
-  <a href="/roblox/codes/">Roblox codes</a>
-  <a href="/roblox/robux-calculator/">Robux calculator</a>
-  <a href="/roblox/trending/">Most played</a>
-  <a href="/roblox/new-games/">New Roblox games</a>
-  <a href="/anime/schedule/">Anime schedule</a>
-  {% for h in av.seasons if av and h.current %}<a href="/anime/{{ h.slug }}/">{{ h.name }} anime</a>{% endfor %}
-  <a href="/ai/trending-models/">AI models</a>
-</div></div>
-{% endblock %}
+{% block search %}<div class="topline"><div class="find"><input id="find" type="search" placeholder="Search games, codes, anime" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div></div>{% endblock %}
 <main class="wrap">
 {% block body %}{% endblock %}
-{% if vblocks and path != "v4" %}{% include "_videos.html" %}{% endif %}
+{% if path %}{{ ad("wide") }}{% endif %}
+{% if vblocks %}{% include "_videos.html" %}{% endif %}
 </main>
 <footer class="foot">
   <div class="wrap">
     <p><strong>{{ site.SITE_NAME }}</strong> — {{ site.SITE_TAGLINE }}. Updated automatically several times a day.</p>
+    <p class="fl"><a href="/roblox/">Roblox</a> <a href="/roblox/codes/">Roblox codes</a> <a href="/roblox/trending/">Most played</a> <a href="/roblox/new-games/">New Roblox games</a> <a href="/roblox/player-count/">Player count</a> <a href="/roblox/robux-calculator/">Robux calculator</a> <a href="/avatar-world/codes/">Avatar World codes</a> <a href="/toca-boca-world/codes/">Toca Boca codes</a> <a href="/anime/schedule/">Anime schedule</a> <a href="/ai/trending-models/">AI models</a> <a href="/reports/">Daily reports</a></p>
     <p><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/feed.xml">RSS</a></p>
-    <p class="muted">Not affiliated with Roblox Corporation. Game data from public Roblox listings; model data from Hugging Face; anime data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>. News summaries link to and credit the original publishers.</p>
+    <p class="muted">Not affiliated with Roblox, Mojang, Valve, Pazu Games or Toca Boca. Game data from public Roblox listings; mods from Modrinth; game releases from Steam; app data from the App Store; model data from Hugging Face; anime data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>. News summaries link to and credit the original publishers.</p>
   </div>
 </footer>
 <script src="/static/chart.js" defer></script>

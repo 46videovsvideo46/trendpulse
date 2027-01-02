@@ -1,0 +1,2 @@
+{# Places for AdSense blocks. Empty until config.AD_SLOTS gets the block numbers, so visitors never see an empty frame. #}
+{% macro ad(kind) %}{% if site.ADSENSE_CLIENT and site.AD_SLOTS.get(kind) %}<aside class="ad {{ kind }}" aria-label="Advertisement"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.ADSENSE_CLIENT }}" data-ad-slot="{{ site.AD_SLOTS[kind] }}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>{% endif %}{% endmacro %}
