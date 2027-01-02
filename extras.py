@@ -110,7 +110,7 @@ def refresh(folder, only=None, log=print):
             old[key] = fn() or old.get(key, [])
             if key == "out":
                 old["steam_ts"] = int(time.time())
-        except (requests.RequestException, ValueError, KeyError) as ex:
+        except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as ex:
             log(f"extras {key}: kept the old list ({type(ex).__name__})")
     p.write_text(json.dumps(old, ensure_ascii=False, indent=1), "utf-8")
     return old
