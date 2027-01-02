@@ -1,11 +1,11 @@
 {
  "2027-01-02": {
   "date": "2027-01-02",
-  "total": 11028405,
+  "total": 11027396,
   "top": [
    {
     "name": "Anime Pixel Legends",
-    "players": 1178929,
+    "players": 1177106,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 92,
@@ -13,11 +13,11 @@
     "votes": 314389,
     "uid": "10774764208",
     "icon": "https://tr.rbxcdn.com/180DAY-20ed1e0d199285a9c1c432c94aefd72f/150/150/Image/Webp/noFilter",
-    "change": 13
+    "change": 12
    },
    {
     "name": "Steal An Egg",
-    "players": 906453,
+    "players": 914139,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -25,7 +25,7 @@
     "votes": 5004072,
     "uid": "10563114921",
     "icon": "https://tr.rbxcdn.com/180DAY-2f955d3cab2c635ab878eaa00c2fbfbb/150/150/Image/Webp/noFilter",
-    "change": 31
+    "change": 32
    },
    {
     "name": "[FREE 🎁] Blox Fruits",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 403359,
+    "players": 382484,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 95,
@@ -61,11 +61,11 @@
     "votes": 317874,
     "uid": "10776692342",
     "icon": "https://tr.rbxcdn.com/180DAY-b8aff7c90ed29b16c5c7984b2bcd4dd2/150/150/Image/Webp/noFilter",
-    "change": 413
+    "change": 386
    },
    {
     "name": "Murder Mystery 2",
-    "players": 307055,
+    "players": 306073,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -88,20 +88,8 @@
     "change": 38
    },
    {
-    "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 275020,
-    "place": 86473586185495,
-    "genre": "Simulation",
-    "rating": 98,
-    "up": 524416,
-    "votes": 537105,
-    "uid": "10774649708",
-    "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/150/150/Image/Webp/noFilter",
-    "change": 60
-   },
-   {
     "name": "99 Nights in the Forest 🔦",
-    "players": 268297,
+    "players": 267749,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
@@ -112,8 +100,20 @@
     "change": 23
    },
    {
+    "name": " Chop a Tree and Grow an Egg [🎄]",
+    "players": 261664,
+    "place": 86473586185495,
+    "genre": "Simulation",
+    "rating": 98,
+    "up": 524277,
+    "votes": 536958,
+    "uid": "10774649708",
+    "icon": "https://tr.rbxcdn.com/180DAY-a40fcafb6978d6036642bff1f7910e78/150/150/Image/Webp/noFilter",
+    "change": 53
+   },
+   {
     "name": "[1.2X!🎄] Adopt Me!",
-    "players": 242679,
+    "players": 243028,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -139,7 +139,7 @@
    },
    {
     "name": "Snipe For Animals",
-    "players": 403359,
+    "players": 382484,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 95,
@@ -147,7 +147,7 @@
     "votes": 317874,
     "uid": "10776692342",
     "icon": "https://tr.rbxcdn.com/180DAY-b8aff7c90ed29b16c5c7984b2bcd4dd2/150/150/Image/Webp/noFilter",
-    "change": 413
+    "change": 386
    },
    {
     "name": "🎆 T-DAY 🎆",
@@ -167,8 +167,8 @@
     "place": 10228136016,
     "genre": "Action",
     "rating": 85,
-    "up": 49990,
-    "votes": 58919,
+    "up": 49991,
+    "votes": 58920,
     "uid": "3747388906",
     "icon": "https://tr.rbxcdn.com/180DAY-884dba97309ff34c2ea9db38c2683cc8/150/150/Image/Webp/noFilter",
     "change": 219
@@ -192,7 +192,7 @@
     "org": "TelegramMessenger",
     "name": "TinyASR",
     "task": "automatic speech recognition",
-    "likes": 4448,
+    "likes": 4449,
     "downloads": 391379,
     "created": "2026-12-17",
     "license": "apache-2.0",
@@ -244,7 +244,7 @@
     "org": "Qwen",
     "name": "Qwen4-35B-A3B",
     "task": "image text to text",
-    "likes": 12949,
+    "likes": 12950,
     "downloads": 687671,
     "created": "2026-12-03",
     "license": "apache-2.0",
@@ -534,7 +534,7 @@
     "new": true
    }
   ],
-  "updated": "2027-01-02T13:53:27.746488+00:00"
+  "updated": "2027-01-02T13:55:24.637689+00:00"
  },
  "2027-01-01": {
   "date": "2027-01-01",

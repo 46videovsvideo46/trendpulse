@@ -21546,23 +21546,311 @@
     "79301772": 5244,
     "10773753345": 122
    }
+  },
+  {
+   "ts": "2027-01-02T13:55:24.637689+00:00",
+   "p": {
+    "10771959469": 138815,
+    "10786884968": 89807,
+    "10779859122": 164386,
+    "10792671340": 10207,
+    "10781882949": 76605,
+    "10785898290": 47026,
+    "10774871769": 6324,
+    "10774770538": 19349,
+    "10792487277": 7198,
+    "10784618296": 5923,
+    "10787394840": 46488,
+    "10788077468": 47035,
+    "10791474046": 38850,
+    "10787602997": 63349,
+    "10790264741": 35963,
+    "10771405276": 6653,
+    "10786821804": 48303,
+    "10787987220": 25520,
+    "10791341545": 41317,
+    "10783713927": 47127,
+    "10789775542": 17462,
+    "10777065834": 9728,
+    "10790502141": 4367,
+    "10780246050": 8148,
+    "10780225739": 42539,
+    "10786669735": 7599,
+    "10782102213": 7281,
+    "10720833378": 3695,
+    "10792442733": 35197,
+    "10788705688": 27340,
+    "10783038899": 1609,
+    "10793263214": 5425,
+    "10790340761": 52746,
+    "10781594103": 62536,
+    "10780498887": 7576,
+    "10779237470": 11213,
+    "10784637877": 3277,
+    "6535529053": 22156,
+    "10793117946": 11739,
+    "10793105568": 2279,
+    "10778821716": 2990,
+    "10772022099": 8944,
+    "648454481": 10669,
+    "10792445103": 5539,
+    "10779831424": 30003,
+    "10792977295": 19680,
+    "10776308151": 2180,
+    "10778741702": 3221,
+    "7488190691": 18393,
+    "10790028966": 20465,
+    "10779111683": 44475,
+    "10778588328": 5897,
+    "10782054745": 5418,
+    "10769793118": 6223,
+    "10786736060": 19381,
+    "10782927425": 7289,
+    "10781024156": 1619,
+    "10784089451": 4098,
+    "10780681540": 19584,
+    "10402038432": 18238,
+    "10772623146": 7620,
+    "8169094622": 13679,
+    "10782271929": 18659,
+    "10782099613": 14098,
+    "10784768913": 7098,
+    "10776810894": 1330,
+    "10775718160": 2217,
+    "10783654609": 5258,
+    "10786371548": 12755,
+    "10780203862": 7426,
+    "10782266442": 10310,
+    "5062884018": 13578,
+    "10780419410": 6893,
+    "10779181597": 3106,
+    "10775139954": 10988,
+    "10780547160": 2430,
+    "10780753471": 11384,
+    "10784453814": 8047,
+    "10790581048": 2566,
+    "6190071862": 1970,
+    "10774635456": 1763,
+    "10787169938": 3354,
+    "10780508582": 896,
+    "10790049527": 952,
+    "10780590016": 3454,
+    "10610732733": 2779,
+    "9272359026": 2117,
+    "10779740667": 9760,
+    "10779396648": 1741,
+    "10774390879": 7063,
+    "10771732431": 8339,
+    "10770020812": 2860,
+    "10780779059": 3414,
+    "10790223705": 1056,
+    "10785770622": 9585,
+    "10785758899": 14420,
+    "10791410053": 14193,
+    "10791013913": 3696,
+    "10788799318": 32155,
+    "10792721099": 1834,
+    "10788129493": 16459,
+    "10793549052": 3912,
+    "10783732395": 2742,
+    "10791536142": 2491,
+    "10792382635": 2553,
+    "10066492989": 9655,
+    "10788545136": 7757,
+    "10790544234": 7462,
+    "10780876839": 4416,
+    "10782331009": 14884,
+    "10792635322": 5450,
+    "10789995072": 8029,
+    "10789304705": 699,
+    "10778051662": 9978,
+    "10789244304": 1864,
+    "10782961749": 3782,
+    "10780101446": 1643,
+    "10776745372": 8252,
+    "10790173364": 1494,
+    "10782306955": 12381,
+    "10778282424": 11001,
+    "10789752563": 16313,
+    "10789188892": 3396,
+    "10788169084": 14353,
+    "9926275858": 12948,
+    "10779658844": 7264,
+    "10797378907": 1184,
+    "10780095983": 32996,
+    "10784431259": 1422,
+    "10779272649": 9545,
+    "10779472735": 3880,
+    "10792721055": 609,
+    "10786086295": 749,
+    "10788940147": 490,
+    "10787579511": 46306,
+    "10787667405": 6286,
+    "10789794612": 2771,
+    "10780639126": 5972,
+    "10786052289": 7679,
+    "10778220495": 4508,
+    "10774764208": 1177106,
+    "10563114921": 914139,
+    "994732206": 895339,
+    "1686885941": 512450,
+    "10776692342": 382484,
+    "66654135": 306073,
+    "601130232": 284500,
+    "7326934954": 267749,
+    "10774649708": 261664,
+    "383310974": 243028,
+    "6035872082": 206936,
+    "5750914919": 163728,
+    "10775691788": 116378,
+    "10323282681": 110734,
+    "10773618503": 110567,
+    "5569032992": 109602,
+    "7709344486": 100323,
+    "3317771874": 109457,
+    "3808081382": 92631,
+    "3647333358": 90809,
+    "6701277882": 90750,
+    "3508322461": 85564,
+    "6739698191": 79064,
+    "10701622575": 78370,
+    "2711375305": 77872,
+    "10780756298": 72628,
+    "6931042565": 68375,
+    "3183403065": 63370,
+    "10775400864": 58967,
+    "2668101271": 56242,
+    "5203828273": 55583,
+    "4778845442": 54861,
+    "6331902150": 52029,
+    "10786038008": 49590,
+    "10779440287": 47030,
+    "7436755782": 47016,
+    "10773416193": 46042,
+    "6774320049": 42965,
+    "10778937218": 41920,
+    "10781131971": 41386,
+    "10773898062": 40135,
+    "4839802560": 38296,
+    "10776816185": 38063,
+    "3240075297": 37737,
+    "10776404377": 35953,
+    "10780276483": 35158,
+    "5361032378": 34777,
+    "10770730129": 34470,
+    "9469309118": 34189,
+    "10774788635": 33140,
+    "9294074907": 29211,
+    "1202096104": 28412,
+    "10783133984": 28098,
+    "9978329815": 27859,
+    "10769941703": 27804,
+    "3310460039": 26887,
+    "10777305926": 26725,
+    "10778675848": 26593,
+    "10764627709": 26240,
+    "10775920583": 26035,
+    "10155360168": 25803,
+    "2619619496": 25366,
+    "7018190066": 24937,
+    "10779178117": 24566,
+    "10773889063": 24548,
+    "703124385": 24440,
+    "1831550657": 24414,
+    "10776505075": 24371,
+    "10779549999": 24341,
+    "4658598196": 23887,
+    "10778469535": 23856,
+    "10781159079": 23568,
+    "10790207148": 22902,
+    "8178086002": 22201,
+    "7613921865": 5734,
+    "578392296": 11755,
+    "6945584306": 6458,
+    "3846592040": 1657,
+    "10034989804": 1298,
+    "10013052337": 3584,
+    "1946714362": 2863,
+    "10422123838": 10325,
+    "10643795368": 1996,
+    "2045231132": 156,
+    "4163096213": 729,
+    "1176784616": 19620,
+    "6907570572": 501,
+    "3706757136": 3893,
+    "5866486371": 5320,
+    "6682487255": 4679,
+    "3289847355": 591,
+    "2618786652": 392,
+    "9948575164": 1222,
+    "5488708927": 397,
+    "5844593548": 6784,
+    "5039839070": 3281,
+    "10769100437": 355,
+    "7529591378": 13783,
+    "7350402084": 643,
+    "3541611379": 5399,
+    "7178032757": 4503,
+    "2682938349": 3139,
+    "123956318": 309,
+    "1316421563": 261,
+    "10750223358": 808,
+    "9362896961": 1854,
+    "6375110339": 3527,
+    "1087859240": 522,
+    "3936365689": 1276,
+    "9376104520": 991,
+    "10787596341": 7352,
+    "9063922112": 388,
+    "6069634717": 2322,
+    "5912620016": 7938,
+    "1054526971": 6144,
+    "9229146348": 266,
+    "9965411707": 2764,
+    "807930589": 1867,
+    "3421408084": 729,
+    "2765784373": 1669,
+    "2408700413": 959,
+    "3047037061": 2759,
+    "321778215": 4346,
+    "3634139746": 440,
+    "1494262959": 2521,
+    "2357812100": 180,
+    "1958807588": 129,
+    "4096039463": 686,
+    "9442472087": 280,
+    "6738135827": 539,
+    "1198533421": 1174,
+    "4342047058": 16408,
+    "985731078": 1251,
+    "9803970239": 3297,
+    "10788701309": 193,
+    "1795206523": 1005,
+    "3747388906": 1850,
+    "10740316645": 5719,
+    "10765938934": 1664,
+    "4938220315": 2472,
+    "6749060816": 4924,
+    "79301772": 5244,
+    "10773753345": 128
+   }
   }
  ],
  "latest": {
-  "ts": "2027-01-02T13:53:27.746488+00:00",
+  "ts": "2027-01-02T13:55:24.637689+00:00",
   "games": {
    "10771959469": {
     "name": "CALAMITY [RELEASE] ",
-    "players": 137254,
+    "players": 138815,
     "place": 113191753203169,
     "genre": "RPG",
     "rating": 98,
-    "up": 925017,
-    "votes": 944696
+    "up": 923531,
+    "votes": 943192
    },
    "10786884968": {
     "name": "Phonk Chess[New Pieces!]",
-    "players": 89310,
+    "players": 89807,
     "place": 98440368952605,
     "genre": "Strategy",
     "rating": 65,
@@ -21571,16 +21859,16 @@
    },
    "10779859122": {
     "name": "Thrift Off!",
-    "players": 162474,
+    "players": 164386,
     "place": 111608858745844,
     "genre": "Roleplay & Avatar Sim",
     "rating": 95,
-    "up": 125559,
-    "votes": 132756
+    "up": 125613,
+    "votes": 132819
    },
    "10792671340": {
     "name": "Match His Tempo 🎷",
-    "players": 10128,
+    "players": 10207,
     "place": 111601589237975,
     "genre": "Action",
     "rating": 92,
@@ -21589,7 +21877,7 @@
    },
    "10781882949": {
     "name": "THE BLEAK",
-    "players": 76430,
+    "players": 76605,
     "place": 127962920034579,
     "genre": "Survival",
     "rating": 92,
@@ -21598,16 +21886,16 @@
    },
    "10785898290": {
     "name": "One Armed Drivers [ALPHA]",
-    "players": 46732,
+    "players": 47026,
     "place": 118491569200856,
     "genre": "Simulation",
     "rating": 96,
-    "up": 60021,
-    "votes": 62470
+    "up": 60156,
+    "votes": 62612
    },
    "10774871769": {
     "name": "Cave Diving Together",
-    "players": 6307,
+    "players": 6324,
     "place": 82285638315213,
     "genre": "Survival",
     "rating": 87,
@@ -21616,12 +21904,12 @@
    },
    "10774770538": {
     "name": "CAT HEIST [Horror] [BETA]",
-    "players": 19125,
+    "players": 19349,
     "place": 89701210885295,
     "genre": "Survival",
     "rating": 95,
-    "up": 23990,
-    "votes": 25196
+    "up": 23940,
+    "votes": 25145
    },
    "10792487277": {
     "name": "🎆 T-DAY 🎆",
@@ -21652,7 +21940,7 @@
    },
    "10788077468": {
     "name": "THATS NOT AUNTIE",
-    "players": 46520,
+    "players": 47035,
     "place": 101258063161533,
     "genre": "Adventure",
     "rating": 93,
@@ -21665,8 +21953,8 @@
     "place": 117954458043621,
     "genre": "Party & Casual",
     "rating": 94,
-    "up": 41550,
-    "votes": 44056
+    "up": 41649,
+    "votes": 44164
    },
    "10787602997": {
     "name": "Last Warzone",
@@ -21683,8 +21971,8 @@
     "place": 109198498098714,
     "genre": "Party & Casual",
     "rating": 89,
-    "up": 11777,
-    "votes": 13172
+    "up": 11794,
+    "votes": 13194
    },
    "10771405276": {
     "name": "[1.1] Hijack A Plane ",
@@ -21692,8 +21980,8 @@
     "place": 114102567832634,
     "genre": "Shooter",
     "rating": 84,
-    "up": 4274,
-    "votes": 5108
+    "up": 4287,
+    "votes": 5125
    },
    "10786821804": {
     "name": "✈️ Half Ragdoll",
@@ -21701,8 +21989,8 @@
     "place": 123731982401408,
     "genre": "Action",
     "rating": 77,
-    "up": 24563,
-    "votes": 31849
+    "up": 24581,
+    "votes": 31872
    },
    "10787987220": {
     "name": "PorePop! Removes Blackheads ASMR",
@@ -21715,7 +22003,7 @@
    },
    "10791341545": {
     "name": "Surf Giant Wave",
-    "players": 41292,
+    "players": 41317,
     "place": 103768140718781,
     "genre": "Sports & Racing",
     "rating": 96,
@@ -21724,7 +22012,7 @@
    },
    "10783713927": {
     "name": "Truck Driver",
-    "players": 46778,
+    "players": 47127,
     "place": 133062995422672,
     "genre": "Simulation",
     "rating": 87,
@@ -21733,7 +22021,7 @@
    },
    "10789775542": {
     "name": "TOMFOOLERY [RELEASE]",
-    "players": 17296,
+    "players": 17462,
     "place": 128235119147614,
     "genre": "Survival",
     "rating": 95,
@@ -21742,12 +22030,12 @@
    },
    "10777065834": {
     "name": "The Firm ⚖️ [HR UPDATE]",
-    "players": 9656,
+    "players": 9728,
     "place": 133233950132692,
     "genre": "Roleplay & Avatar Sim",
     "rating": 94,
-    "up": 7752,
-    "votes": 8231
+    "up": 7778,
+    "votes": 8261
    },
    "10790502141": {
     "name": "Survive Purge Night",
@@ -21760,7 +22048,7 @@
    },
    "10780246050": {
     "name": "[❄️] Word Battle!",
-    "players": 8190,
+    "players": 8148,
     "place": 83949585701274,
     "genre": "Puzzle",
     "rating": 85,
@@ -21769,7 +22057,7 @@
    },
    "10780225739": {
     "name": "Lucy Says! [HORROR]",
-    "players": 42354,
+    "players": 42539,
     "place": 87939973969989,
     "genre": "Adventure",
     "rating": 73,
@@ -21778,16 +22066,16 @@
    },
    "10786669735": {
     "name": "El Silbón [HORROR]",
-    "players": 7502,
+    "players": 7599,
     "place": 73632514185270,
     "genre": "Adventure",
     "rating": 86,
-    "up": 23281,
-    "votes": 27061
+    "up": 23262,
+    "votes": 27041
    },
    "10782102213": {
     "name": "Can You Name More?",
-    "players": 7241,
+    "players": 7281,
     "place": 129226068685722,
     "genre": "Party & Casual",
     "rating": 68,
@@ -21805,7 +22093,7 @@
    },
    "10792442733": {
     "name": "Realistic Submarine Destruction",
-    "players": 35122,
+    "players": 35197,
     "place": 117667726388465,
     "genre": "Simulation",
     "rating": 85,
@@ -21814,7 +22102,7 @@
    },
    "10788705688": {
     "name": "Drive An Uber [🎇]",
-    "players": 27266,
+    "players": 27340,
     "place": 84695591591923,
     "genre": "Simulation",
     "rating": 89,
@@ -21823,16 +22111,16 @@
    },
    "10783038899": {
     "name": "[🏝️UPD] Nantucket Frat Tycoon ",
-    "players": 1585,
+    "players": 1609,
     "place": 89763849703064,
     "genre": "Simulation",
     "rating": 92,
-    "up": 1481,
-    "votes": 1609
+    "up": 1486,
+    "votes": 1614
    },
    "10793263214": {
     "name": "El Silbón's Mansion [FLOOR 2]",
-    "players": 5434,
+    "players": 5425,
     "place": 113452431516834,
     "genre": "Survival",
     "rating": 93,
@@ -21841,16 +22129,16 @@
    },
    "10790340761": {
     "name": "[🦖 T. REX] Build a Monster Engine",
-    "players": 52833,
+    "players": 52746,
     "place": 94210758541141,
     "genre": "Simulation",
     "rating": 89,
-    "up": 2598,
-    "votes": 2916
+    "up": 2612,
+    "votes": 2931
    },
    "10781594103": {
     "name": "Drag a Zombie Home",
-    "players": 62384,
+    "players": 62536,
     "place": 110301899020581,
     "genre": "Simulation",
     "rating": 87,
@@ -21886,12 +22174,12 @@
    },
    "6535529053": {
     "name": "[RELEASE] Meme Defense",
-    "players": 22137,
+    "players": 22156,
     "place": 84239731451245,
     "genre": "Strategy",
     "rating": 94,
-    "up": 28261,
-    "votes": 29932
+    "up": 28278,
+    "votes": 29951
    },
    "10793117946": {
     "name": "[💇‍♀️] Salon Empire!",
@@ -21908,8 +22196,8 @@
     "place": 109528086955671,
     "genre": "Entertainment",
     "rating": 93,
-    "up": 1934,
-    "votes": 2082
+    "up": 1940,
+    "votes": 2088
    },
    "10778821716": {
     "name": "🏓Real Table Tennis [S1]",
@@ -21922,12 +22210,12 @@
    },
    "10772022099": {
     "name": "[⚙️] Loot & Scoot! ",
-    "players": 8885,
+    "players": 8944,
     "place": 86519624982492,
     "genre": "Survival",
     "rating": 89,
-    "up": 4891,
-    "votes": 5506
+    "up": 4883,
+    "votes": 5497
    },
    "648454481": {
     "name": "[🔥GEAR 4🔥] Grand Piece Online",
@@ -21940,7 +22228,7 @@
    },
    "10792445103": {
     "name": "Don't Trust The Whistle [HORROR]",
-    "players": 5519,
+    "players": 5539,
     "place": 80632988558634,
     "genre": "Adventure",
     "rating": 84,
@@ -21967,7 +22255,7 @@
    },
    "10776308151": {
     "name": "Ultimate Realistic Football",
-    "players": 2142,
+    "players": 2180,
     "place": 88201650867865,
     "genre": "Sports & Racing",
     "rating": 80,
@@ -21976,7 +22264,7 @@
    },
    "10778741702": {
     "name": "Hues and Cues",
-    "players": 3193,
+    "players": 3221,
     "place": 88463668692746,
     "genre": "Strategy",
     "rating": 84,
@@ -21985,16 +22273,16 @@
    },
    "7488190691": {
     "name": "[🎆UPDATE🎉] Universal Tower Defense X",
-    "players": 18401,
+    "players": 18393,
     "place": 133410800847665,
     "genre": "Strategy",
     "rating": 97,
-    "up": 403938,
-    "votes": 415934
+    "up": 403941,
+    "votes": 415936
    },
    "10790028966": {
     "name": "Run a Country",
-    "players": 20166,
+    "players": 20465,
     "place": 75607901520618,
     "genre": "Simulation",
     "rating": 84,
@@ -22007,21 +22295,21 @@
     "place": 137507173301352,
     "genre": "Survival",
     "rating": 94,
-    "up": 34596,
-    "votes": 36861
+    "up": 34624,
+    "votes": 36893
    },
    "10778588328": {
     "name": "wabba",
-    "players": 5917,
+    "players": 5897,
     "place": 119720452317390,
     "genre": "Shooter",
     "rating": 92,
-    "up": 4312,
-    "votes": 4705
+    "up": 4299,
+    "votes": 4691
    },
    "10782054745": {
     "name": "SNEAK OUT WITH FRIENDS! [🎄]",
-    "players": 5214,
+    "players": 5418,
     "place": 104370151533815,
     "genre": "Survival",
     "rating": 86,
@@ -22030,7 +22318,7 @@
    },
    "10769793118": {
     "name": "IRONCLAD (Beta)",
-    "players": 6240,
+    "players": 6223,
     "place": 139232873660945,
     "genre": "Action",
     "rating": 79,
@@ -22039,25 +22327,25 @@
    },
    "10786736060": {
     "name": "Superhero Sim",
-    "players": 19267,
+    "players": 19381,
     "place": 126076748899817,
     "genre": "Simulation",
     "rating": 94,
-    "up": 44655,
-    "votes": 47412
+    "up": 44676,
+    "votes": 47435
    },
    "10782927425": {
     "name": "[❄️1-4] Jumping Bunny [NEW Mini Games🎮]",
-    "players": 7268,
+    "players": 7289,
     "place": 130940610813861,
     "genre": "Party & Casual",
     "rating": 85,
-    "up": 10731,
-    "votes": 12623
+    "up": 10741,
+    "votes": 12638
    },
    "10781024156": {
     "name": "SCRAPZ",
-    "players": 1616,
+    "players": 1619,
     "place": 73098049825480,
     "genre": "Action",
     "rating": 72,
@@ -22066,21 +22354,21 @@
    },
    "10784089451": {
     "name": "Space Civilization [OCEANS]",
-    "players": 4070,
+    "players": 4098,
     "place": 140112916084750,
     "genre": "RPG",
     "rating": 94,
-    "up": 26461,
-    "votes": 28066
+    "up": 26476,
+    "votes": 28081
    },
    "10780681540": {
     "name": "Type Any Gun to Win a 1v1🔫",
-    "players": 19630,
+    "players": 19584,
     "place": 92893925770715,
     "genre": "Shooter",
     "rating": 61,
-    "up": 2822,
-    "votes": 4615
+    "up": 2825,
+    "votes": 4619
    },
    "10402038432": {
     "name": "[⌛1/2/27] QuietRiders",
@@ -22097,8 +22385,8 @@
     "place": 90511332275365,
     "genre": "Simulation",
     "rating": 97,
-    "up": 108913,
-    "votes": 112724
+    "up": 108959,
+    "votes": 112772
    },
    "8169094622": {
     "name": "Trap and Bait",
@@ -22106,17 +22394,17 @@
     "place": 117957332897543,
     "genre": "Simulation",
     "rating": 86,
-    "up": 114740,
-    "votes": 133925
+    "up": 114757,
+    "votes": 133945
    },
    "10782271929": {
     "name": "Custom Tank Combat",
-    "players": 18508,
+    "players": 18659,
     "place": 136552669312905,
     "genre": "Shooter",
     "rating": 91,
-    "up": 45801,
-    "votes": 50378
+    "up": 45847,
+    "votes": 50423
    },
    "10782099613": {
     "name": "HANG OR FALL",
@@ -22129,16 +22417,16 @@
    },
    "10784768913": {
     "name": "PC Simulator",
-    "players": 7092,
+    "players": 7098,
     "place": 92401274388677,
     "genre": "Simulation",
     "rating": 74,
-    "up": 4527,
-    "votes": 6087
+    "up": 4532,
+    "votes": 6092
    },
    "10776810894": {
     "name": "[UPDATE] Makarov",
-    "players": 1337,
+    "players": 1330,
     "place": 136494504728011,
     "genre": "Shooter",
     "rating": 46,
@@ -22147,12 +22435,12 @@
    },
    "10775718160": {
     "name": "Street Football 🏈",
-    "players": 2194,
+    "players": 2217,
     "place": 128426136564154,
     "genre": "Sports & Racing",
     "rating": 86,
-    "up": 5419,
-    "votes": 6309
+    "up": 5424,
+    "votes": 6316
    },
    "10783654609": {
     "name": "Build An AI Creature",
@@ -22165,7 +22453,7 @@
    },
    "10786371548": {
     "name": "Fight 100 Ragdolls",
-    "players": 12608,
+    "players": 12755,
     "place": 100004149878976,
     "genre": "Action",
     "rating": 80,
@@ -22174,7 +22462,7 @@
    },
    "10780203862": {
     "name": "Funny Bunny[1-4]",
-    "players": 7415,
+    "players": 7426,
     "place": 92392444713742,
     "genre": "Adventure",
     "rating": 81,
@@ -22183,7 +22471,7 @@
    },
    "10782266442": {
     "name": "[CH 2] Secretly Live In Your Friend's Wall",
-    "players": 10445,
+    "players": 10310,
     "place": 134596294455760,
     "genre": "Survival",
     "rating": 83,
@@ -22196,12 +22484,12 @@
     "place": 14683282032,
     "genre": "Action",
     "rating": 75,
-    "up": 14007,
-    "votes": 18610
+    "up": 14004,
+    "votes": 18602
    },
    "10780419410": {
     "name": "Snipe For Anime",
-    "players": 6835,
+    "players": 6893,
     "place": 119411665146303,
     "genre": "Simulation",
     "rating": 99,
@@ -22219,7 +22507,7 @@
    },
    "10775139954": {
     "name": "[🤝] Run a Giant Sawmill 🌳",
-    "players": 10943,
+    "players": 10988,
     "place": 101765469309530,
     "genre": "Simulation",
     "rating": 92,
@@ -22228,7 +22516,7 @@
    },
    "10780547160": {
     "name": "[💙] Poem Panic!",
-    "players": 2415,
+    "players": 2430,
     "place": 70421790868070,
     "genre": "Survival",
     "rating": 94,
@@ -22237,16 +22525,16 @@
    },
    "10780753471": {
     "name": "Pull a Seed",
-    "players": 11296,
+    "players": 11384,
     "place": 102393510184784,
     "genre": "Simulation",
     "rating": 87,
-    "up": 7003,
-    "votes": 8068
+    "up": 7009,
+    "votes": 8075
    },
    "10784453814": {
     "name": "Throw Powers for Superheroes",
-    "players": 8021,
+    "players": 8047,
     "place": 98454842475541,
     "genre": "Simulation",
     "rating": 98,
@@ -22255,7 +22543,7 @@
    },
    "10790581048": {
     "name": "Little Grove Elementary ",
-    "players": 2512,
+    "players": 2566,
     "place": 117679494832694,
     "genre": "Education",
     "rating": 87,
@@ -22264,7 +22552,7 @@
    },
    "6190071862": {
     "name": "Grave/Digger",
-    "players": 1962,
+    "players": 1970,
     "place": 18259975825,
     "genre": "Shooter",
     "rating": 88,
@@ -22300,16 +22588,16 @@
    },
    "10790049527": {
     "name": "Realistic Basketball [PRO AM + CREWS!]",
-    "players": 974,
+    "players": 952,
     "place": 72035145778779,
     "genre": "Sports & Racing",
     "rating": 83,
-    "up": 5702,
-    "votes": 6842
+    "up": 5703,
+    "votes": 6843
    },
    "10780590016": {
     "name": "[🎄] Snipe For Baddies",
-    "players": 3431,
+    "players": 3454,
     "place": 95157313540507,
     "genre": "Simulation",
     "rating": 98,
@@ -22322,12 +22610,12 @@
     "place": 76217299904052,
     "genre": "Adventure",
     "rating": 91,
-    "up": 14796,
-    "votes": 16342
+    "up": 14800,
+    "votes": 16347
    },
    "9272359026": {
     "name": "Underwell [BETA]",
-    "players": 2135,
+    "players": 2117,
     "place": 92696620593560,
     "genre": "Adventure",
     "rating": 91,
@@ -22336,7 +22624,7 @@
    },
    "10779740667": {
     "name": "Grow an Apartment [BETA]",
-    "players": 9761,
+    "players": 9760,
     "place": 120936826455871,
     "genre": "Simulation",
     "rating": 92,
@@ -22345,16 +22633,16 @@
    },
    "10779396648": {
     "name": "Clean the Pizzeria!",
-    "players": 1721,
+    "players": 1741,
     "place": 96837773284928,
     "genre": "Simulation",
     "rating": 92,
-    "up": 4506,
-    "votes": 4892
+    "up": 4509,
+    "votes": 4896
    },
    "10774390879": {
     "name": "[⚔️] Roll Knights to Fight",
-    "players": 7036,
+    "players": 7063,
     "place": 73334228007177,
     "genre": "Simulation",
     "rating": 92,
@@ -22403,8 +22691,8 @@
     "place": 94630599769845,
     "genre": "Simulation",
     "rating": 85,
-    "up": 2633,
-    "votes": 3112
+    "up": 2629,
+    "votes": 3108
    },
    "10785758899": {
     "name": "Dirt Fest [Sandbox]",
@@ -22412,8 +22700,8 @@
     "place": 92032458835785,
     "genre": "Simulation",
     "rating": 85,
-    "up": 4910,
-    "votes": 5804
+    "up": 4914,
+    "votes": 5808
    },
    "10791410053": {
     "name": "[UPD 1] Project Throttle",
@@ -22448,8 +22736,8 @@
     "place": 132890876598263,
     "genre": "Party & Casual",
     "rating": 68,
-    "up": 2397,
-    "votes": 3546
+    "up": 2409,
+    "votes": 3561
    },
    "10788129493": {
     "name": "🤫 Build a Secret Room!",
@@ -22457,17 +22745,17 @@
     "place": 103008490973900,
     "genre": "Simulation",
     "rating": 82,
-    "up": 1566,
-    "votes": 1904
+    "up": 1567,
+    "votes": 1906
    },
    "10793549052": {
     "name": "How Close Are We? [1-2 Players]",
     "players": 3912,
     "place": 75569402331707,
     "genre": "Party & Casual",
-    "rating": 30,
-    "up": 1589,
-    "votes": 5382
+    "rating": 29,
+    "up": 1591,
+    "votes": 5396
    },
    "10783732395": {
     "name": "Archive Thrifts",
@@ -22480,16 +22768,16 @@
    },
    "10791536142": {
     "name": "Only Let Humans In [❄️]",
-    "players": 2442,
+    "players": 2491,
     "place": 99852069126666,
     "genre": "Adventure",
-    "rating": 64,
-    "up": 476,
-    "votes": 740
+    "rating": 65,
+    "up": 480,
+    "votes": 744
    },
    "10792382635": {
     "name": "[UPD 1]🪐Power a Planet",
-    "players": 2611,
+    "players": 2553,
     "place": 114074324297927,
     "genre": "Simulation",
     "rating": 74,
@@ -22520,12 +22808,12 @@
     "place": 80044327857354,
     "genre": "Simulation",
     "rating": 84,
-    "up": 1450,
-    "votes": 1734
+    "up": 1454,
+    "votes": 1738
    },
    "10780876839": {
     "name": "Musician Simulator 🎶 [UPD]",
-    "players": 4331,
+    "players": 4416,
     "place": 89707046000363,
     "genre": "Entertainment",
     "rating": 75,
@@ -22538,12 +22826,12 @@
     "place": 123977685808949,
     "genre": "Simulation",
     "rating": 90,
-    "up": 3242,
-    "votes": 3612
+    "up": 3251,
+    "votes": 3624
    },
    "10792635322": {
     "name": "[2V2s] Sonic Battle X",
-    "players": 5383,
+    "players": 5450,
     "place": 80814589803719,
     "genre": "Action",
     "rating": 91,
@@ -22566,7 +22854,7 @@
     "genre": "Strategy",
     "rating": 31,
     "up": 321,
-    "votes": 1020
+    "votes": 1021
    },
    "10778051662": {
     "name": "Flip for Profit [BIG UPD 🚜]",
@@ -22579,7 +22867,7 @@
    },
    "10789244304": {
     "name": "Hold Still (Update 1.0)",
-    "players": 1880,
+    "players": 1864,
     "place": 106264880833866,
     "genre": "Shooter",
     "rating": 72,
@@ -22588,12 +22876,12 @@
    },
    "10782961749": {
     "name": "Slice The World",
-    "players": 3751,
+    "players": 3782,
     "place": 134674558852557,
     "genre": "Simulation",
     "rating": 92,
-    "up": 2871,
-    "votes": 3107
+    "up": 2876,
+    "votes": 3113
    },
    "10780101446": {
     "name": "[❄️] Anomaly Biking",
@@ -22606,7 +22894,7 @@
    },
    "10776745372": {
     "name": "Superhero Ragdoll City",
-    "players": 8211,
+    "players": 8252,
     "place": 86691468885276,
     "genre": "Simulation",
     "rating": 90,
@@ -22615,7 +22903,7 @@
    },
    "10790173364": {
     "name": "Varsity Football",
-    "players": 1489,
+    "players": 1494,
     "place": 104802145599257,
     "genre": "Sports & Racing",
     "rating": 91,
@@ -22633,7 +22921,7 @@
    },
    "10778282424": {
     "name": "[🎄XMAS] Brutal Ape",
-    "players": 11045,
+    "players": 11001,
     "place": 96076027606024,
     "genre": "Survival",
     "rating": 92,
@@ -22642,7 +22930,7 @@
    },
    "10789752563": {
     "name": "Mix Match 🎨",
-    "players": 16352,
+    "players": 16313,
     "place": 112145541057712,
     "genre": "Party & Casual",
     "rating": 83,
@@ -22651,7 +22939,7 @@
    },
    "10789188892": {
     "name": "[🎆] Block Mayhem",
-    "players": 3384,
+    "players": 3396,
     "place": 116748614576884,
     "genre": "Simulation",
     "rating": 96,
@@ -22664,8 +22952,8 @@
     "place": 133221327131447,
     "genre": "Entertainment",
     "rating": 88,
-    "up": 3882,
-    "votes": 4396
+    "up": 3888,
+    "votes": 4402
    },
    "9926275858": {
     "name": "[❄️UPD] Grimwilds",
@@ -22673,12 +22961,12 @@
     "place": 131265944306448,
     "genre": "RPG",
     "rating": 95,
-    "up": 57892,
-    "votes": 60704
+    "up": 57884,
+    "votes": 60696
    },
    "10779658844": {
     "name": "[🎆] Clean The SCP Facility!",
-    "players": 7216,
+    "players": 7264,
     "place": 93792412166187,
     "genre": "Simulation",
     "rating": 76,
@@ -22687,16 +22975,16 @@
    },
    "10797378907": {
     "name": "[NOW!] PRESTIGE BASKETBALL",
-    "players": 1195,
+    "players": 1184,
     "place": 91259051200849,
     "genre": "Sports & Racing",
     "rating": 93,
-    "up": 1585,
-    "votes": 1710
+    "up": 1581,
+    "votes": 1705
    },
    "10780095983": {
     "name": "Horror One Block [GUNS]",
-    "players": 32931,
+    "players": 32996,
     "place": 83267598392288,
     "genre": "Survival",
     "rating": 86,
@@ -22714,7 +23002,7 @@
    },
    "10779272649": {
     "name": "Ninja Civilization [TENSEIGAN]",
-    "players": 9465,
+    "players": 9545,
     "place": 136461034864876,
     "genre": "RPG",
     "rating": 78,
@@ -22723,7 +23011,7 @@
    },
    "10779472735": {
     "name": "[MULTIPLAYER] SCP: Ragdoll Sandbox",
-    "players": 3856,
+    "players": 3880,
     "place": 124045599048998,
     "genre": "Simulation",
     "rating": 79,
@@ -22759,7 +23047,7 @@
    },
    "10787579511": {
     "name": "Realistic Parkour",
-    "players": 46352,
+    "players": 46306,
     "place": 118806259653756,
     "genre": "Simulation",
     "rating": 85,
@@ -22768,7 +23056,7 @@
    },
    "10787667405": {
     "name": "Giftsplosion",
-    "players": 6124,
+    "players": 6286,
     "place": 132335197074703,
     "genre": "Entertainment",
     "rating": 80,
@@ -22777,7 +23065,7 @@
    },
    "10789794612": {
     "name": "[🌳] Grow the Biggest Tree",
-    "players": 2746,
+    "players": 2771,
     "place": 124214464428611,
     "genre": "Simulation",
     "rating": 97,
@@ -22813,7 +23101,7 @@
    },
    "10774764208": {
     "name": "Anime Pixel Legends",
-    "players": 1178929,
+    "players": 1177106,
     "place": 127888232241302,
     "genre": "RPG",
     "rating": 92,
@@ -22822,7 +23110,7 @@
    },
    "10563114921": {
     "name": "Steal An Egg",
-    "players": 906453,
+    "players": 914139,
     "place": 107778070777162,
     "genre": "Simulation",
     "rating": 91,
@@ -22849,7 +23137,7 @@
    },
    "10776692342": {
     "name": "Snipe For Animals",
-    "players": 403359,
+    "players": 382484,
     "place": 134649509355224,
     "genre": "Simulation",
     "rating": 95,
@@ -22858,7 +23146,7 @@
    },
    "66654135": {
     "name": "Murder Mystery 2",
-    "players": 307055,
+    "players": 306073,
     "place": 142823291,
     "genre": "Survival",
     "rating": 91,
@@ -22874,27 +23162,27 @@
     "up": 3121814,
     "votes": 3262861
    },
-   "10774649708": {
-    "name": " Chop a Tree and Grow an Egg [🎄]",
-    "players": 275020,
-    "place": 86473586185495,
-    "genre": "Simulation",
-    "rating": 98,
-    "up": 524416,
-    "votes": 537105
-   },
    "7326934954": {
     "name": "99 Nights in the Forest 🔦",
-    "players": 268297,
+    "players": 267749,
     "place": 79546208627805,
     "genre": "Survival",
     "rating": 91,
     "up": 5718454,
     "votes": 6315065
    },
+   "10774649708": {
+    "name": " Chop a Tree and Grow an Egg [🎄]",
+    "players": 261664,
+    "place": 86473586185495,
+    "genre": "Simulation",
+    "rating": 98,
+    "up": 524277,
+    "votes": 536958
+   },
    "383310974": {
     "name": "[1.2X!🎄] Adopt Me!",
-    "players": 242679,
+    "players": 243028,
     "place": 920587237,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -22912,57 +23200,48 @@
    },
    "5750914919": {
     "name": "Fisch🎄[🎆NEW YEARS]",
-    "players": 163165,
+    "players": 163728,
     "place": 16732694052,
     "genre": "Simulation",
     "rating": 91,
     "up": 3271358,
     "votes": 3585017
    },
-   "10773618503": {
-    "name": "Hyper Realistic Ragdoll",
-    "players": 110318,
-    "place": 101277003916102,
+   "10775691788": {
+    "name": "Throw An Egg Into Space",
+    "players": 116378,
+    "place": 128516664027669,
     "genre": "Simulation",
-    "rating": 92,
-    "up": 289047,
-    "votes": 315703
+    "rating": 96,
+    "up": 141420,
+    "votes": 147718
    },
    "10323282681": {
     "name": "[🩺] Roburbia [HOSPITAL UPDATE]",
-    "players": 110166,
+    "players": 110734,
     "place": 88188124447968,
     "genre": "Roleplay & Avatar Sim",
     "rating": 92,
     "up": 146209,
     "votes": 158536
    },
+   "10773618503": {
+    "name": "Hyper Realistic Ragdoll",
+    "players": 110567,
+    "place": 101277003916102,
+    "genre": "Simulation",
+    "rating": 92,
+    "up": 289086,
+    "votes": 315749
+   },
    "5569032992": {
     "name": "🎁 Dandy's World [Christmas]",
-    "players": 109129,
+    "players": 109602,
     "place": 16116270224,
     "genre": "Survival",
     "rating": 90,
     "up": 1950932,
     "votes": 2176022
-   },
-   "3317771874": {
-    "name": "🎉 [NEW YEAR] Pet Simulator 99! 🥳",
-    "players": 109457,
-    "place": 8737899170,
-    "genre": "Simulation",
-    "rating": 95,
-    "up": 3092366,
-    "votes": 3264416
-   },
-   "10775691788": {
-    "name": "Throw An Egg Into Space",
-    "players": 102097,
-    "place": 128516664027669,
-    "genre": "Simulation",
-    "rating": 96,
-    "up": 141420,
-    "votes": 147718
    },
    "7709344486": {
     "name": "Steal a Brainrot",
@@ -22973,9 +23252,18 @@
     "up": 15589930,
     "votes": 18322607
    },
+   "3317771874": {
+    "name": "🎉 [NEW YEAR] Pet Simulator 99! 🥳",
+    "players": 109457,
+    "place": 8737899170,
+    "genre": "Simulation",
+    "rating": 95,
+    "up": 3092366,
+    "votes": 3264416
+   },
    "3808081382": {
     "name": "The Strongest Battlegrounds",
-    "players": 92349,
+    "players": 92631,
     "place": 10449761463,
     "genre": "Action",
     "rating": 84,
@@ -22984,7 +23272,7 @@
    },
    "3647333358": {
     "name": "🎄Evade🎁",
-    "players": 90979,
+    "players": 90809,
     "place": 9872472334,
     "genre": "Survival",
     "rating": 94,
@@ -22993,7 +23281,7 @@
    },
    "6701277882": {
     "name": "[❄️UPD] Fish It! 🐟",
-    "players": 90763,
+    "players": 90750,
     "place": 121864768012064,
     "genre": "Simulation",
     "rating": 83,
@@ -23002,7 +23290,7 @@
    },
    "3508322461": {
     "name": "Jujutsu Shenanigans",
-    "players": 85246,
+    "players": 85564,
     "place": 9391468976,
     "genre": "Action",
     "rating": 86,
@@ -23011,7 +23299,7 @@
    },
    "6739698191": {
     "name": "[🎅 WEEK 2] Violence District",
-    "players": 79014,
+    "players": 79064,
     "place": 93978595733734,
     "genre": "Survival",
     "rating": 93,
@@ -23051,12 +23339,12 @@
     "place": 73956553001240,
     "genre": "Sports & Racing",
     "rating": 95,
-    "up": 2727877,
-    "votes": 2871630
+    "up": 2727888,
+    "votes": 2871639
    },
    "3183403065": {
     "name": "[❄️DUNGEON🪷] Anime Adventures",
-    "players": 63387,
+    "players": 63370,
     "place": 8304191830,
     "genre": "Strategy",
     "rating": 92,
@@ -23083,7 +23371,7 @@
    },
    "5203828273": {
     "name": "[NEW CODE 🎇] Dress To Impress",
-    "players": 55219,
+    "players": 55583,
     "place": 15101393044,
     "genre": "Roleplay & Avatar Sim",
     "rating": 91,
@@ -23092,21 +23380,21 @@
    },
    "4778845442": {
     "name": "[🧨NEW YEARS] Toilet Tower Defense",
-    "players": 54713,
+    "players": 54861,
     "place": 13775256536,
     "genre": "Strategy",
     "rating": 87,
-    "up": 1529189,
-    "votes": 1754258
+    "up": 1529199,
+    "votes": 1754270
    },
    "6331902150": {
     "name": "[👁️STALKER] Forsaken",
-    "players": 51904,
+    "players": 52029,
     "place": 18687417158,
     "genre": "Survival",
     "rating": 84,
-    "up": 2462695,
-    "votes": 2926417
+    "up": 2462696,
+    "votes": 2926419
    },
    "10786038008": {
     "name": "Velo [Release]",
@@ -23114,30 +23402,30 @@
     "place": 140143617091915,
     "genre": "Sports & Racing",
     "rating": 94,
-    "up": 16751,
-    "votes": 17801
-   },
-   "7436755782": {
-    "name": "[🌊] Grow a Garden 🌶️",
-    "players": 47219,
-    "place": 126884695634066,
-    "genre": "Simulation",
-    "rating": 90,
-    "up": 9460170,
-    "votes": 10518548
+    "up": 16782,
+    "votes": 17833
    },
    "10779440287": {
     "name": "GOOF [CHAPTER 2]",
-    "players": 46721,
+    "players": 47030,
     "place": 115294138309655,
     "genre": "Survival",
     "rating": 90,
     "up": 70468,
     "votes": 78549
    },
+   "7436755782": {
+    "name": "[🌊] Grow a Garden 🌶️",
+    "players": 47016,
+    "place": 126884695634066,
+    "genre": "Simulation",
+    "rating": 90,
+    "up": 9460170,
+    "votes": 10518548
+   },
    "10773416193": {
     "name": "Voxel Wars",
-    "players": 46019,
+    "players": 46042,
     "place": 78884249003161,
     "genre": "Shooter",
     "rating": 84,
@@ -23150,35 +23438,44 @@
     "place": 122485613019196,
     "genre": "Roleplay & Avatar Sim",
     "rating": 90,
-    "up": 146125,
-    "votes": 162603
+    "up": 146121,
+    "votes": 162599
    },
    "10778937218": {
     "name": "[🎆UPD] Crash Down a Hill ⛰️",
-    "players": 41505,
+    "players": 41920,
     "place": 117141287453995,
     "genre": "Simulation",
     "rating": 80,
-    "up": 20902,
-    "votes": 25969
+    "up": 20905,
+    "votes": 25975
    },
    "10781131971": {
     "name": "+1 Animal Rampage",
-    "players": 41492,
+    "players": 41386,
     "place": 91379343125946,
     "genre": "Simulation",
     "rating": 78,
-    "up": 4239,
-    "votes": 5452
+    "up": 4249,
+    "votes": 5462
    },
    "10773898062": {
     "name": "DON'T TRUST YOUR FRIENDS [SKINWALKER]",
-    "players": 40010,
+    "players": 40135,
     "place": 123104944483519,
     "genre": "Survival",
     "rating": 87,
-    "up": 43202,
-    "votes": 49691
+    "up": 43209,
+    "votes": 49699
+   },
+   "4839802560": {
+    "name": "LifeTogether 🏠 RP",
+    "players": 38296,
+    "place": 13967668166,
+    "genre": "Roleplay & Avatar Sim",
+    "rating": 90,
+    "up": 1000280,
+    "votes": 1109502
    },
    "10776816185": {
     "name": "🎆Road to Area 51",
@@ -23186,21 +23483,12 @@
     "place": 115862955981341,
     "genre": "Adventure",
     "rating": 94,
-    "up": 135469,
-    "votes": 144193
-   },
-   "4839802560": {
-    "name": "LifeTogether 🏠 RP",
-    "players": 38003,
-    "place": 13967668166,
-    "genre": "Roleplay & Avatar Sim",
-    "rating": 90,
-    "up": 1000275,
-    "votes": 1109497
+    "up": 135480,
+    "votes": 144204
    },
    "3240075297": {
     "name": "Berry Avenue 🏠 RP",
-    "players": 37496,
+    "players": 37737,
     "place": 8481844229,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
@@ -23216,23 +23504,23 @@
     "up": 5104,
     "votes": 7455
    },
+   "10780276483": {
+    "name": "Mouse Hide & Seek",
+    "players": 35158,
+    "place": 94916318916766,
+    "genre": "Party & Casual",
+    "rating": 87,
+    "up": 19476,
+    "votes": 22478
+   },
    "5361032378": {
     "name": "Sol's RNG x Ado [ XMAS UPDATE🎄]",
-    "players": 34859,
+    "players": 34777,
     "place": 15532962292,
     "genre": "Simulation",
     "rating": 92,
     "up": 1475045,
     "votes": 1611482
-   },
-   "10780276483": {
-    "name": "Mouse Hide & Seek",
-    "players": 34831,
-    "place": 94916318916766,
-    "genre": "Party & Casual",
-    "rating": 87,
-    "up": 19467,
-    "votes": 22469
    },
    "10770730129": {
     "name": "Ragdoll Soccer",
@@ -23240,12 +23528,12 @@
     "place": 106931373443671,
     "genre": "Sports & Racing",
     "rating": 80,
-    "up": 109724,
-    "votes": 137929
+    "up": 109736,
+    "votes": 137940
    },
    "9469309118": {
     "name": "Build a Bakery 🥐",
-    "players": 34095,
+    "players": 34189,
     "place": 113450637321433,
     "genre": "Simulation",
     "rating": 98,
@@ -23254,12 +23542,12 @@
    },
    "10774788635": {
     "name": "💰 Sneaky Thief [🎁]",
-    "players": 32871,
+    "players": 33140,
     "place": 109520242064017,
     "genre": "Simulation",
     "rating": 96,
-    "up": 110230,
-    "votes": 114708
+    "up": 110175,
+    "votes": 114651
    },
    "9294074907": {
     "name": "[FPS] One Tap",
@@ -23272,7 +23560,7 @@
    },
    "1202096104": {
     "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
-    "players": 28384,
+    "players": 28412,
     "place": 3351674303,
     "genre": "Simulation",
     "rating": 93,
@@ -23281,7 +23569,7 @@
    },
    "10783133984": {
     "name": "Firecracker Mayhem  🧨",
-    "players": 28053,
+    "players": 28098,
     "place": 91145445032382,
     "genre": "Simulation",
     "rating": 90,
@@ -23290,7 +23578,7 @@
    },
    "9978329815": {
     "name": "Mukbang Game [PARTY!]🎉",
-    "players": 27777,
+    "players": 27859,
     "place": 74188431054457,
     "genre": "Roleplay & Avatar Sim",
     "rating": 92,
@@ -23299,12 +23587,12 @@
    },
    "10769941703": {
     "name": "13 Days to Escape",
-    "players": 27516,
+    "players": 27804,
     "place": 134117451433332,
     "genre": "Survival",
     "rating": 84,
-    "up": 78372,
-    "votes": 93139
+    "up": 78385,
+    "votes": 93152
    },
    "3310460039": {
     "name": "🚨BARRY'S PRISON RUN! 🔥 [MEGA UPDATE]",
@@ -23317,7 +23605,7 @@
    },
    "10777305926": {
     "name": "untitled monkey game",
-    "players": 26668,
+    "players": 26725,
     "place": 78203199643918,
     "genre": "Survival",
     "rating": 86,
@@ -23326,12 +23614,12 @@
    },
    "10778675848": {
     "name": "[🌋] The Last Train [Anomaly]",
-    "players": 26299,
+    "players": 26593,
     "place": 135410206508285,
     "genre": "Survival",
     "rating": 79,
-    "up": 9086,
-    "votes": 11467
+    "up": 9082,
+    "votes": 11463
    },
    "10764627709": {
     "name": "Huss Valley [🦸‍♂️ vs Anime]",
@@ -23353,7 +23641,7 @@
    },
    "10155360168": {
     "name": "[🎄] Illegal Soccer",
-    "players": 25665,
+    "players": 25803,
     "place": 126987974021910,
     "genre": "Sports & Racing",
     "rating": 86,
@@ -23371,12 +23659,12 @@
    },
    "7018190066": {
     "name": "[❄️] Dead Rails ",
-    "players": 24936,
+    "players": 24937,
     "place": 116495829188952,
     "genre": "Adventure",
     "rating": 93,
-    "up": 3396583,
-    "votes": 3671351
+    "up": 3396588,
+    "votes": 3671354
    },
    "10779178117": {
     "name": "OpenCraft [NEW SMP 🌎]",
@@ -23396,14 +23684,14 @@
     "up": 14368,
     "votes": 15061
    },
-   "10779549999": {
-    "name": "Voxel Building Sandbox 🔨",
-    "players": 24425,
-    "place": 79136950459012,
-    "genre": "Simulation",
-    "rating": 67,
-    "up": 2229,
-    "votes": 3334
+   "703124385": {
+    "name": "Tower of Hell",
+    "players": 24440,
+    "place": 1962086868,
+    "genre": "Obby & Platformer",
+    "rating": 74,
+    "up": 4439162,
+    "votes": 6024582
    },
    "1831550657": {
     "name": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
@@ -23414,32 +23702,23 @@
     "up": 1452022,
     "votes": 1574408
    },
-   "703124385": {
-    "name": "Tower of Hell",
-    "players": 24370,
-    "place": 1962086868,
-    "genre": "Obby & Platformer",
-    "rating": 74,
-    "up": 4439162,
-    "votes": 6024582
-   },
    "10776505075": {
     "name": "Build an AI",
-    "players": 24251,
+    "players": 24371,
     "place": 125668991074299,
     "genre": "Simulation",
     "rating": 89,
-    "up": 72836,
-    "votes": 82013
+    "up": 72831,
+    "votes": 82008
    },
-   "10778469535": {
-    "name": "Build Your House! 🔨",
-    "players": 23918,
-    "place": 103334120494551,
+   "10779549999": {
+    "name": "Voxel Building Sandbox 🔨",
+    "players": 24341,
+    "place": 79136950459012,
     "genre": "Simulation",
     "rating": 67,
-    "up": 2140,
-    "votes": 3208
+    "up": 2229,
+    "votes": 3334
    },
    "4658598196": {
     "name": "❄️ Attack on Titan Revolution ❄️",
@@ -23450,23 +23729,32 @@
     "up": 1523262,
     "votes": 1589189
    },
+   "10778469535": {
+    "name": "Build Your House! 🔨",
+    "players": 23856,
+    "place": 103334120494551,
+    "genre": "Simulation",
+    "rating": 67,
+    "up": 2139,
+    "votes": 3206
+   },
    "10781159079": {
     "name": "Siren: INVASION",
     "players": 23568,
     "place": 100439867534934,
     "genre": "Action",
     "rating": 84,
-    "up": 30300,
-    "votes": 35883
+    "up": 30290,
+    "votes": 35872
    },
    "10790207148": {
     "name": "Grow Up!👶➡️🧑 ",
-    "players": 22717,
+    "players": 22902,
     "place": 114323262660917,
     "genre": "Roleplay & Avatar Sim",
     "rating": 89,
-    "up": 572,
-    "votes": 640
+    "up": 573,
+    "votes": 643
    },
    "8178086002": {
     "name": "[🎄] Lethal Ape Experience",
@@ -23474,12 +23762,12 @@
     "place": 117713779364528,
     "genre": "Survival",
     "rating": 94,
-    "up": 171698,
-    "votes": 183572
+    "up": 171709,
+    "votes": 183583
    },
    "7613921865": {
     "name": "[UPDATE 6.0❄️] Anime Expeditions ",
-    "players": 5735,
+    "players": 5734,
     "place": 84515722934860,
     "genre": "Strategy",
     "rating": 96,
@@ -23492,8 +23780,8 @@
     "place": 1458767429,
     "genre": "Action",
     "rating": 81,
-    "up": 531652,
-    "votes": 660299
+    "up": 531653,
+    "votes": 660300
    },
    "6945584306": {
     "name": "[🎅⏳ PT.2] Azure Latch",
@@ -23515,7 +23803,7 @@
    },
    "10034989804": {
     "name": "WORLD TOWER DEFENSE [2.0.0]",
-    "players": 1296,
+    "players": 1298,
     "place": 84172128014833,
     "genre": "Strategy",
     "rating": 90,
@@ -23533,7 +23821,7 @@
    },
    "1946714362": {
     "name": "[❄️] Bloodlines",
-    "players": 2837,
+    "players": 2863,
     "place": 5571328985,
     "genre": "RPG",
     "rating": 82,
@@ -23542,16 +23830,16 @@
    },
    "10422123838": {
     "name": "❄ Kemerovo RP [ЗИМА]",
-    "players": 10358,
+    "players": 10325,
     "place": 71555971122895,
     "genre": "Roleplay & Avatar Sim",
     "rating": 90,
     "up": 19168,
-    "votes": 21333
+    "votes": 21334
    },
    "10643795368": {
     "name": "Idle Mafia Game",
-    "players": 2012,
+    "players": 1996,
     "place": 73897506680154,
     "genre": "Simulation",
     "rating": 87,
@@ -23560,7 +23848,7 @@
    },
    "2045231132": {
     "name": "SCP: The Red Lake [WINTER EVENT❄️ ]",
-    "players": 161,
+    "players": 156,
     "place": 5766084948,
     "genre": "Shooter",
     "rating": 83,
@@ -23569,11 +23857,11 @@
    },
    "4163096213": {
     "name": "[WINTER] Bewitched",
-    "players": 718,
+    "players": 729,
     "place": 11759251076,
     "genre": "Action",
     "rating": 90,
-    "up": 10681,
+    "up": 10680,
     "votes": 11932
    },
    "1176784616": {
@@ -23587,7 +23875,7 @@
    },
    "6907570572": {
     "name": "Project Creedbreaker - Daybreak Imperative",
-    "players": 500,
+    "players": 501,
     "place": 80978813011227,
     "genre": "Shooter",
     "rating": 91,
@@ -23596,7 +23884,7 @@
    },
    "3706757136": {
     "name": "British Railway",
-    "players": 3811,
+    "players": 3893,
     "place": 10082031223,
     "genre": "Simulation",
     "rating": 88,
@@ -23605,7 +23893,7 @@
    },
    "5866486371": {
     "name": "[🪽WHITE NIGHT] Tuantu's lobotomization branches",
-    "players": 5322,
+    "players": 5320,
     "place": 17122706530,
     "genre": "Simulation",
     "rating": 93,
@@ -23614,7 +23902,7 @@
    },
    "6682487255": {
     "name": "[🌌 🦸] Anime Card Clash",
-    "players": 4662,
+    "players": 4679,
     "place": 110829983956014,
     "genre": "Simulation",
     "rating": 97,
@@ -23623,7 +23911,7 @@
    },
    "3289847355": {
     "name": "[🔁COUNTER & LOOP TRIGGERS] Tower Creator",
-    "players": 577,
+    "players": 591,
     "place": 8646026339,
     "genre": "Simulation",
     "rating": 81,
@@ -23632,7 +23920,7 @@
    },
    "2618786652": {
     "name": "Daybreak ",
-    "players": 385,
+    "players": 392,
     "place": 6870736769,
     "genre": "Survival",
     "rating": 86,
@@ -23650,7 +23938,7 @@
    },
    "5488708927": {
     "name": "[🔥] The Eternal Abyss",
-    "players": 390,
+    "players": 397,
     "place": 15873244701,
     "genre": "Obby & Platformer",
     "rating": 86,
@@ -23659,21 +23947,21 @@
    },
    "5844593548": {
     "name": "Anime Reborn [🎁CHRISTMAS UPD]",
-    "players": 6789,
+    "players": 6784,
     "place": 17046374415,
     "genre": "Strategy",
     "rating": 97,
-    "up": 355428,
-    "votes": 367677
+    "up": 355429,
+    "votes": 367678
    },
    "5039839070": {
     "name": "(ANNIVERSARY) Outcome Memories v0.2",
-    "players": 3222,
+    "players": 3281,
     "place": 14608970270,
     "genre": "Survival",
     "rating": 88,
-    "up": 319629,
-    "votes": 363061
+    "up": 319631,
+    "votes": 363063
    },
    "10769100437": {
     "name": "[🌨️SNOW + MAP EXPANSION] Central Kansas",
@@ -23690,21 +23978,21 @@
     "place": 80681221431821,
     "genre": "Sports & Racing",
     "rating": 92,
-    "up": 206003,
-    "votes": 223440
+    "up": 206004,
+    "votes": 223442
    },
    "7350402084": {
     "name": "🔨RO-Scale Sandbox🔨",
-    "players": 658,
+    "players": 643,
     "place": 133253166104607,
     "genre": "Simulation",
     "rating": 86,
-    "up": 9741,
+    "up": 9740,
     "votes": 11310
    },
    "3541611379": {
     "name": "[XENON❄️] Tower Defense X: BETA",
-    "players": 5433,
+    "players": 5399,
     "place": 9503261072,
     "genre": "Strategy",
     "rating": 94,
@@ -23722,7 +24010,7 @@
    },
    "2682938349": {
     "name": "Wild Horse Islands",
-    "players": 3105,
+    "players": 3139,
     "place": 6989310863,
     "genre": "Roleplay & Avatar Sim",
     "rating": 92,
@@ -23731,7 +24019,7 @@
    },
    "123956318": {
     "name": "Kaizen [RP]",
-    "players": 306,
+    "players": 309,
     "place": 334730614,
     "genre": "Roleplay & Avatar Sim",
     "rating": 82,
@@ -23758,7 +24046,7 @@
    },
    "9362896961": {
     "name": "[🎄] Anime Card Collection",
-    "players": 1871,
+    "players": 1854,
     "place": 76285745979410,
     "genre": "Simulation",
     "rating": 98,
@@ -23771,12 +24059,12 @@
     "place": 18816315817,
     "genre": "Action",
     "rating": 92,
-    "up": 82089,
-    "votes": 89578
+    "up": 82090,
+    "votes": 89580
    },
    "1087859240": {
     "name": "[❄️] Rogue Lineage",
-    "players": 516,
+    "players": 522,
     "place": 3016661674,
     "genre": "RPG",
     "rating": 84,
@@ -23785,7 +24073,7 @@
    },
    "3936365689": {
     "name": "[CHRISTMAS EVENT!] Clover Retribution",
-    "players": 1271,
+    "players": 1276,
     "place": 10912405603,
     "genre": "RPG",
     "rating": 93,
@@ -23794,7 +24082,7 @@
    },
    "9376104520": {
     "name": "[🎄] Objects of Terror [BETA]",
-    "players": 1004,
+    "players": 991,
     "place": 127271021805879,
     "genre": "Survival",
     "rating": 92,
@@ -23803,7 +24091,7 @@
    },
    "10787596341": {
     "name": "Five Nights TD Legacy [2H]",
-    "players": 7339,
+    "players": 7352,
     "place": 105214520989640,
     "genre": "Strategy",
     "rating": 94,
@@ -23812,7 +24100,7 @@
    },
    "9063922112": {
     "name": "BYBAT: Scene Builder",
-    "players": 390,
+    "players": 388,
     "place": 131716605322839,
     "genre": "Simulation",
     "rating": 85,
@@ -23821,7 +24109,7 @@
    },
    "6069634717": {
     "name": "Sorcerer Tower Defense [Christmas 🎅]",
-    "players": 2294,
+    "players": 2322,
     "place": 17720162456,
     "genre": "Strategy",
     "rating": 97,
@@ -23834,12 +24122,12 @@
     "place": 17282336195,
     "genre": "Strategy",
     "rating": 94,
-    "up": 73146,
-    "votes": 77861
+    "up": 73135,
+    "votes": 77850
    },
    "1054526971": {
     "name": "Blackhawk Rescue Mission 5",
-    "players": 6088,
+    "players": 6144,
     "place": 2916899287,
     "genre": "Action",
     "rating": 90,
@@ -23848,7 +24136,7 @@
    },
    "9229146348": {
     "name": "JUST ONE MORE ASYM [Chronos Update]",
-    "players": 267,
+    "players": 266,
     "place": 130522875331172,
     "genre": "Survival",
     "rating": 80,
@@ -23857,7 +24145,7 @@
    },
    "9965411707": {
     "name": "[EVENT❄️​​] Noob Incremental",
-    "players": 2767,
+    "players": 2764,
     "place": 76911729991355,
     "genre": "Simulation",
     "rating": 96,
@@ -23866,7 +24154,7 @@
    },
    "807930589": {
     "name": "The Wild West",
-    "players": 1895,
+    "players": 1867,
     "place": 2317712696,
     "genre": "Action",
     "rating": 87,
@@ -23875,16 +24163,16 @@
    },
    "3421408084": {
     "name": "Rogue Demon [STONE & CRYO]",
-    "players": 737,
+    "players": 729,
     "place": 9103898828,
     "genre": "Action",
     "rating": 81,
-    "up": 356099,
+    "up": 356100,
     "votes": 437704
    },
    "2765784373": {
     "name": "PHIGHTING! [BETA]",
-    "players": 1628,
+    "players": 1669,
     "place": 7138009149,
     "genre": "Action",
     "rating": 94,
@@ -23893,7 +24181,7 @@
    },
    "2408700413": {
     "name": "[🎁] Kaiju Paradise",
-    "players": 973,
+    "players": 959,
     "place": 6456351776,
     "genre": "Survival",
     "rating": 77,
@@ -23911,16 +24199,16 @@
    },
    "321778215": {
     "name": "[New Years!🎉] Royale High",
-    "players": 4311,
+    "players": 4346,
     "place": 735030788,
     "genre": "Roleplay & Avatar Sim",
     "rating": 86,
-    "up": 3274216,
-    "votes": 3811860
+    "up": 3274217,
+    "votes": 3811862
    },
    "3634139746": {
     "name": "Hood Customs",
-    "players": 433,
+    "players": 440,
     "place": 9825515356,
     "genre": "Action",
     "rating": 72,
@@ -23929,7 +24217,7 @@
    },
    "1494262959": {
     "name": "[❄️] Criminality",
-    "players": 2507,
+    "players": 2521,
     "place": 4588604953,
     "genre": "Action",
     "rating": 75,
@@ -23938,7 +24226,7 @@
    },
    "2357812100": {
     "name": "[🎅UPD!] steal time from others & be the best",
-    "players": 185,
+    "players": 180,
     "place": 6361937392,
     "genre": "Action",
     "rating": 75,
@@ -23974,7 +24262,7 @@
    },
    "6738135827": {
     "name": "[UPDATE] Choose Your Power",
-    "players": 547,
+    "players": 539,
     "place": 70970763145070,
     "genre": "Action",
     "rating": 76,
@@ -23996,12 +24284,12 @@
     "place": 12334109280,
     "genre": "Shooter",
     "rating": 94,
-    "up": 557769,
-    "votes": 594505
+    "up": 557772,
+    "votes": 594507
    },
    "985731078": {
     "name": "World // Zero ❄️ Anime RPG ",
-    "players": 1250,
+    "players": 1251,
     "place": 2727067538,
     "genre": "RPG",
     "rating": 95,
@@ -24010,7 +24298,7 @@
    },
    "9803970239": {
     "name": "Forsaken Combat",
-    "players": 3247,
+    "players": 3297,
     "place": 126815230666914,
     "genre": "Action",
     "rating": 72,
@@ -24019,7 +24307,7 @@
    },
    "10788701309": {
     "name": "DERS HOOD [⛄]",
-    "players": 188,
+    "players": 193,
     "place": 107245727865756,
     "genre": "Shooter",
     "rating": 77,
@@ -24041,8 +24329,8 @@
     "place": 10228136016,
     "genre": "Action",
     "rating": 85,
-    "up": 49990,
-    "votes": 58919
+    "up": 49991,
+    "votes": 58920
    },
    "10740316645": {
     "name": "⛏️ My Anime Mine",
@@ -24064,7 +24352,7 @@
    },
    "4938220315": {
     "name": "[5X SPEED!] Skibi Defense: TITANMAS",
-    "players": 2476,
+    "players": 2472,
     "place": 14279693118,
     "genre": "Strategy",
     "rating": 92,
@@ -24091,7 +24379,7 @@
    },
    "10773753345": {
     "name": "[🚒🚑] FIRE & EMS: Berkshire",
-    "players": 122,
+    "players": 128,
     "place": 138086712952726,
     "genre": "Roleplay & Avatar Sim",
     "rating": 87,
@@ -24212,19 +24500,19 @@
     "10776692342",
     "66654135",
     "601130232",
-    "10774649708",
     "7326934954",
+    "10774649708",
     "383310974",
     "6035872082",
-    "5750914919",
     "10779859122",
+    "5750914919",
     "10771959469",
-    "10773618503",
-    "10323282681",
-    "5569032992",
-    "3317771874",
     "10775691788",
+    "10323282681",
+    "10773618503",
+    "5569032992",
     "7709344486",
+    "3317771874",
     "3808081382",
     "3647333358",
     "6701277882",
@@ -24247,11 +24535,11 @@
     "6331902150",
     "10786038008",
     "10786821804",
-    "7436755782",
     "10783713927",
-    "10785898290",
-    "10779440287",
     "10788077468",
+    "10779440287",
+    "10785898290",
+    "7436755782",
     "10787394840",
     "10787579511",
     "10773416193"
