@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Roblox Codes, Minecraft Mods, New Steam Games &amp; Anime Dates | {{ site.SITE_NAME }}{% endblock %}
-{% block desc %}Working Roblox codes, new Minecraft mods, games coming to Steam, anime episode dates and new AI models. Updated every 2 hours.{% endblock %}
+{% block title %}Roblox Codes, GTA 6 Guides, New Games &amp; Esports Dates | {{ site.SITE_NAME }}{% endblock %}
+{% block desc %}Roblox codes and YouTuber outfits, GTA 6 cheats, new games, esports calendar, Minecraft mods and anime episode dates. Updated every 2 hours.{% endblock %}
 {% block search %}{% endblock %}
-{% from "_ads.html" import ad with context %}
+{% from "_ads.html" import ad with context %}{% from "_wire.html" import wire %}
 {% macro vids(title, rows, handle) %}{% if rows %}<section class="shelf our"><h2>{{ title }}{% if handle %} <a href="https://www.youtube.com/@{{ handle }}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>{% endif %}</h2>
   <div class="rowx">{% for v in rows %}<a class="vd" href="https://www.youtube.com/{{ 'shorts/' if v.short else 'watch?v=' }}{{ v.id }}" target="_blank" rel="noopener"><span class="vimg"><img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" width="480" height="270" loading="lazy"><i>▶</i></span><b>{{ v.title }}</b><small>{{ v.channel }}</small></a>{% endfor %}</div></section>{% endif %}{% endmacro %}
 {% block body %}
-<div class="ask"><h1>Roblox codes, Minecraft mods and new games. Find yours.</h1>
+<div class="ask"><h1>Game codes, guides and new games. Find yours.</h1>
 <div class="find"><input id="find" type="search" placeholder="Search games, codes, anime" aria-label="Search games, codes and anime" autocomplete="off"><div id="found" hidden></div></div>
 </div>
   <div class="blocks">
@@ -24,6 +24,8 @@
 </section>{% endif %}
 
 
+<section class="shelf"><h2>Popular games</h2><div class="hubs"><a href="/gta-6/"><b>GTA 6</b><span>Cheats, money, secrets</span></a><a href="/roblox/youtuber-outfits/"><b>YouTuber outfits</b><span>Codes of their Roblox clothes</span></a><a href="/pubg-mobile/codes/"><b>PUBG Mobile</b><span>Redeem codes</span></a><a href="/esports/"><b>Esports</b><span>Calendar 2027</span></a>{% for h in hubs if h.slug != 'gta-6' %}<a href="/games/{{ h.slug }}/"><b>{{ h.name }}</b><span>News{% if h.slug not in ('fortnite', 'overwatch', 'warcraft') %} and tournaments{% endif %}</span></a>{% endfor %}</div></section>
+{% if gnews %}<section class="shelf"><h2>Gaming news <a href="/games/">See all</a></h2>{{ wire(gnews) }}</section>{% endif %}
 {{ ad("wide") }}
 <div class="lay"><section id="calendar" class="cal">
   <h2>What comes out and when</h2>

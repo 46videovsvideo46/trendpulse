@@ -7,12 +7,18 @@
   <p class="crumbs"><a href="/roblox/codes/">All Roblox codes</a> · <a href="/roblox/codes/brookhaven/">Brookhaven hair, hats and music IDs</a></p>
   <h1>Brookhaven outfit codes with pictures</h1>
   <p class="answer"><strong>Pick a look, copy the shirt code, then the pants code.</strong> In Brookhaven open the Avatar Editor, paste a code into the field <strong>Roblox Catalog ID#</strong> and press Enter. Do it once for each code.</p>
-  <p class="jump">{% for g, rows in looks|groupby('order') %}<a href="#{{ rows[0].group|lower|replace(' ', '-') }}">{{ rows[0].group }}</a> {% endfor %}</p>
+  <p><a class="btn" href="/roblox/youtuber-outfits/">Outfits of Roblox YouTubers</a></p>
+  <p class="jump">{% for g, rows in looks|groupby('order') %}<a href="#{{ rows[0].group|lower|replace(' ', '-') }}">{{ rows[0].group }}</a> {% endfor %}{% if web %}<a href="#from-blogs">From outfit blogs</a>{% endif %}</p>
   {% for g, rows in looks|groupby('order') %}<h2 class="sec" id="{{ rows[0].group|lower|replace(' ', '-') }}">{{ rows[0].group }}{{ ' outfits' if rows[0].group in ('School', 'Cute', 'Everyday') }}</h2>
   <div class="looks">{% for l in rows %}<div class="look"><img src="/static/looks/{{ l.slug }}.webp" alt="Brookhaven outfit: {{ l.title }}" width="262" height="310" loading="lazy"><h3>{{ l.title }}</h3>
     {% for part, x in [('Shirt', l.shirt), ('Pants', l.pants)] %}<p><span>{{ part }}</span><code>{{ x.id }}</code><button type="button" class="copyb" data-copy="{{ x.id }}" aria-label="Copy the {{ part|lower }} code of {{ l.title }}">Copy</button></p>{% endfor %}
     <small>{% if l.shirt.price + l.pants.price == 0 %}Both are free on Roblox{% else %}To keep it on Roblox: {{ l.shirt.price + l.pants.price }} Robux{% endif %}</small></div>{% endfor %}</div>
   {% if loop.index == 2 %}{{ ad("wide") }}{% endif %}{% endfor %}
+  {% if web %}<h2 class="sec" id="from-blogs">Looks from outfit blogs</h2>
+  <p>These {{ web|length }} looks were put together by other sites. The name of the site is under each one.</p>
+  <div class="looks">{% for l in web %}<div class="look"><img src="/static/looks/{{ l.slug }}.webp" alt="Brookhaven outfit: {{ l.title }}" width="262" height="310" loading="lazy"><img class="hr" src="/static/looks/hair-{{ l.hair }}.webp" alt="{{ l.top }} for this look" width="150" height="150" loading="lazy"><h3>{{ l.title }}</h3>
+    {% for part, x in [('Shirt', l.shirt), ('Pants', l.pants), (l.top, l.hair)] %}<p><span>{{ part }}</span><code>{{ x }}</code><button type="button" class="copyb" data-copy="{{ x }}" aria-label="Copy the {{ part|lower }} code of {{ l.title }}">Copy</button></p>{% endfor %}
+    <small>Look by <a href="{{ l.by[1] }}" target="_blank" rel="noopener">{{ l.by[0] }}</a></small></div>{% endfor %}</div>{% endif %}
   <h2 class="sec">Add hair or a hat</h2>
   <div class="wear">{% for r in hair %}<div>{% if r.img %}<img src="{{ r.img }}" alt="{{ r.name }}" loading="lazy" width="110" height="110">{% endif %}<b>{{ r.name }}</b><code>{{ r.id }}</code><br><button type="button" class="copyb" data-copy="{{ r.id }}">Copy</button></div>{% endfor %}</div>
   <p><a href="/roblox/codes/brookhaven/">More hair, hats and single clothes for Brookhaven</a></p>

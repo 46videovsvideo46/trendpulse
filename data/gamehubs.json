@@ -1,0 +1,451 @@
+{
+ "hubs": [
+  {
+   "slug": "counter-strike-2",
+   "name": "Counter-Strike 2",
+   "match": "counter-strike|\\bcs2\\b",
+   "steam": 730,
+   "about": "A free team shooter from Valve. Five attackers try to plant a bomb, five defenders stop them. It is played on PC only.",
+   "tba": "IEM Cologne is planned for August and IEM Beijing for late October and November. The calendars do not agree on the exact days."
+  },
+  {
+   "slug": "dota-2",
+   "name": "Dota 2",
+   "match": "\\bdota\\b",
+   "steam": 570,
+   "about": "A free strategy game from Valve. Two teams of five heroes fight to destroy each other's main building. Its biggest tournament is The International.",
+   "tba": "The International has no exact dates yet in the calendars we read."
+  },
+  {
+   "slug": "league-of-legends",
+   "name": "League of Legends",
+   "match": "league of legends|\\bLCK\\b|\\bLCS\\b|\\bLEC\\b",
+   "steam": 0,
+   "about": "A free strategy game from Riot Games, played by two teams of five. The season ends with the World Championship, called Worlds.",
+   "tba": "First Stand in China, MSI in Valencia and Worlds in Japan and South Korea have no exact dates in the calendars we read."
+  },
+  {
+   "slug": "valorant",
+   "name": "Valorant",
+   "match": "\\bvalorant\\b|\\bVCT\\b",
+   "steam": 0,
+   "about": "A free team shooter from Riot Games where every character has special abilities. The season has Masters events and ends with Champions.",
+   "tba": ""
+  },
+  {
+   "slug": "warcraft",
+   "name": "World of Warcraft",
+   "match": "warcraft|\\bwow\\b",
+   "steam": 0,
+   "about": "A large online role-playing game from Blizzard. Players compete in the Arena World Championship and the Mythic Dungeon International. It needs a subscription.",
+   "tba": ""
+  },
+  {
+   "slug": "mobile-legends",
+   "name": "Mobile Legends: Bang Bang",
+   "match": "mobile legends|\\bMLBB\\b",
+   "steam": 0,
+   "about": "A free phone strategy game for two teams of five. It had the biggest esports audience of 2026.",
+   "tba": ""
+  },
+  {
+   "slug": "pubg",
+   "name": "PUBG: Battlegrounds",
+   "match": "\\bpubg\\b",
+   "steam": 578080,
+   "about": "A battle royale shooter: up to 100 players land on one map and the last player or team wins. The phone version is called PUBG Mobile.",
+   "tba": "These tournaments are for PUBG Mobile: PMGO in May and October, PMWC in summer and PMGC in December. Exact dates are not out yet in the calendars we read."
+  },
+  {
+   "slug": "apex-legends",
+   "name": "Apex Legends",
+   "match": "apex legends|\\bALGS\\b",
+   "steam": 1172470,
+   "about": "A free battle royale shooter from Respawn, played in squads. Its main competition is the Apex Legends Global Series (ALGS).",
+   "tba": ""
+  },
+  {
+   "slug": "rainbow-six-siege",
+   "name": "Rainbow Six Siege",
+   "match": "rainbow six|\\bR6\\b",
+   "steam": 359550,
+   "about": "A tactical shooter from Ubisoft about attacking and defending buildings. The world championship is the Six Invitational.",
+   "tba": ""
+  },
+  {
+   "slug": "rocket-league",
+   "name": "Rocket League",
+   "match": "rocket league|\\bRLCS\\b",
+   "steam": 252950,
+   "about": "Football with rocket cars, free to play. The top competition is the Rocket League Championship Series (RLCS).",
+   "tba": "RLCS regional leagues start on January 29, 2027. The date of Worlds is not in the calendars we read."
+  },
+  {
+   "slug": "call-of-duty",
+   "name": "Call of Duty",
+   "match": "call of duty|\\bwarzone\\b",
+   "steam": 0,
+   "about": "A shooter series from Activision. Professional teams play in the Call of Duty League (CDL).",
+   "tba": ""
+  },
+  {
+   "slug": "overwatch",
+   "name": "Overwatch",
+   "match": "\\boverwatch\\b",
+   "steam": 2357570,
+   "about": "A free team shooter from Blizzard with heroes who attack, protect or heal.",
+   "tba": ""
+  },
+  {
+   "slug": "fortnite",
+   "name": "Fortnite",
+   "match": "\\bfortnite\\b",
+   "steam": 0,
+   "about": "A free battle royale from Epic Games where players can also build walls and use maps made by other players.",
+   "tba": ""
+  },
+  {
+   "slug": "gta-6",
+   "name": "GTA 6",
+   "match": "\\bgta ?(6|vi|online)\\b|grand theft auto",
+   "steam": 0,
+   "about": "",
+   "tba": ""
+  }
+ ],
+ "events": [
+  {
+   "game": "counter-strike-2",
+   "name": "BLAST Bounty Season 1",
+   "start": "2027-01-14",
+   "end": "2027-01-24",
+   "where": "Malta",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "league-of-legends",
+   "name": "LEC Winter",
+   "start": "2027-01-15",
+   "end": "2027-03-14",
+   "where": "Europe",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "PGL Bucharest",
+   "start": "2027-01-17",
+   "end": "2027-01-24",
+   "where": "Bucharest, Romania",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "DreamLeague Season 31",
+   "start": "2027-01-20",
+   "end": "2027-01-31",
+   "where": "",
+   "prize": "$500,000",
+   "note": ""
+  },
+  {
+   "game": "league-of-legends",
+   "name": "LCS Lock-In",
+   "start": "2027-01-23",
+   "end": "2027-03-14",
+   "where": "North America",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "mobile-legends",
+   "name": "M8 World Championship, final",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "where": "Istanbul, Türkiye",
+   "prize": "$1,000,000",
+   "note": "The tournament runs through January."
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "IEM Kraków",
+   "start": "2027-01-27",
+   "end": "2027-02-07",
+   "where": "Kraków, Poland",
+   "prize": "$1,250,000",
+   "note": ""
+  },
+  {
+   "game": "apex-legends",
+   "name": "ALGS Championship",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "where": "Sapporo, Japan",
+   "prize": "$2,000,000",
+   "note": ""
+  },
+  {
+   "game": "rainbow-six-siege",
+   "name": "Six Invitational",
+   "start": "2027-02-01",
+   "end": "2027-02-14",
+   "where": "São Paulo, Brazil",
+   "prize": "$3,000,000",
+   "note": ""
+  },
+  {
+   "game": "call-of-duty",
+   "name": "CDL Major I",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "where": "near Paris, France",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "PGL Cluj-Napoca",
+   "start": "2027-02-13",
+   "end": "2027-02-21",
+   "where": "Cluj-Napoca, Romania",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "BLAST Slam X",
+   "start": "2027-02-16",
+   "end": "2027-02-28",
+   "where": "",
+   "prize": "$750,000",
+   "note": ""
+  },
+  {
+   "game": "valorant",
+   "name": "VCT Masters Seoul",
+   "start": "2027-02-20",
+   "end": "2027-03-07",
+   "where": "Seoul, South Korea",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "PGL Wallachia Season 10",
+   "start": "2027-03-02",
+   "end": "2027-03-14",
+   "where": "Bucharest, Romania",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "ESL Pro League Season 25",
+   "start": "2027-03-06",
+   "end": "2027-03-14",
+   "where": "Stockholm, Sweden",
+   "prize": "$1,250,000",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "PGL Łódź",
+   "start": "2027-03-20",
+   "end": "2027-03-28",
+   "where": "Łódź, Poland",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "BLAST Open Singapore",
+   "start": "2027-03-22",
+   "end": "2027-03-28",
+   "where": "Singapore",
+   "prize": "",
+   "note": "One calendar gives March 19 as the first day."
+  },
+  {
+   "game": "call-of-duty",
+   "name": "CDL Major II",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "where": "Birmingham, United Kingdom",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "ESL One Munich",
+   "start": "2027-04-04",
+   "end": "2027-04-11",
+   "where": "Munich, Germany",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "IEM USA",
+   "start": "2027-04-05",
+   "end": "2027-04-11",
+   "where": "United States",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "PGL Ulaanbaatar",
+   "start": "2027-04-17",
+   "end": "2027-04-25",
+   "where": "Ulaanbaatar, Mongolia",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "DreamLeague Season 32",
+   "start": "2027-04-26",
+   "end": "2027-05-09",
+   "where": "",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "IEM Rio",
+   "start": "2027-05-03",
+   "end": "2027-05-09",
+   "where": "Rio de Janeiro, Brazil",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "PGL Wallachia Season 11",
+   "start": "2027-05-11",
+   "end": "2027-05-23",
+   "where": "Bucharest, Romania",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "call-of-duty",
+   "name": "CDL Major III",
+   "start": "2027-05-20",
+   "end": "2027-05-23",
+   "where": "Toronto, Canada",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "BLAST Slam XI",
+   "start": "2027-05-25",
+   "end": "2027-06-06",
+   "where": "",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "FiRe Major Buenos Aires",
+   "start": "2027-05-31",
+   "end": "2027-06-20",
+   "where": "Buenos Aires, Argentina",
+   "prize": "$1,250,000",
+   "note": ""
+  },
+  {
+   "game": "valorant",
+   "name": "VCT Masters Valencia",
+   "start": "2027-06-05",
+   "end": "2027-06-20",
+   "where": "Valencia, Spain",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "call-of-duty",
+   "name": "CDL Major IV",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "where": "Anaheim, United States",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "call-of-duty",
+   "name": "CDL Championship",
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "where": "",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "Esports World Cup",
+   "start": "2027-07-20",
+   "end": "2027-08-01",
+   "where": "Riyadh, Saudi Arabia",
+   "prize": "$2,000,000",
+   "note": ""
+  },
+  {
+   "game": "valorant",
+   "name": "Valorant Champions",
+   "start": "2027-09-16",
+   "end": "2027-10-10",
+   "where": "Austin, United States",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "BLAST Slam XII",
+   "start": "2027-09-17",
+   "end": "2027-09-26",
+   "where": "",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "PGL Singapore",
+   "start": "2027-10-09",
+   "end": "2027-10-17",
+   "where": "Singapore",
+   "prize": "$1,000,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "PGL Wallachia Season 12",
+   "start": "2027-10-19",
+   "end": "2027-10-31",
+   "where": "Bucharest, Romania",
+   "prize": "",
+   "note": ""
+  },
+  {
+   "game": "counter-strike-2",
+   "name": "Perfect World Shanghai Major",
+   "start": "2027-11-22",
+   "end": "2027-12-12",
+   "where": "Shanghai, China",
+   "prize": "$1,250,000",
+   "note": ""
+  },
+  {
+   "game": "dota-2",
+   "name": "BLAST Slam XIII",
+   "start": "2027-12-07",
+   "end": "2027-12-19",
+   "where": "",
+   "prize": "",
+   "note": ""
+  }
+ ]
+}

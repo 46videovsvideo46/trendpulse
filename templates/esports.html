@@ -1,15 +1,19 @@
-{% extends "base.html" %}
-{% block title %}Most Watched Esports Games of 2026 and Live Player Counts{% endblock %}
-{% block desc %}The five esports games with the most viewers in 2026, and how many people play Counter-Strike 2, Dota 2, PUBG and other tournament games on Steam right now.{% endblock %}
+{% extends "base.html" %}{% from "_wire.html" import span %}
+{% block title %}Esports Calendar 2027: CS2, Dota 2, LoL, Valorant and More{% endblock %}
+{% block desc %}Every big esports tournament of 2027 we could confirm in two calendars: dates, cities and prize money for CS2, Dota 2, Valorant, LoL, Call of Duty and more.{% endblock %}
 {% block body %}
 <article class="post wide">
-  <h1>Most watched esports games</h1>
-  <p class="answer"><strong>Mobile Legends: Bang Bang had the biggest esports audience of 2026</strong>, with 5,680,304 people watching at the same moment. League of Legends came second.</p>
-  <h2 class="sec">Top 5 by viewers in 2026</h2>
-  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Most viewers at once</th></tr></thead><tbody>{% for n, v in [('Mobile Legends: Bang Bang', 5680304), ('League of Legends', 4021557), ('Counter-Strike 2', 2753128), ('Dota 2', 1796267), ('PUBG Mobile', 1791774)] %}<tr><td>{{ loop.index }}</td><td>{% if n == 'PUBG Mobile' %}<a href="/pubg-mobile/codes/">{{ n }}</a>{% else %}{{ n }}{% endif %}</td><td class="r">{{ "{:,}".format(v) }}</td></tr>{% endfor %}</tbody></table>
+  <h1>Esports calendar 2027</h1>
+  {% if events %}<p class="answer"><strong>{{ "On now" if events[0].a <= now.date() else "Next" }}: {{ events[0].name }} ({{ hubs[events[0].game].name }}), {{ span(events[0]) }}{% if events[0].where %}, {{ events[0].where }}{% endif %}.</strong> Below are {{ events|length }} tournaments by date. Tap a game for its news.</p>{% endif %}
+  <p class="jump">{% for s, x in hubs.items() if s != 'gta-6' %}<a href="/games/{{ s }}/">{{ x.name }}</a>{% endfor %}<a href="/pubg-mobile/codes/">PUBG Mobile codes</a></p>
+  {% for m, rows in events|groupby('month') %}<h2 class="sec">{{ rows[0].a.strftime('%B %Y') }}</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>Dates</th><th>Tournament</th><th>Game</th><th>Place</th><th class="r">Prize money</th></tr></thead><tbody>{% for e in rows %}<tr><td>{{ span(e) }}</td><td>{{ e.name }}</td><td><a href="/games/{{ e.game }}/">{{ hubs[e.game].name }}</a></td><td>{{ e.where }}</td><td class="r">{{ e.prize }}</td></tr>{% endfor %}</tbody></table></div>{% if loop.index == 2 %}{{ ad("wide") }}{% endif %}{% endfor %}
+  <p class="muted">We list an event when at least two of these calendars agree: <a href="https://estnn.com/esports-calendar-2027/" target="_blank" rel="noopener">ESTNN</a>, <a href="https://www.talkesport.com/wiki/esports-calendar-2027/" target="_blank" rel="noopener">TalkEsport</a>, <a href="https://insider-gaming.com/esports-events-calendar-2027/" target="_blank" rel="noopener">Insider Gaming</a>. Read on January 2, 2027. An empty place or prize means the calendars did not give one. Organizers can still change dates.</p>
+  <h2 class="sec">Most watched esports games of 2026</h2>
+  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Most viewers at once</th></tr></thead><tbody>{% for n, v, u in [('Mobile Legends: Bang Bang', 5680304, '/games/mobile-legends/'), ('League of Legends', 4021557, '/games/league-of-legends/'), ('Counter-Strike 2', 2753128, '/games/counter-strike-2/'), ('Dota 2', 1796267, '/games/dota-2/'), ('PUBG Mobile', 1791774, '/pubg-mobile/codes/')] %}<tr><td>{{ loop.index }}</td><td><a href="{{ u }}">{{ n }}</a></td><td class="r">{{ "{:,}".format(v) }}</td></tr>{% endfor %}</tbody></table>
   <p class="muted">Numbers by Esports Charts, as published by <a href="https://esports.gg/guides/esports/esports-viewership-2026/" target="_blank" rel="noopener">esports.gg</a> in December 2026. Viewers on Chinese platforms are hard to count, so the real order can differ.</p>
   <h2 class="sec">Tournament games on Steam right now</h2>
-  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Playing now</th></tr></thead><tbody>{% for g in online %}<tr><td>{{ loop.index }}</td><td><a href="https://store.steampowered.com/app/{{ g.id }}/" target="_blank" rel="noopener nofollow">{{ g.name }}</a></td><td class="r">{{ "{:,}".format(g.now) }}</td></tr>{% endfor %}</tbody></table>
-  <p class="muted">Read from Steam's own player counter, updated {{ now.strftime('%b %d at %H:%M UTC') }}. Players on consoles and in other launchers are not included. League of Legends, Valorant and Warcraft are not in this table because they are not played through Steam.</p>
+  <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Playing now</th></tr></thead><tbody>{% for g in online %}<tr><td>{{ loop.index }}</td><td>{% if g.id in idhub %}<a href="/games/{{ idhub[g.id] }}/">{{ g.name }}</a>{% else %}{{ g.name }}{% endif %}</td><td class="r">{{ "{:,}".format(g.now) }}</td></tr>{% endfor %}</tbody></table>
+  <p class="muted">Read from Steam's own player counter, updated {{ now.strftime('%b %d at %H:%M UTC') }}. Players on consoles and in other launchers are not included.</p>
 </article>
 {% endblock %}

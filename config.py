@@ -2,7 +2,7 @@
 import os
 
 SITE_NAME = (os.getenv("SITE_NAME") or "NextLevelWire")
-SITE_TAGLINE = "Live Roblox player counts and codes, anime episode release times and daily data reports"
+SITE_TAGLINE = "Game news and release dates, GTA 6 guides, Roblox codes, esports calendars and anime times"
 # Full public URL, no trailing slash. Set to your domain once you have it.
 SITE_URL = (os.getenv("SITE_URL") or "https://nextlevelwire.com").rstrip("/")
 CONTACT_EMAIL = (os.getenv("CONTACT_EMAIL") or "contact@example.com")
@@ -28,7 +28,7 @@ LLM_BASE_URL = (os.getenv("LLM_BASE_URL") or "https://generativelanguage.googlea
 LLM_MODEL = (os.getenv("LLM_MODEL") or "gemini-flash-latest,gemini-flash-lite-latest,gemini-3-flash-preview")
 SUMMARIES_PER_RUN = int((os.getenv("SUMMARIES_PER_RUN") or "4"))
 # Quality over volume: at most this many new articles per rolling 24 hours (all categories).
-DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "5"))
+DAILY_ARTICLES = int((os.getenv("DAILY_ARTICLES") or "8"))
 # News is indexable only if it links to our own data pages or comes from a first-hand source.
 OFFICIAL_SOURCES = {"Roblox DevForum", "OpenAI", "Google AI", "Hugging Face"}
 # AI model pages below this many likes stay out of search (too little to say about them).
@@ -60,6 +60,12 @@ CATEGORIES = {
             ("PCGamesN", "https://www.pcgamesn.com/roblox/feed"),
             ("Destructoid", "https://www.destructoid.com/tag/roblox/feed/"),
         ],
+    },
+    "games": {
+        "title": "Games",
+        "description": "New games, updates, release dates and tournaments, collected from gaming sites and official blogs several times a day.",
+        "audience": "people who play video games",
+        "feeds": [],      # read by games.py
     },
     "ai": {
         "title": "AI",

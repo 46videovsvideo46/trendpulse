@@ -143,7 +143,7 @@ a{color:var(--acc);text-decoration:none}
     var L = $("latest"); L.textContent = "";
     (s.latest || []).forEach(function (a) {
       var l = row(L, "", ago(a.published), a.url);
-      l.appendChild(el("span", "tag " + a.cat, a.cat === "ai" ? "AI" : a.cat === "anime" ? "Аниме" : "Roblox"));
+      l.appendChild(el("span", "tag " + a.cat, a.cat === "ai" ? "AI" : a.cat === "anime" ? "Аниме" : a.cat === "games" ? "Игры" : "Roblox"));
       l.appendChild(document.createTextNode(a.title));
     });
     var G = $("games"); G.textContent = "";

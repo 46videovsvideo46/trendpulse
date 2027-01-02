@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% from "_wire.html" import wire, span %}
+{% block title %}{{ h.name }} News{% if events %} and Tournament Dates 2027{% else %}, Updates and Events{% endif %}{% endblock %}
+{% block desc %}{{ h.name }} news from several sites in one list{% if events %}, and the next tournaments: {{ events[0].name }}{% if events|length > 1 %}, {{ events[1].name }}{% endif %}{% endif %}. Updated several times a day.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/games/">All games</a> · <a href="/esports/">Esports calendar</a></p>
+  <h1>{{ h.name }} news{% if events %} and tournaments{% endif %}</h1>
+  <p class="answer">{{ h.about }}{% if now_playing %} <strong>{{ "{:,}".format(now_playing) }} people play it on Steam right now.</strong>{% endif %}{% if h.slug == 'pubg' %} Looking for <a href="/pubg-mobile/codes/">PUBG Mobile codes</a>?{% endif %}</p>
+  {% if events %}<h2 class="sec">Next {{ h.name }} tournaments</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>Dates in 2027</th><th>Tournament</th><th>Place</th><th class="r">Prize money</th></tr></thead><tbody>{% for e in events %}<tr><td>{{ span(e) }}{% if e.a <= now.date() %} <strong>on now</strong>{% endif %}</td><td>{{ e.name }}{% if e.note %}<br><small class="muted">{{ e.note }}</small>{% endif %}</td><td>{{ e.where or "not in the calendars" }}</td><td class="r">{{ e.prize or "" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+  {% if h.tba %}<p>{{ h.tba }}</p>{% endif %}
+  {% if events or h.tba %}<p class="muted">Dates from the 2027 calendars of <a href="https://estnn.com/esports-calendar-2027/" target="_blank" rel="noopener">ESTNN</a>, <a href="https://www.talkesport.com/wiki/esports-calendar-2027/" target="_blank" rel="noopener">TalkEsport</a> and <a href="https://insider-gaming.com/esports-events-calendar-2027/" target="_blank" rel="noopener">Insider Gaming</a>, read on January 2, 2027. Organizers can still change them.</p>{% endif %}
+  {{ ad("wide") }}
+  <h2 class="sec">Latest {{ h.name }} news</h2>
+  {% if news %}{{ wire(news) }}<p class="muted">A link opens the site that wrote the story. Stories marked "Our story" are on NextLevelWire.</p>{% else %}<p>No fresh headlines in the last two weeks.</p>{% endif %}
+</article>
+<section class="shelf"><h2>More games</h2><p class="jump"><a href="/gta-6/">GTA 6</a>{% for s, x in hubs.items() if s not in (h.slug, 'gta-6') %}<a href="/games/{{ s }}/">{{ x.name }}</a>{% endfor %}</p></section>
+{% endblock %}

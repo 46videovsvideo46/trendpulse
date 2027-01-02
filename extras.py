@@ -4,6 +4,7 @@ from datetime import date, datetime
 from pathlib import Path
 import requests
 import robloxids
+import games
 
 UA = {"User-Agent": "game-and-mod-list-reader/1.0"}
 S = "https://store.steampowered.com"
@@ -52,7 +53,7 @@ def steam_list(flt, want=12, newest=False):
         out.append({"id": aid, "name": d["name"], "image": d["header_image"], "shot": next((s["path_full"] for s in d.get("screenshots") or []), ""), "text": html.unescape(d.get("short_description", "")),
                     "date": (d.get("release_date") or {}).get("date", ""), "free": bool(d.get("is_free")),
                     "price": (d.get("price_overview") or {}).get("final_formatted", ""),
-                    "genres": [g["description"] for g in d.get("genres", [])][:3], "url": f"{S}/app/{aid}/"})
+                    "rev": games.player_reviews(aid) if newest else None, "genres": [g["description"] for g in d.get("genres", [])][:3], "url": f"{S}/app/{aid}/"})
         if len(out) >= want:
             break
     return out
@@ -77,7 +78,7 @@ def mods(index, cats=(), want=12, min_dl=0):
 
 APPS = {"avatar-world": (1635318586, "Avatar World"), "toca-boca-world": (1208138685, "Toca Boca World"), "pubg-mobile": (1330123889, "PUBG Mobile")}
 # tournament games that are on Steam: app id -> name
-ESPORTS = {730: "Counter-Strike 2", 570: "Dota 2", 578080: "PUBG: Battlegrounds", 1172470: "Apex Legends", 359550: "Rainbow Six Siege", 252950: "Rocket League"}
+ESPORTS = {730: "Counter-Strike 2", 570: "Dota 2", 578080: "PUBG: Battlegrounds", 1172470: "Apex Legends", 359550: "Rainbow Six Siege", 252950: "Rocket League", 2357570: "Overwatch"}
 
 
 def online():
@@ -113,11 +114,13 @@ def refresh(folder, only=None, log=print):
     old = json.loads(p.read_text("utf-8")) if p.exists() else {}
     looks = json.loads((Path(folder) / "looks.json").read_text("utf-8"))
     look_ids = [l[part]["id"] for l in looks for part in ("shirt", "pants")]
-    late = time.time() - old.get("steam_ts", 0) > 11 * 3600
+    look_ids += [l[k] for l in json.loads((Path(folder) / "looks_web.json").read_text("utf-8")) for k in ("shirt", "pants", "hair")]
+    late = time.time() - old.get("steam_ts", 0) > 11 * 3600 or not old.get("creators") or not old.get("steamtop")
     jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "online": online, "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
             "adventure": lambda: mods("follows", ["adventure"])}
     if late or only:
         jobs.update(wear=robloxids.clothes, music=robloxids.music, gone=lambda: {"ids": robloxids.gone(look_ids)})
+        jobs.update(creators=games.creators, steamtop=lambda: games.most_played(old.get("steamtop") or {}))
         jobs.update(soon=lambda: steam_list("popularcomingsoon"), out=lambda: steam_list("popularnew", newest=True))
     for key, fn in jobs.items():
         if only and key not in only:

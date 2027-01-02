@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% from "_wire.html" import gtanav %}
+{% set AR = {"Up": "↑", "Down": "↓", "Left": "←", "Right": "→"} %}
+{% block title %}GTA 6 Cheats: All {{ n }} Codes for PS5 and Xbox, With Money Cheat{% endblock %}
+{% block desc %}All {{ n }} GTA 6 cheat codes for PS5 and Xbox Series X|S: $250,000, infinite ammo, tank, jet, body armor and filters. How to enter them and how each one unlocks.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/gta-6/">GTA 6</a></p>
+  <h1>All {{ n }} GTA 6 cheats for PS5 and Xbox</h1>
+  <p class="answer"><strong>The money cheat is {% for c in cheats[0].code %}<span class="key" aria-label="{{ c }}">{{ AR[c] }}</span>{% endfor %}. It gives $250,000.</strong> On PS5 hold L1 and press R1, on Xbox hold LB and press RB. Keep holding, and enter the code on the D-pad.</p>
+  {{ gtanav("/gta-6/cheats/") }}
+  <h2 class="sec">Why does my GTA 6 cheat not work?</h2>
+  <ol><li>Finish the main story. Before that, cheats are closed.</li><li>Do the task of this cheat. It is in the last column.</li><li>Go to free roam and enter the code while you hold the button.</li><li>Save first. Trophies and achievements are off while you play with cheats, and guides say saving is off too, until you restart.</li></ol>
+  <div class="find gf"><input id="gq" type="search" placeholder="Find a cheat: tank, ammo, money" aria-label="Find a cheat"></div>
+  {% for s in ["Money and player", "Weapons and ammo", "Vehicles", "Time and weather", "Picture filters"] %}<h2 class="sec">{{ s }}</h2>
+  <div class="tw"><table class="tbl gch"><thead><tr><th>Cheat</th><th>Code</th><th>How to unlock</th></tr></thead><tbody>{% for x in cheats if x.sec == s %}<tr><td><b>{{ x.name }}</b><br><small class="muted">{{ x.does }}</small></td><td class="keys" aria-label="{{ x.code|join(', ') }}">{% for c in x.code %}<span class="key">{{ AR[c] }}</span>{% endfor %}{% if x.odd %}<small class="muted">sites disagree</small>{% endif %}</td><td>{{ x.unlock }}</td></tr>{% endfor %}</tbody></table></div>{% if loop.index == 2 %}{{ ad("wide") }}{% endif %}{% endfor %}
+  <h2 class="sec">How sure are these codes?</h2>
+  <p>We compared the lists of Beebom and Gaming Route. {{ n - cheats|selectattr('odd')|list|length }} codes are the same in both. For three of them, marked "sites disagree", the lists differ: we show the version Gaming Route took from GamesRadar+. We did not enter the codes ourselves.</p>
+  <p class="muted">Sources: <a href="https://beebom.com/gta-6-cheat-codes/" target="_blank" rel="noopener">Beebom</a>, <a href="https://gamingroute.com/gta-6-cheats/" target="_blank" rel="noopener">Gaming Route</a>, <a href="https://rarethief.com/all-gta-vi-cheat-codes/" target="_blank" rel="noopener">Rare Thief</a>. These are cheats made by Rockstar for the story mode, not hacks. We do not link to hacks.</p>
+</article>
+<script>(function(){var q=document.getElementById("gq"),r=document.querySelectorAll(".gch tbody tr");q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();r.forEach(function(x){x.hidden=v&&x.textContent.toLowerCase().indexOf(v)<0;});document.querySelectorAll(".tw").forEach(function(t){var on=[].some.call(t.querySelectorAll("tbody tr"),function(x){return !x.hidden;});t.hidden=!on;t.previousElementSibling.hidden=!on;});});})();</script>
+{% endblock %}

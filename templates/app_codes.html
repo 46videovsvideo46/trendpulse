@@ -1,13 +1,19 @@
 {% extends "base.html" %}
 {% set aw = k == 'avatar-world' %}{% set pm = k == 'pubg-mobile' %}
-{% block title %}{% if pm %}PUBG Mobile Redeem Codes ({{ now.strftime('%B %Y') }}): How to Use Them Safely{% else %}{{ a.short }} Codes ({{ now.strftime('%B %Y') }}): What Works and How to Get Free Gifts{% endif %}{% endblock %}
-{% block desc %}{% if pm %}How to redeem PUBG Mobile codes on the official page, where new codes appear, why a code fails, and what sensitivity and control codes are.{% elif aw %}Are there Avatar World codes in {{ now.strftime('%B %Y') }}? What the developer says, which old codes are gone, and where to claim free gifts in the game.{% else %}Does Toca Boca World have codes in {{ now.strftime('%B %Y') }}? What redeem codes are really for, and how to get free gifts at the Post Office every Friday.{% endif %}{% endblock %}
+{% block title %}{% if pm %}PUBG Mobile Redeem Codes (January 2027): 7 Codes to Try{% else %}{{ a.short }} Codes ({{ now.strftime('%B %Y') }}): What Works and How to Get Free Gifts{% endif %}{% endblock %}
+{% block desc %}{% if pm %}PUBG Mobile codes that several sites report as working, old codes that are gone, and how to redeem a code on the official page with your Character ID.{% elif aw %}Are there Avatar World codes in {{ now.strftime('%B %Y') }}? What the developer says, which old codes are gone, and where to claim free gifts in the game.{% else %}Does Toca Boca World have codes in {{ now.strftime('%B %Y') }}? What redeem codes are really for, and how to get free gifts at the Post Office every Friday.{% endif %}{% endblock %}
 {% block og %}<meta property="og:type" content="article"><meta property="og:image" content="{{ a.icon }}">{% endblock %}
 {% block body %}
 <article class="post wide">
   <div class="app"><img src="{{ a.icon }}" alt="{{ a.short }} icon" width="110" height="110"><div><h1>{{ a.short }} {{ "redeem codes" if pm else "codes and free gifts" }}</h1><p class="muted">By {{ a.maker }}. Version {{ a.version }}, updated {{ a.updated|date }}.</p></div></div>
   {% if pm %}
-  <p class="answer"><strong>PUBG Mobile codes are redeemed on one official page: <a href="https://www.pubgmobile.com/redeem/" target="_blank" rel="noopener">pubgmobile.com/redeem</a>.</strong> You need your Character ID, not your password. We have no code today that we could confirm, so we do not list one.</p>
+  <p class="answer"><strong>Try PGMB20 and CMCKZBZBAW first: several sites report them as working.</strong> Redeem them on the official page, <a href="https://www.pubgmobile.com/redeem/" target="_blank" rel="noopener">pubgmobile.com/redeem</a>. You need your Character ID, never your password.</p>
+  <h2 class="sec">PUBG Mobile codes, January 2027</h2>
+  <div class="tw"><table class="tbl"><thead><tr><th>Code</th><th>Reward</th><th>Reported by</th></tr></thead><tbody>{% for c, r, s in [("PGMB20", "3,000 Silver Fragments", "3 or more sites"), ("CMCKZBZBAW", "Sea Breeze Mythic Voucher", "3 or more sites"), ("DCLLZEBAZ6SX", "Star Chart Parachute, 7 days", "2 sites"), ("DCLLZEBBZHKD", "Star Chart Parachute, 7 days", "2 sites"), ("DCLLZEBCZFJB", "Star Chart Parachute, 7 days", "2 sites"), ("DCLLZEBDZJ8T", "Star Chart Parachute, 7 days", "2 sites"), ("CLPOZFZ56S", "20 Challenge Points", "2 sites")] %}<tr><td><code>{{ c }}</code><button type="button" class="copyb" data-copy="{{ c }}">Copy</button></td><td>{{ r }}</td><td>{{ s }}</td></tr>{% endfor %}</tbody></table></div>
+  <p class="muted">Compared on January 2, 2027: <a href="https://mmoculture.com/redeem-codes/pubg-mobile-redeem-codes/" target="_blank" rel="noopener">MMO Culture</a>, <a href="https://www.gamsgo.com/blog/pubg-redeem-code" target="_blank" rel="noopener">GamsGo</a>, <a href="https://keygold.gg/blog/detail/pubg-mobile-redeem-codes" target="_blank" rel="noopener">Keygold</a>, <a href="https://buffbuff.com/blog/pubg-mobile-redeem-code" target="_blank" rel="noopener">BuffBuff</a>. We have not redeemed them ourselves and the game's maker has not confirmed them. The parachute codes stop after a number of uses.</p>
+  <h2 class="sec">Old codes that do not work</h2>
+  <p>{% for c in ["NARUTOUZUMAKI", "RASENGAN", "NINJASASSEMBLE", "LEGENDARYNINJA", "BBVNZBZ8M10", "BAPPZBZXF8", "UKUZBZGWF", "BTOQZHZ8CQ"] %}<code>{{ c }}</code> {% endfor %}</p>
+  <p>Some lists still show them. The Naruto codes ended together with the event in September 2026.</p>
   <h2 class="sec">How to redeem a PUBG Mobile code</h2>
   <ol><li>Open PUBG Mobile, tap your profile picture and copy your <strong>Character ID</strong>.</li><li>Open the official redemption page in a browser.</li><li>Enter the Character ID and the code. Capital letters matter.</li><li>The reward normally arrives in the in-game mail.</li></ol>
   <h2 class="sec">Why does a code not work?</h2>
@@ -57,4 +63,5 @@
   <p><a class="btn" href="{{ a.url }}" target="_blank" rel="noopener nofollow">{{ a.short }} on the App Store</a></p>
 </article>
 <section class="shelf"><h2>More codes</h2><div class="mob">{% for x, y in other %}<a href="/{{ x }}/codes/"><img src="{{ y.icon }}" alt="" width="84" height="84"><span><b>{{ y.short }} codes</b><span>Free gifts and the latest update</span></span></a>{% endfor %}<a href="/roblox/codes/"><span><b>Roblox codes</b><span>{{ codeslug|length }} games, with a search</span></span></a></div></section>
+<script src="/static/codes.js?v={{ now.strftime("%Y%m%d%H") }}" defer></script>
 {% endblock %}

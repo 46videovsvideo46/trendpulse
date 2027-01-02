@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Roblox YouTubers' Outfits and Codes ({{ now.strftime('%B %Y') }}): {{ people[0].show }}, {{ people[1].show }} and More{% endblock %}
+{% block desc %}What {{ people|length }} famous Roblox YouTubers wear today: a picture of each avatar and the ID code of every shirt, hat and accessory to copy for Brookhaven and other games.{% endblock %}
+{% block og %}<meta property="og:type" content="article"><meta property="og:image" content="{{ people[1].img }}">{% endblock %}
+{% block body %}
+<article class="post wide">
+  <p class="crumbs"><a href="/roblox/codes/">All Roblox codes</a> · <a href="/roblox/codes/brookhaven-outfits/">Brookhaven outfits with pictures</a></p>
+  <h1>Roblox YouTubers' outfits and codes</h1>
+  <p class="answer"><strong>Find a YouTuber, copy the codes and dress the same way.</strong> In Brookhaven open the Avatar Editor, paste a code into <strong>Roblox Catalog ID#</strong> and press Enter. One code is one piece of clothing.</p>
+  <p class="jump">{% for c in people %}<a href="#{{ c.user|lower }}">{{ c.show }}</a> {% endfor %}</p>
+  {% for c in people %}<section class="star" id="{{ c.user|lower }}"><img src="{{ c.img }}" alt="{{ c.show }} Roblox avatar today" width="300" height="300" {% if loop.index > 2 %}loading="lazy"{% endif %}>
+    <div><h2>{{ c.show }} outfit codes</h2><p class="muted">Roblox name <a href="https://www.roblox.com/users/{{ c.uid }}/profile" target="_blank" rel="noopener nofollow">{{ c.user }}</a>, {{ c.fans|num }} followers</p>
+    <ul>{% for w in c.wear %}<li><span>{{ w.slot }}</span><a href="https://www.roblox.com/catalog/{{ w.id }}" target="_blank" rel="noopener nofollow">{{ w.name }}</a><code>{{ w.id }}</code><button type="button" class="copyb" data-copy="{{ w.id }}" aria-label="Copy the code of {{ w.name }}">Copy</button></li>{% endfor %}</ul></div></section>
+  {% if loop.index == 3 %}{{ ad("wide") }}{% endif %}{% endfor %}
+  <h2 class="sec">Good to know</h2>
+  <ul><li><strong>Is this what they wear right now?</strong> It is what their public Roblox profile shows. We read the profiles twice a day, so the list changes when they change clothes.</li>
+  <li><strong>Why does a code not work?</strong> Some items are old, limited or were made for one person, and a game can refuse them. Take another hat or shirt instead.</li>
+  <li><strong>Where is the face or the body?</strong> We list only clothes, hair and accessories.</li>
+  <li><strong>Your favorite is missing?</strong> We add only accounts we can recognize with certainty: many fake accounts use the names of YouTubers.</li></ul>
+  <p class="muted">This page is made by NextLevelWire, not by the YouTubers or Roblox. We have not tried every code inside Brookhaven. Never type your password on a page that promises free clothes.</p>
+</article>
+<script src="/static/codes.js?v={{ now.strftime("%Y%m%d%H") }}" defer></script>
+{% endblock %}

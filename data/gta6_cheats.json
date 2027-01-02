@@ -1,0 +1,1090 @@
+[
+ {
+  "name": "$250,000 Money",
+  "code": [
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Up",
+   "Left",
+   "Down",
+   "Right"
+  ],
+  "does": "Adds $250,000",
+  "unlock": "Finish the main story",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Get Drunk",
+  "code": [
+   "Up",
+   "Left",
+   "Right",
+   "Up",
+   "Up",
+   "Left",
+   "Right",
+   "Up",
+   "Left",
+   "Right"
+  ],
+  "does": "You and your partner get drunk",
+  "unlock": "Spend $2,500 on alcohol",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Raise Heat Level",
+  "code": [
+   "Left",
+   "Down",
+   "Right",
+   "Down",
+   "Up",
+   "Down",
+   "Up"
+  ],
+  "does": "Police search harder on the whole map",
+  "unlock": "Lose a 3-star wanted level 25 times",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Raise Wanted Level",
+  "code": [
+   "Left",
+   "Down",
+   "Right",
+   "Down",
+   "Up",
+   "Right",
+   "Up"
+  ],
+  "does": "More wanted stars",
+  "unlock": "Lose a 3-star wanted level 50 times",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Unlimited Focus",
+  "code": [
+   "Down",
+   "Up",
+   "Up",
+   "Down",
+   "Up",
+   "Down",
+   "Up",
+   "Down",
+   "Up",
+   "Right"
+  ],
+  "does": "Focus does not run out",
+  "unlock": "Finish the main story",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "No Fall Damage",
+  "code": [
+   "Down",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Down"
+  ],
+  "does": "Falling does not hurt",
+  "unlock": "Survive a freefall from 40 feet 20 times",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Get a Parachute",
+  "code": [
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Right"
+  ],
+  "does": "Gives a parachute",
+  "unlock": "Complete 50 skydives or BASE jumps from 300 feet or higher",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Get Body Armor",
+  "code": [
+   "Down",
+   "Up",
+   "Left",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Up",
+   "Down",
+   "Down"
+  ],
+  "does": "Gives body armor",
+  "unlock": "Complete 100 workouts",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Repair Vehicle",
+  "code": [
+   "Right",
+   "Down",
+   "Down",
+   "Right",
+   "Down",
+   "Right",
+   "Right",
+   "Down"
+  ],
+  "does": "Repairs the car you are in",
+  "unlock": "Finish 1st in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Unlimited Nitrous",
+  "code": [
+   "Right",
+   "Down",
+   "Down",
+   "Right",
+   "Down",
+   "Right",
+   "Right",
+   "Left"
+  ],
+  "does": "Nitrous and fuel do not run out",
+  "unlock": "Complete 50 stunt jumps",
+  "sec": "Money and player",
+  "odd": false
+ },
+ {
+  "name": "Move Time Forward",
+  "code": [
+   "Down",
+   "Right",
+   "Up",
+   "Down",
+   "Right",
+   "Up",
+   "Up"
+  ],
+  "does": "Skips time forward",
+  "unlock": "Find 10 collectible Watches",
+  "sec": "Time and weather",
+  "odd": false
+ },
+ {
+  "name": "Pause Time of Day",
+  "code": [
+   "Down",
+   "Right",
+   "Up",
+   "Down",
+   "Right",
+   "Up",
+   "Left"
+  ],
+  "does": "Stops the clock",
+  "unlock": "Find 20 collectible Watches",
+  "sec": "Time and weather",
+  "odd": false
+ },
+ {
+  "name": "Cycle Weather",
+  "code": [
+   "Down",
+   "Right",
+   "Up",
+   "Down",
+   "Right",
+   "Up",
+   "Right"
+  ],
+  "does": "Next kind of weather",
+  "unlock": "Finish the main story",
+  "sec": "Time and weather",
+  "odd": false
+ },
+ {
+  "name": "Golden Hour",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Up",
+   "Up"
+  ],
+  "does": "Gold light, wide picture",
+  "unlock": "Spend 4 hours holding hands",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Powdered Sugar",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Up",
+   "Right"
+  ],
+  "does": "White sparkling world",
+  "unlock": "Scan all space debris with WAiNK",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Pinhole Camera",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Up",
+   "Down"
+  ],
+  "does": "Pinhole camera look",
+  "unlock": "Clear 25 gang operations with your partner",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Neon Jungle",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Up",
+   "Left"
+  ],
+  "does": "Neon colors",
+  "unlock": "Discover all 16 Girlypop Vehicles",
+  "sec": "Picture filters",
+  "odd": true
+ },
+ {
+  "name": "Yesteryear",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Up"
+  ],
+  "does": "Old black and white TV",
+  "unlock": "Discover the Ridgeway",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Cataclysm",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Right"
+  ],
+  "does": "Dark smoke",
+  "unlock": "Discover Martha's Vamos in the Progress menu",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Videotape",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Down"
+  ],
+  "does": "Old videotape",
+  "unlock": "Complete 50 activities with your partner",
+  "sec": "Picture filters",
+  "odd": true
+ },
+ {
+  "name": "Dark Mirror",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Left"
+  ],
+  "does": "Dark, upside down",
+  "unlock": "Make $500,000 selling vehicles",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Migraine",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Down",
+   "Up"
+  ],
+  "does": "Blurred and bent picture",
+  "unlock": "Survive for 6 minutes with a 6-star wanted level",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Dollhouse",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Down",
+   "Right"
+  ],
+  "does": "Bright toy colors",
+  "unlock": "Spend 8 hours with your partner",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Bubblegum",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Down",
+   "Down"
+  ],
+  "does": "Purple and yellow",
+  "unlock": "Find all 24 Vice City Flamingos collectible cards",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Fast Forward",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Down",
+   "Left"
+  ],
+  "does": "Motion blur, fast clouds",
+  "unlock": "Complete 50 meditations",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Fisheye",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Left",
+   "Up"
+  ],
+  "does": "Fisheye lens",
+  "unlock": "Catch 100 fish",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Faded Glory",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Left",
+   "Right"
+  ],
+  "does": "Old color TV",
+  "unlock": "Rob 50 stores with your partner",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Pixel Art",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Left",
+   "Down"
+  ],
+  "does": "Big pixels",
+  "unlock": "Make $250,000 selling collectibles",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Hellscape",
+  "code": [
+   "Down",
+   "Down",
+   "Up",
+   "Right",
+   "Right",
+   "Up",
+   "Left",
+   "Left",
+   "Left",
+   "Left"
+  ],
+  "does": "Red and orange heat",
+  "unlock": "Steal 100 cop vehicles",
+  "sec": "Picture filters",
+  "odd": false
+ },
+ {
+  "name": "Ambulance",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Right",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Discover the Interstate Ambulance in the Progress menu",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Airboat 09",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Down",
+   "Up",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Survival challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Bravado Banshee",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Up",
+   "Left"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Combat challenges",
+  "sec": "Vehicles",
+  "odd": true
+ },
+ {
+  "name": "Tuff BMX",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Fitness challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Maibatsu Boomazoom",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Left"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Shopping challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Nagasaki Carbon RS",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Exploration challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "'65 Vapid Dominator",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Left",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Fitness challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Progen Emerus",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Up",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Vehicle challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Inflatable Flamingo",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Down",
+   "Up",
+   "Down"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Destroy 50 smuggled flamingos",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "MTL Pumper",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Right",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Not known yet",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Vapid Stanier G2 Taxi",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Right",
+   "Left"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Sports challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Hauners P-996 Lazer",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Up",
+   "Up",
+   "Down"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "HVY Bulldozer",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Right",
+   "Down"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Discover the HVY Bulldozer in the Progress menu",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Lapwing Mallard",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Up",
+   "Up",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Vehicle challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Brimstone Golfer",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Up",
+   "Down"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Sports challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Hauners Rhino Tank",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Left",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Survival challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Maibatsu Sanchez",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Right",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Criminal challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Nagasaki Sea Sparrow",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Up",
+   "Up",
+   "Right"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Exploration challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Speeder 700 GT",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Down",
+   "Up",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete 5 Combat challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Truffade Thrax",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Right",
+   "Up",
+   "Up"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Shopping challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Western Zombie Bobber",
+  "code": [
+   "Left",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Down"
+  ],
+  "does": "Puts this vehicle next to you",
+  "unlock": "Complete all Criminal challenges",
+  "sec": "Vehicles",
+  "odd": false
+ },
+ {
+  "name": "Max Ammo",
+  "code": [
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Up",
+   "Down",
+   "Left"
+  ],
+  "does": "Full ammo for every gun",
+  "unlock": "Win 25 bronze medals or better at Shooting Ranges",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Infinite Ammo",
+  "code": [
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Down",
+   "Down",
+   "Down"
+  ],
+  "does": "Ammo does not run out",
+  "unlock": "Win 25 silver medals or better at Shooting Ranges",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "No Reload",
+  "code": [
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Left",
+   "Up",
+   "Down",
+   "Down",
+   "Up"
+  ],
+  "does": "Endless ammo, no reloading",
+  "unlock": "Win 25 gold medals at Shooting Ranges",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "All Explosive Weapons",
+  "code": [
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Left"
+  ],
+  "does": "Every explosive weapon",
+  "unlock": "Throw 100 grenades",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Incendiary Ammo",
+  "code": [
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Down"
+  ],
+  "does": "Bullets set targets on fire",
+  "unlock": "Burn 100 enemies with fire damage",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Exploding Bottles",
+  "code": [
+   "Down",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Down",
+   "Down",
+   "Up",
+   "Left"
+  ],
+  "does": "Bottles explode when hit",
+  "unlock": "Throw 100 Molotovs",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Explosive Shotgun",
+  "code": [
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left",
+   "Down",
+   "Up",
+   "Right",
+   "Down",
+   "Left"
+  ],
+  "does": "Shotgun with explosive shells",
+  "unlock": "Hit 100 enemies with explosive damage",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Hauners H-AT",
+  "code": [
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Right",
+   "Up",
+   "Left",
+   "Up",
+   "Up"
+  ],
+  "does": "Gives the H-AT launcher",
+  "unlock": "Blow up 100 vehicles",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Attack Force",
+  "code": [
+   "Down",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Down",
+   "Down",
+   "Up",
+   "Down"
+  ],
+  "does": "Hits throw targets far away",
+  "unlock": "Finish the main story",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Exploding Balls",
+  "code": [
+   "Down",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Down",
+   "Down",
+   "Up",
+   "Right"
+  ],
+  "does": "Sports balls explode",
+  "unlock": "Hit 20 enemies with explosive damage",
+  "sec": "Weapons and ammo",
+  "odd": false
+ },
+ {
+  "name": "Vehicle Force",
+  "code": [
+   "Down",
+   "Up",
+   "Left",
+   "Left",
+   "Right",
+   "Down",
+   "Left",
+   "Up",
+   "Down"
+  ],
+  "does": "Cars throw people into the air",
+  "unlock": "Kill 25 enemies with a vehicle (running over civilians counts too)",
+  "sec": "Weapons and ammo",
+  "odd": false
+ }
+]

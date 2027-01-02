@@ -26,6 +26,7 @@ import ga
 import anime
 import videos
 import social
+import games as gamenews
 import extras
 
 ROOT = Path(__file__).parent
@@ -167,7 +168,7 @@ def article_text(url):
         return ""
 
 
-PROMPT = """You are a staff writer for {site}, an English news site about Roblox, AI and anime.
+PROMPT = """You are a staff writer for {site}, an English news site about video games, Roblox, AI and anime.
 Write an original article about the story below for {audience}. Use your own words and structure; never copy
 sentences. Use only facts from the text; no speculation, no invented numbers or quotes. Plain, clear English.
 Return ONLY JSON:
@@ -223,11 +224,12 @@ def pick_stories(items, n):
     pools = {c: sorted((i for i in items if i["summary"] is None and not is_codes_story(i) and i.get("tries", 0) < 2 and i["cat"] == c
                         and datetime.fromisoformat(i["published"]) > fresh), key=score, reverse=True)
              for c in C.CATEGORIES}
+    pools["games"] = gamenews.rank(items, NOW, log)      # by what is searched and reported now
     out = []
     day_ago = NOW - timedelta(hours=24)
     wrote = {c: sum(1 for i in items if i["cat"] == c and i.get("written") and
                     datetime.fromisoformat(i["written"]) > day_ago) for c in C.CATEGORIES}
-    order = sorted(C.CATEGORIES, key=lambda c: wrote[c])      # the category with the fewest new articles goes first
+    order = sorted(C.CATEGORIES, key=lambda c: wrote[c] / (3 if c == "games" else 1))      # the category with the fewest new articles goes first
     while len(out) < n and any(pools.values()):
         for c in order:
             if pools[c] and len(out) < n:
@@ -267,6 +269,8 @@ def summarize(items):
         if done >= budget:
             break
         text = article_text(it["link"]) or it["excerpt"]
+        if not it["image"]:
+            it["image"] = og_image(it["link"])
         audience = C.CATEGORIES.get(it["cat"], {}).get("audience", "general readers")
         try:
             out = llm(PROMPT.format(site=C.SITE_NAME, audience=audience, source=it["source"],
@@ -292,7 +296,9 @@ def prune(items):
     for cat in C.CATEGORIES:
         rest = sorted((i for i in items if not i["summary"] and i["cat"] == cat),
                       key=lambda i: i["published"], reverse=True)
-        keep += rest[:C.KEEP_UNSUMMARIZED]
+        if cat == "games":
+            rest = [i for i in rest if NOW - datetime.fromisoformat(i["published"]) < timedelta(days=gamenews.DAYS)]
+        keep += rest[:C.KEEP_UNSUMMARIZED * (2 if cat == "games" else 1)]
     return sorted(keep, key=lambda i: i["published"], reverse=True)
 
 
@@ -502,7 +508,7 @@ def build(items, rv, models, reports, gstore, astore):
         out.parent.mkdir(parents=True, exist_ok=True)
         # our own YouTube videos: Roblox channels on Roblox pages, Mika on anime pages, everything on the homepage
         topic = ctx["it"]["cat"] if path.startswith("news/") and "it" in ctx else path.split("/")[0]
-        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
+        vb = videos.blocks(vstore, {"avatar-world": ("kids", "raccoon"), "toca-boca-world": ("kids", "raccoon"), "pubg-mobile": ("vs", "raccoon"), "esports": ("vs", "raccoon"), "games": ("vs", "raccoon"), "ai": ("mika",), "roblox": ("vs", "kids"),
                                     "anime": ("mika",)}.get(topic, ()), path)
         canon = f"{C.SITE_URL}/{path}" + ("/" if path and not path.endswith(".html") else "")
         out.write_text(rebase(env.get_template(tpl).render(**g, canonical=canon, path=path, noindex=not index,
@@ -528,7 +534,13 @@ def build(items, rv, models, reports, gstore, astore):
     find += [[x["clean"] + " codes", f"/roblox/codes/{x['slug']}/", "Codes"] for x in code_games]
     find += [[s["title"], f"/anime/shows/{s['slug']}/", "Anime"] for s in (av["shows"] if av else [])]
     find += [[a["short"] + " codes", f"/{k}/codes/", "Codes"] for k, a in load("extras.json", {}).get("apps", {}).items()]
-    find += [["Brookhaven outfit codes with pictures", "/roblox/codes/brookhaven-outfits/", "Codes"], ["Brookhaven codes: hair, clothes and music IDs", "/roblox/codes/brookhaven/", "Codes"], ["Most watched esports games", "/esports/", "Esports"]]
+    find += [["Brookhaven outfit codes with pictures", "/roblox/codes/brookhaven-outfits/", "Codes"], ["Brookhaven codes: hair, clothes and music IDs", "/roblox/codes/brookhaven/", "Codes"]]
+    GH = load("gamehubs.json", {"hubs": [], "events": []})
+    hubs = {h["slug"]: h for h in GH["hubs"]}
+    find = [["GTA 6: guides, cheats and news", "/gta-6/", "Guide"], ["GTA 6 cheats and money cheat", "/gta-6/cheats/", "Guide"], ["GTA 6 money, bank vaults and key cloner guide", "/gta-6/guide/", "Guide"], ["GTA 6 secrets, Easter eggs and endings", "/gta-6/secrets/", "Guide"],
+            ["Roblox YouTubers outfits and codes", "/roblox/youtuber-outfits/", "Codes"]] + [[h["name"] + " news", f"/games/{s}/", "Game"] for s, h in hubs.items() if s != "gta-6"] + find
+    find += [[c["show"] + " outfit codes", "/roblox/youtuber-outfits/#" + c["user"].lower(), "Codes"] for c in load("extras.json", {}).get("creators") or []]
+    find += [["New games and release dates", "/games/", "Games"], ["Esports calendar 2027", "/esports/", "Esports"]]
     find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "find.json").write_text(json.dumps([[n, BASE + u, k] for n, u, k in find], ensure_ascii=False), "utf-8")
@@ -547,21 +559,43 @@ def build(items, rv, models, reports, gstore, astore):
         cal.setdefault(d, []).append({"kind": "anime", "name": a_["title"], "image": a_["cover"], "url": f"/anime/shows/{a_['slug']}/" if a_.get("has_page") else "/anime/schedule/",
                                       "note": f"Episode {a_['ep']}", "out": False})
     cal = [(d, L[:4]) for d, L in sorted(cal.items()) if today <= d][:8]
-    page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, apps=apps, items=own[:30], code_games=code_games[:8],
+    # headlines about games: our own story if we have one, else a link to the site that reported it
+    wire = [i for i in items if i["cat"] == "games" and not (i["summary"] and not i.get("body"))]
+    for i in wire:
+        i["hub"] = i.get("hub") or gamenews.find_hub(i["title"], GH["hubs"])
+    events = [dict(e, month=e["start"][:7], a=datetime.fromisoformat(e["start"]).date(), b=datetime.fromisoformat(e["end"]).date()) for e in GH["events"]]
+    events = [e for e in events if e["b"] >= today]
+    live = {x["id"]: x["now"] for x in ex.get("online") or []}
+    page("", "index.html", "1.0", cover=cover[:5], rest=rest[:8], ex=ex, cal=cal, apps=apps, items=own[:30], code_games=code_games[:8], hubs=GH["hubs"], gnews=gamenews.front(wire, 8),
          ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), rv=rv, models=models, report=latest_report)
     if ex.get("wear") and ex.get("music"):
         page("roblox/codes/brookhaven", "brookhaven.html", "1.0", wear=ex["wear"], music=ex["music"], gm=next((g for g in games if g["uid"] == "1686885941"), None))
         dead = set((ex.get("gone") or {}).get("ids", []))
         looks = [l for l in load("looks.json", []) if not {l["shirt"]["id"], l["pants"]["id"]} & dead]
+        web = [l for l in load("looks_web.json", []) if not {l["shirt"], l["pants"], l["hair"]} & dead]
         groups = list(dict.fromkeys(l["group"] for l in looks))
         looks = [dict(l, order=groups.index(l["group"])) for l in looks]
-        page("roblox/codes/brookhaven-outfits", "brookhaven_outfits.html", "1.0", looks=looks, n=len(looks), hair=(ex["wear"].get("Hair", []) + ex["wear"].get("Hats", []))[:10])
+        page("roblox/codes/brookhaven-outfits", "brookhaven_outfits.html", "1.0", looks=looks, n=len(looks) + len(web), web=web, hair=(ex["wear"].get("Hair", []) + ex["wear"].get("Hats", []))[:10])
     if ex.get("online"):
-        page("esports", "esports.html", "0.8", online=ex["online"])
+        page("esports", "esports.html", "0.9", online=ex["online"], events=events, hubs=hubs, idhub={h["steam"]: h["slug"] for h in GH["hubs"] if h["steam"]})
+    if ex.get("creators"):
+        page("roblox/youtuber-outfits", "creators.html", "1.0", people=ex["creators"])
+    for s, h in hubs.items():
+        if s == "gta-6":
+            continue
+        news = [i for i in wire if i["hub"] == s][:40]
+        ev = [e for e in events if e["game"] == s]
+        page(f"games/{s}", "gamehub.html", "0.8", index=len(news) + len(ev) >= 4, h=h, news=news, events=ev, now_playing=live.get(h["steam"]), hubs=hubs)
+    cheats = load("gta6_cheats.json", [])
+    gta = [i for i in wire if i["hub"] == "gta-6"]
+    page("gta-6", "gta6.html", "1.0", news=gta[:14], n=len(cheats))
+    page("gta-6/cheats", "gta6_cheats.html", "1.0", cheats=cheats, n=len(cheats))
+    page("gta-6/guide", "gta6_guide.html", "1.0")
+    page("gta-6/secrets", "gta6_secrets.html", "1.0")
     for k, a in apps.items():
         page(f"{k}/codes", "app_codes.html", "1.0", k=k, a=a, other=[(x, y) for x, y in apps.items() if x != k])
     for c, spec in C.CATEGORIES.items():
-        page(c, "list.html", "0.9", cat=c, spec=spec, items=by_cat[c][:40])
+        page(c, "games_home.html" if c == "games" else "list.html", "1.0" if c == "games" else "0.9", cat=c, spec=spec, items=by_cat[c][:40], **(dict(wire_rows=gamenews.front(wire, 40), hubs=hubs, ex=ex, live=live) if c == "games" else {}))
     if rv:
         page("roblox/trending", "roblox_trending.html", "1.0", rv=rv, st=chart_story(load("roblox.json", {}), rv))
     if models.get("rows"):
@@ -573,9 +607,11 @@ def build(items, rv, models, reports, gstore, astore):
             for nm in {s["title"], s.get("romaji") or ""}:
                 if len(nm) >= 6:
                     ents.append((nm.lower(), s["title"], f"/anime/shows/{s['slug']}/", "📺 Next episode & stats"))
+    ents += [(h["name"].lower(), h["name"], f"/games/{s}/", "News and tournaments") for s, h in hubs.items() if s != "gta-6"]
+    ents += [(k, "GTA 6", "/gta-6/", "Guides, cheats and news") for k in ("gta 6", "gta vi", "grand theft auto vi", "grand theft auto 6")]
     for it in items:
         if it["summary"]:
-            related = [i for i in by_cat[it["cat"]] if i["id"] != it["id"]][:6]
+            related = sorted((i for i in by_cat[it["cat"]] if i["id"] != it["id"]), key=lambda i: bool(it.get("hub")) and i.get("hub") == it.get("hub"), reverse=True)[:6]
             text = " ".join([it.get("headline") or "", it["title"], it["summary"], *it.get("body", [])]).lower()
             links, seen = [], set()
             for key, label, url, kind in ents:
@@ -583,7 +619,7 @@ def build(items, rv, models, reports, gstore, astore):
                     links.append({"label": label, "url": url, "kind": kind})
                     seen.add(url)
             # short legacy write-ups stay readable but are kept out of search
-            useful = bool(links) or it["source"] in C.OFFICIAL_SOURCES
+            useful = bool(links) or it["source"] in C.OFFICIAL_SOURCES | gamenews.OFFICIAL
             page(f"news/{it['slug']}", "article.html", "0.5",
                  index=bool(it.get("body")) and useful and not is_codes_story(it),
                  it=it, related=related, links=links[:4])
@@ -757,7 +793,7 @@ def main():
     gstore = load("games.json", {})
     astore = load("anime.json", {})
     if "--build" not in sys.argv:
-        for name, fn in (("news", lambda: fetch_news(items)), ("roblox", lambda: fetch_roblox(hist)),
+        for name, fn in (("news", lambda: fetch_news(items)), ("games news", lambda: gamenews.fetch(items, load("gamehubs.json", {})["hubs"], NOW, slugify, log)), ("roblox", lambda: fetch_roblox(hist)),
                          ("models", lambda: fetch_models(models))):
             try:
                 fn()

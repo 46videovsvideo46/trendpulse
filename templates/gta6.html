@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% from "_wire.html" import wire, gtanav %}
+{% block title %}GTA 6 Guide: Cheats, Money, PC Release Date, Secrets and News{% endblock %}
+{% block desc %}GTA 6 in short: all {{ n }} cheat codes, how to open bank vaults, secrets, endings, what is known about the PC version and GTA Online, and the latest news.{% endblock %}
+{% block body %}
+<article class="post wide">
+  <h1>GTA 6: guides, cheats and news</h1>
+  <p class="answer"><strong>GTA 6 came out on November 19, 2026 for PlayStation 5 and Xbox Series X|S.</strong> There is no official PC date yet.</p>
+  <div class="hubs"><a href="/gta-6/cheats/"><b>All {{ n }} cheat codes</b><span>PS5 and Xbox, with the $250,000 code</span></a><a href="/gta-6/guide/"><b>Money, vaults, cars</b><span>Bank vaults, key cloner, first tips</span></a><a href="/gta-6/secrets/"><b>Secrets and endings</b><span>Aliens, tank, mermaid, best ending</span></a></div>
+  <h2 class="sec">GTA 6 news</h2>
+  {% if news %}{{ wire(news) }}{% else %}<p>No fresh headlines.</p>{% endif %}
+  {{ ad("wide") }}
+  <h2 class="sec">When does GTA 6 come to PC?</h2>
+  <p>Rockstar has not named a date. Two things are known. On December 1, 2026 the owner of Rockstar, Take-Two, sent takedown notices about unofficial PC versions, and those notices mention a future commercial PC release. In October 2026 GamesBeat reported, from unnamed sources, that the PC version is planned for the first three months of 2027. Rockstar has not confirmed that.</p>
+  <h2 class="sec">Is there GTA Online in GTA 6?</h2>
+  <p>We found no announced date for an online mode of GTA 6. If a site offers an "early online key", do not trust it.</p>
+  <h2 class="sec">Is GTA 6 good?</h2>
+  <p>Critics gave it 99 out of 100 on Metacritic when we checked at the start of January 2027. The score from users there was much lower, about 6 out of 10. So reviewers love it, while part of the players complain.</p>
+  <p><strong>Good for:</strong> adults who like a long crime story and a big open world. <strong>Think twice if:</strong> you want to replay missions, because there is no mission replay, or if the player is a child: the game is for adults.</p>
+  <h2 class="sec">How many copies were sold?</h2>
+  <p>Analysts estimate more than 65 million, <a href="https://www.eurogamer.net/" target="_blank" rel="noopener">Eurogamer</a> reported on December 31, 2026. This is an estimate, not a number from Rockstar.</p>
+  <p class="muted">Sources: <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar Games</a>, <a href="https://threepointzero.gg/pages/gta-6-pc-release-date" target="_blank" rel="noopener">threepointzero.gg</a> for the PC reports, Eurogamer. We have not played the game ourselves: the guides here compare what several sites found. Not affiliated with Rockstar Games or Take-Two.</p>
+</article>
+{% endblock %}
