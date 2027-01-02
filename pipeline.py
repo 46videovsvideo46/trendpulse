@@ -539,7 +539,7 @@ def build(items, rv, models, reports, gstore, astore):
     hubs = {h["slug"]: h for h in GH["hubs"]}
     find = [["GTA 6: guides, cheats and news", "/gta-6/", "Guide"], ["GTA 6 cheats and money cheat", "/gta-6/cheats/", "Guide"], ["GTA 6 money, bank vaults and key cloner guide", "/gta-6/guide/", "Guide"], ["GTA 6 secrets, Easter eggs and endings", "/gta-6/secrets/", "Guide"],
             ["Roblox YouTubers outfits and codes", "/roblox/youtuber-outfits/", "Codes"]] + [[h["name"] + " news", f"/games/{s}/", "Game"] for s, h in hubs.items() if s != "gta-6"] + find
-    find += [[c["show"] + " outfit codes", "/roblox/youtuber-outfits/#" + c["user"].lower(), "Codes"] for c in load("extras.json", {}).get("creators") or []]
+    find += [[c["show"] + " outfit codes", "/roblox/youtuber-outfits/#" + c["user"].lower(), "Codes"] for c in load("extras.json", {}).get("creators") or load("creators.json", [])]
     find += [["New games and release dates", "/games/", "Games"], ["Esports calendar 2027", "/esports/", "Esports"]]
     find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
     SITE.mkdir(parents=True, exist_ok=True)
@@ -578,8 +578,8 @@ def build(items, rv, models, reports, gstore, astore):
         page("roblox/codes/brookhaven-outfits", "brookhaven_outfits.html", "1.0", looks=looks, n=len(looks) + len(web), web=web, hair=(ex["wear"].get("Hair", []) + ex["wear"].get("Hats", []))[:10])
     if ex.get("online"):
         page("esports", "esports.html", "0.9", online=ex["online"], events=events, hubs=hubs, idhub={h["steam"]: h["slug"] for h in GH["hubs"] if h["steam"]})
-    if ex.get("creators"):
-        page("roblox/youtuber-outfits", "creators.html", "1.0", people=ex["creators"])
+    # creators.json is the first list; fresh ones come from Roblox twice a day
+    page("roblox/youtuber-outfits", "creators.html", "1.0", people=ex.get("creators") or load("creators.json", []))
     for s, h in hubs.items():
         if s == "gta-6":
             continue

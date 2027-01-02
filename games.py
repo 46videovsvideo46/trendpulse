@@ -1,5 +1,5 @@
 """Games news, tournament games and Roblox creators' outfits. Lists of games and tournaments: data/gamehubs.json."""
-import hashlib, json, re, html
+import hashlib, json, re, html, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -151,7 +151,12 @@ ORDER = ["Shirt", "Pants", "T-shirt", "Hair", "Hat", "Face", "Jacket", "Sweater"
 
 def creators():
     def g(u, body=None):
-        r = requests.post(u, json=body, headers=UA, timeout=20) if body else requests.get(u, headers=UA, timeout=20)
+        for wait in (5, 15, 30, 0):      # Roblox answers 429 to quick questions
+            r = requests.post(u, json=body, headers=UA, timeout=20) if body else requests.get(u, headers=UA, timeout=20)
+            if r.status_code != 429 or not wait:
+                break
+            time.sleep(wait)
+        time.sleep(1)
         r.raise_for_status()
         return r.json()
     ids = {x["requestedUsername"].lower(): x["id"] for x in g("https://users.roblox.com/v1/usernames/users", {"usernames": [n for n, _ in CREATORS], "excludeBannedUsers": True})["data"]}

@@ -115,7 +115,7 @@ def refresh(folder, only=None, log=print):
     looks = json.loads((Path(folder) / "looks.json").read_text("utf-8"))
     look_ids = [l[part]["id"] for l in looks for part in ("shirt", "pants")]
     look_ids += [l[k] for l in json.loads((Path(folder) / "looks_web.json").read_text("utf-8")) for k in ("shirt", "pants", "hair")]
-    late = time.time() - old.get("steam_ts", 0) > 11 * 3600 or not old.get("creators") or not old.get("steamtop")
+    late = time.time() - old.get("steam_ts", 0) > 11 * 3600 or not old.get("steamtop")
     jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "online": online, "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
             "adventure": lambda: mods("follows", ["adventure"])}
     if late or only:
