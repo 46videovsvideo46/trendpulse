@@ -1,0 +1,54 @@
+{
+ "vs": {
+  "subs": 268,
+  "views": 54049,
+  "videos": 47,
+  "name": "VS Universe",
+  "url": "https://www.youtube.com/@VSUniverseHQ",
+  "days": {
+   "2027-01-02": [
+    268,
+    54049
+   ]
+  }
+ },
+ "mika": {
+  "subs": 5,
+  "views": 1642,
+  "videos": 13,
+  "name": "Mika Wire",
+  "url": "https://www.youtube.com/@MikaWire",
+  "days": {
+   "2027-01-02": [
+    5,
+    1642
+   ]
+  }
+ },
+ "kids": {
+  "subs": 1,
+  "views": 3,
+  "videos": 12,
+  "name": "Waddle and Bop",
+  "url": "https://www.youtube.com/@WaddleAndBop",
+  "days": {
+   "2027-01-02": [
+    1,
+    3
+   ]
+  }
+ },
+ "raccoon": {
+  "subs": 0,
+  "views": 1,
+  "videos": 4,
+  "name": "Don't Be the Raccoon",
+  "url": "https://www.youtube.com/@DontBetheRaccoon",
+  "days": {
+   "2027-01-02": [
+    0,
+    1
+   ]
+  }
+ }
+}

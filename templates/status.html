@@ -67,6 +67,7 @@ a{color:var(--acc);text-decoration:none}
   <div class="grid" id="tiles"></div>
   <div class="card" id="robot"><h2>🤖 Робот (последние запуски)</h2><div class="runs" id="runbar"></div><div id="runinfo" class="muted"></div></div>
   <div class="card" id="visits"><h2>👀 Посещаемость</h2><div id="visitsbody" class="muted"></div></div>
+  <div class="card" id="social" hidden><h2>📱 Мои каналы</h2><div id="socialbody"></div></div>
   <div class="card"><h2>📰 Последние статьи</h2><div id="latest"></div></div>
   <div class="card"><h2>🎮 Топ Roblox сейчас</h2><div id="games"></div></div>
   <div class="card"><h2>📺 Ближайшие серии аниме</h2><div id="anime"></div></div>
@@ -153,6 +154,7 @@ a{color:var(--acc);text-decoration:none}
     var W = $("warns"); W.textContent = "";
     (s.warnings || []).forEach(function (w) { W.appendChild(el("div", "warnline", w)); });
     $("warncard").hidden = !(s.warnings || []).length;
+    drawSocial(s);
     var V = $("visitsbody"); V.textContent = "";
     if (s.visits) { drawVisits(V, s.visits, s.updated); }
     else if (s.settings && s.settings.analytics) {
@@ -166,6 +168,29 @@ a{color:var(--acc);text-decoration:none}
     var p = el("p", "muted"); p.style.marginTop = "10px";
     parts.forEach(function (x) { var d = el("span", "dot " + (x[1] ? "ok" : "warn")); p.appendChild(d); p.appendChild(document.createTextNode(x[0] + "  ")); });
     V.appendChild(p);
+  }
+
+  // plus/minus against an earlier day; nothing is shown until that day is saved
+  function diff(d, i, word) { return d ? " · " + (d[i] > 0 ? "+" : "") + n(d[i]) + " " + word : ""; }
+  function channel(box, icon, name, url, cells, note) {
+    var h = el("div", "sub"), a = el("a", null, icon + " " + name);
+    a.href = /^https:\/\/www\.(youtube|instagram)\.com\//.test(url) ? url : "/"; a.target = "_blank"; a.rel = "noopener";
+    h.style.textTransform = "none"; h.style.fontSize = "14px"; h.appendChild(a); box.appendChild(h);
+    var g = el("div", "vgrid");
+    cells.forEach(function (c) { var d = el("div"); d.appendChild(el("span", null, c[0])); d.appendChild(el("b", null, n(c[1]))); if (c[2]) d.appendChild(el("small", null, c[2])); g.appendChild(d); });
+    box.appendChild(g); if (note) box.appendChild(el("div", "muted", note));
+  }
+  function drawSocial(s) {
+    var B = $("socialbody"), o = s.social; B.textContent = "";
+    $("social").hidden = !(o && o.youtube && o.youtube.length); if ($("social").hidden) return;
+    var sum = function (k) { return o.youtube.reduce(function (t, c) { return t + c[k]; }, 0); };
+    B.appendChild(el("div", "muted", "Весь YouTube: " + n(sum("subs")) + " подписчиков, " + n(sum("views")) + " просмотров"));
+    o.youtube.forEach(function (c) {
+      channel(B, "▶️", c.name, c.url, [["Подписчики", c.subs, (diff(c.d1, 0, "за день") || "").slice(3)], ["Просмотры", c.views, (diff(c.d1, 1, "за день") || "").slice(3)], ["Видео", c.videos]],
+        c.d7 ? "За 7 дней: " + (diff(c.d7, 1, "просмотров") + diff(c.d7, 0, "подписчиков")).slice(3) : "");
+    });
+    var i = o.instagram;
+    if (i) channel(B, "📷", "Instagram @mikawire", "https://www.instagram.com/mikawire/", [["Подписчики", i.followers], ["Просмотры", i.views, "за " + i.period + " дней"], ["Посты", i.posts]], "Instagram обновляется раз в день, данные на " + i.date.split("-").reverse().join("."));
   }
 
   var CH = { "Organic Search": "Поиск Google / Bing", "Direct": "Прямые заходы", "Referral": "Ссылки с других сайтов",

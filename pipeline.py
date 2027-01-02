@@ -25,6 +25,7 @@ import entities
 import ga
 import anime
 import videos
+import social
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
@@ -658,6 +659,7 @@ def write_status(env, g, items, rv, games, mods, av, n_pages, n_hidden=0):
         "latest": [{"title": i.get("headline") or i["title"], "cat": i["cat"], "published": i["published"],
                     "url": f"/news/{i['slug']}/"} for i in summ[:6]],
         "visits": ga.fetch(S, log),
+        "social": social.view(load("social.json", {}), load("instagram.json", {})),
         "warnings": WARNINGS[-10:],
         "settings": {"adsense": bool(C.ADSENSE_CLIENT), "analytics": bool(C.GA_ID),
                      "search_console": bool(C.GSC_VERIFICATION), "bing": bool(C.BING_VERIFICATION),
@@ -733,6 +735,9 @@ def main():
             vstore = load("videos.json", {})
             videos.fetch(vstore, S, log)
             save("videos.json", vstore)
+            sstore = load("social.json", {})
+            social.fetch(sstore, S, log, f"{NOW:%Y-%m-%d}")
+            save("social.json", sstore)
         except Exception as ex:
             log(f"videos step failed: {ex}")
         summarize(items)
