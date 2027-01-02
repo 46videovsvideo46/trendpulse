@@ -61,3 +61,12 @@ def music():
         out[mood] = rows[:8]
         time.sleep(1)
     return {k: v for k, v in out.items() if v}
+
+
+def gone(ids):
+    """Ids from our list of looks that Roblox has removed: their name becomes "[ Content Deleted ]" or the picture is blocked."""
+    bad = []
+    for i in range(0, len(ids), 50):
+        d = get("https://thumbnails.roblox.com/v1/assets", assetIds=",".join(map(str, ids[i:i + 50])), size="150x150", format="Webp")
+        bad += [x["targetId"] for x in d["data"] if x.get("state") in ("Blocked", "Error")]
+    return bad

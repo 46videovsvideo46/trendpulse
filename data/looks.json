@@ -1,0 +1,377 @@
+[
+ {
+  "group": "Jobs",
+  "title": "Police officer",
+  "slug": "police-officer",
+  "shirt": {
+   "id": 14329935631,
+   "name": "halloween matching navy blue police cop ",
+   "price": 7
+  },
+  "pants": {
+   "id": 14329938968,
+   "name": "halloween matching navy blue police cop ",
+   "price": 7
+  }
+ },
+ {
+  "group": "Jobs",
+  "title": "Doctor with a stethoscope",
+  "slug": "doctor-with-a-stethoscope",
+  "shirt": {
+   "id": 10298205328,
+   "name": "Doctor",
+   "price": 5
+  },
+  "pants": {
+   "id": 10298208805,
+   "name": "Doctor",
+   "price": 5
+  }
+ },
+ {
+  "group": "Jobs",
+  "title": "Nurse in blue scrubs",
+  "slug": "nurse-in-blue-scrubs",
+  "shirt": {
+   "id": 10110858079,
+   "name": "Doctor Scrubs",
+   "price": 5
+  },
+  "pants": {
+   "id": 10110954459,
+   "name": "Doctor Scrubs",
+   "price": 5
+  }
+ },
+ {
+  "group": "Jobs",
+  "title": "Firefighter",
+  "slug": "firefighter",
+  "shirt": {
+   "id": 15645295987,
+   "name": "Firefighter Uniform Dark",
+   "price": 5
+  },
+  "pants": {
+   "id": 15645298649,
+   "name": "Firefighter Uniform Dark",
+   "price": 7
+  }
+ },
+ {
+  "group": "Jobs",
+  "title": "Chef",
+  "slug": "chef",
+  "shirt": {
+   "id": 6602162100,
+   "name": "White Chef Jacket",
+   "price": 5
+  },
+  "pants": {
+   "id": 6602166195,
+   "name": "Grey Chef Pants",
+   "price": 5
+  }
+ },
+ {
+  "group": "Jobs",
+  "title": "Astronaut",
+  "slug": "astronaut",
+  "shirt": {
+   "id": 126751903878309,
+   "name": "Astronaut",
+   "price": 5
+  },
+  "pants": {
+   "id": 118854567640771,
+   "name": "Astronaut",
+   "price": 5
+  }
+ },
+ {
+  "group": "School",
+  "title": "Black school uniform",
+  "slug": "black-school-uniform",
+  "shirt": {
+   "id": 8468716504,
+   "name": "Anime School Black Uniform",
+   "price": 5
+  },
+  "pants": {
+   "id": 8468718793,
+   "name": "Anime School Black Uniform",
+   "price": 5
+  }
+ },
+ {
+  "group": "School",
+  "title": "Pink school uniform",
+  "slug": "pink-school-uniform",
+  "shirt": {
+   "id": 9920782509,
+   "name": "Pastel Pink Axolotl School Anime Girl un",
+   "price": 5
+  },
+  "pants": {
+   "id": 9920789005,
+   "name": "Pastel Pink School Anime Girl uniform",
+   "price": 5
+  }
+ },
+ {
+  "group": "School",
+  "title": "Blue school uniform",
+  "slug": "blue-school-uniform",
+  "shirt": {
+   "id": 9689730981,
+   "name": "Pastel Blue Kawaii School Girl Uniform",
+   "price": 5
+  },
+  "pants": {
+   "id": 9689734362,
+   "name": "Pastel Blue Kawaii School Girl Uniform",
+   "price": 5
+  }
+ },
+ {
+  "group": "School",
+  "title": "White school uniform",
+  "slug": "white-school-uniform",
+  "shirt": {
+   "id": 10170486227,
+   "name": "White School Anime Uniform Plaid skirt",
+   "price": 5
+  },
+  "pants": {
+   "id": 10169984032,
+   "name": "White School Anime Uniform Plaid skirt",
+   "price": 5
+  }
+ },
+ {
+  "group": "Cute",
+  "title": "Teddy bear dress",
+  "slug": "teddy-bear-dress",
+  "shirt": {
+   "id": 8732067504,
+   "name": "Kawaii Bear Dress",
+   "price": 5
+  },
+  "pants": {
+   "id": 8759483038,
+   "name": "Kawaii Bear Dress",
+   "price": 5
+  }
+ },
+ {
+  "group": "Cute",
+  "title": "Black cat overalls",
+  "slug": "black-cat-overalls",
+  "shirt": {
+   "id": 10520736755,
+   "name": "Kawaii Cat Overalls Black White shirt",
+   "price": 5
+  },
+  "pants": {
+   "id": 12698624409,
+   "name": "Kawaii Cat Black Overalls",
+   "price": 5
+  }
+ },
+ {
+  "group": "Cute",
+  "title": "Pink cat overalls",
+  "slug": "pink-cat-overalls",
+  "shirt": {
+   "id": 10516137581,
+   "name": "Black Overalls Kawaii Cat Pink Shirt",
+   "price": 5
+  },
+  "pants": {
+   "id": 10516139679,
+   "name": "Black Overalls Kawaii Cat Pink Shirt",
+   "price": 5
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Denim jacket and black jeans",
+  "slug": "denim-jacket-and-black-jeans",
+  "shirt": {
+   "id": 398633584,
+   "name": "Denim Jacket with White Hoodie",
+   "price": 0
+  },
+  "pants": {
+   "id": 398633812,
+   "name": "Black Jeans with White Shoes",
+   "price": 0
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Roblox jacket and jeans",
+  "slug": "roblox-jacket-and-jeans",
+  "shirt": {
+   "id": 607785314,
+   "name": "ROBLOX Jacket",
+   "price": 0
+  },
+  "pants": {
+   "id": 382538503,
+   "name": "Black Jeans with Sneakers",
+   "price": 0
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Motorcycle rider",
+  "slug": "motorcycle-rider",
+  "shirt": {
+   "id": 144076358,
+   "name": "Blue and Black Motorcycle Shirt",
+   "price": 0
+  },
+  "pants": {
+   "id": 382537569,
+   "name": "Black Jeans",
+   "price": 0
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Plaid shirt skater",
+  "slug": "plaid-shirt-skater",
+  "shirt": {
+   "id": 398635081,
+   "name": "Blue Plaid Shirt",
+   "price": 0
+  },
+  "pants": {
+   "id": 398635338,
+   "name": "Ripped Skater Pants",
+   "price": 0
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Blue star tracksuit",
+  "slug": "blue-star-tracksuit",
+  "shirt": {
+   "id": 14362760972,
+   "name": "blue rockstar hoodie boys",
+   "price": 7
+  },
+  "pants": {
+   "id": 11761301498,
+   "name": "blue rockstar star sweats boys rogangste",
+   "price": 7
+  }
+ },
+ {
+  "group": "Everyday",
+  "title": "Dark striped sweater",
+  "slug": "dark-striped-sweater",
+  "shirt": {
+   "id": 6280852179,
+   "name": "black aesthetic goth y2k emo vamp stripe",
+   "price": 5
+  },
+  "pants": {
+   "id": 11023189766,
+   "name": "vamp twilight goth y2k swan witch emo en",
+   "price": 5
+  }
+ },
+ {
+  "group": "Suits",
+  "title": "White sleeves and black vest",
+  "slug": "white-sleeves-and-black-vest",
+  "shirt": {
+   "id": 6553589977,
+   "name": "White Suit w/ Black Vest",
+   "price": 5
+  },
+  "pants": {
+   "id": 6555794614,
+   "name": "White Suit 'n' Black Vest",
+   "price": 5
+  }
+ },
+ {
+  "group": "Suits",
+  "title": "Grey suit",
+  "slug": "grey-suit",
+  "shirt": {
+   "id": 6554200369,
+   "name": "Grey Suit w/ Black Vest",
+   "price": 5
+  },
+  "pants": {
+   "id": 6555797786,
+   "name": "Grey Suit w/ Black Vest",
+   "price": 5
+  }
+ },
+ {
+  "group": "Suits",
+  "title": "Red suit",
+  "slug": "red-suit",
+  "shirt": {
+   "id": 7152018398,
+   "name": "Red Suit w/ Black Vest",
+   "price": 5
+  },
+  "pants": {
+   "id": 7152031661,
+   "name": "Red Suit w/ Black Vest",
+   "price": 5
+  }
+ },
+ {
+  "group": "Suits",
+  "title": "Galaxy suit",
+  "slug": "galaxy-suit",
+  "shirt": {
+   "id": 18260478155,
+   "name": "Galaxy Suit",
+   "price": 5
+  },
+  "pants": {
+   "id": 7272536264,
+   "name": "Black Suit",
+   "price": 5
+  }
+ },
+ {
+  "group": "Cozy and holidays",
+  "title": "Striped pajamas",
+  "slug": "striped-pajamas",
+  "shirt": {
+   "id": 14650490740,
+   "name": "Saitama Pajamas",
+   "price": 7
+  },
+  "pants": {
+   "id": 14650507350,
+   "name": "Saitama Pajamas",
+   "price": 7
+  }
+ },
+ {
+  "group": "Cozy and holidays",
+  "title": "Santa Claus",
+  "slug": "santa-claus",
+  "shirt": {
+   "id": 4488962626,
+   "name": "Christmas Santa",
+   "price": 5
+  },
+  "pants": {
+   "id": 4488988145,
+   "name": "Christmas Santa",
+   "price": 5
+  }
+ }
+]

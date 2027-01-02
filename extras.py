@@ -111,11 +111,13 @@ def refresh(folder, only=None, log=print):
     """A list that could not be read keeps its old version. Steam is slow to read, so its lists are renewed twice a day."""
     p = Path(folder) / "extras.json"
     old = json.loads(p.read_text("utf-8")) if p.exists() else {}
+    looks = json.loads((Path(folder) / "looks.json").read_text("utf-8"))
+    look_ids = [l[part]["id"] for l in looks for part in ("shirt", "pants")]
     late = time.time() - old.get("steam_ts", 0) > 11 * 3600
     jobs = {"apps": lambda: apps(dict(old.get("apps", {}))), "online": online, "funny": lambda: mods("follows", ["cursed"]), "fresh": lambda: mods("newest", min_dl=3000),
             "adventure": lambda: mods("follows", ["adventure"])}
     if late or only:
-        jobs.update(wear=robloxids.clothes, music=robloxids.music)
+        jobs.update(wear=robloxids.clothes, music=robloxids.music, gone=lambda: {"ids": robloxids.gone(look_ids)})
         jobs.update(soon=lambda: steam_list("popularcomingsoon"), out=lambda: steam_list("popularnew", newest=True))
     for key, fn in jobs.items():
         if only and key not in only:

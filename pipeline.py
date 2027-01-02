@@ -528,7 +528,7 @@ def build(items, rv, models, reports, gstore, astore):
     find += [[x["clean"] + " codes", f"/roblox/codes/{x['slug']}/", "Codes"] for x in code_games]
     find += [[s["title"], f"/anime/shows/{s['slug']}/", "Anime"] for s in (av["shows"] if av else [])]
     find += [[a["short"] + " codes", f"/{k}/codes/", "Codes"] for k, a in load("extras.json", {}).get("apps", {}).items()]
-    find += [["Brookhaven codes: outfit and music IDs", "/roblox/codes/brookhaven/", "Codes"], ["Most watched esports games", "/esports/", "Esports"]]
+    find += [["Brookhaven outfit codes with pictures", "/roblox/codes/brookhaven-outfits/", "Codes"], ["Brookhaven codes: hair, clothes and music IDs", "/roblox/codes/brookhaven/", "Codes"], ["Most watched esports games", "/esports/", "Esports"]]
     find += [["Robux calculator", "/roblox/robux-calculator/", "Tool"], ["Anime schedule", "/anime/schedule/", "Anime"]]
     SITE.mkdir(parents=True, exist_ok=True)
     (SITE / "find.json").write_text(json.dumps([[n, BASE + u, k] for n, u, k in find], ensure_ascii=False), "utf-8")
@@ -551,6 +551,11 @@ def build(items, rv, models, reports, gstore, astore):
          ours=videos.mix(vstore, ["vs", "raccoon", "mika"]), kids=videos.mix(vstore, ["kids"]), rv=rv, models=models, report=latest_report)
     if ex.get("wear") and ex.get("music"):
         page("roblox/codes/brookhaven", "brookhaven.html", "1.0", wear=ex["wear"], music=ex["music"], gm=next((g for g in games if g["uid"] == "1686885941"), None))
+        dead = set((ex.get("gone") or {}).get("ids", []))
+        looks = [l for l in load("looks.json", []) if not {l["shirt"]["id"], l["pants"]["id"]} & dead]
+        groups = list(dict.fromkeys(l["group"] for l in looks))
+        looks = [dict(l, order=groups.index(l["group"])) for l in looks]
+        page("roblox/codes/brookhaven-outfits", "brookhaven_outfits.html", "1.0", looks=looks, n=len(looks), hair=(ex["wear"].get("Hair", []) + ex["wear"].get("Hats", []))[:10])
     if ex.get("online"):
         page("esports", "esports.html", "0.8", online=ex["online"])
     for k, a in apps.items():
