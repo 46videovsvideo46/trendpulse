@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}How Many People Are Playing Roblox Right Now? Live Count &amp; Chart{% endblock %}
-{% block desc %}{{ rv.total|num }} people are playing the {{ n_games }} charted Roblox games right now. Live chart, busiest hours in US time and top games, updated every 2 hours.{% endblock %}
+{% block desc %}{{ rv.total|num }} people are playing the {{ n_games }} charted Roblox games right now. Live chart, daily averages, busiest hours in US time and official daily users.{% endblock %}
 {% block body %}
 <article class="post wide">
   <p class="crumbs"><a href="/roblox/trending/">Most played Roblox games</a></p>
@@ -13,11 +13,23 @@
     <div><span>Lowest in 7 days</span><b>{{ lo[1]|num }}</b><em class="muted">{{ lo[0].strftime('%b %d, %H:%M UTC') }}</em></div>
     <div><span>Top 10 games hold</span><b>{{ share }}%</b><em class="muted">of these players</em></div>
   </div>
-  {% set c = chart(series, "Players in charted Roblox games (every 2 hours, UTC)", hourly=True) %}{% if c %}<h2 class="sec">Roblox player count chart</h2>{{ c|safe }}{% endif %}
+  {% set c = chart(series, "Players in charted Roblox games (our counts, UTC)", hourly=True) %}{% if c %}<h2 class="sec">Roblox player count chart</h2>{{ c|safe }}{% endif %}
   {% if hours|length >= 5 %}{% set busy = hours|sort(attribute=1, reverse=true)|first %}<h2 class="sec">When is Roblox busiest?</h2>
   <p>Over the last days the busiest time was between <strong>{{ busy[0] % 12 or 12 }} {{ 'AM' if busy[0] < 12 else 'PM' }} and {{ (busy[0] + 3) % 12 or 12 }} {{ 'AM' if (busy[0] + 3) % 24 < 12 else 'PM' }} US Eastern time</strong>.</p>
   <table class="tbl"><thead><tr><th>US Eastern time</th><th class="r">Average players</th></tr></thead><tbody>{% for h, v in hours %}<tr><td>{{ h % 12 or 12 }} {{ 'AM' if h < 12 else 'PM' }} – {{ (h + 3) % 12 or 12 }} {{ 'AM' if (h + 3) % 24 < 12 else 'PM' }}</td><td class="r num">{{ v|num }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+  {% if days|length >= 3 %}<h2 class="sec">Roblox players day by day</h2>
+  <p>Our own counts of the charted games, by US Eastern day. Days with fewer than five counts are left out.</p>
+  <table class="tbl"><thead><tr><th>Day</th><th class="r">Average</th><th class="r">Highest</th><th class="r">Lowest</th></tr></thead><tbody>{% for d, av, mx, mn in days %}<tr><td>{{ d.strftime('%a, %b') }} {{ d.day }}</td><td class="r num">{{ av|num }}</td><td class="r num">{{ mx|num }}</td><td class="r num">{{ mn|num }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+  <h2 class="sec">How many people play Roblox a day?</h2>
+  <p>Roblox reports this number once a quarter. In {{ official.q }} an average of <strong>{{ official.dau }} million people a day</strong> used Roblox, and together they spent about {{ official.hours }} billion hours there (<a href="{{ official.src }}" rel="noopener" target="_blank">Roblox shareholder letter</a>).</p>
+  <table class="tbl"><thead><tr><th>Quarter</th><th class="r">Daily active users</th><th class="r">Hours</th><th>Source</th></tr></thead><tbody>{% for q, dau, h, n, src in quarters %}<tr><td>{{ q }}</td><td class="r num">{{ dau }} million</td><td class="r num">{{ 'about %s billion'|format(h) if h else '–' }}</td><td><a href="{{ src }}" rel="noopener" target="_blank">sec.gov</a></td></tr>{% endfor %}</tbody></table>
+  <h2 class="sec">Why is the live number so much smaller?</h2>
+  <p>Daily users are everybody who came by during the day. The live number is only the people who are in a game at the same moment. By our math, {{ official.hours }} billion hours in {{ official.q }} is about {{ official.per_user }} hours a day for each user, or roughly <strong>{{ official.online }} million people online at any moment</strong> on average. The charts show only the biggest games, so our live sum is lower than that.</p>
   <h2 class="sec">Where are they playing?</h2>
   <table class="tbl"><thead><tr><th>#</th><th>Game</th><th class="r">Playing</th></tr></thead><tbody>{% for x in top %}<tr><td class="rank">{{ loop.index }}</td><td><a href="/roblox/games/{{ x.slug }}/">{{ x.clean }}</a></td><td class="r num">{{ x.players|num }}</td></tr>{% endfor %}</tbody></table>
+  <h2 class="sec">How we count</h2>
+  <p>We read the public charts on roblox.com several times a day, add up the players of every charted game and save the result. We do not estimate the games that are not on the charts. A day with a big update or a school holiday can look very different from a normal day.</p>
+  <p class="box report-link"><a href="/roblox/trending/">🔥 Most played Roblox games right now →</a></p>
+  <p class="box report-link"><a href="/roblox/codes/">🎁 Roblox codes from the developers →</a></p>
 </article>
 {% endblock %}

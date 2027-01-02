@@ -99,3 +99,12 @@ KEEP_UNSUMMARIZED = 300        # link-only cards kept per category
 USER_AGENT = "Mozilla/5.0 (compatible; NextLevelWireBot/1.0)"
 # "New Roblox games" page: games created in the last N days that are already on the charts
 NEW_GAME_DAYS = 60
+
+# Roblox's own quarterly numbers, read in the shareholder letters on sec.gov. New quarter: add a line on top (Q4 2026 is expected in February 2027).
+# (quarter, daily active users in millions, hours in billions, days in the quarter, source)
+ROBLOX_DAU = [
+    ("Q3 2026", 138, 34, 92, "https://www.sec.gov/Archives/edgar/data/0001315098/000162828026068235/ex991-q32026earningsshar.htm"),
+    ("Q2 2026", 123, 29, 91, "https://www.sec.gov/Archives/edgar/data/0001315098/000162828026051059/ex991-robloxq22026earnin.htm"),
+    ("Q1 2026", 132, 31, 90, "https://www.sec.gov/Archives/edgar/data/0001315098/000162828026028882/ex991-q12026earningsshar.htm"),
+    ("Q4 2025", 144, None, 92, "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000009/ex991-q42025shareholder.htm"),
+]

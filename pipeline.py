@@ -577,9 +577,18 @@ def build(items, rv, models, reports, gstore, astore):
         for t, v in series:
             hours.setdefault(t.astimezone(ET).hour // 3 * 3, []).append(v)
         hours = [(h, round(sum(v) / len(v))) for h, v in sorted(hours.items())]
+        days = {}
+        for t, v in series:
+            days.setdefault(t.astimezone(ET).date(), []).append(v)
+        # only days with counts spread over the day, otherwise the average would be unfair
+        days = [(d, round(sum(v) / len(v)), max(v), min(v)) for d, v in sorted(days.items(), reverse=True) if len(v) >= 5]
+        q = C.ROBLOX_DAU[0]
+        official = {"q": q[0], "dau": q[1], "hours": q[2], "src": q[4], "per_user": round(q[2] * 1000 / q[1] / q[3], 1),
+                    "online": round(q[2] * 1000 / q[3] / 24)}
         charted = load("roblox.json", {})["latest"]["games"]
         top = sorted((x for x in games if x["uid"] in charted), key=lambda x: x["players"], reverse=True)
         page("roblox/player-count", "player_count.html", "0.9", rv=rv, series=series, hours=hours, top=top[:20],
+             days=days, official=official, quarters=C.ROBLOX_DAU,
              hi=max(series, key=lambda x: x[1]), lo=min(series, key=lambda x: x[1]),
              share=round(100 * sum(x["players"] for x in top[:10]) / max(1, rv["total"])), n_games=len(top))
     for m in mods:
