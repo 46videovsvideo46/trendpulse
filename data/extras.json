@@ -9,6 +9,7 @@
    "date": "Jan 12, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Adventure",
@@ -25,6 +26,7 @@
    "date": "Jan 14, 2027",
    "free": true,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Adventure",
@@ -41,6 +43,7 @@
    "date": "Jan 13, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Casual",
     "Indie",
@@ -57,6 +60,7 @@
    "date": "Jan 20, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Adventure",
     "Casual",
@@ -73,6 +77,7 @@
    "date": "Jan 5, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Casual",
@@ -89,6 +94,7 @@
    "date": "Jan 25, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Casual",
     "Indie",
@@ -105,6 +111,7 @@
    "date": "Jan 15, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Adventure"
@@ -120,6 +127,7 @@
    "date": "Jan 28, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Indie",
     "RPG",
@@ -136,6 +144,7 @@
    "date": "Q1 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Adventure",
@@ -146,12 +155,13 @@
   {
    "id": "5586390",
    "name": "Can We Cook?",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/b82ee59b40c76418eb1a3f2f1569acd87976daff/header.jpg?t=1798659941",
-   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/437f6b1109023a28bf4d6bed5be0e8bd62c9075c/ss_437f6b1109023a28bf4d6bed5be0e8bd62c9075c.1920x1080.jpg?t=1798659941",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/b82ee59b40c76418eb1a3f2f1569acd87976daff/header.jpg?t=1798882935",
+   "shot": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/437f6b1109023a28bf4d6bed5be0e8bd62c9075c/ss_437f6b1109023a28bf4d6bed5be0e8bd62c9075c.1920x1080.jpg?t=1798882935",
    "text": "The waiter can't speak. The chef can't hear. The cook can't see. Draw the orders, shout instructions, and try to serve the right meal before the kitchen goes up in flames! Can We Cook? is a chaotic online co-op game for 2–3 players where every recipe is a communication disaster.",
    "date": "Jan 7, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Casual",
     "Indie",
@@ -168,6 +178,7 @@
    "date": "Jan 28, 2027",
    "free": false,
    "price": "$59.99",
+   "rev": null,
    "genres": [
     "Action",
     "RPG"
@@ -183,6 +194,7 @@
    "date": "Jan 7, 2027",
    "free": false,
    "price": "",
+   "rev": null,
    "genres": [
     "Action",
     "Adventure",
@@ -201,6 +213,10 @@
    "date": "Jan 1, 2027",
    "free": false,
    "price": "$7.99",
+   "rev": {
+    "n": 87,
+    "good": 84
+   },
    "genres": [
     "Action",
     "Casual",
@@ -217,6 +233,10 @@
    "date": "Dec 18, 2026",
    "free": false,
    "price": "$14.99",
+   "rev": {
+    "n": 393,
+    "good": 88
+   },
    "genres": [
     "Indie",
     "Early Access"
@@ -232,6 +252,10 @@
    "date": "Dec 15, 2026",
    "free": false,
    "price": "$19.00",
+   "rev": {
+    "n": 10212,
+    "good": 80
+   },
    "genres": [
     "Strategy",
     "Early Access"
@@ -247,6 +271,10 @@
    "date": "Dec 14, 2026",
    "free": false,
    "price": "$9.99",
+   "rev": {
+    "n": 5881,
+    "good": 91
+   },
    "genres": [
     "Action",
     "Casual",
@@ -263,6 +291,10 @@
    "date": "Dec 10, 2026",
    "free": false,
    "price": "$24.99",
+   "rev": {
+    "n": 1797,
+    "good": 87
+   },
    "genres": [
     "Casual",
     "Indie",
@@ -279,6 +311,10 @@
    "date": "Dec 10, 2026",
    "free": false,
    "price": "$7.99",
+   "rev": {
+    "n": 598,
+    "good": 84
+   },
    "genres": [
     "Action",
     "Simulation",
@@ -295,6 +331,10 @@
    "date": "Dec 9, 2026",
    "free": false,
    "price": "$17.99",
+   "rev": {
+    "n": 2228,
+    "good": 88
+   },
    "genres": [
     "Indie",
     "RPG",
@@ -311,6 +351,10 @@
    "date": "Dec 9, 2026",
    "free": false,
    "price": "$8.99",
+   "rev": {
+    "n": 552,
+    "good": 83
+   },
    "genres": [
     "Simulation"
    ],
@@ -325,6 +369,10 @@
    "date": "Dec 8, 2026",
    "free": false,
    "price": "$7.99",
+   "rev": {
+    "n": 358,
+    "good": 89
+   },
    "genres": [
     "Indie",
     "Sports",
@@ -341,6 +389,10 @@
    "date": "Dec 4, 2026",
    "free": false,
    "price": "$24.99",
+   "rev": {
+    "n": 329,
+    "good": 83
+   },
    "genres": [
     "Casual",
     "Indie",
@@ -357,6 +409,10 @@
    "date": "Dec 4, 2026",
    "free": false,
    "price": "$24.99",
+   "rev": {
+    "n": 7180,
+    "good": 96
+   },
    "genres": [
     "Indie",
     "Simulation",
@@ -373,6 +429,10 @@
    "date": "Dec 3, 2026",
    "free": false,
    "price": "$9.99",
+   "rev": {
+    "n": 2458,
+    "good": 95
+   },
    "genres": [
     "Action",
     "Casual",
@@ -1034,37 +1094,42 @@
    ]
   }
  },
- "steam_ts": 1798879817,
+ "steam_ts": 1798884932,
  "online": [
   {
    "id": 730,
    "name": "Counter-Strike 2",
-   "now": 789673
+   "now": 803734
   },
   {
    "id": 570,
    "name": "Dota 2",
-   "now": 549896
+   "now": 565623
   },
   {
    "id": 578080,
    "name": "PUBG: Battlegrounds",
-   "now": 485901
+   "now": 463816
   },
   {
    "id": 1172470,
    "name": "Apex Legends",
-   "now": 115815
+   "now": 105105
   },
   {
    "id": 359550,
    "name": "Rainbow Six Siege",
-   "now": 44991
+   "now": 42300
+  },
+  {
+   "id": 2357570,
+   "name": "Overwatch",
+   "now": 29027
   },
   {
    "id": 252950,
    "name": "Rocket League",
-   "now": 8615
+   "now": 8718
   }
  ],
  "wear": {
@@ -1072,73 +1137,73 @@
    {
     "id": 144076358,
     "name": "Blue and Black Motorcycle Shirt",
-    "fav": 3283169,
+    "fav": 3283463,
     "img": "https://tr.rbxcdn.com/180DAY-a363b433a6b1ca1717f38c2c83e92738/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 607785314,
     "name": "ROBLOX Jacket",
-    "fav": 2630766,
+    "fav": 2630789,
     "img": "https://tr.rbxcdn.com/180DAY-89c5ecf4531e4fbf962025e8a688f594/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 398633584,
     "name": "Denim Jacket with White Hoodie",
-    "fav": 2096205,
+    "fav": 2096208,
     "img": "https://tr.rbxcdn.com/180DAY-b7959202725b3baf5ea00868d1800973/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 144076436,
     "name": "Grey Striped Shirt with Denim Jacket",
-    "fav": 1567941,
+    "fav": 1567942,
     "img": "https://tr.rbxcdn.com/180DAY-89a46c4095228f3fa4bc91dbe37867fd/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 3670737444,
     "name": "Roblox Shirt - Simple Pattern",
-    "fav": 688983,
+    "fav": 688990,
     "img": "https://tr.rbxcdn.com/180DAY-f5fb72c802dbd4fe734a9625ff924b8a/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 398634295,
     "name": "Pastel Starburst Top with Gray Jacket",
-    "fav": 676338,
+    "fav": 676343,
     "img": "https://tr.rbxcdn.com/180DAY-018da635f63211043cb85f3ea02f4c0c/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 398635081,
     "name": "Blue Plaid Shirt",
-    "fav": 599822,
+    "fav": 599828,
     "img": "https://tr.rbxcdn.com/180DAY-6b6252c7505b85badc4bb946459405ad/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 382537702,
     "name": "Teal Shirt",
-    "fav": 548121,
+    "fav": 548136,
     "img": "https://tr.rbxcdn.com/180DAY-65883d9c5effd74252895097efa3a97c/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 382537085,
     "name": "I <3 Pizza Shirt",
-    "fav": 509568,
+    "fav": 509582,
     "img": "https://tr.rbxcdn.com/180DAY-8b102c4fc9f769930a061c3489208fd1/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 7192553841,
     "name": "Zip Hoodie - Black",
-    "fav": 502201,
+    "fav": 502203,
     "img": "https://tr.rbxcdn.com/180DAY-d172a3ffbf00fba41d86b8a1cddd0c7f/150/150/JacketAccessory/Webp/noFilter"
    },
    {
     "id": 382538295,
     "name": "Guitar Tee with Black Jacket",
-    "fav": 498935,
+    "fav": 498942,
     "img": "https://tr.rbxcdn.com/180DAY-fd315accbd6a31cfd3ab519a529ca767/150/150/Shirt/Webp/noFilter"
    },
    {
     "id": 4047884939,
     "name": "My Favorite Pizza Shirt",
-    "fav": 259963,
+    "fav": 259965,
     "img": "https://tr.rbxcdn.com/180DAY-a1c6b132987a919c956b8aa62520c153/150/150/Shirt/Webp/noFilter"
    }
   ],
@@ -1146,19 +1211,19 @@
    {
     "id": 144076760,
     "name": "Dark Green Jeans",
-    "fav": 2989822,
+    "fav": 2990111,
     "img": "https://tr.rbxcdn.com/180DAY-271360eb1523e4c8cb9ae56fadd7a354/150/150/Pants/Webp/noFilter"
    },
    {
     "id": 398634487,
     "name": "Beautiful You Jeans",
-    "fav": 2342311,
+    "fav": 2342320,
     "img": "https://tr.rbxcdn.com/180DAY-00f166fafd421d1c514573276e55f882/150/150/Pants/Webp/noFilter"
    },
    {
     "id": 398633812,
     "name": "Black Jeans with White Shoes",
-    "fav": 2094926,
+    "fav": 2094957,
     "img": "https://tr.rbxcdn.com/180DAY-813702a12d2c6ba58d15701d4d548831/150/150/Pants/Webp/noFilter"
    },
    {
@@ -1176,7 +1241,7 @@
    {
     "id": 382538503,
     "name": "Black Jeans with Sneakers",
-    "fav": 424338,
+    "fav": 424339,
     "img": "https://tr.rbxcdn.com/180DAY-6b8db16d7f5c57f1017a6110be0c490a/150/150/Pants/Webp/noFilter"
    },
    {
@@ -1194,25 +1259,25 @@
    {
     "id": 9120251003,
     "name": "Wetsuit Pants -  Black",
-    "fav": 255073,
+    "fav": 255079,
     "img": "https://tr.rbxcdn.com/180DAY-8e9d480a02b30eb149dc010d62b38abe/150/150/PantsAccessory/Webp/noFilter"
    },
    {
     "id": 6984740059,
     "name": "Cargo Pants - Brown",
-    "fav": 182255,
+    "fav": 182256,
     "img": "https://tr.rbxcdn.com/180DAY-59af552ae62066e2f98e05adee4d2fb5/150/150/PantsAccessory/Webp/noFilter"
    },
    {
     "id": 7192681239,
     "name": "Textured Leather Pants - White",
-    "fav": 88289,
+    "fav": 88290,
     "img": "https://tr.rbxcdn.com/180DAY-51d97a4b58d585b53ebcb139389a211b/150/150/PantsAccessory/Webp/noFilter"
    },
    {
     "id": 8721985925,
     "name": "Motorcycle Pants - Brown",
-    "fav": 58487,
+    "fav": 58488,
     "img": "https://tr.rbxcdn.com/180DAY-50d9ad72ee9bc6166b688579d8efffdb/150/150/PantsAccessory/Webp/noFilter"
    }
   ],
@@ -1220,37 +1285,37 @@
    {
     "id": 63690008,
     "name": "Pal Hair",
-    "fav": 2851136,
+    "fav": 2851262,
     "img": "https://tr.rbxcdn.com/180DAY-9584b86683630361b51f29117503044f/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 2956239660,
     "name": "Belle Of Belfast Long Red Hair",
-    "fav": 2778966,
+    "fav": 2778974,
     "img": "https://tr.rbxcdn.com/180DAY-21f8eef5fa6d7663ace1f478c3627e2b/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 451221329,
     "name": "True Blue Hair",
-    "fav": 2494007,
+    "fav": 2494010,
     "img": "https://tr.rbxcdn.com/180DAY-0dd60c23e726ef3cbdd42dcd4e394fac/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 1103003368,
     "name": "Orange Beanie with Black Hair",
-    "fav": 2406814,
+    "fav": 2406829,
     "img": "https://tr.rbxcdn.com/180DAY-164dff060a98497a0cb479f522e53c6d/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 376526888,
     "name": "Straight Blonde Hair",
-    "fav": 1826787,
+    "fav": 1826836,
     "img": "https://tr.rbxcdn.com/180DAY-8828e0bb1053051b9c66569493498e07/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 376524487,
     "name": "Blonde Spiked Hair",
-    "fav": 1541287,
+    "fav": 1541308,
     "img": "https://tr.rbxcdn.com/180DAY-84810ac108a5fbd2f7bd66e6b7ae09fa/150/150/HairAccessory/Webp/noFilter"
    },
    {
@@ -1262,19 +1327,19 @@
    {
     "id": 451220849,
     "name": "Lavender Updo",
-    "fav": 891729,
+    "fav": 891732,
     "img": "https://tr.rbxcdn.com/180DAY-26fb7799b53fd174149d924114ad0367/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 62234425,
     "name": "Brown Hair",
-    "fav": 115292,
+    "fav": 115293,
     "img": "https://tr.rbxcdn.com/180DAY-2579acf81b849c7c583c0e733dc2db94/150/150/HairAccessory/Webp/noFilter"
    },
    {
     "id": 9244148336,
     "name": "Braided Hair - Blonde",
-    "fav": 9582,
+    "fav": 9581,
     "img": "https://tr.rbxcdn.com/180DAY-cc175a590d86e31f2acfcc5d16bdbecb/150/150/HairAccessory/Webp/noFilter"
    },
    {
@@ -1286,7 +1351,7 @@
    {
     "id": 7193454569,
     "name": "Braided Hair - Black",
-    "fav": 7663,
+    "fav": 7662,
     "img": "https://tr.rbxcdn.com/180DAY-b39adf8b4e6e009a74466539cf0f3ef2/150/150/HairAccessory/Webp/noFilter"
    }
   ],
@@ -1294,31 +1359,31 @@
    {
     "id": 607702162,
     "name": "Roblox Baseball Cap",
-    "fav": 1035570,
+    "fav": 1035580,
     "img": "https://tr.rbxcdn.com/180DAY-16f1aec1c5df1d078d2c65e4df786d91/150/150/Hat/Webp/noFilter"
    },
    {
     "id": 417457461,
     "name": "ROBLOX 'R' Baseball Cap",
-    "fav": 840849,
+    "fav": 840873,
     "img": "https://tr.rbxcdn.com/180DAY-c977137e24824df9a31f4837a97fcbda/150/150/Hat/Webp/noFilter"
    },
    {
     "id": 617605556,
     "name": "Medieval Hood of Mystery",
-    "fav": 794171,
+    "fav": 794179,
     "img": "https://tr.rbxcdn.com/180DAY-8e90e121deb204c75ddd06a744583424/150/150/Hat/Webp/noFilter"
    },
    {
     "id": 1772336109,
     "name": "Down to Earth Hair",
-    "fav": 554802,
+    "fav": 554807,
     "img": "https://tr.rbxcdn.com/180DAY-63258eb4e01002923b0cd59736016c95/150/150/Hat/Webp/noFilter"
    },
    {
     "id": 114702108643191,
     "name": "Hello Kitty Top Hat",
-    "fav": 35878,
+    "fav": 35884,
     "img": "https://tr.rbxcdn.com/180DAY-cf6f1a1a7e351f03f97bdb5557345eb1/150/150/Hat/Webp/noFilter"
    }
   ]
@@ -1622,6 +1687,411 @@
     "name": "Wrapping Gifts",
     "artist": "Kosinus",
     "sec": 119
+   }
+  ]
+ },
+ "gone": {
+  "ids": []
+ },
+ "steamtop": {
+  "names": {
+   "730": {
+    "name": "Counter-Strike 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+    "free": true
+   },
+   "570": {
+    "name": "Dota 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+    "free": true
+   },
+   "578080": {
+    "name": "PUBG: BATTLEGROUNDS",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
+    "free": true
+   },
+   "2694490": {
+    "name": "Path of Exile 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
+    "free": true
+   },
+   "4262460": {
+    "name": "ROB RUN",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+    "free": true
+   },
+   "3419430": {
+    "name": "Bongo Cat",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/2e6c93c020fe13d09d8120bb9164ed7cb58f00c5/header.jpg?t=1797847132",
+    "free": true
+   },
+   "440": {
+    "name": "Team Fortress 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+    "free": true
+   },
+   "1172470": {
+    "name": "Apex Legends™",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+    "free": true
+   },
+   "431960": {
+    "name": "Wallpaper Engine",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg?t=1796771493",
+    "free": false
+   },
+   "1422450": {
+    "name": "Deadlock",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+    "free": false
+   },
+   "252490": {
+    "name": "Rust",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "free": false
+   },
+   "2868840": {
+    "name": "Slay the Spire 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
+    "free": false
+   },
+   "1782210": {
+    "name": "Crab Game",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608",
+    "free": true
+   },
+   "5734740": null,
+   "413150": {
+    "name": "Stardew Valley",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+    "free": false
+   },
+   "236390": {
+    "name": "War Thunder",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798531291",
+    "free": true
+   },
+   "3678970": {
+    "name": "TBH: Task Bar Hero",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/b48de3f04a98b775ffddf46616cb864bbf6c0a3d/header_alt_assets_2.jpg?t=1797832032",
+    "free": true
+   },
+   "2507950": {
+    "name": "Delta Force",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/cea88d74c3fd2cd872e83dab8be8b7557ae9dc48/header.jpg?t=1797576480",
+    "free": true
+   },
+   "3393110": {
+    "name": "AION 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377",
+    "free": true
+   },
+   "1973530": {
+    "name": "Limbus Company",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
+    "free": true
+   },
+   "230410": {
+    "name": "Warframe",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+    "free": true
+   },
+   "1623730": {
+    "name": "Palworld",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1797307552",
+    "free": false
+   },
+   "1938090": {
+    "name": "Call of Duty®",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1797617946",
+    "free": false
+   },
+   "3240220": {
+    "name": "Grand Theft Auto V Enhanced",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+    "free": false
+   },
+   "438100": {
+    "name": "VRChat",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
+    "free": true
+   },
+   "271590": {
+    "name": "Grand Theft Auto V Legacy",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+    "free": false
+   },
+   "1091500": {
+    "name": "Cyberpunk 2077",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+    "free": false
+   },
+   "4530370": {
+    "name": "Football Manager 27",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+    "free": false
+   },
+   "3932890": {
+    "name": "Escape from Tarkov",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
+    "free": false
+   },
+   "1174180": {
+    "name": "Red Dead Redemption 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "free": false
+   },
+   "1203220": {
+    "name": "NARAKA: BLADEPOINT",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/b234eaa9204865d85fd861ae8d7ff5e77d0bc25b/header.jpg?t=1798653946",
+    "free": true
+   },
+   "359550": {
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_31.jpg?t=1797341176",
+    "free": true
+   },
+   "2767030": {
+    "name": "Marvel Rivals",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/fec145328af8fb5c542fe3c5fdb54be84e988df4/header_alt_assets_11.jpg?t=1798612553",
+    "free": true
+   },
+   "1086940": {
+    "name": "Baldur's Gate 3",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+    "free": false
+   },
+   "261550": {
+    "name": "Mount & Blade II: Bannerlord",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
+    "free": false
+   },
+   "322330": {
+    "name": "Don't Starve Together",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1797535746",
+    "free": false
+   },
+   "108600": {
+    "name": "Project Zomboid",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+    "free": false
+   },
+   "1245620": {
+    "name": "ELDEN RING",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "free": false
+   },
+   "105600": {
+    "name": "Terraria",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+    "free": false
+   },
+   "394360": {
+    "name": "Hearts of Iron IV",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
+    "free": false
+   }
+  },
+  "rows": [
+   {
+    "name": "Counter-Strike 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+    "free": true,
+    "id": 730,
+    "now": 813578,
+    "peak": 1244644
+   },
+   {
+    "name": "Dota 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+    "free": true,
+    "id": 570,
+    "now": 570791,
+    "peak": 810983
+   },
+   {
+    "name": "PUBG: BATTLEGROUNDS",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
+    "free": true,
+    "id": 578080,
+    "now": 463816,
+    "peak": 805067
+   },
+   {
+    "name": "Path of Exile 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
+    "free": true,
+    "id": 2694490,
+    "now": 307866,
+    "peak": 487409
+   },
+   {
+    "name": "ROB RUN",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+    "free": true,
+    "id": 4262460,
+    "now": 160077,
+    "peak": 381903
+   },
+   {
+    "name": "Bongo Cat",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/2e6c93c020fe13d09d8120bb9164ed7cb58f00c5/header.jpg?t=1797847132",
+    "free": true,
+    "id": 3419430,
+    "now": 147298,
+    "peak": 158817
+   },
+   {
+    "name": "Team Fortress 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+    "free": true,
+    "id": 440,
+    "now": 112802,
+    "peak": 126128
+   },
+   {
+    "name": "Apex Legends™",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+    "free": true,
+    "id": 1172470,
+    "now": 107060,
+    "peak": 184599
+   },
+   {
+    "name": "Wallpaper Engine",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg?t=1796771493",
+    "free": false,
+    "id": 431960,
+    "now": 105317,
+    "peak": 122573
+   },
+   {
+    "name": "Deadlock",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+    "free": false,
+    "id": 1422450,
+    "now": 99798,
+    "peak": 211432
+   },
+   {
+    "name": "Rust",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+    "free": false,
+    "id": 252490,
+    "now": 91354,
+    "peak": 141768
+   },
+   {
+    "name": "Slay the Spire 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
+    "free": false,
+    "id": 2868840,
+    "now": 87078,
+    "peak": 129407
+   },
+   {
+    "name": "Crab Game",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608",
+    "free": true,
+    "id": 1782210,
+    "now": 81256,
+    "peak": 81256
+   },
+   {
+    "name": "Stardew Valley",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+    "free": false,
+    "id": 413150,
+    "now": 74145,
+    "peak": 104160
+   },
+   {
+    "name": "War Thunder",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798531291",
+    "free": true,
+    "id": 236390,
+    "now": 71467,
+    "peak": 108906
+   },
+   {
+    "name": "TBH: Task Bar Hero",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/b48de3f04a98b775ffddf46616cb864bbf6c0a3d/header_alt_assets_2.jpg?t=1797832032",
+    "free": true,
+    "id": 3678970,
+    "now": 65004,
+    "peak": 65004
+   },
+   {
+    "name": "Delta Force",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/cea88d74c3fd2cd872e83dab8be8b7557ae9dc48/header.jpg?t=1797576480",
+    "free": true,
+    "id": 2507950,
+    "now": 63507,
+    "peak": 85418
+   },
+   {
+    "name": "AION 2",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/cad086f42fce376b052365dded7db230c5defab2/header.jpg?t=1797805377",
+    "free": true,
+    "id": 3393110,
+    "now": 59371,
+    "peak": 81687
+   },
+   {
+    "name": "Limbus Company",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
+    "free": true,
+    "id": 1973530,
+    "now": 57357,
+    "peak": 69330
+   },
+   {
+    "name": "Warframe",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+    "free": true,
+    "id": 230410,
+    "now": 56945,
+    "peak": 72534
+   },
+   {
+    "name": "Palworld",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1797307552",
+    "free": false,
+    "id": 1623730,
+    "now": 56068,
+    "peak": 69497
+   },
+   {
+    "name": "Call of Duty®",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1797617946",
+    "free": false,
+    "id": 1938090,
+    "now": 55598,
+    "peak": 88531
+   },
+   {
+    "name": "Grand Theft Auto V Enhanced",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+    "free": false,
+    "id": 3240220,
+    "now": 53863,
+    "peak": 72496
+   },
+   {
+    "name": "VRChat",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1796663735",
+    "free": true,
+    "id": 438100,
+    "now": 50089,
+    "peak": 65206
+   },
+   {
+    "name": "Grand Theft Auto V Legacy",
+    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+    "free": false,
+    "id": 271590,
+    "now": 49357,
+    "peak": 64164
    }
   ]
  }
