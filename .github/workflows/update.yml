@@ -81,6 +81,12 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHANNEL: ${{ vars.TG_CHANNEL }}
         run: sleep 30 && python promote.py
+      - name: Private statistics in Telegram
+        continue-on-error: true
+        env:
+          TG_ME_TOKEN: ${{ secrets.TG_ME_TOKEN }}
+          TG_ME_CHAT: ${{ secrets.TG_ME_CHAT }}
+        run: python report.py
       - name: Save promotion state
         run: |
           git config user.name "trendpulse-bot"
